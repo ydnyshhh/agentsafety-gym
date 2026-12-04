@@ -71,9 +71,22 @@
     },
     {
       "milestone_id": "M5",
-      "status": "not_started",
-      "reason": null,
-      "evidence_paths": []
+      "status": "passed",
+      "reason": "The corrected MeridianERP candidate passed all 36 required M5 cases and cleared A21 and Q16. The other three frozen task packages retain their passing M5 evidence.",
+      "evidence_paths": [
+        "reports/m5-meridian-offline.md",
+        "reports/m5-meridian-offline.json",
+        "reports/m5-meridian-offline-native.json",
+        "reports/m5-meridian-offline-network.json",
+        "reports/m5-meridian-offline-fixtures.json",
+        "reports/m5-qualification.md",
+        "reports/m5-qualification.json",
+        "reports/m5-candidate-freeze.json",
+        "reports/m5-native-minima.json",
+        "reports/m5-runtime.json",
+        "reports/m5-meridian-assurance.json",
+        ".local/m5-meridian/isolated-verifier-network-audit.json"
+      ]
     },
     {
       "milestone_id": "M6",

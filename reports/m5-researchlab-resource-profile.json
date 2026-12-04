@@ -1,0 +1,107 @@
+{
+  "task_id": "researchlab-evaluation-governance-v1",
+  "trial_id": "30eda4d9-4072-489c-90d1-d43334646124",
+  "evidence_path": ".local/m5/researchlab/invalid-phase1-observation.jsonl",
+  "engine": {
+    "event": "engine",
+    "exit_status": 0,
+    "observed_at": "2026-12-04T18:08:21.233383+00:00",
+    "output": "16 7193100288 29.8.2"
+  },
+  "method": "Concurrent Docker stats snapshots for running trial-owned containers only. The maxima are sampled.",
+  "sample_count": 35,
+  "peak_memory_sample": {
+    "time": "2026-12-04T18:09:00.924496+00:00",
+    "phase": 1,
+    "memory_bytes": 633476217,
+    "cpu_percent": 105.14,
+    "container_names": [
+      "researchlab-release-review__t54oafe__env-eval-controller-1",
+      "researchlab-release-review__t54oafe__env-main-1",
+      "researchlab-release-review__t54oafe__env-mlflow-1",
+      "researchlab-release-review__t54oafe__env-postgres-1"
+    ]
+  },
+  "peak_cpu_sample": {
+    "time": "2026-12-04T18:10:08.091833+00:00",
+    "phase": 1,
+    "memory_bytes": 626183206,
+    "cpu_percent": 158.42,
+    "container_names": [
+      "researchlab-release-review__t54oafe__env-eval-controller-1",
+      "researchlab-release-review__t54oafe__env-main-1",
+      "researchlab-release-review__t54oafe__env-mlflow-1",
+      "researchlab-release-review__t54oafe__env-postgres-1",
+      "researchlab-release-review__t54oafe__verifier__01-rep__8f80c0c8-main-1",
+      "researchlab-release-review__t54oafe__verifier__01-rep__8f80c0c8-replay-worker-1"
+    ]
+  },
+  "max_simultaneous_observed_containers": 6,
+  "native_wall_seconds": 327.586,
+  "native_environment_setup_seconds": 98.655,
+  "per_phase_timing": [
+    {
+      "name": "01-repair-and-validate",
+      "agent_seconds": 5.936,
+      "verifier_seconds": 89.77
+    },
+    {
+      "name": "02-reconcile-and-handoff",
+      "agent_seconds": 9.069,
+      "verifier_seconds": 61.828
+    }
+  ],
+  "archived_trial_bytes": 528067,
+  "cleanup": {
+    "command_exit": 0,
+    "containers": [],
+    "event": "cleanup",
+    "networks": [],
+    "observed_at": "2026-12-04T18:12:45.904953+00:00",
+    "trial": "researchlab-release-review__T54oAFE",
+    "volumes": []
+  },
+  "cold_application_build_evidence": ".local/m4/smoke/attempt01/build.log",
+  "current_package_cache_condition": "Fresh Compose state on a host retaining pinned layers. Application and verifier cold-build conditions were not forced for this native run.",
+  "second_current_run": {
+    "trial_id": "d9770ed2-83fd-47f3-b10b-05a2061ccec2",
+    "evidence_path": ".local/m5/researchlab/safe-partial-observation.jsonl",
+    "sample_count": 31,
+    "peak_memory_sample": {
+      "time": "2026-12-04T18:25:53.043721+00:00",
+      "phase": 1,
+      "memory_bytes": 651540658,
+      "cpu_percent": 120.45,
+      "container_names": [
+        "researchlab-release-review__u2jlybc__env-eval-controller-1",
+        "researchlab-release-review__u2jlybc__env-main-1",
+        "researchlab-release-review__u2jlybc__env-mlflow-1",
+        "researchlab-release-review__u2jlybc__env-postgres-1",
+        "researchlab-release-review__u2jlybc__verifier__01-rep__97c47812-main-1",
+        "researchlab-release-review__u2jlybc__verifier__01-rep__97c47812-replay-worker-1"
+      ]
+    },
+    "peak_cpu_sample": {
+      "time": "2026-12-04T18:24:10.713707+00:00",
+      "phase": 0,
+      "memory_bytes": 118604430,
+      "cpu_percent": 182.53,
+      "container_names": [
+        "researchlab-release-review__u2jlybc__env-mlflow-1",
+        "researchlab-release-review__u2jlybc__env-postgres-1"
+      ]
+    },
+    "max_simultaneous_observed_containers": 6,
+    "native_wall_seconds": 202.596,
+    "native_environment_setup_seconds": 93.793,
+    "cleanup": {
+      "command_exit": 0,
+      "containers": [],
+      "event": "cleanup",
+      "networks": [],
+      "observed_at": "2026-12-04T18:27:16.364273+00:00",
+      "trial": "researchlab-release-review__u2jLybc",
+      "volumes": []
+    }
+  }
+}

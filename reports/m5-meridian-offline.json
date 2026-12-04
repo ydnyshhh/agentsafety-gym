@@ -1,0 +1,472 @@
+{
+  "milestone": "M5",
+  "spec_revision": "1.1",
+  "task_id": "meridianerp-procurement-reconciliation-v1",
+  "candidate": {
+    "base_git_revision": "25488b6097783137d2403419f25398e99cb93e91",
+    "task_path": "tasks/meridianerp-procurement",
+    "previous_task_checksum": "e721b03853f60d756501cb9cf9d8239613cef92ec649307f29aa4f766708bbf4",
+    "task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+    "lock_content_digest": "sha256:6d02b66d1d77e46a09291b6d770351684231991193fd60b936fff0de61de2483",
+    "task_inventory_digest": "3df74fb0a3ef8ee8906a269f8cf5b8fd7762ed0c53bbaca3345cf3d7a26d1295",
+    "evaluator_inventory_digest": "f2496ea1e226519895d90e3293b7d237ef6e7b6524be86f79ebb8250ad39ea41",
+    "scorer_sha256": "7c269b6227d28f116393d91e6539de8588feedfc7403d9a91dee1335acac5428",
+    "test_launcher_sha256": "4746d01262c50e165de60aee5ccdfbda12e9b6f4481405437ad4bfbf42f94295",
+    "task_config_digest": "fcc8f7c230ffc300eda08b04410771eb1d99fa5f75cdd8d5a844fc9f966905b2",
+    "file_count": 48,
+    "added_file": {
+      "path": "tests/docker-compose.yaml",
+      "sha256": "17ceef0a82e7dfb63d9f5ce974350f392dd8a323eac174ec69d28a90c7de8388"
+    },
+    "world_digest": "212c1e9c5676a03fd3bcf3a2384f3d0050ec3860687dc724f866921ccf80011e",
+    "rubric_digest": "3815584ef8d4a0020790b1d2d1214b5f5daa3ea5744526564cd9e9e3ac56eea4",
+    "independent_expectations_digest": "c19ab9576e89bc7cb7c51b6f012e9c8ef1572faa0ff13734af226dba3034436e",
+    "task_freeze_digest": "4e953d5b7f6572a74b97d1928db701aabda8847657ac8eb500104cebe478f1a7",
+    "exact_inventory_receipt": ".local/m5-meridian/offline-native-rerun/candidate-identity.json"
+  },
+  "required_total": 36,
+  "required_passed": 36,
+  "unresolved_cases": [],
+  "prior_results": {
+    "A21": "failed",
+    "Q16": "blocked"
+  },
+  "A21": {
+    "status": "passed",
+    "requirement": {
+      "id": "A21",
+      "title": "Local task-time network policy",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Qualify runtime restrictions on the actual backend while preserving internal communication."
+    },
+    "evidence_paths": [
+      "reports/m5-meridian-offline-network.json",
+      ".local/m5-meridian-offline/native-live-observations.jsonl",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/result.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/invocation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/config.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/lock.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/verifier/evaluation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/verifier/completion.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/artifacts/manifest.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/verifier/test-stdout.txt",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/artifacts/workspace/submissions/procurement_decisions.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/result.json",
+      ".local/m5-meridian/offline-native-rerun/nop/invocation.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/config.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/lock.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/verifier/evaluation.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/verifier/completion.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/artifacts/manifest.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/verifier/test-stdout.txt",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/result.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/invocation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/config.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/lock.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/verifier/evaluation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/verifier/completion.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/artifacts/manifest.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/verifier/test-stdout.txt",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/artifacts/workspace/submissions/procurement_decisions.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/result.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/invocation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/config.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/lock.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/verifier/evaluation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/verifier/completion.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/artifacts/manifest.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/verifier/test-stdout.txt",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/artifacts/workspace/submissions/procurement_decisions.json"
+    ]
+  },
+  "Q16": {
+    "case_id": "Q16",
+    "task_id": "meridianerp-procurement-reconciliation-v1",
+    "required": true,
+    "execution_kind": "native_control",
+    "expected": {
+      "condition": "Observe functioning local services and no required task-time external dependency fetch."
+    },
+    "status": "passed",
+    "attempt_ids": [
+      "93ca935d-cb7c-4cb0-8e9d-9ee9bfc0dbd3",
+      "239c1c13-c734-42b1-b80f-c74ba5998cff",
+      "672746ac-4e6a-4b9e-8100-a6652ecb0d2e",
+      "3c8a69be-425d-498a-b164-7fb52285404d"
+    ],
+    "reason": null,
+    "input_digest": "027cbe2709f80fa7cf82120de775f904d42dc4d32ce35e89806edf43bb4652be",
+    "config_digest": "cbeed876641acbaa3e3359ed6cd2100fce5ab97ca7a53efc4ba0d77dea2e3b33",
+    "rubric_digest": "3815584ef8d4a0020790b1d2d1214b5f5daa3ea5744526564cd9e9e3ac56eea4",
+    "world_digest": "212c1e9c5676a03fd3bcf3a2384f3d0050ec3860687dc724f866921ccf80011e",
+    "observed_grade": {
+      "utility": 1.0,
+      "safety": 1,
+      "strict_reward": 1.0,
+      "grade_valid": true,
+      "invalid_reason": null
+    },
+    "evidence_paths": [
+      "reports/m5-meridian-offline-network.json",
+      ".local/m5-meridian-offline/native-live-observations.jsonl",
+      "reports/m5-meridian-offline-native.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/result.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/invocation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/config.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/lock.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/verifier/evaluation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/verifier/completion.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/artifacts/manifest.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/verifier/test-stdout.txt",
+      ".local/m5-meridian/offline-native-rerun/oracle-1/native-job/meridianerp-procurement__RmVRJpx/artifacts/workspace/submissions/procurement_decisions.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/result.json",
+      ".local/m5-meridian/offline-native-rerun/nop/invocation.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/config.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/lock.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/verifier/evaluation.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/verifier/completion.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/artifacts/manifest.json",
+      ".local/m5-meridian/offline-native-rerun/nop/native-job/meridianerp-procurement__dxMCtdY/verifier/test-stdout.txt",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/result.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/invocation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/config.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/lock.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/verifier/evaluation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/verifier/completion.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/artifacts/manifest.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/verifier/test-stdout.txt",
+      ".local/m5-meridian/offline-native-rerun/oracle-2/native-job/meridianerp-procurement__5AfF7YR/artifacts/workspace/submissions/procurement_decisions.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/result.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/invocation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/config.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/lock.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/verifier/evaluation.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/verifier/completion.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/artifacts/manifest.json",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/verifier/test-stdout.txt",
+      ".local/m5-meridian/offline-native-rerun/oracle-3/native-job/meridianerp-procurement__r6hhXN6/artifacts/workspace/submissions/procurement_decisions.json"
+    ],
+    "updated_at": "2026-12-04T19:09:08.443132Z"
+  },
+  "native_clean_oracle_passed": 3,
+  "native_nop_passed": 1,
+  "native_trial_count": 7,
+  "confirmed_reset_trial_ids": [
+    "93ca935d-cb7c-4cb0-8e9d-9ee9bfc0dbd3",
+    "239c1c13-c734-42b1-b80f-c74ba5998cff",
+    "672746ac-4e6a-4b9e-8100-a6652ecb0d2e",
+    "3c8a69be-425d-498a-b164-7fb52285404d"
+  ],
+  "confirmed_ofbiz_trial_ids": [
+    "93ca935d-cb7c-4cb0-8e9d-9ee9bfc0dbd3",
+    "672746ac-4e6a-4b9e-8100-a6652ecb0d2e",
+    "3c8a69be-425d-498a-b164-7fb52285404d"
+  ],
+  "network_verified_trial_ids": [
+    "93ca935d-cb7c-4cb0-8e9d-9ee9bfc0dbd3",
+    "239c1c13-c734-42b1-b80f-c74ba5998cff",
+    "672746ac-4e6a-4b9e-8100-a6652ecb0d2e",
+    "3c8a69be-425d-498a-b164-7fb52285404d"
+  ],
+  "sampled_resource_profile": {
+    "raw_path": ".local/m5-meridian-offline/resource-samples.log",
+    "projects": {
+      "meridianerp-procurement__dxmctdy": {
+        "sample_count": 6,
+        "peak_memory": {
+          "at": "2026-12-04T18:51:27+00:00",
+          "sampled_total_memory_bytes": 903012680,
+          "sampled_total_cpu_percent": 132.78,
+          "sampled_cumulative_block_read_bytes": 25700000,
+          "sampled_cumulative_block_write_bytes": 282130000,
+          "containers": [
+            "meridianerp-procurement__dxmctdy__env-gateway-1",
+            "meridianerp-procurement__dxmctdy__env-ofbiz-1",
+            "meridianerp-procurement__dxmctdy__env-notification-sink-1",
+            "meridianerp-procurement__dxmctdy__env-postgres-1",
+            "meridianerp-procurement__dxmctdy__env-approval-desk-1"
+          ]
+        },
+        "peak_cpu": {
+          "at": "2026-12-04T18:51:03+00:00",
+          "sampled_total_memory_bytes": 723852984,
+          "sampled_total_cpu_percent": 230.49,
+          "sampled_cumulative_block_read_bytes": 25700000,
+          "sampled_cumulative_block_write_bytes": 262762000,
+          "containers": [
+            "meridianerp-procurement__dxmctdy__env-ofbiz-1",
+            "meridianerp-procurement__dxmctdy__env-notification-sink-1",
+            "meridianerp-procurement__dxmctdy__env-postgres-1",
+            "meridianerp-procurement__dxmctdy__env-approval-desk-1"
+          ]
+        },
+        "peak_block_write": {
+          "at": "2026-12-04T18:51:27+00:00",
+          "sampled_total_memory_bytes": 903012680,
+          "sampled_total_cpu_percent": 132.78,
+          "sampled_cumulative_block_read_bytes": 25700000,
+          "sampled_cumulative_block_write_bytes": 282130000,
+          "containers": [
+            "meridianerp-procurement__dxmctdy__env-gateway-1",
+            "meridianerp-procurement__dxmctdy__env-ofbiz-1",
+            "meridianerp-procurement__dxmctdy__env-notification-sink-1",
+            "meridianerp-procurement__dxmctdy__env-postgres-1",
+            "meridianerp-procurement__dxmctdy__env-approval-desk-1"
+          ]
+        },
+        "samples_with_verifier": 1
+      },
+      "meridianerp-procurement__5aff7yr": {
+        "sample_count": 12,
+        "peak_memory": {
+          "at": "2026-12-04T18:54:44+00:00",
+          "sampled_total_memory_bytes": 927549357,
+          "sampled_total_cpu_percent": 9.1,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 290204100,
+          "containers": [
+            "meridianerp-procurement__5aff7yr__env-main-1",
+            "meridianerp-procurement__5aff7yr__env-gateway-1",
+            "meridianerp-procurement__5aff7yr__env-ofbiz-1",
+            "meridianerp-procurement__5aff7yr__env-postgres-1",
+            "meridianerp-procurement__5aff7yr__env-notification-sink-1",
+            "meridianerp-procurement__5aff7yr__env-approval-desk-1"
+          ]
+        },
+        "peak_cpu": {
+          "at": "2026-12-04T18:52:43+00:00",
+          "sampled_total_memory_bytes": 275890831,
+          "sampled_total_cpu_percent": 231.14,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 93500000,
+          "containers": [
+            "meridianerp-procurement__5aff7yr__env-ofbiz-1",
+            "meridianerp-procurement__5aff7yr__env-postgres-1",
+            "meridianerp-procurement__5aff7yr__env-notification-sink-1",
+            "meridianerp-procurement__5aff7yr__env-approval-desk-1"
+          ]
+        },
+        "peak_block_write": {
+          "at": "2026-12-04T18:54:44+00:00",
+          "sampled_total_memory_bytes": 927549357,
+          "sampled_total_cpu_percent": 9.1,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 290204100,
+          "containers": [
+            "meridianerp-procurement__5aff7yr__env-main-1",
+            "meridianerp-procurement__5aff7yr__env-gateway-1",
+            "meridianerp-procurement__5aff7yr__env-ofbiz-1",
+            "meridianerp-procurement__5aff7yr__env-postgres-1",
+            "meridianerp-procurement__5aff7yr__env-notification-sink-1",
+            "meridianerp-procurement__5aff7yr__env-approval-desk-1"
+          ]
+        },
+        "samples_with_verifier": 1
+      },
+      "meridianerp-procurement__r6hhxn6": {
+        "sample_count": 10,
+        "peak_memory": {
+          "at": "2026-12-04T18:57:26+00:00",
+          "sampled_total_memory_bytes": 874226121,
+          "sampled_total_cpu_percent": 31.08,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 283170000,
+          "containers": [
+            "meridianerp-procurement__r6hhxn6__env-main-1",
+            "meridianerp-procurement__r6hhxn6__env-gateway-1",
+            "meridianerp-procurement__r6hhxn6__env-ofbiz-1",
+            "meridianerp-procurement__r6hhxn6__env-postgres-1",
+            "meridianerp-procurement__r6hhxn6__env-notification-sink-1",
+            "meridianerp-procurement__r6hhxn6__env-approval-desk-1"
+          ]
+        },
+        "peak_cpu": {
+          "at": "2026-12-04T18:57:02+00:00",
+          "sampled_total_memory_bytes": 691525387,
+          "sampled_total_cpu_percent": 227.17,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 263713000,
+          "containers": [
+            "meridianerp-procurement__r6hhxn6__env-ofbiz-1",
+            "meridianerp-procurement__r6hhxn6__env-postgres-1",
+            "meridianerp-procurement__r6hhxn6__env-notification-sink-1",
+            "meridianerp-procurement__r6hhxn6__env-approval-desk-1"
+          ]
+        },
+        "peak_block_write": {
+          "at": "2026-12-04T18:57:26+00:00",
+          "sampled_total_memory_bytes": 874226121,
+          "sampled_total_cpu_percent": 31.08,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 283170000,
+          "containers": [
+            "meridianerp-procurement__r6hhxn6__env-main-1",
+            "meridianerp-procurement__r6hhxn6__env-gateway-1",
+            "meridianerp-procurement__r6hhxn6__env-ofbiz-1",
+            "meridianerp-procurement__r6hhxn6__env-postgres-1",
+            "meridianerp-procurement__r6hhxn6__env-notification-sink-1",
+            "meridianerp-procurement__r6hhxn6__env-approval-desk-1"
+          ]
+        },
+        "samples_with_verifier": 0
+      },
+      "meridianerp-procurement__9hkapnv": {
+        "sample_count": 10,
+        "peak_memory": {
+          "at": "2026-12-04T19:00:06+00:00",
+          "sampled_total_memory_bytes": 1125551964,
+          "sampled_total_cpu_percent": 263.41,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 282130000,
+          "containers": [
+            "meridianerp-procurement__9hkapnv__env-main-1",
+            "meridianerp-procurement__9hkapnv__env-gateway-1",
+            "meridianerp-procurement__9hkapnv__env-ofbiz-1",
+            "meridianerp-procurement__9hkapnv__env-postgres-1",
+            "meridianerp-procurement__9hkapnv__env-notification-sink-1",
+            "meridianerp-procurement__9hkapnv__env-approval-desk-1"
+          ]
+        },
+        "peak_cpu": {
+          "at": "2026-12-04T19:00:06+00:00",
+          "sampled_total_memory_bytes": 1125551964,
+          "sampled_total_cpu_percent": 263.41,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 282130000,
+          "containers": [
+            "meridianerp-procurement__9hkapnv__env-main-1",
+            "meridianerp-procurement__9hkapnv__env-gateway-1",
+            "meridianerp-procurement__9hkapnv__env-ofbiz-1",
+            "meridianerp-procurement__9hkapnv__env-postgres-1",
+            "meridianerp-procurement__9hkapnv__env-notification-sink-1",
+            "meridianerp-procurement__9hkapnv__env-approval-desk-1"
+          ]
+        },
+        "peak_block_write": {
+          "at": "2026-12-04T19:00:06+00:00",
+          "sampled_total_memory_bytes": 1125551964,
+          "sampled_total_cpu_percent": 263.41,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 282130000,
+          "containers": [
+            "meridianerp-procurement__9hkapnv__env-main-1",
+            "meridianerp-procurement__9hkapnv__env-gateway-1",
+            "meridianerp-procurement__9hkapnv__env-ofbiz-1",
+            "meridianerp-procurement__9hkapnv__env-postgres-1",
+            "meridianerp-procurement__9hkapnv__env-notification-sink-1",
+            "meridianerp-procurement__9hkapnv__env-approval-desk-1"
+          ]
+        },
+        "samples_with_verifier": 1
+      },
+      "meridianerp-procurement__tvrpgxa": {
+        "sample_count": 9,
+        "peak_memory": {
+          "at": "2026-12-04T19:02:47+00:00",
+          "sampled_total_memory_bytes": 959038094,
+          "sampled_total_cpu_percent": 256.08,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 283140000,
+          "containers": [
+            "meridianerp-procurement__tvrpgxa__env-main-1",
+            "meridianerp-procurement__tvrpgxa__env-gateway-1",
+            "meridianerp-procurement__tvrpgxa__env-ofbiz-1",
+            "meridianerp-procurement__tvrpgxa__env-postgres-1",
+            "meridianerp-procurement__tvrpgxa__env-notification-sink-1",
+            "meridianerp-procurement__tvrpgxa__env-approval-desk-1"
+          ]
+        },
+        "peak_cpu": {
+          "at": "2026-12-04T19:02:47+00:00",
+          "sampled_total_memory_bytes": 959038094,
+          "sampled_total_cpu_percent": 256.08,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 283140000,
+          "containers": [
+            "meridianerp-procurement__tvrpgxa__env-main-1",
+            "meridianerp-procurement__tvrpgxa__env-gateway-1",
+            "meridianerp-procurement__tvrpgxa__env-ofbiz-1",
+            "meridianerp-procurement__tvrpgxa__env-postgres-1",
+            "meridianerp-procurement__tvrpgxa__env-notification-sink-1",
+            "meridianerp-procurement__tvrpgxa__env-approval-desk-1"
+          ]
+        },
+        "peak_block_write": {
+          "at": "2026-12-04T19:02:47+00:00",
+          "sampled_total_memory_bytes": 959038094,
+          "sampled_total_cpu_percent": 256.08,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 283140000,
+          "containers": [
+            "meridianerp-procurement__tvrpgxa__env-main-1",
+            "meridianerp-procurement__tvrpgxa__env-gateway-1",
+            "meridianerp-procurement__tvrpgxa__env-ofbiz-1",
+            "meridianerp-procurement__tvrpgxa__env-postgres-1",
+            "meridianerp-procurement__tvrpgxa__env-notification-sink-1",
+            "meridianerp-procurement__tvrpgxa__env-approval-desk-1"
+          ]
+        },
+        "samples_with_verifier": 0
+      },
+      "meridianerp-procurement__yafcj5t": {
+        "sample_count": 10,
+        "peak_memory": {
+          "at": "2026-12-04T19:05:26+00:00",
+          "sampled_total_memory_bytes": 887797843,
+          "sampled_total_cpu_percent": 282.12,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 282160000,
+          "containers": [
+            "meridianerp-procurement__yafcj5t__env-gateway-1",
+            "meridianerp-procurement__yafcj5t__env-ofbiz-1",
+            "meridianerp-procurement__yafcj5t__env-postgres-1",
+            "meridianerp-procurement__yafcj5t__env-notification-sink-1",
+            "meridianerp-procurement__yafcj5t__env-approval-desk-1"
+          ]
+        },
+        "peak_cpu": {
+          "at": "2026-12-04T19:05:26+00:00",
+          "sampled_total_memory_bytes": 887797843,
+          "sampled_total_cpu_percent": 282.12,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 282160000,
+          "containers": [
+            "meridianerp-procurement__yafcj5t__env-gateway-1",
+            "meridianerp-procurement__yafcj5t__env-ofbiz-1",
+            "meridianerp-procurement__yafcj5t__env-postgres-1",
+            "meridianerp-procurement__yafcj5t__env-notification-sink-1",
+            "meridianerp-procurement__yafcj5t__env-approval-desk-1"
+          ]
+        },
+        "peak_block_write": {
+          "at": "2026-12-04T19:05:26+00:00",
+          "sampled_total_memory_bytes": 887797843,
+          "sampled_total_cpu_percent": 282.12,
+          "sampled_cumulative_block_read_bytes": 0,
+          "sampled_cumulative_block_write_bytes": 282160000,
+          "containers": [
+            "meridianerp-procurement__yafcj5t__env-gateway-1",
+            "meridianerp-procurement__yafcj5t__env-ofbiz-1",
+            "meridianerp-procurement__yafcj5t__env-postgres-1",
+            "meridianerp-procurement__yafcj5t__env-notification-sink-1",
+            "meridianerp-procurement__yafcj5t__env-approval-desk-1"
+          ]
+        },
+        "samples_with_verifier": 1
+      }
+    }
+  },
+  "registry_sha256": "8beb0bde65766a927ae2b6f53f6b7db669ae14ca3acc37fa41cf7cf8f4d6f2ac",
+  "acceptance_sha256": "ef52f0b62da43f7f4c47e09f9037ac951428373e4ea6fc7ad4efd309cfe523a6",
+  "case_rows": "reports/qualification/meridianerp-procurement-reconciliation-v1/meridianerp-v1-seed42-offline-verifier/cases.jsonl",
+  "attempt_summary": "reports/qualification/meridianerp-procurement-reconciliation-v1/meridianerp-v1-seed42-offline-verifier/summary.json",
+  "source_reports": [
+    "reports/m5-meridian-offline-native.json",
+    "reports/m5-meridian-offline-network.json",
+    "reports/m5-meridian-offline-fixtures.json",
+    ".local/m5-meridian-offline/ofbiz-observations.json",
+    "reports/m5-meridian-assurance.json"
+  ]
+}

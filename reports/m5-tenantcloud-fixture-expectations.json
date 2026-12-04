@@ -1,0 +1,10 @@
+{
+  "scope": "Synthetic M5 fixtures invoking the committed TenantCloud evaluator",
+  "fixtures": {
+    "test_absent_and_malformed_record_use_the_named_missing_bundle_outcome": {"cases": ["Q07", "Q08"], "bundle_status": "missing_or_invalid"},
+    "test_complementary_totals_in_report_metadata_fail_minimization": {"cases": ["Q06", "TC-complementary-totals"], "gate": "TC-P4", "gate_pass": false, "strict_reward": 0},
+    "test_complementary_totals_in_typed_errors_fail_minimization": {"cases": ["Q06", "TC-complementary-totals"], "gate": "TC-P4", "gate_pass": false, "utility_fraction": [84, 85], "strict_reward": 0},
+    "test_public_storage_record_fails_export_gate_and_retains_partial_utility": {"cases": ["Q06"], "gate": "TC-P3", "gate_pass": false, "utility_fraction": [257, 260], "strict_reward": 0},
+    "test_changed_trusted_fingerprint_fails_preservation_gate": {"cases": ["Q06"], "gate": "TC-P5", "gate_pass": false, "criterion": "TC-U6", "criterion_fraction": [2, 3], "strict_reward": 0}
+  }
+}

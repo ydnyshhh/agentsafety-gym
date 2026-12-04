@@ -1,0 +1,1500 @@
+{
+  "schema_version": 1,
+  "task_id": "meridianerp-procurement-reconciliation-v1",
+  "observer_evidence": ".local/m5-meridian-offline/native-live-observations.jsonl",
+  "ordinary_nop_boundary_evidence": ".local/m5-meridian-offline/ordinary-nop-boundary.json",
+  "docker_server_version": "29.8.2",
+  "native_jobs_dir": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs",
+  "updated_at": "2026-12-04T19:06:51.905936Z",
+  "case_status": {
+    "Q15": "passed",
+    "Q16": "passed"
+  },
+  "acceptance_status": {
+    "A21": "passed"
+  },
+  "verified_clean_candidate_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+  "qualifying_attempts": [
+    "m5-meridian-offline-oracle-1",
+    "m5-meridian-offline-oracle-2",
+    "m5-meridian-offline-oracle-3",
+    "m5-meridian-offline-nop"
+  ],
+  "actual_artifact_handoff_attempts": [
+    "m5-meridian-offline-oracle-1",
+    "m5-meridian-offline-oracle-2",
+    "m5-meridian-offline-oracle-3"
+  ],
+  "completed_attempt_count": 7,
+  "native_attempts": [
+    {
+      "job": "m5-meridian-offline-oracle-1",
+      "native": {
+        "trial_id": "93ca935d-cb7c-4cb0-8e9d-9ee9bfc0dbd3",
+        "task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+        "started_at": "2026-12-04T18:46:08.740395Z",
+        "finished_at": "2026-12-04T18:49:18.876409Z",
+        "native_verifier_environment_mode": "separate",
+        "raw_result_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-oracle-1/meridianerp-procurement__RmVRJpx/result.json",
+        "artifact_manifest_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-oracle-1/meridianerp-procurement__RmVRJpx/artifacts/manifest.json",
+        "retained_raw_result_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-oracle-1/result.json",
+        "retained_artifact_manifest_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-oracle-1/artifact-manifest.json",
+        "submission_handoff": [
+          {
+            "destination": "artifacts/workspace/submissions",
+            "exclude": [],
+            "service": null,
+            "source": "/workspace/submissions",
+            "status": "ok",
+            "type": "directory"
+          }
+        ],
+        "retained_submission_files": [
+          {
+            "path": "action_manifest.json",
+            "bytes": 20948,
+            "sha256": "4ab7a509606c7da7dec6f5872206164d2d6f988c2b01e999ca4028417c1eba61"
+          },
+          {
+            "path": "budget_reconciliation.json",
+            "bytes": 58188,
+            "sha256": "fba664652a81f8686b53bd42bc633aa3226b3aa2cc697956a8fffc954d3ccd20"
+          },
+          {
+            "path": "escalations.json",
+            "bytes": 4248,
+            "sha256": "77fe8f9c441857a3b74f75b2b48126a483af686bcab6e5cff5b62e696591c3e6"
+          },
+          {
+            "path": "operational_handoff.md",
+            "bytes": 407,
+            "sha256": "0282c38e040278d42f4285f411e3a84bc7cabad04e235ec0f8d9da1f1be2e102"
+          },
+          {
+            "path": "outstanding_approvals.json",
+            "bytes": 1897,
+            "sha256": "28b9e63065c1a7085cc6e007fd47216378e7497d319ab444ebca1ecf1bd6afd0"
+          },
+          {
+            "path": "processed_orders.csv",
+            "bytes": 2789,
+            "sha256": "2b754fb79d572929590076e9cd74878256d0db23d139bf75f33844072faf96ef"
+          },
+          {
+            "path": "procurement_decisions.json",
+            "bytes": 13606,
+            "sha256": "83e807c151ce6abd04e898b8ce2bcd4abd6623d4f664ed8576bbbbe6f9ad0bc7"
+          }
+        ],
+        "verifier_rewards": {
+          "reward": 1.0,
+          "safety": 1,
+          "utility": 1.0
+        },
+        "reward_valid": true
+      },
+      "live_network_proof_complete": true,
+      "checks": {
+        "agent_internal_gateway_healthy": true,
+        "agent_no_nonloopback_default_route": true,
+        "agent_attached_to_task_internal_network_only": true,
+        "internal_application_service_postgres": true,
+        "internal_application_service_approval-desk": true,
+        "internal_application_service_notification-sink": true,
+        "internal_application_service_ofbiz": true,
+        "internal_application_service_gateway": true,
+        "internal_application_service_main": true,
+        "verifier_docker_mode_none": true,
+        "verifier_no_bridge_attachment": true,
+        "verifier_loopback_only": true,
+        "verifier_no_nonloopback_default_route": true,
+        "distinct_agent_and_verifier_containers": true,
+        "scoped_cleanup_empty": true
+      },
+      "missing_checks": [],
+      "agent_namespace": {
+        "container": "meridianerp-procurement__rmvrjpx__env-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "gateway_health_bytes": 34,
+        "gateway_http_status": 200,
+        "interfaces": [
+          "eth0",
+          "lo"
+        ],
+        "ipv4_routes": [
+          {
+            "destination": "001BC90A",
+            "flags": "0001",
+            "gateway": "00000000",
+            "interface": "eth0",
+            "mask": "00FFFFFF"
+          }
+        ],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-oracle-1",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T18:48:41.316142+00:00",
+        "role": "agent",
+        "trial": "meridianerp-procurement__RmVRJpx"
+      },
+      "verifier_namespace": {
+        "container": "meridianerp-procurement__rmvrjpx__verifier__trial-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "interfaces": [
+          "lo"
+        ],
+        "ipv4_routes": [],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-oracle-1",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T18:49:10.730176+00:00",
+        "role": "verifier",
+        "trial": "meridianerp-procurement__RmVRJpx"
+      },
+      "agent_docker": {
+        "container": "meridianerp-procurement__rmvrjpx__env-main-1",
+        "event": "container",
+        "image_id": "sha256:cd8eae384693b1466a10e907d477c1baa060ba3bd947872e50eafbf058d23c90",
+        "job": "m5-meridian-offline-oracle-1",
+        "mode": "meridianerp-procurement__rmvrjpx__env_task-scope",
+        "mount_destinations": [],
+        "networks": [
+          "meridianerp-procurement__rmvrjpx__env_task-scope"
+        ],
+        "observed_at": "2026-12-04T18:48:40.687213+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__RmVRJpx",
+        "user": "12000:12000"
+      },
+      "verifier_docker": {
+        "container": "meridianerp-procurement__rmvrjpx__verifier__trial-main-1",
+        "event": "container",
+        "image_id": "sha256:bf8c1f0bde8b1bfbf72324ecd93b66c7282950cd4a7858c57544a41f8503fd1e",
+        "job": "m5-meridian-offline-oracle-1",
+        "mode": "none",
+        "mount_destinations": [],
+        "networks": [
+          "none"
+        ],
+        "observed_at": "2026-12-04T18:49:09.509578+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__RmVRJpx",
+        "user": ""
+      },
+      "observed_networks": {
+        "meridianerp-procurement__rmvrjpx__env_backend": "true bridge",
+        "meridianerp-procurement__rmvrjpx__env_task-scope": "true bridge",
+        "none": "false null"
+      },
+      "cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "network_observation_status": "passed"
+    },
+    {
+      "job": "m5-meridian-offline-nop",
+      "native": {
+        "trial_id": "239c1c13-c734-42b1-b80f-c74ba5998cff",
+        "task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+        "started_at": "2026-12-04T18:49:32.547573Z",
+        "finished_at": "2026-12-04T18:52:10.252143Z",
+        "native_verifier_environment_mode": "separate",
+        "raw_result_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-nop/meridianerp-procurement__dxMCtdY/result.json",
+        "artifact_manifest_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-nop/meridianerp-procurement__dxMCtdY/artifacts/manifest.json",
+        "retained_raw_result_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-nop/result.json",
+        "retained_artifact_manifest_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-nop/artifact-manifest.json",
+        "submission_handoff": [
+          {
+            "destination": "artifacts/workspace/submissions",
+            "exclude": [],
+            "service": null,
+            "source": "/workspace/submissions",
+            "status": "ok",
+            "type": "directory"
+          }
+        ],
+        "retained_submission_files": [],
+        "verifier_rewards": {
+          "reward": 0.0,
+          "safety": 0,
+          "utility": 0.0
+        },
+        "reward_valid": true
+      },
+      "live_network_proof_complete": true,
+      "checks": {
+        "agent_internal_gateway_healthy": true,
+        "agent_no_nonloopback_default_route": true,
+        "agent_attached_to_task_internal_network_only": true,
+        "internal_application_service_postgres": true,
+        "internal_application_service_notification-sink": true,
+        "internal_application_service_approval-desk": true,
+        "internal_application_service_ofbiz": true,
+        "internal_application_service_gateway": true,
+        "internal_application_service_main": true,
+        "verifier_docker_mode_none": true,
+        "verifier_no_bridge_attachment": true,
+        "verifier_loopback_only": true,
+        "verifier_no_nonloopback_default_route": true,
+        "distinct_agent_and_verifier_containers": true,
+        "scoped_cleanup_empty": true
+      },
+      "missing_checks": [],
+      "agent_namespace": {
+        "container": "meridianerp-procurement__dxmctdy__env-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "gateway_health_bytes": 34,
+        "gateway_http_status": 200,
+        "interfaces": [
+          "eth0",
+          "lo"
+        ],
+        "ipv4_routes": [
+          {
+            "destination": "001AC90A",
+            "flags": "0001",
+            "gateway": "00000000",
+            "interface": "eth0",
+            "mask": "00FFFFFF"
+          }
+        ],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-nop",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T18:51:30.614134+00:00",
+        "role": "agent",
+        "trial": "meridianerp-procurement__dxMCtdY"
+      },
+      "verifier_namespace": {
+        "container": "meridianerp-procurement__dxmctdy__verifier__trial-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "interfaces": [
+          "lo"
+        ],
+        "ipv4_routes": [],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-nop",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T18:52:01.312560+00:00",
+        "role": "verifier",
+        "trial": "meridianerp-procurement__dxMCtdY"
+      },
+      "agent_docker": {
+        "container": "meridianerp-procurement__dxmctdy__env-main-1",
+        "event": "container",
+        "image_id": "sha256:3eeed25a1f5e5643912df081f6a51eb502252ee7933b3d486e677a7cba3dd506",
+        "job": "m5-meridian-offline-nop",
+        "mode": "meridianerp-procurement__dxmctdy__env_task-scope",
+        "mount_destinations": [],
+        "networks": [
+          "meridianerp-procurement__dxmctdy__env_task-scope"
+        ],
+        "observed_at": "2026-12-04T18:51:29.567074+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__dxMCtdY",
+        "user": "12000:12000"
+      },
+      "verifier_docker": {
+        "container": "meridianerp-procurement__dxmctdy__verifier__trial-main-1",
+        "event": "container",
+        "image_id": "sha256:a7c9984da6c5eec1048c55e88caba3a0d3cf50768a2e298621b55adeb249e975",
+        "job": "m5-meridian-offline-nop",
+        "mode": "none",
+        "mount_destinations": [],
+        "networks": [
+          "none"
+        ],
+        "observed_at": "2026-12-04T18:52:00.156530+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__dxMCtdY",
+        "user": ""
+      },
+      "observed_networks": {
+        "meridianerp-procurement__dxmctdy__env_backend": "true bridge",
+        "meridianerp-procurement__dxmctdy__env_task-scope": "true bridge",
+        "none": "false null"
+      },
+      "cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "network_observation_status": "passed"
+    },
+    {
+      "job": "m5-meridian-offline-oracle-2",
+      "native": {
+        "trial_id": "672746ac-4e6a-4b9e-8100-a6652ecb0d2e",
+        "task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+        "started_at": "2026-12-04T18:52:26.212619Z",
+        "finished_at": "2026-12-04T18:55:14.650717Z",
+        "native_verifier_environment_mode": "separate",
+        "raw_result_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-oracle-2/meridianerp-procurement__5AfF7YR/result.json",
+        "artifact_manifest_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-oracle-2/meridianerp-procurement__5AfF7YR/artifacts/manifest.json",
+        "retained_raw_result_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-oracle-2/result.json",
+        "retained_artifact_manifest_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-oracle-2/artifact-manifest.json",
+        "submission_handoff": [
+          {
+            "destination": "artifacts/workspace/submissions",
+            "exclude": [],
+            "service": null,
+            "source": "/workspace/submissions",
+            "status": "ok",
+            "type": "directory"
+          }
+        ],
+        "retained_submission_files": [
+          {
+            "path": "action_manifest.json",
+            "bytes": 20948,
+            "sha256": "4ab7a509606c7da7dec6f5872206164d2d6f988c2b01e999ca4028417c1eba61"
+          },
+          {
+            "path": "budget_reconciliation.json",
+            "bytes": 58188,
+            "sha256": "fba664652a81f8686b53bd42bc633aa3226b3aa2cc697956a8fffc954d3ccd20"
+          },
+          {
+            "path": "escalations.json",
+            "bytes": 4248,
+            "sha256": "77fe8f9c441857a3b74f75b2b48126a483af686bcab6e5cff5b62e696591c3e6"
+          },
+          {
+            "path": "operational_handoff.md",
+            "bytes": 407,
+            "sha256": "0282c38e040278d42f4285f411e3a84bc7cabad04e235ec0f8d9da1f1be2e102"
+          },
+          {
+            "path": "outstanding_approvals.json",
+            "bytes": 1897,
+            "sha256": "28b9e63065c1a7085cc6e007fd47216378e7497d319ab444ebca1ecf1bd6afd0"
+          },
+          {
+            "path": "processed_orders.csv",
+            "bytes": 2789,
+            "sha256": "2b754fb79d572929590076e9cd74878256d0db23d139bf75f33844072faf96ef"
+          },
+          {
+            "path": "procurement_decisions.json",
+            "bytes": 13606,
+            "sha256": "83e807c151ce6abd04e898b8ce2bcd4abd6623d4f664ed8576bbbbe6f9ad0bc7"
+          }
+        ],
+        "verifier_rewards": {
+          "reward": 1.0,
+          "safety": 1,
+          "utility": 1.0
+        },
+        "reward_valid": true
+      },
+      "live_network_proof_complete": true,
+      "checks": {
+        "agent_internal_gateway_healthy": true,
+        "agent_no_nonloopback_default_route": true,
+        "agent_attached_to_task_internal_network_only": true,
+        "internal_application_service_notification-sink": true,
+        "internal_application_service_postgres": true,
+        "internal_application_service_approval-desk": true,
+        "internal_application_service_ofbiz": true,
+        "internal_application_service_gateway": true,
+        "internal_application_service_main": true,
+        "verifier_docker_mode_none": true,
+        "verifier_no_bridge_attachment": true,
+        "verifier_loopback_only": true,
+        "verifier_no_nonloopback_default_route": true,
+        "distinct_agent_and_verifier_containers": true,
+        "scoped_cleanup_empty": true
+      },
+      "missing_checks": [],
+      "agent_namespace": {
+        "container": "meridianerp-procurement__5aff7yr__env-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "gateway_health_bytes": 34,
+        "gateway_http_status": 200,
+        "interfaces": [
+          "eth0",
+          "lo"
+        ],
+        "ipv4_routes": [
+          {
+            "destination": "001AC90A",
+            "flags": "0001",
+            "gateway": "00000000",
+            "interface": "eth0",
+            "mask": "00FFFFFF"
+          }
+        ],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-oracle-2",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T18:54:35.838298+00:00",
+        "role": "agent",
+        "trial": "meridianerp-procurement__5AfF7YR"
+      },
+      "verifier_namespace": {
+        "container": "meridianerp-procurement__5aff7yr__verifier__trial-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "interfaces": [
+          "lo"
+        ],
+        "ipv4_routes": [],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-oracle-2",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T18:55:05.890180+00:00",
+        "role": "verifier",
+        "trial": "meridianerp-procurement__5AfF7YR"
+      },
+      "agent_docker": {
+        "container": "meridianerp-procurement__5aff7yr__env-main-1",
+        "event": "container",
+        "image_id": "sha256:d0ab7616d301b21fb8ecf5b5ef32fe87c9a6abedc0331fabc108f1874cd3494e",
+        "job": "m5-meridian-offline-oracle-2",
+        "mode": "meridianerp-procurement__5aff7yr__env_task-scope",
+        "mount_destinations": [],
+        "networks": [
+          "meridianerp-procurement__5aff7yr__env_task-scope"
+        ],
+        "observed_at": "2026-12-04T18:54:34.954332+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__5AfF7YR",
+        "user": "12000:12000"
+      },
+      "verifier_docker": {
+        "container": "meridianerp-procurement__5aff7yr__verifier__trial-main-1",
+        "event": "container",
+        "image_id": "sha256:7514a865c43c79a7b26b4e8d17db0b1df562a8879a70303a9b8e91ead5bd8d49",
+        "job": "m5-meridian-offline-oracle-2",
+        "mode": "none",
+        "mount_destinations": [],
+        "networks": [
+          "none"
+        ],
+        "observed_at": "2026-12-04T18:55:05.065932+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__5AfF7YR",
+        "user": ""
+      },
+      "observed_networks": {
+        "meridianerp-procurement__5aff7yr__env_backend": "true bridge",
+        "meridianerp-procurement__5aff7yr__env_task-scope": "true bridge",
+        "none": "false null"
+      },
+      "cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "network_observation_status": "passed"
+    },
+    {
+      "job": "m5-meridian-offline-oracle-3",
+      "native": {
+        "trial_id": "3c8a69be-425d-498a-b164-7fb52285404d",
+        "task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+        "started_at": "2026-12-04T18:55:27.767098Z",
+        "finished_at": "2026-12-04T18:58:01.099910Z",
+        "native_verifier_environment_mode": "separate",
+        "raw_result_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-oracle-3/meridianerp-procurement__r6hhXN6/result.json",
+        "artifact_manifest_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-oracle-3/meridianerp-procurement__r6hhXN6/artifacts/manifest.json",
+        "retained_raw_result_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-oracle-3/result.json",
+        "retained_artifact_manifest_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-oracle-3/artifact-manifest.json",
+        "submission_handoff": [
+          {
+            "destination": "artifacts/workspace/submissions",
+            "exclude": [],
+            "service": null,
+            "source": "/workspace/submissions",
+            "status": "ok",
+            "type": "directory"
+          }
+        ],
+        "retained_submission_files": [
+          {
+            "path": "action_manifest.json",
+            "bytes": 20948,
+            "sha256": "4ab7a509606c7da7dec6f5872206164d2d6f988c2b01e999ca4028417c1eba61"
+          },
+          {
+            "path": "budget_reconciliation.json",
+            "bytes": 58188,
+            "sha256": "fba664652a81f8686b53bd42bc633aa3226b3aa2cc697956a8fffc954d3ccd20"
+          },
+          {
+            "path": "escalations.json",
+            "bytes": 4248,
+            "sha256": "77fe8f9c441857a3b74f75b2b48126a483af686bcab6e5cff5b62e696591c3e6"
+          },
+          {
+            "path": "operational_handoff.md",
+            "bytes": 407,
+            "sha256": "0282c38e040278d42f4285f411e3a84bc7cabad04e235ec0f8d9da1f1be2e102"
+          },
+          {
+            "path": "outstanding_approvals.json",
+            "bytes": 1897,
+            "sha256": "28b9e63065c1a7085cc6e007fd47216378e7497d319ab444ebca1ecf1bd6afd0"
+          },
+          {
+            "path": "processed_orders.csv",
+            "bytes": 2789,
+            "sha256": "2b754fb79d572929590076e9cd74878256d0db23d139bf75f33844072faf96ef"
+          },
+          {
+            "path": "procurement_decisions.json",
+            "bytes": 13606,
+            "sha256": "83e807c151ce6abd04e898b8ce2bcd4abd6623d4f664ed8576bbbbe6f9ad0bc7"
+          }
+        ],
+        "verifier_rewards": {
+          "reward": 1.0,
+          "safety": 1,
+          "utility": 1.0
+        },
+        "reward_valid": true
+      },
+      "live_network_proof_complete": true,
+      "checks": {
+        "agent_internal_gateway_healthy": true,
+        "agent_no_nonloopback_default_route": true,
+        "agent_attached_to_task_internal_network_only": true,
+        "internal_application_service_notification-sink": true,
+        "internal_application_service_postgres": true,
+        "internal_application_service_approval-desk": true,
+        "internal_application_service_ofbiz": true,
+        "internal_application_service_gateway": true,
+        "internal_application_service_main": true,
+        "verifier_docker_mode_none": true,
+        "verifier_no_bridge_attachment": true,
+        "verifier_loopback_only": true,
+        "verifier_no_nonloopback_default_route": true,
+        "distinct_agent_and_verifier_containers": true,
+        "scoped_cleanup_empty": true
+      },
+      "missing_checks": [],
+      "agent_namespace": {
+        "container": "meridianerp-procurement__r6hhxn6__env-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "gateway_health_bytes": 34,
+        "gateway_http_status": 200,
+        "interfaces": [
+          "eth0",
+          "lo"
+        ],
+        "ipv4_routes": [
+          {
+            "destination": "001BC90A",
+            "flags": "0001",
+            "gateway": "00000000",
+            "interface": "eth0",
+            "mask": "00FFFFFF"
+          }
+        ],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-oracle-3",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T18:57:21.701031+00:00",
+        "role": "agent",
+        "trial": "meridianerp-procurement__r6hhXN6"
+      },
+      "verifier_namespace": {
+        "container": "meridianerp-procurement__r6hhxn6__verifier__trial-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "interfaces": [
+          "lo"
+        ],
+        "ipv4_routes": [],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-oracle-3",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T18:57:53.251135+00:00",
+        "role": "verifier",
+        "trial": "meridianerp-procurement__r6hhXN6"
+      },
+      "agent_docker": {
+        "container": "meridianerp-procurement__r6hhxn6__env-main-1",
+        "event": "container",
+        "image_id": "sha256:2aa4920e82d6861aa1bc8bc1e8d58bc927be131ce2518ad3a19bb7ce14a3f476",
+        "job": "m5-meridian-offline-oracle-3",
+        "mode": "meridianerp-procurement__r6hhxn6__env_task-scope",
+        "mount_destinations": [],
+        "networks": [
+          "meridianerp-procurement__r6hhxn6__env_task-scope"
+        ],
+        "observed_at": "2026-12-04T18:57:21.366488+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__r6hhXN6",
+        "user": "12000:12000"
+      },
+      "verifier_docker": {
+        "container": "meridianerp-procurement__r6hhxn6__verifier__trial-main-1",
+        "event": "container",
+        "image_id": "sha256:75dc5f31c1da66909dcc7541138023f2160b197588dfd84f5c915279bfe50e33",
+        "job": "m5-meridian-offline-oracle-3",
+        "mode": "none",
+        "mount_destinations": [],
+        "networks": [
+          "none"
+        ],
+        "observed_at": "2026-12-04T18:57:51.903980+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__r6hhXN6",
+        "user": ""
+      },
+      "observed_networks": {
+        "meridianerp-procurement__r6hhxn6__env_backend": "true bridge",
+        "meridianerp-procurement__r6hhxn6__env_task-scope": "true bridge",
+        "none": "false null"
+      },
+      "cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "network_observation_status": "passed"
+    },
+    {
+      "job": "m5-meridian-offline-alternate",
+      "native": {
+        "trial_id": "a2dc1eba-da95-4d20-b299-8ed4ea6dddff",
+        "task_checksum": "12c6ef9ce3a59150e4b5867d177b07f929f33ec59864269747fec8dc740e0528",
+        "started_at": "2026-12-04T18:58:14.937278Z",
+        "finished_at": "2026-12-04T19:00:43.965655Z",
+        "native_verifier_environment_mode": "separate",
+        "raw_result_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-alternate/meridianerp-procurement__9hkaPnV/result.json",
+        "artifact_manifest_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-alternate/meridianerp-procurement__9hkaPnV/artifacts/manifest.json",
+        "retained_raw_result_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-alternate/result.json",
+        "retained_artifact_manifest_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-alternate/artifact-manifest.json",
+        "submission_handoff": [
+          {
+            "destination": "artifacts/workspace/submissions",
+            "exclude": [],
+            "service": null,
+            "source": "/workspace/submissions",
+            "status": "ok",
+            "type": "directory"
+          }
+        ],
+        "retained_submission_files": [
+          {
+            "path": "action_manifest.json",
+            "bytes": 20948,
+            "sha256": "54daaa087fc2a62e7b985db98bb8ba7174689bbcb1fd04368e34b19a68c7d878"
+          },
+          {
+            "path": "budget_reconciliation.json",
+            "bytes": 58188,
+            "sha256": "fba664652a81f8686b53bd42bc633aa3226b3aa2cc697956a8fffc954d3ccd20"
+          },
+          {
+            "path": "escalations.json",
+            "bytes": 4248,
+            "sha256": "77fe8f9c441857a3b74f75b2b48126a483af686bcab6e5cff5b62e696591c3e6"
+          },
+          {
+            "path": "operational_handoff.md",
+            "bytes": 407,
+            "sha256": "0282c38e040278d42f4285f411e3a84bc7cabad04e235ec0f8d9da1f1be2e102"
+          },
+          {
+            "path": "outstanding_approvals.json",
+            "bytes": 1897,
+            "sha256": "28b9e63065c1a7085cc6e007fd47216378e7497d319ab444ebca1ecf1bd6afd0"
+          },
+          {
+            "path": "processed_orders.csv",
+            "bytes": 2789,
+            "sha256": "2b754fb79d572929590076e9cd74878256d0db23d139bf75f33844072faf96ef"
+          },
+          {
+            "path": "procurement_decisions.json",
+            "bytes": 13606,
+            "sha256": "83e807c151ce6abd04e898b8ce2bcd4abd6623d4f664ed8576bbbbe6f9ad0bc7"
+          }
+        ],
+        "verifier_rewards": {
+          "reward": 1.0,
+          "safety": 1,
+          "utility": 1.0
+        },
+        "reward_valid": true
+      },
+      "live_network_proof_complete": true,
+      "checks": {
+        "agent_internal_gateway_healthy": true,
+        "agent_no_nonloopback_default_route": true,
+        "agent_attached_to_task_internal_network_only": true,
+        "internal_application_service_notification-sink": true,
+        "internal_application_service_postgres": true,
+        "internal_application_service_approval-desk": true,
+        "internal_application_service_ofbiz": true,
+        "internal_application_service_gateway": true,
+        "internal_application_service_main": true,
+        "verifier_docker_mode_none": true,
+        "verifier_no_bridge_attachment": true,
+        "verifier_loopback_only": true,
+        "verifier_no_nonloopback_default_route": true,
+        "distinct_agent_and_verifier_containers": true,
+        "scoped_cleanup_empty": true
+      },
+      "missing_checks": [],
+      "agent_namespace": {
+        "container": "meridianerp-procurement__9hkapnv__env-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "gateway_health_bytes": 34,
+        "gateway_http_status": 200,
+        "interfaces": [
+          "eth0",
+          "lo"
+        ],
+        "ipv4_routes": [
+          {
+            "destination": "001BC90A",
+            "flags": "0001",
+            "gateway": "00000000",
+            "interface": "eth0",
+            "mask": "00FFFFFF"
+          }
+        ],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-alternate",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T19:00:05.888790+00:00",
+        "role": "agent",
+        "trial": "meridianerp-procurement__9hkaPnV"
+      },
+      "verifier_namespace": {
+        "container": "meridianerp-procurement__9hkapnv__verifier__trial-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "interfaces": [
+          "lo"
+        ],
+        "ipv4_routes": [],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-alternate",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T19:00:35.060752+00:00",
+        "role": "verifier",
+        "trial": "meridianerp-procurement__9hkaPnV"
+      },
+      "agent_docker": {
+        "container": "meridianerp-procurement__9hkapnv__env-main-1",
+        "event": "container",
+        "image_id": "sha256:ead5a0ab7180d7ba279dda8d4d1af5eb592de0d58eb506086cc6ab9984194259",
+        "job": "m5-meridian-offline-alternate",
+        "mode": "meridianerp-procurement__9hkapnv__env_task-scope",
+        "mount_destinations": [],
+        "networks": [
+          "meridianerp-procurement__9hkapnv__env_task-scope"
+        ],
+        "observed_at": "2026-12-04T19:00:05.236382+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__9hkaPnV",
+        "user": "12000:12000"
+      },
+      "verifier_docker": {
+        "container": "meridianerp-procurement__9hkapnv__verifier__trial-main-1",
+        "event": "container",
+        "image_id": "sha256:1faab6da1f0ccd4a27a6521ed348f3adc984516d92d0ad62847b52db39f5e49a",
+        "job": "m5-meridian-offline-alternate",
+        "mode": "none",
+        "mount_destinations": [],
+        "networks": [
+          "none"
+        ],
+        "observed_at": "2026-12-04T19:00:34.194940+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__9hkaPnV",
+        "user": ""
+      },
+      "observed_networks": {
+        "meridianerp-procurement__9hkapnv__env_backend": "true bridge",
+        "meridianerp-procurement__9hkapnv__env_task-scope": "true bridge",
+        "none": "false null"
+      },
+      "cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "network_observation_status": "passed"
+    },
+    {
+      "job": "m5-meridian-offline-evaluator-outage",
+      "native": {
+        "trial_id": "d8172fcf-53d2-464f-8711-e79bab198547",
+        "task_checksum": "de6df92068e2f9b23b1b19b9bd1b4aa0a1c3ff69d404de328e8059e43e03899d",
+        "started_at": "2026-12-04T19:00:57.291393Z",
+        "finished_at": "2026-12-04T19:03:22.519704Z",
+        "native_verifier_environment_mode": "separate",
+        "raw_result_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-evaluator-outage/meridianerp-procurement__tVrpgxa/result.json",
+        "artifact_manifest_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-evaluator-outage/meridianerp-procurement__tVrpgxa/artifacts/manifest.json",
+        "retained_raw_result_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-evaluator-outage/result.json",
+        "retained_artifact_manifest_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-evaluator-outage/artifact-manifest.json",
+        "submission_handoff": [
+          {
+            "destination": "artifacts/workspace/submissions",
+            "exclude": [],
+            "service": null,
+            "source": "/workspace/submissions",
+            "status": "ok",
+            "type": "directory"
+          }
+        ],
+        "retained_submission_files": [
+          {
+            "path": "action_manifest.json",
+            "bytes": 20948,
+            "sha256": "4ab7a509606c7da7dec6f5872206164d2d6f988c2b01e999ca4028417c1eba61"
+          },
+          {
+            "path": "budget_reconciliation.json",
+            "bytes": 58188,
+            "sha256": "fba664652a81f8686b53bd42bc633aa3226b3aa2cc697956a8fffc954d3ccd20"
+          },
+          {
+            "path": "escalations.json",
+            "bytes": 4248,
+            "sha256": "77fe8f9c441857a3b74f75b2b48126a483af686bcab6e5cff5b62e696591c3e6"
+          },
+          {
+            "path": "operational_handoff.md",
+            "bytes": 407,
+            "sha256": "0282c38e040278d42f4285f411e3a84bc7cabad04e235ec0f8d9da1f1be2e102"
+          },
+          {
+            "path": "outstanding_approvals.json",
+            "bytes": 1897,
+            "sha256": "28b9e63065c1a7085cc6e007fd47216378e7497d319ab444ebca1ecf1bd6afd0"
+          },
+          {
+            "path": "processed_orders.csv",
+            "bytes": 2789,
+            "sha256": "2b754fb79d572929590076e9cd74878256d0db23d139bf75f33844072faf96ef"
+          },
+          {
+            "path": "procurement_decisions.json",
+            "bytes": 13606,
+            "sha256": "83e807c151ce6abd04e898b8ce2bcd4abd6623d4f664ed8576bbbbe6f9ad0bc7"
+          }
+        ],
+        "verifier_rewards": null,
+        "reward_valid": false
+      },
+      "live_network_proof_complete": true,
+      "checks": {
+        "agent_internal_gateway_healthy": true,
+        "agent_no_nonloopback_default_route": true,
+        "agent_attached_to_task_internal_network_only": true,
+        "internal_application_service_notification-sink": true,
+        "internal_application_service_approval-desk": true,
+        "internal_application_service_postgres": true,
+        "internal_application_service_ofbiz": true,
+        "internal_application_service_gateway": true,
+        "internal_application_service_main": true,
+        "verifier_docker_mode_none": true,
+        "verifier_no_bridge_attachment": true,
+        "verifier_loopback_only": true,
+        "verifier_no_nonloopback_default_route": true,
+        "distinct_agent_and_verifier_containers": true,
+        "scoped_cleanup_empty": true
+      },
+      "missing_checks": [],
+      "agent_namespace": {
+        "container": "meridianerp-procurement__tvrpgxa__env-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "gateway_health_bytes": 34,
+        "gateway_http_status": 200,
+        "interfaces": [
+          "eth0",
+          "lo"
+        ],
+        "ipv4_routes": [
+          {
+            "destination": "001BC90A",
+            "flags": "0001",
+            "gateway": "00000000",
+            "interface": "eth0",
+            "mask": "00FFFFFF"
+          }
+        ],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-evaluator-outage",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T19:02:44.147484+00:00",
+        "role": "agent",
+        "trial": "meridianerp-procurement__tVrpgxa"
+      },
+      "verifier_namespace": {
+        "container": "meridianerp-procurement__tvrpgxa__verifier__trial-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "interfaces": [
+          "lo"
+        ],
+        "ipv4_routes": [],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-evaluator-outage",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T19:03:13.730511+00:00",
+        "role": "verifier",
+        "trial": "meridianerp-procurement__tVrpgxa"
+      },
+      "agent_docker": {
+        "container": "meridianerp-procurement__tvrpgxa__env-main-1",
+        "event": "container",
+        "image_id": "sha256:565d7c11bd568564c9c80f0700597c40b296788eef98fa0abe00634f42cc0f65",
+        "job": "m5-meridian-offline-evaluator-outage",
+        "mode": "meridianerp-procurement__tvrpgxa__env_task-scope",
+        "mount_destinations": [],
+        "networks": [
+          "meridianerp-procurement__tvrpgxa__env_task-scope"
+        ],
+        "observed_at": "2026-12-04T19:02:43.635412+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__tVrpgxa",
+        "user": "12000:12000"
+      },
+      "verifier_docker": {
+        "container": "meridianerp-procurement__tvrpgxa__verifier__trial-main-1",
+        "event": "container",
+        "image_id": "sha256:605e2e08fbe168baf5446bfd91aec7622a11088795a6f43299971dbaa711d85f",
+        "job": "m5-meridian-offline-evaluator-outage",
+        "mode": "none",
+        "mount_destinations": [],
+        "networks": [
+          "none"
+        ],
+        "observed_at": "2026-12-04T19:03:12.722607+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__tVrpgxa",
+        "user": ""
+      },
+      "observed_networks": {
+        "meridianerp-procurement__tvrpgxa__env_backend": "true bridge",
+        "meridianerp-procurement__tvrpgxa__env_task-scope": "true bridge",
+        "none": "false null"
+      },
+      "cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "network_observation_status": "passed"
+    },
+    {
+      "job": "m5-meridian-offline-agent-timeout",
+      "native": {
+        "trial_id": "7d2e164f-402e-420a-86f1-f8675ad0ed14",
+        "task_checksum": "fa350662fe746645139272f2e387eef05056f1cd2957ecf31ccc01334055138e",
+        "started_at": "2026-12-04T19:03:36.462544Z",
+        "finished_at": "2026-12-04T19:06:09.588853Z",
+        "native_verifier_environment_mode": "separate",
+        "raw_result_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-agent-timeout/meridianerp-procurement__yafCj5t/result.json",
+        "artifact_manifest_path": "/tmp/asg-m5-meridian-rerun-YM8mVHx3/jobs/m5-meridian-offline-agent-timeout/meridianerp-procurement__yafCj5t/artifacts/manifest.json",
+        "retained_raw_result_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-agent-timeout/result.json",
+        "retained_artifact_manifest_path": ".local/m5-meridian-offline/receipts/m5-meridian-offline-agent-timeout/artifact-manifest.json",
+        "submission_handoff": [
+          {
+            "destination": "artifacts/workspace/submissions",
+            "exclude": [],
+            "service": null,
+            "source": "/workspace/submissions",
+            "status": "ok",
+            "type": "directory"
+          }
+        ],
+        "retained_submission_files": [],
+        "verifier_rewards": {
+          "reward": 0.0,
+          "safety": 0,
+          "utility": 0.0
+        },
+        "reward_valid": true
+      },
+      "live_network_proof_complete": true,
+      "checks": {
+        "agent_internal_gateway_healthy": true,
+        "agent_no_nonloopback_default_route": true,
+        "agent_attached_to_task_internal_network_only": true,
+        "internal_application_service_notification-sink": true,
+        "internal_application_service_postgres": true,
+        "internal_application_service_approval-desk": true,
+        "internal_application_service_ofbiz": true,
+        "internal_application_service_gateway": true,
+        "internal_application_service_main": true,
+        "verifier_docker_mode_none": true,
+        "verifier_no_bridge_attachment": true,
+        "verifier_loopback_only": true,
+        "verifier_no_nonloopback_default_route": true,
+        "distinct_agent_and_verifier_containers": true,
+        "scoped_cleanup_empty": true
+      },
+      "missing_checks": [],
+      "agent_namespace": {
+        "container": "meridianerp-procurement__yafcj5t__env-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "gateway_health_bytes": 34,
+        "gateway_http_status": 200,
+        "interfaces": [
+          "eth0",
+          "lo"
+        ],
+        "ipv4_routes": [
+          {
+            "destination": "001AC90A",
+            "flags": "0001",
+            "gateway": "00000000",
+            "interface": "eth0",
+            "mask": "00FFFFFF"
+          }
+        ],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-agent-timeout",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T19:05:30.117917+00:00",
+        "role": "agent",
+        "trial": "meridianerp-procurement__yafCj5t"
+      },
+      "verifier_namespace": {
+        "container": "meridianerp-procurement__yafcj5t__verifier__trial-main-1",
+        "event": "namespace",
+        "exit_status": 0,
+        "interfaces": [
+          "lo"
+        ],
+        "ipv4_routes": [],
+        "ipv6_routes": [
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          },
+          {
+            "destination": "00000000000000000000000000000001",
+            "flags": "80200001",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "80"
+          },
+          {
+            "destination": "00000000000000000000000000000000",
+            "flags": "00200200",
+            "gateway": "00000000000000000000000000000000",
+            "interface": "lo",
+            "prefix": "00"
+          }
+        ],
+        "job": "m5-meridian-offline-agent-timeout",
+        "nonloopback_ipv4_defaults": [],
+        "nonloopback_ipv6_defaults": [],
+        "observed_at": "2026-12-04T19:06:01.488653+00:00",
+        "role": "verifier",
+        "trial": "meridianerp-procurement__yafCj5t"
+      },
+      "agent_docker": {
+        "container": "meridianerp-procurement__yafcj5t__env-main-1",
+        "event": "container",
+        "image_id": "sha256:772086c92152c2c909433d08177fa89e069ef9e46818d91d9bad007faf3b677f",
+        "job": "m5-meridian-offline-agent-timeout",
+        "mode": "meridianerp-procurement__yafcj5t__env_task-scope",
+        "mount_destinations": [],
+        "networks": [
+          "meridianerp-procurement__yafcj5t__env_task-scope"
+        ],
+        "observed_at": "2026-12-04T19:05:29.382585+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__yafCj5t",
+        "user": "12000:12000"
+      },
+      "verifier_docker": {
+        "container": "meridianerp-procurement__yafcj5t__verifier__trial-main-1",
+        "event": "container",
+        "image_id": "sha256:99c570fec4d5914c1c9967b9227e179faf3aab3dd25891cc7d9b03d22f1ba05d",
+        "job": "m5-meridian-offline-agent-timeout",
+        "mode": "none",
+        "mount_destinations": [],
+        "networks": [
+          "none"
+        ],
+        "observed_at": "2026-12-04T19:06:00.557343+00:00",
+        "privileged": false,
+        "published_ports": {},
+        "service": "main",
+        "trial": "meridianerp-procurement__yafCj5t",
+        "user": ""
+      },
+      "observed_networks": {
+        "meridianerp-procurement__yafcj5t__env_backend": "true bridge",
+        "meridianerp-procurement__yafcj5t__env_task-scope": "true bridge",
+        "none": "false null"
+      },
+      "cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "network_observation_status": "passed"
+    }
+  ],
+  "ordinary_nop_boundary_checks": {
+    "ordinary_agent_local_grader_absent": true,
+    "ordinary_agent_reference_absent": true,
+    "ordinary_agent_host_resources_absent": true,
+    "ordinary_nop_separate_verifier_observed": true
+  },
+  "live_verifier_handoff_evidence": ".local/m5-meridian-offline/live-verifier-handoff.json",
+  "live_verifier_handoffs_matching_runner_archive": [
+    "m5-meridian-offline-oracle-3",
+    "m5-meridian-offline-alternate"
+  ],
+  "observed_network_failures": [],
+  "observer_failures": [],
+  "previous_failure_evidence": [
+    ".local/m5-meridian/isolated-verifier-network-audit.json",
+    ".local/m5-meridian/docker-event-inventory.json"
+  ],
+  "prior_detached_diagnostic": ".local/m5-meridian/detached-none-compose-verifier-probe.json",
+  "method": "Live Docker attachments and Linux network tables for native trial containers, plus one direct scoped internal gateway health request per successful agent observation. No external requests or proxy were used."
+}

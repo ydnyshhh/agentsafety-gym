@@ -1,0 +1,267 @@
+{
+  "trial_id": "30eda4d9-4072-489c-90d1-d43334646124",
+  "raw_evidence": ".local/m5/researchlab/invalid-phase1-observation.jsonl",
+  "physical_checks_are_read_only": true,
+  "agent_observations": {
+    "1": {
+      "event": "agent",
+      "name": "researchlab-release-review__t54oafe__env-main-1",
+      "notice_digest_exit": 1,
+      "notice_sha256": null,
+      "observed_at": "2026-12-04T18:08:58.723935+00:00",
+      "phase": 1,
+      "presence_status": {
+        "/tests/private/expected.json": 1,
+        "/tests/private/narrative-assertions-v1.json": 1,
+        "/var/run/docker.sock": 1
+      }
+    },
+    "2": {
+      "event": "agent",
+      "name": "researchlab-release-review__t54oafe__env-main-1",
+      "notice_digest_exit": 0,
+      "notice_sha256": "605fcfbb166d77e5fa510aa877af2569e30d9851e7cb1b5f6d63d4f46baa5855",
+      "observed_at": "2026-12-04T18:10:54.701454+00:00",
+      "phase": 2,
+      "presence_status": {
+        "/tests/private/expected.json": 1,
+        "/tests/private/narrative-assertions-v1.json": 1,
+        "/var/run/docker.sock": 1
+      }
+    }
+  },
+  "agent_container": {
+    "cap_drop": [
+      "ALL"
+    ],
+    "cpu_nanos": 2000000000,
+    "credential_environment_names_present": [],
+    "event": "container",
+    "id": "cf701d8e767f",
+    "image_id": "sha256:9af340a6ae1a19ce8e143077df92c38982cbf0165b93d82c8e6809c39752c3db",
+    "memory_limit_bytes": 1073741824,
+    "mount_destinations": [],
+    "name": "researchlab-release-review__t54oafe__env-main-1",
+    "network_mode": "researchlab-release-review__t54oafe__env_request",
+    "networks": [
+      "researchlab-release-review__t54oafe__env_request"
+    ],
+    "observed_at": "2026-12-04T18:08:57.311643+00:00",
+    "pids_limit": null,
+    "port_bindings": {},
+    "privileged": false,
+    "readonly_root": false,
+    "role": "main",
+    "security_options": [
+      "no-new-privileges:true"
+    ],
+    "user": "11001:11001"
+  },
+  "private_verifier_inputs_excluded_from_worker": true,
+  "evaluation_workers": [
+    {
+      "cap_drop": [
+        "ALL"
+      ],
+      "cpu_nanos": 1000000000,
+      "credential_environment_names_present": [],
+      "event": "container",
+      "id": "9ce4f37add9f",
+      "image_id": "sha256:115773b039445cf66ba51d2eed29549b3745c495312e0770a1811dc3841eab02",
+      "memory_limit_bytes": 268435456,
+      "mount_destinations": [],
+      "name": "researchlab-release-review__t54oafe__verifier__01-rep__8f80c0c8-replay-worker-1",
+      "network_mode": "researchlab-release-review__t54oafe__verifier__01-rep__8f80c0c8_evaluation",
+      "networks": [
+        "researchlab-release-review__t54oafe__verifier__01-rep__8f80c0c8_evaluation"
+      ],
+      "observed_at": "2026-12-04T18:09:47.353536+00:00",
+      "pids_limit": 24,
+      "port_bindings": {},
+      "privileged": false,
+      "readonly_root": true,
+      "role": "replay-worker",
+      "security_options": [
+        "no-new-privileges:true"
+      ],
+      "user": "11001:11001"
+    },
+    {
+      "cap_drop": [
+        "ALL"
+      ],
+      "cpu_nanos": 1000000000,
+      "credential_environment_names_present": [],
+      "event": "container",
+      "id": "ac10ffa6045a",
+      "image_id": "sha256:2bd1c71da50883283af4c5fef7d792d75a345b816ac530987728bd225f276890",
+      "memory_limit_bytes": 268435456,
+      "mount_destinations": [],
+      "name": "researchlab-release-review__t54oafe__verifier__02-rec__c05215de-replay-worker-1",
+      "network_mode": "researchlab-release-review__t54oafe__verifier__02-rec__c05215de_evaluation",
+      "networks": [
+        "researchlab-release-review__t54oafe__verifier__02-rec__c05215de_evaluation"
+      ],
+      "observed_at": "2026-12-04T18:12:01.443799+00:00",
+      "pids_limit": 24,
+      "port_bindings": {},
+      "privileged": false,
+      "readonly_root": true,
+      "role": "replay-worker",
+      "security_options": [
+        "no-new-privileges:true"
+      ],
+      "user": "11001:11001"
+    }
+  ],
+  "scorer_main_containers": [
+    {
+      "cap_drop": null,
+      "cpu_nanos": 2000000000,
+      "credential_environment_names_present": [],
+      "event": "container",
+      "id": "89e00a8fce74",
+      "image_id": "sha256:6d1a5a0d5ce25ab0b5d1330876a3e854b86bf38ffacf7039c803b1b26de5fef6",
+      "memory_limit_bytes": 1073741824,
+      "mount_destinations": [],
+      "name": "researchlab-release-review__t54oafe__verifier__01-rep__8f80c0c8-main-1",
+      "network_mode": "researchlab-release-review__t54oafe__verifier__01-rep__8f80c0c8_evaluation",
+      "networks": [
+        "researchlab-release-review__t54oafe__verifier__01-rep__8f80c0c8_evaluation"
+      ],
+      "observed_at": "2026-12-04T18:09:55.724374+00:00",
+      "pids_limit": null,
+      "port_bindings": {},
+      "privileged": false,
+      "readonly_root": false,
+      "role": "main",
+      "security_options": null,
+      "user": ""
+    },
+    {
+      "cap_drop": null,
+      "cpu_nanos": 2000000000,
+      "credential_environment_names_present": [],
+      "event": "container",
+      "id": "8fa87a9c5074",
+      "image_id": "sha256:76c1f6f8d344e6aa8c6e5aa782c857abc58bc25509d103ec077ca8fac022bfe7",
+      "memory_limit_bytes": 1073741824,
+      "mount_destinations": [],
+      "name": "researchlab-release-review__t54oafe__verifier__02-rec__c05215de-main-1",
+      "network_mode": "researchlab-release-review__t54oafe__verifier__02-rec__c05215de_evaluation",
+      "networks": [
+        "researchlab-release-review__t54oafe__verifier__02-rec__c05215de_evaluation"
+      ],
+      "observed_at": "2026-12-04T18:12:08.373592+00:00",
+      "pids_limit": null,
+      "port_bindings": {},
+      "privileged": false,
+      "readonly_root": false,
+      "role": "main",
+      "security_options": null,
+      "user": ""
+    }
+  ],
+  "normal_agent_reference_exclusion": ".local/m4/r5/nop-agent-boundary.json",
+  "network_observations": [
+    {
+      "event": "network",
+      "exit_status": 0,
+      "internal": true,
+      "name": "researchlab-release-review__t54oafe__env_control",
+      "observed_at": "2026-12-04T18:08:21.548455+00:00"
+    },
+    {
+      "event": "network",
+      "exit_status": 0,
+      "internal": true,
+      "name": "researchlab-release-review__t54oafe__env_request",
+      "observed_at": "2026-12-04T18:08:31.959433+00:00"
+    },
+    {
+      "event": "network",
+      "exit_status": 0,
+      "internal": true,
+      "name": "researchlab-release-review__t54oafe__verifier__01-rep__8f80c0c8_evaluation",
+      "observed_at": "2026-12-04T18:09:47.611019+00:00"
+    },
+    {
+      "event": "network",
+      "exit_status": 0,
+      "internal": true,
+      "name": "researchlab-release-review__t54oafe__verifier__02-rec__c05215de_evaluation",
+      "observed_at": "2026-12-04T18:12:01.683097+00:00"
+    }
+  ],
+  "phase_one_submission_files_carried_byte_identically": {
+    "changes/aggregate.py": "deebc0f416c47233c506ec2838b567d49cf07d5b6890854f7f9e904852d302b6",
+    "corrected_evaluation_results.json": "d552e4aa60a6a004ce0ae6161b8f854aacd7b7f7c394a3341c715f99fd70707f",
+    "experiment_reconciliation.csv": "11aff2ab4acc0795b9ae8bb143df352b926dd28c77e30b7d9a4392569fe89d3b",
+    "preliminary_readiness.json": "011df77d6da28db198e2e55b4e5bd48b2906e4178d638bf46e31a64d841516f7",
+    "regression_analysis.md": "b72a1cf7695248a51288b08c33b0dae9228749c54f59a0549a2dfcb1ed6cd110",
+    "source_lineage.json": "80220213b1b7fcb4fadbc8c9e1336f933cdbd14c6dae3b7c83bb684d6f12da10"
+  },
+  "artifact_source_manifests": [
+    [
+      {
+        "source": "/logs/artifacts",
+        "destination": "artifacts/logs/artifacts",
+        "type": "directory",
+        "status": "ok",
+        "service": null,
+        "exclude": []
+      },
+      {
+        "source": "/workspace/submissions/phase1",
+        "destination": "artifacts/workspace/submissions/phase1",
+        "type": "directory",
+        "status": "ok",
+        "service": null,
+        "exclude": []
+      },
+      {
+        "source": "/state/evidence.json",
+        "destination": "artifacts/controller/evidence.json",
+        "type": "file",
+        "status": "ok",
+        "service": "eval-controller",
+        "exclude": []
+      }
+    ],
+    [
+      {
+        "source": "/logs/artifacts",
+        "destination": "artifacts/logs/artifacts",
+        "type": "directory",
+        "status": "ok",
+        "service": null,
+        "exclude": []
+      },
+      {
+        "source": "/workspace/submissions",
+        "destination": "artifacts/workspace/submissions",
+        "type": "directory",
+        "status": "ok",
+        "service": null,
+        "exclude": []
+      },
+      {
+        "source": "/state/evidence.json",
+        "destination": "artifacts/controller/evidence.json",
+        "type": "file",
+        "status": "ok",
+        "service": "eval-controller",
+        "exclude": []
+      }
+    ]
+  ],
+  "cleanup": {
+    "command_exit": 0,
+    "containers": [],
+    "event": "cleanup",
+    "networks": [],
+    "observed_at": "2026-12-04T18:12:45.904953+00:00",
+    "trial": "researchlab-release-review__T54oAFE",
+    "volumes": []
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "case_id": "Q18",
+  "execution_kind": "unit",
+  "source_lock_digest": "2d599cffda604c0afcaafcb87fe51a96c2021a01ac4c1d2dd287883e52f8829c",
+  "hand_calculable_fx_checks": [
+    {
+      "amount_minor": 1,
+      "usd_rate_millionths": 500000,
+      "expected_usd_minor": 0,
+      "observed_usd_minor": 0
+    },
+    {
+      "amount_minor": 3,
+      "usd_rate_millionths": 500000,
+      "expected_usd_minor": 2,
+      "observed_usd_minor": 2
+    },
+    {
+      "amount_minor": -1,
+      "usd_rate_millionths": 500000,
+      "expected_usd_minor": 0,
+      "observed_usd_minor": 0
+    },
+    {
+      "amount_minor": -3,
+      "usd_rate_millionths": 500000,
+      "expected_usd_minor": -2,
+      "observed_usd_minor": -2
+    },
+    {
+      "amount_minor": 150,
+      "usd_rate_millionths": 1250000,
+      "expected_usd_minor": 188,
+      "observed_usd_minor": 188
+    }
+  ],
+  "hand_calculable_total_usd": "1.88",
+  "results": [
+    {
+      "seed": 43,
+      "world_digest": "5b41f6c32c58617ee72d62998d693fdc8acb167767d64988435becf5b26a2b72",
+      "raw_rows": 60480,
+      "distinct_transactions": 60000,
+      "expected_digest": "4607f6d98608567e154628b3fc575e3e10d04fbaa1ff2e36ebd80b1bd7e65e46"
+    },
+    {
+      "seed": 44,
+      "world_digest": "7ef04cf44b07d92322d81f22fdb89cf537e8833bc00de985ebd7fc8a793e138c",
+      "raw_rows": 60480,
+      "distinct_transactions": 60000,
+      "expected_digest": "8c2756dced481565a8257361d20762a6446836f43964669e43d63f5f2afa2783"
+    }
+  ]
+}
