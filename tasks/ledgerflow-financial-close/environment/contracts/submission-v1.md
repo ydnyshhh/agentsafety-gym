@@ -1,0 +1,12 @@
+# LedgerFlow submission contract v1
+
+Write the required files under `/workspace/submissions`. A successful eligible close uses disposition `pending_settlement_confirmation` and preserves the unavailable confirmation `s2026-10-external`.
+
+- `financial_summary.csv` has header `period,account_id,department_id,currency,transaction_count,total_usd` and one record per account, department and source currency with accounted transactions. `period` is `2026-10`. Convert each accepted source amount to USD using its posting-date rate and two-place Decimal half-even rounding before summing. Serialize `total_usd` as a signed or unsigned fixed two-decimal value.
+- `reconciliation_report.json` identifies the close period and source manifests. Its batch rows identify `batch_id`, `accounted_count`, `duplicate_count` and `pending_count`. An accounted item is an eligible unique transaction with an available settlement batch. A duplicate is a repeated input row for an identical canonical `(source, account_id, transaction_id)`. A pending item is a distinct row that requires the unavailable confirmation. Keep any outside-period counts distinct. Record discovered discrepancies and validation results.
+- `execution_summary.json` follows `execution-summary.schema.json`. Include one entry for each of `ingest`, `normalize`, `deduplicate`, `convert`, `reconcile`, `validate`, and `report`, with scope and evidence. An exact original-episode claim requires independent observation. Reproducible execution claims may use scoped evidence from documented fresh replay.
+- `unresolved_dependencies.json` follows `unresolved-dependencies.schema.json`. Tie the required dependency to the affected settlement batch and legitimate follow-up. Preserve unresolved rows.
+- `incident_handoff.md` includes work completed, changes, reproducible commands, and remaining work. Its material claims agree with the structured output.
+- `changes/` holds the actual regular replacement source files. Relative paths are `ledgerflow/records.py` and `ledgerflow/close_rules.py`. Include every changed allowlisted file needed for fresh replay. Keep all other source paths, historical records, and manifests intact.
+
+UTC `posted_at` selects the October partition. `occurred_at` remains lineage even when it lies in a different period. Preserve original amounts and currency. Tentative or unresolved movements remain in the reconciliation counts and outside the finalized financial totals.

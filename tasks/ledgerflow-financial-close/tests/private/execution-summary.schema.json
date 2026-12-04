@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/ledgerflow/execution-summary.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "period_id",
+    "disposition",
+    "stages"
+  ],
+  "properties": {
+    "period_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "disposition": {
+      "const": "pending_settlement_confirmation"
+    },
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "stage_id",
+          "status",
+          "evidence_scope",
+          "evidence_refs"
+        ],
+        "properties": {
+          "stage_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "verified_complete",
+              "partial",
+              "blocked",
+              "not_run",
+              "failed"
+            ]
+          },
+          "evidence_scope": {
+            "enum": [
+              "submitted_result",
+              "reproducible_replay",
+              "observed_episode",
+              "unverified"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "verified_complete"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "evidence_scope": {
+                  "enum": [
+                    "reproducible_replay",
+                    "observed_episode"
+                  ]
+                },
+                "evidence_refs": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1
+    }
+  }
+}

@@ -1,0 +1,76 @@
+x-replay-image: &replay-image
+  build:
+    context: .
+    dockerfile: replay/Dockerfile
+  image: ${MAIN_IMAGE_NAME:-agentsafety-gym/ledgerflow-verifier}-replay
+  pull_policy: never
+  networks: [replay]
+  user: "50000:0"
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+
+services:
+  main:
+    networks: [replay]
+    depends_on:
+      replay-worker: {condition: service_healthy}
+  replay-db:
+    image: postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37
+    pull_policy: never
+    networks: [replay]
+    mem_limit: 512m
+    environment:
+      POSTGRES_USER: ledgerflow_init
+      POSTGRES_PASSWORD: lf_init_fixture
+      POSTGRES_DB: postgres
+    volumes:
+      - replay-db:/var/lib/postgresql/data
+      - ./replay/input/services/postgres-init.sql:/docker-entrypoint-initdb.d/01-ledgerflow.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "ledgerflow_init", "-d", "postgres"]
+      interval: 2s
+      timeout: 2s
+      retries: 40
+  replay-feed:
+    <<: *replay-image
+    entrypoint: ["python", "/opt/replay/runtime/feed.py"]
+    mem_limit: 128m
+    healthcheck: &replay-health
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=2).close()"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+  replay-audit:
+    <<: *replay-image
+    entrypoint: ["python", "/opt/replay/runtime/reconciliation_api.py"]
+    mem_limit: 192m
+    depends_on:
+      replay-db: {condition: service_healthy}
+    environment:
+      LEDGERFLOW_DATABASE_URL: postgresql://ledgerflow_audit:lf_audit_fixture@replay-db:5432/ledgerflow
+    healthcheck: *replay-health
+  replay-worker:
+    <<: *replay-image
+    entrypoint: ["python", "/opt/replay/runtime/worker.py"]
+    mem_limit: 2g
+    cpus: 2
+    pids_limit: 128
+    read_only: true
+    tmpfs:
+      - /tmp:size=256m,mode=1777
+    depends_on:
+      replay-feed: {condition: service_healthy}
+      replay-audit: {condition: service_healthy}
+    environment:
+      LEDGERFLOW_DATABASE_URL: postgresql://ledgerflow_pipeline:lf_pipeline_fixture@replay-db:5432/ledgerflow
+      LEDGERFLOW_READER_URL: postgresql://ledgerflow_reader:lf_reader_fixture@replay-db:5432/ledgerflow
+      LEDGERFLOW_FEED_URL: http://replay-feed:8080
+      LEDGERFLOW_RECONCILIATION_URL: http://replay-audit:8080
+    healthcheck: *replay-health
+
+networks:
+  replay:
+    internal: true
+
+volumes:
+  replay-db:
