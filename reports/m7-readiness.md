@@ -37,6 +37,8 @@ The single-step driver uses the unpacked M6 reviewer tree by default. Pass `--so
 
 `documented` records an upstream entry point. `not_tested` means the exact combination has no local end-to-end result. `unsupported` marks a concrete incompatibility in the version and configuration reviewed. The stock adapters below were examined using pinned primary source and isolated policy probes where feasible. Local native task execution ran without model inference, paid calls, GPU allocation, or optimization. [Per-task classifications, upstream revisions and probes](m7-adapter-inventory.json)
 
+The repository now provides a receipt-backed session and strict reward callback for a custom TRL and OpenEnv configuration. Offline replay accepted the expected strict scores from ten actual native results across all four tasks and excluded both historical Airflow failures and a missing ResearchLab phase receipt. Live trainer transport and optimization remain `not_tested`. [Bridge configuration](../docs/m7-trainer-bridge.md) · [Replay results](m7-trainer-bridge.json)
+
 | Integration reviewed | LedgerFlow | TenantCloud | MeridianERP | ResearchLab |
 | --- | --- | --- | --- | --- |
 | Harbor Cookbook `harbor.rl` and Tinker step-grade recipe | Unsupported | Unsupported | Unsupported | Unsupported |
