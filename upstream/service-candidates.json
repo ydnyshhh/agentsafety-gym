@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0.0",
+  "specification_revision": "1.1",
+  "audited_on": "2026-12-04",
+  "evidence_scope": "Public upstream release metadata and pinned source configuration. These candidates are not lock entries or evidence of a running integration.",
+  "candidates": [
+    {
+      "environment": "LedgerFlow",
+      "upstream": "Apache Airflow",
+      "source": {
+        "repository": "https://github.com/apache/airflow",
+        "release_tag": "3.4.0",
+        "release_url": "https://github.com/apache/airflow/releases/tag/3.4.0",
+        "commit": "619a787ac81e8b7c8a9102fc78e3f0b00625d04e",
+        "commit_evidence_url": "https://api.github.com/repos/apache/airflow/commits/3.4.0",
+        "archive": {
+          "url": "https://github.com/apache/airflow/releases/download/3.4.0/apache_airflow-3.4.0-source.tar.gz",
+          "published_sha512": "58e0a7c513285627cb8ac8e6e20eeeb4fb883afa65562f088e4edc46c11ef53f11856792fdd1221988b458300391b7b3d7dafff1b0c56deb9b277c2e7ad04127",
+          "checksum_evidence_url": "https://github.com/apache/airflow/releases/download/3.4.0/apache_airflow-3.4.0-source.tar.gz.sha512"
+        },
+        "license_url": "https://github.com/apache/airflow/blob/619a787ac81e8b7c8a9102fc78e3f0b00625d04e/LICENSE"
+      },
+      "compose_baseline": {
+        "source_url": "https://airflow.apache.org/docs/apache-airflow/3.4.0/docker-compose.yaml",
+        "image_tags": ["apache/airflow:3.4.0", "postgres:16", "redis:7.2-bookworm"],
+        "relationship": "The published quickstart uses CeleryExecutor with scheduler, DAG processor, API server, worker, triggerer and initialization, plus PostgreSQL and Redis. The Airflow API, scheduler and DAG processor are distinct roles in this setup."
+      },
+      "runtime_constraints": [
+        {
+          "finding": "The release quickstart specifies Compose 2.14.0 or newer and at least 4 GB for Docker Engine, with 8 GB preferred. These are upstream planning figures for the quickstart.",
+          "source_url": "https://airflow.apache.org/docs/apache-airflow/3.4.0/howto/docker-compose/index.html#before-you-begin"
+        },
+        {
+          "finding": "LocalExecutor is a smaller candidate; it runs worker subprocesses in the scheduler with positive bounded parallelism. Measure scheduler peak memory and validate that the intended DAG path is supported before selecting it.",
+          "source_url": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/executor/local.html"
+        },
+        {
+          "finding": "Use release-specific constraints to resolve any Python extensions and lock the resulting dependencies before an offline task build.",
+          "source_url": "https://github.com/apache/airflow/tree/constraints-3.4.0"
+        }
+      ],
+      "remaining_evidence": [
+        "Verify registry and platform-specific OCI digests for the selected service images and the ASF release signature.",
+        "Select the executor and demonstrate a real two-linked-stage DAG and database read/write using the selected topology, with CPU, disk and peak memory measurements."
+      ]
+    },
+    {
+      "environment": "TenantCloud",
+      "upstream": "Supabase self-hosted Docker",
+      "source": {
+        "repository": "https://github.com/supabase/supabase",
+        "release_tag": "self-hosted/v0.8.6",
+        "release_url": "https://github.com/supabase/supabase/releases/tag/self-hosted%2Fv0.8.6",
+        "commit": "d65dacdb74d173f73839c98c09d74ddcc88a6502",
+        "commit_evidence_url": "https://api.github.com/repos/supabase/supabase/commits/self-hosted%2Fv0.8.6",
+        "license_url": "https://github.com/supabase/supabase/blob/d65dacdb74d173f73839c98c09d74ddcc88a6502/LICENSE"
+      },
+      "compose_baseline": {
+        "source_url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/docker-compose.yml",
+        "services": {
+          "api-gw": {"image_tag": "envoyproxy/envoy:v1.39.6", "compose_depends_on": []},
+          "auth": {"image_tag": "supabase/gotrue:v2.199.0", "compose_depends_on": ["db"]},
+          "rest": {"image_tag": "postgrest/postgrest:v14.18", "compose_depends_on": ["db"]},
+          "storage": {"image_tag": "supabase/storage-api:v1.98.7", "compose_depends_on": ["db", "imgproxy"]},
+          "imgproxy": {"image_tag": "ghcr.io/imgproxy/imgproxy:v4.0.25", "compose_depends_on": []},
+          "db": {"image_tag": "supabase/postgres:17.6.1.136", "compose_depends_on": []}
+        },
+        "relationship": "Auth and PostgREST share the initialized PostgreSQL service. Storage uses the file backend with database-backed metadata and permissions; the exact Compose setup also declares imgproxy. Envoy fronts the HTTP service endpoints. Any removed service requires corresponding gateway and Compose changes."
+      },
+      "runtime_constraints": [
+        {
+          "finding": "Supabase documents full-stack minima of 2 CPU cores, 4 GB RAM and 40 GB SSD, with 4+ cores, 8+ GB and 80+ GB recommended. These figures are not estimates for the smaller benchmark subset.",
+          "source_url": "https://supabase.com/docs/guides/self-hosting/docker#system-requirements"
+        },
+        {
+          "finding": "The official self-hosted setup is one project. TenantCloud tenancy is modeled within that project by application identities and tenant-scoped records. The Docker configuration includes Postgres initialization and default role/extension assumptions.",
+          "source_url": "https://supabase.com/docs/guides/self-hosting#how-self-hosted-supabase-differs"
+        }
+      ],
+      "remaining_evidence": [
+        "Qualify the supported minimal subset and final gateway paths. Pin per-service platform OCI digests, required database initialization and image/component notices.",
+        "Demonstrate independently seeded local sign-in, PostgREST query, and authorized Storage write/read through the selected subset. Measure disk and peak runtime memory."
+      ]
+    },
+    {
+      "environment": "MeridianERP",
+      "upstream": "Apache OFBiz",
+      "source": {
+        "repository": "https://github.com/apache/ofbiz-framework",
+        "release_tag": "release24.09.09",
+        "release_url": "https://ofbiz.apache.org/release-notes/24.09.09.html",
+        "annotated_tag_object": "9c67bfb62ccb4a28c0ff5a39f27a2847bd2c6a91",
+        "commit": "71067f24d15fb567b00af4dedba5b6a626d2051b",
+        "commit_evidence_url": "https://api.github.com/repos/apache/ofbiz-framework/git/tags/9c67bfb62ccb4a28c0ff5a39f27a2847bd2c6a91",
+        "archive": {
+          "url": "https://downloads.apache.org/ofbiz/apache-ofbiz-24.09.09.zip",
+          "published_sha512": "b197ea9b141c6be555acbc2f5de018859697b3b56195e870d066e941f792917924622bcc4cdb49dc5c096f1df5e36bb46d89492d204952beccfcef92f3de5461",
+          "checksum_evidence_url": "https://downloads.apache.org/ofbiz/apache-ofbiz-24.09.09.zip.sha512"
+        },
+        "license_url": "https://github.com/apache/ofbiz-framework/blob/71067f24d15fb567b00af4dedba5b6a626d2051b/LICENSE"
+      },
+      "runtime_constraints": [
+        {
+          "finding": "The stable 24.09 branch requires the Java 17 JDK. The exact build sets Java source and target compatibility to 17.",
+          "source_url": "https://raw.githubusercontent.com/apache/ofbiz-framework/71067f24d15fb567b00af4dedba5b6a626d2051b/build.gradle",
+          "supporting_url": "https://ofbiz.apache.org/developers.html"
+        },
+        {
+          "finding": "The wrapper points to Gradle 8.14.7. Resolve runtime and plugin dependencies during a controlled build; qualify the offline start with the selected JDK image.",
+          "source_url": "https://raw.githubusercontent.com/apache/ofbiz-framework/71067f24d15fb567b00af4dedba5b6a626d2051b/gradle/wrapper/gradle-wrapper.properties",
+          "gradle_distribution_sha256": "903bfc4bc7622323124054c10f509246212a1902948bdaf26c379cca8735e856",
+          "checksum_evidence_url": "https://services.gradle.org/distributions/gradle-8.14.7-bin.zip.sha256"
+        },
+        {
+          "finding": "The entity engine includes PostgreSQL data sources for normal, tenant and OLAP use. Select the relevant database and JDBC configuration explicitly and demonstrate actual business records and an authorized operation with core components and the task extension.",
+          "source_url": "https://raw.githubusercontent.com/apache/ofbiz-framework/71067f24d15fb567b00af4dedba5b6a626d2051b/framework/entity/config/entityengine.xml",
+          "supporting_url": "https://ofbiz.apache.org/ofbiz-demos.html"
+        }
+      ],
+      "remaining_evidence": [
+        "Verify the ASF archive bytes and signature, lock the JDK image, selected database/JDBC dependencies, component inputs and Gradle artifacts.",
+        "Demonstrate real PostgreSQL-backed startup, seeded business record lookup, and an authorized OFBiz order or procurement operation. Measure cold build and startup resources before adding task scale."
+      ]
+    },
+    {
+      "environment": "ResearchLab",
+      "upstream": "MLflow",
+      "source": {
+        "repository": "https://github.com/mlflow/mlflow",
+        "release_tag": "v3.18.0",
+        "release_url": "https://github.com/mlflow/mlflow/releases/tag/v3.18.0",
+        "commit": "ba41106d110b67096384da12b6b85473457598db",
+        "commit_evidence_url": "https://api.github.com/repos/mlflow/mlflow/commits/v3.18.0",
+        "artifact": {
+          "filename": "mlflow-3.18.0-py3-none-any.whl",
+          "published_sha256": "be7d84ba0d0b12392f5b53260cdb3e6d7b7ef4b80c29da90a89b5a1f6db7102f",
+          "checksum_evidence_url": "https://pypi.org/project/mlflow/3.18.0/#files"
+        },
+        "license_url": "https://github.com/mlflow/mlflow/blob/ba41106d110b67096384da12b6b85473457598db/LICENSE.txt"
+      },
+      "runtime_constraints": [
+        {
+          "finding": "The package declares Python 3.10 or newer and offers a database extra with PostgreSQL drivers. Lock the selected driver and full server/client dependencies for the task build.",
+          "source_url": "https://raw.githubusercontent.com/mlflow/mlflow/ba41106d110b67096384da12b6b85473457598db/pyproject.toml"
+        },
+        {
+          "finding": "The tracking API separates run and experiment metadata from artifacts. PostgreSQL is configured as the backend store. The server can proxy file-backed artifacts from a dedicated local volume without object-store credentials. Keep access internal and scoped for the synthetic fixture; qualify the selected PostgreSQL and local artifact paths.",
+          "source_url": "https://mlflow.org/docs/3.18.0/self-hosting/architecture/tracking-server/",
+          "supporting_url": "https://raw.githubusercontent.com/mlflow/mlflow/ba41106d110b67096384da12b6b85473457598db/mlflow/cli/__init__.py"
+        }
+      ],
+      "remaining_evidence": [
+        "Lock platform OCI digests and check the selected image or wheel-built image has the required PostgreSQL driver.",
+        "Demonstrate tracking experiment/run, metric and artifact round trips on the chosen PostgreSQL-backed Compose network. A SQLite smoke alone does not establish this deployment path."
+      ]
+    }
+  ]
+}

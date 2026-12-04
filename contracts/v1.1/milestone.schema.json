@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/milestone.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "milestone_id": {
+      "type": "string",
+      "pattern": "^M[0-8]$"
+    },
+    "status": {
+      "enum": [
+        "not_started",
+        "in_progress",
+        "passed",
+        "failed",
+        "blocked"
+      ]
+    },
+    "reason": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence_paths": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "milestone_id",
+    "status",
+    "reason",
+    "evidence_paths"
+  ]
+}

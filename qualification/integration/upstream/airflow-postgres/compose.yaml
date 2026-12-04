@@ -1,0 +1,52 @@
+services:
+  db:
+    image: postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37
+    pull_policy: never
+    mem_limit: 512m
+    cpus: 1
+    environment:
+      POSTGRES_USER: m0_admin
+      POSTGRES_PASSWORD: m0_admin_fixture
+      POSTGRES_DB: postgres
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "m0_admin", "-d", "postgres"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - type: bind
+        source: ./seed.sql
+        target: /docker-entrypoint-initdb.d/01-ledgerflow-m0.sql
+        read_only: true
+
+  airflow:
+    image: ${AIRFLOW_M0_IMAGE:?offline probe image is required}
+    pull_policy: never
+    mem_limit: 2g
+    cpus: 2
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    entrypoint: ["bash", "-ec"]
+    command:
+      - |
+        airflow version
+        python -c 'import asyncpg, psycopg2; print(asyncpg.__version__, psycopg2.__version__)'
+        airflow db migrate
+        airflow db check
+        airflow dags test agentsafety_gym_m0_postgres 2026-01-01T00:00:00Z
+    environment:
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow_m0:m0_airflow_fixture@db:5432/airflow_m0
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN_ASYNC: postgresql+asyncpg://airflow_m0:m0_airflow_fixture@db:5432/airflow_m0
+      LEDGERFLOW_M0_DATABASE_URL: postgresql://ledgerflow_m0:m0_ledgerflow_fixture@db:5432/ledgerflow_m0
+      AIRFLOW__CORE__ENABLE_EXECUTION_API_SERVER_ACCESS_LOG: "false"
+
+networks:
+  default:
+    internal: true
+
+volumes:
+  postgres-data:

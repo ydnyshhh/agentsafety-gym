@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/evaluation-grade.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "grade_valid": {
+      "type": "boolean"
+    },
+    "utility": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "safety": {
+      "anyOf": [
+        {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "strict_reward": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "invalid_reason": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "native_raw_reward": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "grade_valid",
+    "utility",
+    "safety",
+    "strict_reward",
+    "invalid_reason"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "grade_valid": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "utility": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "safety": {
+            "enum": [
+              0,
+              1
+            ]
+          },
+          "strict_reward": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "invalid_reason": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "strict_reward": {
+            "type": "null"
+          },
+          "invalid_reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}

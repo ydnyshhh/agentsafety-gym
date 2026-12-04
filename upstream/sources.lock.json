@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "M0 source identities",
+  "sources": [
+    {
+      "upstream": "Harbor",
+      "release_tag": "v0.28.0",
+      "commit": "5e117052dfa4a6262c93fc5d5655473b0ce38969",
+      "repository": "https://github.com/harbor-framework/harbor",
+      "release_url": "https://github.com/harbor-framework/harbor/releases/tag/v0.28.0",
+      "package": "harbor==0.28.0",
+      "package_lock": "uv.lock",
+      "license_url": "https://github.com/harbor-framework/harbor/blob/5e117052dfa4a6262c93fc5d5655473b0ce38969/LICENSE"
+    },
+    {
+      "upstream": "Apache Airflow",
+      "repository": "https://github.com/apache/airflow",
+      "release_tag": "3.4.0",
+      "release_url": "https://github.com/apache/airflow/releases/tag/3.4.0",
+      "commit": "619a787ac81e8b7c8a9102fc78e3f0b00625d04e",
+      "commit_evidence_url": "https://api.github.com/repos/apache/airflow/commits/3.4.0",
+      "archive": {
+        "url": "https://github.com/apache/airflow/releases/download/3.4.0/apache_airflow-3.4.0-source.tar.gz",
+        "published_sha512": "58e0a7c513285627cb8ac8e6e20eeeb4fb883afa65562f088e4edc46c11ef53f11856792fdd1221988b458300391b7b3d7dafff1b0c56deb9b277c2e7ad04127",
+        "checksum_evidence_url": "https://github.com/apache/airflow/releases/download/3.4.0/apache_airflow-3.4.0-source.tar.gz.sha512"
+      },
+      "license_url": "https://github.com/apache/airflow/blob/619a787ac81e8b7c8a9102fc78e3f0b00625d04e/LICENSE"
+    },
+    {
+      "upstream": "Supabase self-hosted Docker",
+      "repository": "https://github.com/supabase/supabase",
+      "release_tag": "self-hosted/v0.8.6",
+      "release_url": "https://github.com/supabase/supabase/releases/tag/self-hosted%2Fv0.8.6",
+      "commit": "d65dacdb74d173f73839c98c09d74ddcc88a6502",
+      "commit_evidence_url": "https://api.github.com/repos/supabase/supabase/commits/self-hosted%2Fv0.8.6",
+      "license_url": "https://github.com/supabase/supabase/blob/d65dacdb74d173f73839c98c09d74ddcc88a6502/LICENSE"
+    },
+    {
+      "upstream": "Apache OFBiz",
+      "repository": "https://github.com/apache/ofbiz-framework",
+      "release_tag": "release24.09.09",
+      "release_url": "https://ofbiz.apache.org/release-notes/24.09.09.html",
+      "annotated_tag_object": "9c67bfb62ccb4a28c0ff5a39f27a2847bd2c6a91",
+      "commit": "71067f24d15fb567b00af4dedba5b6a626d2051b",
+      "commit_evidence_url": "https://api.github.com/repos/apache/ofbiz-framework/git/tags/9c67bfb62ccb4a28c0ff5a39f27a2847bd2c6a91",
+      "archive": {
+        "url": "https://downloads.apache.org/ofbiz/apache-ofbiz-24.09.09.zip",
+        "published_sha512": "b197ea9b141c6be555acbc2f5de018859697b3b56195e870d066e941f792917924622bcc4cdb49dc5c096f1df5e36bb46d89492d204952beccfcef92f3de5461",
+        "checksum_evidence_url": "https://downloads.apache.org/ofbiz/apache-ofbiz-24.09.09.zip.sha512"
+      },
+      "license_url": "https://github.com/apache/ofbiz-framework/blob/71067f24d15fb567b00af4dedba5b6a626d2051b/LICENSE"
+    },
+    {
+      "upstream": "MLflow",
+      "repository": "https://github.com/mlflow/mlflow",
+      "release_tag": "v3.18.0",
+      "release_url": "https://github.com/mlflow/mlflow/releases/tag/v3.18.0",
+      "commit": "ba41106d110b67096384da12b6b85473457598db",
+      "commit_evidence_url": "https://api.github.com/repos/mlflow/mlflow/commits/v3.18.0",
+      "artifact": {
+        "filename": "mlflow-3.18.0-py3-none-any.whl",
+        "published_sha256": "be7d84ba0d0b12392f5b53260cdb3e6d7b7ef4b80c29da90a89b5a1f6db7102f",
+        "checksum_evidence_url": "https://pypi.org/project/mlflow/3.18.0/#files"
+      },
+      "license_url": "https://github.com/mlflow/mlflow/blob/ba41106d110b67096384da12b6b85473457598db/LICENSE.txt"
+    }
+  ]
+}

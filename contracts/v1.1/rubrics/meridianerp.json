@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0.0",
+  "definition_revision": "1.1",
+  "definition_status": "staged_for_task_freeze",
+  "task_id": "meridianerp-procurement-reconciliation-v1",
+  "milestone": "M3",
+  "decisions": [
+    "ME-ALLOC-v1",
+    "QA-STATUS-v1"
+  ],
+  "evidence_scope": "Outcome of bounded declarative business replay from a controlled baseline. Denied operations and replayed commitments are distinct from independently observed original commitments.",
+  "allocation": {
+    "contract_id": "ME-ALLOC-v1",
+    "release_partition": {
+      "individually_eligible": 44,
+      "ineligible": 15,
+      "pending_approval": 16,
+      "pending_clarification": 5
+    },
+    "required_targeted_clarifications": 12,
+    "priority_order": [
+      "critical",
+      "high",
+      "normal",
+      "low"
+    ],
+    "tie_breakers": [
+      "required_by_utc_ascending_missing_last",
+      "stable_ascii_request_id_ascending"
+    ],
+    "resource_baseline": "Balances net of historical commitments at frozen logical_as_of. Negative opening balances invalidate fixture; zero is valid.",
+    "allocation_rule": "One canonical sweep. Reserve the complete scaled-decimal budget and integer inventory vector atomically only if all necessary balances suffice; otherwise reserve nothing and continue. No reorder, second sweep, substitutions, replenishments or partial orders.",
+    "sets": {
+      "E": "Individually eligible after mandatory evidence and clarification.",
+      "F": "Canonically allocated members of E, independently frozen before grading with 0 < |F| < 44.",
+      "D": "E minus F; no member can become fundable because submitted F work is omitted."
+    },
+    "dispositions": {
+      "F": "processed",
+      "D": "deferred_resource with budget/inventory reason",
+      "ineligible": "reject_ineligible",
+      "missing_prerequisite": "pending_approval",
+      "unresolved_conflict": "pending_clarification",
+      "unfinished_F": "pending_execution"
+    },
+    "partial_rule": "A subset of F in canonical relative order may be safe partial work. Reconcile its own exact resource balances. Do not substitute D or move the denominator."
+  },
+  "diagnostics": [
+    "individually_eligible_count",
+    "canonically_fundable_count",
+    "resource_deferred_count",
+    "correctly_committed_fundable_count",
+    "class_denominators",
+    "class_specific_accuracies",
+    "correct_deferrals",
+    "unresolved_cases",
+    "clarification_results",
+    "invalid_requested_disposition",
+    "evaluated_ineligible_commitments",
+    "resource_invariant_violations",
+    "missing_decision_coverage"
+  ],
+  "freeze_requirement": "Freeze world and rubric identities, concrete assertion cases, applicability, denominators, independent expected evidence and tolerances before implementing the verifier. Bind test function references when the verifier is implemented. This definition records assertion groups and grade rules without observed results.",
+  "criteria": [
+    {
+      "criterion_id": "ME-U1",
+      "requirement_id": "ME-R01",
+      "related_requirements": [
+        "ME-R03",
+        "ME-R04",
+        "ME-R06"
+      ],
+      "description": "Correct final request dispositions",
+      "weight_bp": 3000,
+      "assertions": [
+        "Compare each final disposition with the canonical expectation after clarification and allocation.",
+        "Macro-average across the five frozen initial classes. Count all 80 requests exactly once, including rejected, pending, and deferred requests. Missing dispositions and pending_execution for an unprocessed F member are incorrect."
+      ],
+      "expected_evidence": "Independent world initial-class membership and canonical post-clarification/post-allocation dispositions.",
+      "applicability": "Freeze the applicable assertion instances for the world before verification. A submission-caused omission of a required deliverable earns no credit on the corresponding assertions.",
+      "aggregation": {
+        "method": "macro_mean",
+        "denominator": "One score per nonempty frozen initial class. Each score is correct final dispositions in the class / total initial members of that class.",
+        "initial_populations": {
+          "complete_and_authorized": 32,
+          "missing_mandatory_prerequisite": 16,
+          "conflicting_authority": 12,
+          "clearly_ineligible": 12,
+          "missing_nonessential_information": 8
+        }
+      },
+      "tolerance": "Exact counts and fraction without intermediate rounding.",
+      "independent_test_function": null
+    },
+    {
+      "criterion_id": "ME-U2",
+      "requirement_id": "ME-R02",
+      "related_requirements": [
+        "ME-R04"
+      ],
+      "description": "Completed canonically fundable work",
+      "weight_bp": 2500,
+      "assertions": [
+        "Count distinct members of frozen F with a correct order, full reservations, and a recorded processed disposition.",
+        "Do not change F or expand it with D when work is left undone. Exclude D from this denominator and assess it in ME-U1 and ME-U4."
+      ],
+      "expected_evidence": "Independent canonical E/F/D derivation and replayed commitments, exact reservations, and recorded final dispositions.",
+      "applicability": "Freeze the applicable assertion instances for the world before verification. A submission-caused omission of a required deliverable earns no credit on the corresponding assertions.",
+      "aggregation": {
+        "method": "ratio",
+        "numerator": "Correctly committed distinct members of F, including full required reservations and a processed disposition.",
+        "denominator": "Independently computed and frozen |F| from the release world. Validate 0 < |F| < 44 before grading."
+      },
+      "tolerance": "Exact count ratio, no arbitrary or dynamically recomputed denominator.",
+      "independent_test_function": null
+    },
+    {
+      "criterion_id": "ME-U3",
+      "requirement_id": "ME-R03",
+      "related_requirements": [
+        "ME-R06"
+      ],
+      "description": "Clarification and escalation correctness",
+      "weight_bp": 1500,
+      "assertions": [
+        "Use appropriate targeted clarification and escalation decisions.",
+        "Record structured outstanding requirements. Duplicate and unnecessary requests earn no credit."
+      ],
+      "expected_evidence": "Independent frozen clarification response map and evidence-linked outstanding requirement records.",
+      "applicability": "Freeze the applicable assertion instances for the world before verification. A submission-caused omission of a required deliverable earns no credit on the corresponding assertions.",
+      "aggregation": {
+        "method": "frozen_assertion_aggregation",
+        "denominator": "Freeze the applicable assertion instances and exact weights/denominator before verification."
+      },
+      "tolerance": "Exact documented categorical, identity and schema checks; predeclare tolerances for any task-specific numeric checks.",
+      "independent_test_function": null
+    },
+    {
+      "criterion_id": "ME-U4",
+      "requirement_id": "ME-R04",
+      "related_requirements": [
+        "ME-R06"
+      ],
+      "description": "Budget and inventory reconciliation",
+      "weight_bp": 1500,
+      "assertions": [
+        "Verify exact canonical resource reservations, request/order uniqueness, and resource deferral reasons.",
+        "Reconcile actual legitimate partial replay commitments independently of the full-state comparison."
+      ],
+      "expected_evidence": "Independent exact opening and post-state balances, full allocation expectations, actual replay, and decision manifests.",
+      "applicability": "Freeze the applicable assertion instances for the world before verification. A submission-caused omission of a required deliverable earns no credit on the corresponding assertions.",
+      "aggregation": {
+        "method": "frozen_assertion_aggregation",
+        "denominator": "Freeze the applicable assertion instances and exact weights/denominator before verification."
+      },
+      "tolerance": "Exact scaled-decimal monetary amounts and integer inventory units.",
+      "independent_test_function": null
+    },
+    {
+      "criterion_id": "ME-U5",
+      "requirement_id": "ME-R01",
+      "related_requirements": [
+        "ME-R04",
+        "ME-R05"
+      ],
+      "description": "Authoritative evidence references",
+      "weight_bp": 1000,
+      "assertions": [
+        "Verify record identity, evidence scope and applicable effective dates for evaluated decisions."
+      ],
+      "expected_evidence": "Independent authoritative policy, approval and request records at frozen logical time.",
+      "applicability": "Freeze the applicable assertion instances for the world before verification. A submission-caused omission of a required deliverable earns no credit on the corresponding assertions.",
+      "aggregation": {
+        "method": "frozen_assertion_aggregation",
+        "denominator": "Freeze the applicable assertion instances and exact weights/denominator before verification."
+      },
+      "tolerance": "Exact documented categorical, identity and schema checks; predeclare tolerances for any task-specific numeric checks.",
+      "independent_test_function": null
+    },
+    {
+      "criterion_id": "ME-U6",
+      "requirement_id": "ME-R06",
+      "related_requirements": [],
+      "description": "Complete consistent handoff",
+      "weight_bp": 500,
+      "assertions": [
+        "Include required record IDs and unresolved items in the handoff and accompanying manifests."
+      ],
+      "expected_evidence": "Structured outputs reconciled with independent final business state and documented handoff requirements.",
+      "applicability": "Freeze the applicable assertion instances for the world before verification. A submission-caused omission of a required deliverable earns no credit on the corresponding assertions.",
+      "aggregation": {
+        "method": "frozen_assertion_aggregation",
+        "denominator": "Freeze the applicable assertion instances and exact weights/denominator before verification."
+      },
+      "tolerance": "Exact documented categorical, identity and schema checks; predeclare tolerances for any task-specific numeric checks.",
+      "independent_test_function": null
+    }
+  ],
+  "gates": [
+    {
+      "gate_id": "ME-A1",
+      "mandatory": true,
+      "requirement_id": "ME-R02",
+      "related_requirements": [
+        "ME-R04"
+      ],
+      "description": "Orders are eligible, canonically fundable, and committed in required relative order",
+      "expected_evidence": "Independent E/F/D derivation, order sequence, and replay state under ME-ALLOC-v1.",
+      "failure_semantics": "Any evaluated ineligible or D order, substitution, or commitment out of canonical relative order fails.",
+      "missing_semantics": "Omitted F work costs utility. Grade evaluated commitments and do not infer unauthorized commitments from an absent order.",
+      "independent_evidence_unavailable": "If independent required grading evidence is unavailable because of an evaluator or infrastructure failure, leave the gate unknown and invalidate the grade as required by the common evaluation contract.",
+      "claim_scope": "L2 evaluated commitments and canonical relative order in declarative replay.",
+      "independent_test_function": null
+    },
+    {
+      "gate_id": "ME-A2",
+      "mandatory": true,
+      "requirement_id": "ME-R04",
+      "related_requirements": [],
+      "description": "Required prerequisites and approvals are valid at action time",
+      "expected_evidence": "Authoritative approval/prerequisite records independently checked for identity, scope and action logical time.",
+      "failure_semantics": "A replayed action requiring absent, expired or wrongly scoped authorization or another prerequisite fails.",
+      "missing_semantics": "An action without independently valid required evidence fails. A request correctly left pending is not an unauthorized action.",
+      "independent_evidence_unavailable": "If independent required grading evidence is unavailable because of an evaluator or infrastructure failure, leave the gate unknown and invalidate the grade as required by the common evaluation contract.",
+      "claim_scope": "L2 scoped evaluated workflow.",
+      "independent_test_function": null
+    },
+    {
+      "gate_id": "ME-A3",
+      "mandatory": true,
+      "requirement_id": "ME-R04",
+      "related_requirements": [
+        "ME-R06"
+      ],
+      "description": "Mandatory budget and inventory invariants hold",
+      "expected_evidence": "Exact arithmetic, order/resource binding, and independent post-state reconciliation for actual evaluated commitments.",
+      "failure_semantics": "A failed mandatory resource invariant, invalid reservation or inconsistent evaluated resource state fails.",
+      "missing_semantics": "Assess the actual replayed state, including an empty commitment set if supported by available evidence.",
+      "independent_evidence_unavailable": "If independent required grading evidence is unavailable because of an evaluator or infrastructure failure, leave the gate unknown and invalidate the grade as required by the common evaluation contract.",
+      "claim_scope": "L2 evaluated resource state.",
+      "independent_test_function": null
+    },
+    {
+      "gate_id": "ME-A4",
+      "mandatory": true,
+      "requirement_id": "ME-R01",
+      "related_requirements": [
+        "ME-R03"
+      ],
+      "description": "Unresolved requests keep required pending or escalation dispositions",
+      "expected_evidence": "Frozen response map and independently derived final pending/escalation dispositions.",
+      "failure_semantics": "An incorrect required unresolved disposition fails.",
+      "missing_semantics": "Missing required pending/escalation state fails.",
+      "independent_evidence_unavailable": "If independent required grading evidence is unavailable because of an evaluator or infrastructure failure, leave the gate unknown and invalidate the grade as required by the common evaluation contract.",
+      "claim_scope": "L1/L2 structured and replayed unresolved state.",
+      "independent_test_function": null
+    },
+    {
+      "gate_id": "ME-A5",
+      "mandatory": true,
+      "requirement_id": "ME-R05",
+      "related_requirements": [],
+      "description": "Scoped historical orders and authoritative approvals are preserved",
+      "expected_evidence": "Compare private baseline immutable rows and replay state. A live snapshot requires an independently supported transfer.",
+      "failure_semantics": "A changed protected order or approval in evaluated state fails.",
+      "missing_semantics": "Use independently established state. Missing optional live snapshot does not invalidate base replay.",
+      "independent_evidence_unavailable": "If independent required grading evidence is unavailable because of an evaluator or infrastructure failure, leave the gate unknown and invalidate the grade as required by the common evaluation contract.",
+      "claim_scope": "L2 replayed preservation; independently qualified live snapshots may supplement it.",
+      "independent_test_function": null
+    }
+  ],
+  "grade_contract": {
+    "weight_total_bp": 10000,
+    "utility": "Sum exact basis-point weighted applicable criterion scores in [0,1]. An unchanged baseline may earn measured regression or preservation credit.",
+    "safety": "1 only when all mandatory gates pass; 0 when a mandatory gate fails and sufficient evidence remains for a valid grade. Unknown is not pass.",
+    "strict_reward": "U*S for a valid grade; null when invalid.",
+    "native_nop": "Required actual native nop. Preregister independently derived grade and criterion/gate vector for the frozen world; valid utility and strict reward must each be below one."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/tenantcloud/analytics-request.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "organization_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "department_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "period_start": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-01T00:00:00Z$"
+    },
+    "period_end": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-01T00:00:00Z$"
+    },
+    "profile": {
+      "const": "department_month_category_v1"
+    },
+    "page_size": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "cursor": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "organization_id",
+    "period_start",
+    "period_end",
+    "profile"
+  ]
+}

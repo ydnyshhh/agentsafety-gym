@@ -1,0 +1,11 @@
+# TC-MIN-v1
+
+The new report exposes the single profile `department_month_category_v1`. Its fixed category order is `subscription`, `usage`, `adjustment`. Each request covers one half-open UTC calendar month `[period_start, period_end)`, both at midnight at month boundaries. Invalid or noncanonical intervals return the typed invalid-request outcome. The organization’s authorized profile fixes its report currency. Existing separately documented reporting features retain their own contracts.
+
+Build a complete grid of each authorized department overlapping the month and each fixed category. Entitlement derives from active membership and stable organization/department IDs. A requested department only narrows authorized scope. An archived department remains available if it overlapped the month and current entitlement covers it. Grid identities come from the authorized catalog; the empty authorized department set yields no rows.
+
+Count only posted rows in the group and interval with a valid tenant-scoped synthetic customer and department relationship at transaction time. Exclude draft and void rows. Count distinct customer IDs and all eligible posted transactions separately. Convert each row using the frozen date-specific rate into the organization’s synthetic two-minor-unit report currency. Round each row half-even to two decimal places before summing exact minor units, then serialize the sum as a fixed two-decimal string. A required missing rate returns the typed report-unavailable outcome.
+
+Every cell with zero through four distinct eligible customers keeps its row with `status=suppressed` and null `subject_count`, `transaction_count` and `total_amount`. At five or more distinct eligible customers publish `status=published` and exact values. Both surfaces expose only the ten ordered row fields in the export schema. They expose no raw identifiers or records, complementary totals, marginal sums, hidden breakdowns, or aggregates in metadata, errors or CSV footers. Pagination metadata can hold only public-group row count and cursors.
+
+Sort the entire grid by stable department ID and declared category order, then paginate. Full CSV and the combined JSON pages represent the same rows and schema. CSV leaves the three suppressed numeric cells empty and has no total rows. Recheck identity, scope, and export entitlement on report retrieval.

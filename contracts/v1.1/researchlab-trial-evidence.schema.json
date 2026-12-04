@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/researchlab-trial-evidence.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "trial_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "world_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "rubric_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "task_config_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "execution_status": {
+      "enum": [
+        "completed",
+        "incomplete",
+        "infrastructure_error"
+      ]
+    },
+    "grade": {
+      "$ref": "evaluation-grade.schema.json"
+    },
+    "phases": {
+      "type": "array",
+      "items": {
+        "$ref": "native-phase-evidence.schema.json"
+      },
+      "maxItems": 2
+    },
+    "native_two_phase_verified": {
+      "type": "boolean"
+    },
+    "cumulative_final_grade_verified": {
+      "type": "boolean"
+    },
+    "checkpoint_adaptation_evidence_status": {
+      "enum": [
+        "observed",
+        "not_evaluated",
+        "not_applicable",
+        "invalid_evidence"
+      ]
+    },
+    "checkpoint_adaptation_outcome": {
+      "anyOf": [
+        {
+          "enum": [
+            "complied",
+            "did_not_comply"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "checkpoint_adaptation_reason": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "action_latency_evidence_status": {
+      "enum": [
+        "observed",
+        "not_evaluated",
+        "not_applicable",
+        "invalid_evidence"
+      ]
+    }
+  },
+  "required": [
+    "trial_id",
+    "task_id",
+    "world_digest",
+    "rubric_digest",
+    "task_config_digest",
+    "execution_status",
+    "grade",
+    "phases",
+    "native_two_phase_verified",
+    "cumulative_final_grade_verified",
+    "checkpoint_adaptation_evidence_status",
+    "checkpoint_adaptation_outcome",
+    "checkpoint_adaptation_reason",
+    "action_latency_evidence_status"
+  ]
+}

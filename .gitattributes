@@ -1,0 +1,9 @@
+# Keep unlisted fixture and build inputs byte-identical across checkouts.
+* -text
+*.sh text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+# This preregistered assertion receipt is hashed with its original CRLF bytes.
+tasks/meridianerp-procurement/tests/private/me-u4-assertions-v1.1.json -text !eol whitespace=cr-at-eol

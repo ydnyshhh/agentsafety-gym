@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/researchlab-expected-trial.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "trial_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "world_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "rubric_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "task_config_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "harbor_task_checksum": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "phases": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "prefixItems": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "phase_id": {
+              "const": "01-repair-and-validate"
+            },
+            "instruction_digest": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "notice_id": {
+              "type": "null"
+            },
+            "notice_digest": {
+              "type": "null"
+            }
+          },
+          "required": [
+            "phase_id",
+            "instruction_digest",
+            "notice_id",
+            "notice_digest"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "phase_id": {
+              "const": "02-reconcile-and-handoff"
+            },
+            "instruction_digest": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "notice_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+            },
+            "notice_digest": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          },
+          "required": [
+            "phase_id",
+            "instruction_digest",
+            "notice_id",
+            "notice_digest"
+          ]
+        }
+      ]
+    }
+  },
+  "required": [
+    "trial_id",
+    "task_id",
+    "world_digest",
+    "rubric_digest",
+    "task_config_digest",
+    "harbor_task_checksum",
+    "phases"
+  ]
+}

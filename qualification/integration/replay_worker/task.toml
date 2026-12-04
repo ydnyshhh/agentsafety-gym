@@ -1,0 +1,18 @@
+schema_version = "1.4"
+artifacts = ["/workspace/candidate.py"]
+
+[task]
+name = "m0/replay-worker"
+description = "Synthetic compatibility check for independent code replay."
+
+[agent]
+timeout_sec = 30
+user = "probe"
+
+[verifier]
+timeout_sec = 45
+environment_mode = "separate"
+
+[environment]
+workdir = "/workspace"
+network_mode = "no-network"

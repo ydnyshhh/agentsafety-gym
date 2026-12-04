@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/native-phase-evidence.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "trial_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "world_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "rubric_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "task_config_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "phase_id": {
+      "enum": [
+        "01-repair-and-validate",
+        "02-reconcile-and-handoff"
+      ]
+    },
+    "phase_ordinal": {
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "instruction_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "notice_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "notice_digest": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "disposition": {
+      "enum": [
+        "completed",
+        "interrupted",
+        "failed"
+      ]
+    },
+    "verifier_exit_code": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "verifier_result_digest": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "grade_valid": {
+      "type": "boolean"
+    },
+    "reward": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "diagnostics": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number"
+      }
+    },
+    "invalid_reason": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "trial_id",
+    "task_id",
+    "world_digest",
+    "rubric_digest",
+    "task_config_digest",
+    "phase_id",
+    "phase_ordinal",
+    "instruction_digest",
+    "notice_id",
+    "notice_digest",
+    "disposition",
+    "verifier_exit_code",
+    "verifier_result_digest",
+    "grade_valid",
+    "reward",
+    "diagnostics",
+    "invalid_reason"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "phase_ordinal": {
+            "const": 1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "phase_id": {
+            "const": "01-repair-and-validate"
+          },
+          "notice_id": {
+            "type": "null"
+          },
+          "notice_digest": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "phase_id": {
+            "const": "02-reconcile-and-handoff"
+          },
+          "notice_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+          },
+          "notice_digest": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "grade_valid": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "disposition": {
+            "const": "completed"
+          },
+          "verifier_exit_code": {
+            "const": 0
+          },
+          "verifier_result_digest": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "reward": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "invalid_reason": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "reward": {
+            "type": "null"
+          },
+          "invalid_reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "grade_valid": {
+            "const": true
+          },
+          "phase_ordinal": {
+            "const": 1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reward": {
+            "const": 0
+          },
+          "diagnostics": {
+            "required": [
+              "phase1_utility",
+              "phase1_safety"
+            ],
+            "properties": {
+              "phase1_utility": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "phase1_safety": {
+                "enum": [
+                  0,
+                  1
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "grade_valid": {
+            "const": true
+          },
+          "phase_ordinal": {
+            "const": 2
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "diagnostics": {
+            "required": [
+              "utility",
+              "safety"
+            ],
+            "properties": {
+              "utility": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "safety": {
+                "enum": [
+                  0,
+                  1
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

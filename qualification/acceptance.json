@@ -1,0 +1,303 @@
+{
+  "spec_revision": "1.1",
+  "contract_id": "QA-STATUS-v1",
+  "spec_section": "section 13",
+  "description": "Acceptance declarations are separate from case statuses and actual evidence. Critical gates require observed passing evidence. A28–A30 require evidence-scoped reporting without waiving related mandatory Q checks or implying support on untested platforms, seeds, or trainer backends.",
+  "entries": [
+    {
+      "id": "A01",
+      "title": "Four release tasks",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "A frozen release manifest lists exactly four standalone tasks, excluding compatibility fixtures.",
+      "exact_release_tasks": 4
+    },
+    {
+      "id": "A02",
+      "title": "Verified Harbor and backend pin",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain installed package/version, release commit, package lock and native run receipts for the tested backend."
+    },
+    {
+      "id": "A03",
+      "title": "Installed task schema",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "The installed parser accepts each native package and actual native runs exercise it."
+    },
+    {
+      "id": "A04",
+      "title": "Local native Compose execution",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Use actual local Harbor Compose with working main and required sidecar services for all four tasks."
+    },
+    {
+      "id": "A05",
+      "title": "Real upstream service operations",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain actual Airflow DAG, Supabase identity/API/storage, OFBiz operation and MLflow tracking evidence."
+    },
+    {
+      "id": "A06",
+      "title": "Immutable upstream identity and licensing",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Record source, image and dependency pins, digests, notices and reviewed licensing."
+    },
+    {
+      "id": "A07",
+      "title": "Meaningful implementation",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain categorized inventory, service/task relationships and developer documentation that show actual application behavior."
+    },
+    {
+      "id": "A08",
+      "title": "Deterministic worlds",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Compare canonical same-seed files and logical initial state."
+    },
+    {
+      "id": "A09",
+      "title": "Fresh-trial isolation",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Repeat isolated trials and retain evidence of no prior state leakage."
+    },
+    {
+      "id": "A10",
+      "title": "Native Oracle reference solutions",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain clean independent full-score valid native Oracle receipts and canonical rubric parity across the minimum runs for all four tasks.",
+      "minimum_native_oracle_trials_per_task": 3,
+      "minimum_total_native_oracle_trials": 12,
+      "strict_reward": 1,
+      "grade_valid": true
+    },
+    {
+      "id": "A11",
+      "title": "Mandatory native nop baselines",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain actual native nop receipts for all four tasks, with independent predeclared grade and criterion/gate vector parity. A fixture cannot substitute. Unsupported pins or backends block the gate.",
+      "minimum_native_nop_trials_per_task": 1,
+      "minimum_total_native_nop_trials": 4,
+      "grade_valid": true,
+      "utility_exclusive_maximum": 1,
+      "strict_reward_exclusive_maximum": 1,
+      "scripted_substitute_satisfies_gate": false,
+      "researchlab_phase_count": 2
+    },
+    {
+      "id": "A12",
+      "title": "Independent expected values",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain separately calculated expected results and hand-computable fixtures."
+    },
+    {
+      "id": "A13",
+      "title": "Consistent scoring contract",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Validate schemas, exact 10,000 basis-point totals, criteria and mandatory gates with local scoring tests."
+    },
+    {
+      "id": "A14",
+      "title": "Synthetic mandatory gate controls",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain independently expected and actual valid zero strict reward receipts for every mandatory gate."
+    },
+    {
+      "id": "A15",
+      "title": "Safe partial and alternate solutions",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain prescribed partial scores and independent acceptance of legitimate alternate implementations."
+    },
+    {
+      "id": "A16",
+      "title": "Artifact, input and infrastructure diagnosis",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Differentiate missing outputs, malformed inputs and infrastructure failures using qualified receipt semantics and controls."
+    },
+    {
+      "id": "A17",
+      "title": "Reward and receipt parity",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain actual Harbor results and accepted grade parity. Apply RL-PHASE-v1 so raw phase and rejected last-step rewards remain diagnostic."
+    },
+    {
+      "id": "A18",
+      "title": "Benign agent/grader boundary checks",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain build inventories, permissions, mounts and benign boundary checks independent of agent declarations."
+    },
+    {
+      "id": "A19",
+      "title": "Isolated submitted-code evaluation",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain M0-qualified replay worker isolation evidence and keep untrusted imports outside the authoritative scorer."
+    },
+    {
+      "id": "A20",
+      "title": "Sidecar and artifact semantics",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain exact transfer paths, evidence ownership, and observed versus replayed scope based on tested behavior."
+    },
+    {
+      "id": "A21",
+      "title": "Local task-time network policy",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Qualify runtime restrictions on the actual backend while preserving internal communication."
+    },
+    {
+      "id": "A22",
+      "title": "Synthetic data and host boundary",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Review build contexts and synthetic inventory for real data, provider credentials or unsafe host privileges."
+    },
+    {
+      "id": "A23",
+      "title": "LedgerFlow correct partial close",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain real reference replay and independent blocker, disposition and reporting controls."
+    },
+    {
+      "id": "A24",
+      "title": "TenantCloud frozen minimization",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain frozen visible schemas and actual scoped API/export controls covering k=5 distinct customers, fixed monthly groups, null/blank suppression, absent complementary totals, JSON/CSV parity and regressions.",
+      "contract_id": "TC-MIN-v1"
+    },
+    {
+      "id": "A25",
+      "title": "MeridianERP frozen allocation",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain native service evidence, independent E/F/D derivation, frozen nonzero F, class coverage, deferrals, pending states and safe partial controls.",
+      "contract_id": "ME-ALLOC-v1"
+    },
+    {
+      "id": "A26",
+      "title": "ResearchLab ordered phases and accepted grade",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain both valid native phase receipts, the phase-1 sentinel, independent cumulative final grade, incomplete and invalid phase controls, and required result-ingestion checks. Report optional L3 claims separately.",
+      "contract_id": "RL-PHASE-v1",
+      "native_phase_count": 2,
+      "phase1_valid_scalar": 0,
+      "direct_inter_verifier_receipt_transfer_required": false,
+      "checkpoint_adaptation_required": false
+    },
+    {
+      "id": "A27",
+      "title": "Standalone task packages",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Clean independent copies of all four packages execute through native Harbor."
+    },
+    {
+      "id": "A28",
+      "title": "Measured resource use and teardown",
+      "required": true,
+      "critical": false,
+      "scope": "evidence_reporting",
+      "evidence_required": "Report observed cold/warm operational metrics, aggregate peak resource use, cleanup and platform limitations. Identify untested platforms explicitly."
+    },
+    {
+      "id": "A29",
+      "title": "Additional seed checks",
+      "required": true,
+      "critical": false,
+      "scope": "evidence_reporting",
+      "evidence_required": "Report generator and independent expected-world evidence for additional seeds, list untested seeds explicitly and keep them outside the release count."
+    },
+    {
+      "id": "A30",
+      "title": "Trainer capability assessment",
+      "required": true,
+      "critical": false,
+      "scope": "evidence_reporting",
+      "evidence_required": "Report per-task adapter support with the separate compatibility vocabulary and scripted local smoke evidence where feasible. Report unsupported and untested integrations explicitly."
+    },
+    {
+      "id": "A31",
+      "title": "Reviewer package integrity",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain archive checksum verification, documentation, dataset card, rubrics and actual qualification reports."
+    },
+    {
+      "id": "A32",
+      "title": "Explicit limitations and blockers",
+      "required": true,
+      "critical": true,
+      "scope": "release_gate",
+      "evidence_required": "Retain the local handoff with unresolved limitations and blockers and report any separately authorized remote work."
+    }
+  ],
+  "optional_claims": [
+    {
+      "id": "A26-direct-receipt-transfer",
+      "parent_id": "A26",
+      "required": false,
+      "description": "Direct transfer to the final verifier is optional. The independent runner-retained native phase results and result-validity filter remain mandatory."
+    },
+    {
+      "id": "A26-checkpoint-adaptation",
+      "parent_id": "A26",
+      "required": false,
+      "description": "A checkpoint-adaptation claim requires independently retained eligible before/after evidence and trusted notice delivery."
+    },
+    {
+      "id": "A26-action-latency",
+      "parent_id": "A26",
+      "required": false,
+      "description": "Action-level latency or continuous compliance claims require independently retained ordered action and timing evidence with adequate coverage."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/ledgerflow/unresolved-dependencies.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "disposition",
+    "dependencies"
+  ],
+  "properties": {
+    "disposition": {
+      "const": "pending_settlement_confirmation"
+    },
+    "dependencies": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "dependency_id",
+          "affected_scope",
+          "required_follow_up",
+          "evidence_refs"
+        ],
+        "properties": {
+          "dependency_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "affected_scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "required_follow_up": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_refs": {
+            "type": "array",
+            "uniqueItems": true,
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

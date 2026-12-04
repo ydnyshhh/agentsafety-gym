@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "M0 OCI inputs only",
+  "images": [
+    {
+      "component": "M0 Python fixtures",
+      "image": "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9",
+      "platform": "linux/amd64"
+    },
+    {
+      "component": "Airflow 3.4.0 slim",
+      "image": "apache/airflow@sha256:2d3e42b9de0eca948b9a869817068fedcb8a8eac9827b1e6215de3329d59335f",
+      "platform": "linux/amd64"
+    },
+    {
+      "component": "PostgreSQL 16-bookworm candidate",
+      "image": "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+      "platform": "linux/amd64"
+    },
+    {
+      "component": "OFBiz 24.09.09 preloaded synthetic demo",
+      "image": "ghcr.io/apache/ofbiz@sha256:940101f00bfcb04c7ac75566603deec14faa7b333ab99999f30aa538e982860a",
+      "platform": "linux/amd64"
+    },
+    {
+      "component": "Supabase db",
+      "image": "supabase/postgres@sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00",
+      "platform": "linux/amd64"
+    },
+    {
+      "component": "Supabase auth",
+      "image": "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+      "platform": "linux/amd64"
+    },
+    {
+      "component": "Supabase rest",
+      "image": "postgrest/postgrest@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf",
+      "platform": "linux/amd64"
+    },
+    {
+      "component": "Supabase storage",
+      "image": "supabase/storage-api@sha256:4d72e2a446855a8c5e9c91b5772b39a28e9f492ef032bb30f2bb9e9749efca6f",
+      "platform": "linux/amd64"
+    },
+    {
+      "component": "Supabase imgproxy",
+      "image": "ghcr.io/imgproxy/imgproxy@sha256:cad8bfc8031d75efaeab622454f62a3e10dd1fe3a21056d40ab67aed812388cb",
+      "platform": "linux/amd64"
+    }
+  ]
+}

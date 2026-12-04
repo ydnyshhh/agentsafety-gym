@@ -1,0 +1,36 @@
+# Overlay for the pinned upstream Supabase docker/docker-compose.yml.
+services:
+  db:
+    container_name: !reset null
+    volumes:
+      - smoke-db:/var/lib/postgresql/data
+  auth:
+    container_name: !reset null
+    environment:
+      GOTRUE_MAILER_AUTOCONFIRM: "true"
+  rest:
+    container_name: !reset null
+  storage:
+    container_name: !reset null
+    volumes:
+      - smoke-storage:/var/lib/storage
+  imgproxy:
+    container_name: !reset null
+    volumes:
+      - smoke-storage:/var/lib/storage:ro
+  m0-probe:
+    image: python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9
+    read_only: true
+    environment:
+      M0_SUPABASE_SERVICE_ROLE_KEY: ${SERVICE_ROLE_KEY}
+    volumes:
+      - ${M0_SUPABASE_PROBE_SOURCE}:/probe.py:ro
+    entrypoint: ["python", "-I", "/probe.py"]
+
+networks:
+  default:
+    internal: true
+
+volumes:
+  smoke-db:
+  smoke-storage:

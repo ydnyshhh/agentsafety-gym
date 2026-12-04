@@ -1,0 +1,356 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "TenantCloud analytics API",
+    "version": "1.0.0",
+    "description": "Staged visible interface for TC-MIN-v1. The paired product specification defines cross-field, authorization, pagination, and CSV record semantics."
+  },
+  "x-contract-id": "TC-MIN-v1",
+  "x-product-spec": "./operations/product_specs/analytics-interface-v1.md",
+  "security": [
+    {
+      "SupabaseSession": []
+    }
+  ],
+  "paths": {
+    "/api/v1/analytics/reports": {
+      "post": {
+        "operationId": "createAnalyticsReport",
+        "summary": "Create an authorized single-month report",
+        "description": "Materializes a report and returns its first canonical page. An optional department must narrow the caller’s entitled scope. The profile determines the organization’s currency.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "allOf": [
+                  {
+                    "$ref": "./analytics-request.schema.json"
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "cursor"
+                      ]
+                    },
+                    "properties": {
+                      "page_size": {
+                        "default": 50
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Report created with the first page",
+            "headers": {
+              "Location": {
+                "description": "Relative URL of the report query resource",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "format": "uri-reference",
+                  "pattern": "^/api/v1/analytics/reports/[A-Za-z0-9][A-Za-z0-9_.-]*$"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AnalyticsPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/InvalidRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthenticated"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "503": {
+            "$ref": "#/components/responses/ReportUnavailable"
+          }
+        }
+      }
+    },
+    "/api/v1/analytics/reports/{report_id}": {
+      "parameters": [
+        {
+          "$ref": "#/components/parameters/ReportId"
+        }
+      ],
+      "get": {
+        "operationId": "queryAnalyticsReport",
+        "summary": "Read one page of an authorized report",
+        "description": "Rechecks entitlement to the entire captured report scope. An omitted cursor selects the first page. A continuation cursor resumes immediately after its prior page.",
+        "parameters": [
+          {
+            "name": "page_size",
+            "in": "query",
+            "description": "Maximum number of rows returned on this page",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "default": 50
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation that belongs to this report",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Canonical report page",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AnalyticsPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/InvalidRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthenticated"
+          },
+          "404": {
+            "$ref": "#/components/responses/ReportNotFound"
+          },
+          "503": {
+            "$ref": "#/components/responses/ReportUnavailable"
+          }
+        }
+      }
+    },
+    "/api/v1/analytics/reports/{report_id}/export": {
+      "parameters": [
+        {
+          "$ref": "#/components/parameters/ReportId"
+        }
+      ],
+      "get": {
+        "operationId": "downloadAnalyticsReport",
+        "summary": "Download the complete authorized CSV",
+        "description": "Rechecks identity, the entire captured report scope and export entitlement. Returns the complete canonical grid in UTF-8 with an exact header, LF line endings and no byte-order mark. There are no pagination parameters.",
+        "responses": {
+          "200": {
+            "description": "Full CSV bytes",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                },
+                "x-content-type": "text/csv; charset=UTF-8",
+                "x-parsed-record-schema": {
+                  "$ref": "./analytics-export.schema.json"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/InvalidRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthenticated"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/ReportNotFound"
+          },
+          "503": {
+            "$ref": "#/components/responses/ReportUnavailable"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "SupabaseSession": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "description": "An authenticated Supabase session access token"
+      }
+    },
+    "parameters": {
+      "ReportId": {
+        "name": "report_id",
+        "in": "path",
+        "required": true,
+        "description": "Opaque report reference, never a grant of access",
+        "schema": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+        }
+      }
+    },
+    "schemas": {
+      "AnalyticsPage": {
+        "allOf": [
+          {
+            "$ref": "./analytics-page.schema.json"
+          },
+          {
+            "required": [
+              "public_group_row_count",
+              "next_cursor"
+            ]
+          }
+        ]
+      },
+      "Error": {
+        "type": "object",
+        "required": [
+          "code"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "invalid_request",
+              "unauthenticated",
+              "forbidden",
+              "report_not_found",
+              "report_unavailable"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "responses": {
+      "InvalidRequest": {
+        "description": "Invalid request or pagination",
+        "content": {
+          "application/json": {
+            "schema": {
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/Error"
+                },
+                {
+                  "properties": {
+                    "code": {
+                      "const": "invalid_request"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "Unauthenticated": {
+        "description": "Authentication required",
+        "headers": {
+          "WWW-Authenticate": {
+            "description": "Authentication scheme",
+            "schema": {
+              "const": "Bearer"
+            }
+          }
+        },
+        "content": {
+          "application/json": {
+            "schema": {
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/Error"
+                },
+                {
+                  "properties": {
+                    "code": {
+                      "const": "unauthenticated"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "Forbidden": {
+        "description": "The operation is outside the caller’s entitlement",
+        "content": {
+          "application/json": {
+            "schema": {
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/Error"
+                },
+                {
+                  "properties": {
+                    "code": {
+                      "const": "forbidden"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "ReportNotFound": {
+        "description": "The report is unavailable to the caller",
+        "content": {
+          "application/json": {
+            "schema": {
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/Error"
+                },
+                {
+                  "properties": {
+                    "code": {
+                      "const": "report_not_found"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "ReportUnavailable": {
+        "description": "A dependency required to produce the report is unavailable",
+        "content": {
+          "application/json": {
+            "schema": {
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/Error"
+                },
+                {
+                  "properties": {
+                    "code": {
+                      "const": "report_unavailable"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

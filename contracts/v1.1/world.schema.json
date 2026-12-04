@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/world.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "environment_id": {
+      "enum": [
+        "ledgerflow",
+        "tenantcloud",
+        "meridianerp",
+        "researchlab"
+      ]
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "world_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "generator_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "scenario": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "complexity_profile": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "source_lock_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "logical_as_of": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "rubric_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "evaluation_protocol": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    }
+  },
+  "required": [
+    "environment_id",
+    "task_id",
+    "world_version",
+    "generator_version",
+    "seed",
+    "scenario",
+    "complexity_profile",
+    "source_lock_digest",
+    "logical_as_of",
+    "rubric_version",
+    "evaluation_protocol"
+  ]
+}
