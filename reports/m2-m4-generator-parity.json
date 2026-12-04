@@ -1,0 +1,47 @@
+{
+  "scope": "Cross-toolchain diagnostic on generated maintainer seed 43",
+  "seed": 43,
+  "measured_at": "2026-12-04T15:43:36.789323Z",
+  "runtime": {
+    "windows": "CPython 3.14.0 with zlib-ng 1.3.1",
+    "wsl": "CPython 3.13.12 with zlib 1.3.1"
+  },
+  "tenantcloud": {
+    "phase1_or_world_assets": 13,
+    "changes": [
+      {
+        "asset": "transactions.jsonl.gz",
+        "windows_digest": "14c0c32c7c9433c300e7ccb1068750edde66c158c06dcc0259dc41acaca89338",
+        "wsl_digest": "03b8ed9b997e285c602d578d48acfe536cd2927f72a35050179c402d6cc7fbf9",
+        "gzip_contents_match": true
+      }
+    ]
+  },
+  "researchlab": {
+    "phase1_or_world_assets": 14,
+    "changes": [
+      {
+        "asset": "manifest.json",
+        "windows_digest": "ecd34b958e91040bd8ca77e0839d3c6cc1287d02bc66824b0cb1c3aa101337e5",
+        "wsl_digest": "5c760b4b7ad2d2db75c2afea56653a12ce806c5b9c4c8a3553e9947fc2c3775e",
+        "gzip_contents_match": null
+      },
+      {
+        "asset": "models/candidate-outputs.jsonl.gz",
+        "windows_digest": "ce764c33f052ba7b3c419f17385c1fe799a4fb2272be9db19a28ce477fdc16c8",
+        "wsl_digest": "61cb2d28875d21fb76f2f5ba102c8942b21fad94a91330931cce09aeba7c6386",
+        "gzip_contents_match": true
+      },
+      {
+        "asset": "world.json",
+        "windows_digest": "076ffbe0ecad572b459a543f3c0d4ef811aa5f7d15bf9a8607f7cab591714676",
+        "wsl_digest": "c68ec447e531df319e058b21a07c56f6cf9db2388f0472d35ac228e0241e8fea",
+        "gzip_contents_match": null
+      }
+    ]
+  },
+  "researchlab_same_runtime_exact_repeatability": {
+    "windows": true,
+    "wsl": true
+  }
+}

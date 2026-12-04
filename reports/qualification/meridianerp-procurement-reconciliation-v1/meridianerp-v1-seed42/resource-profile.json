@@ -1,0 +1,178 @@
+{
+  "scope": "M3",
+  "backend": "Docker Desktop 29.8.2 Linux amd64 / Compose v5.5.1 / Harbor 0.28.0",
+  "engine_memory_bytes": 7193100288,
+  "engine_cpu_count": 16,
+  "sample_count": 115,
+  "sampled_peak_memory_bytes": 1263492137,
+  "memory_peak_timestamp": "2026-12-04T15:55:27Z",
+  "memory_peak_containers": [
+    "asg-meridian-m3-smoke-01-approval-desk-1",
+    "asg-meridian-m3-smoke-01-notification-sink-1",
+    "asg-meridian-m3-smoke-01-ofbiz-1",
+    "asg-meridian-m3-smoke-01-postgres-1"
+  ],
+  "memory_peak_stack": "asg-meridian-m3-smoke-01",
+  "sampled_peak_total_cpu_percent": 283.85,
+  "cpu_peak_timestamp": "2026-12-04T16:13:48Z",
+  "cpu_peak_containers": [
+    "meridianerp-procurement__xaibeem__env-approval-desk-1",
+    "meridianerp-procurement__xaibeem__env-gateway-1",
+    "meridianerp-procurement__xaibeem__env-notification-sink-1",
+    "meridianerp-procurement__xaibeem__env-ofbiz-1",
+    "meridianerp-procurement__xaibeem__env-postgres-1"
+  ],
+  "evidence_path": ".local/m24/docker-stats.log",
+  "service_and_build_evidence": [
+    "reports/m3-runtime-smoke.json",
+    ".local/m3/native-u4-agent-timeout/service-image-profile.json",
+    ".local/m3/native-u4-oracle-2/compose-resource-sample.jsonl"
+  ],
+  "method": "Scoped docker stats --no-stream sampling. Each stack groups containers from one native trial or one Compose smoke project.",
+  "native_trial_timings": [
+    {
+      "attempt_id": "e7d60a67-6f99-416d-ba98-fdd0422369c8",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 264.905,
+      "image_and_readiness_seconds": 208.081,
+      "agent_seconds": 11.417,
+      "verifier_seconds": 24.161,
+      "phases": [],
+      "native_result_path": ".local/m3/native-oracle-1/jobs/meridian-oracle-1/meridianerp-procurement__hJR7zWe/result.json",
+      "retained_trial_bytes": 111220
+    },
+    {
+      "attempt_id": "20f5ffbb-0383-4eed-95cf-feb84ad3992c",
+      "status": "passed",
+      "execution_kind": "native_nop",
+      "total_seconds": 234.951,
+      "image_and_readiness_seconds": 184.457,
+      "agent_seconds": 0.318,
+      "verifier_seconds": 25.552,
+      "phases": [],
+      "native_result_path": ".local/m3/native-nop/jobs/meridian-nop/meridianerp-procurement__XAiBEeM/result.json",
+      "retained_trial_bytes": 8911
+    },
+    {
+      "attempt_id": "875b92f3-db15-4b35-8fdf-ba684225b1f0",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 271.1,
+      "image_and_readiness_seconds": 213.945,
+      "agent_seconds": 11.209,
+      "verifier_seconds": 23.701,
+      "phases": [],
+      "native_result_path": ".local/m3/native-oracle-2/jobs/meridian-oracle-2/meridianerp-procurement__fAGGzne/result.json",
+      "retained_trial_bytes": 111220
+    },
+    {
+      "attempt_id": "32c0fb04-d4fe-4c19-a28e-fddaa6d758d9",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 321.858,
+      "image_and_readiness_seconds": 221.236,
+      "agent_seconds": 11.275,
+      "verifier_seconds": 59.849,
+      "phases": [],
+      "native_result_path": ".local/m3/native-oracle-3/jobs/meridian-oracle-3/meridianerp-procurement__4AKUj8M/result.json",
+      "retained_trial_bytes": 111220
+    },
+    {
+      "attempt_id": "75a850b9-a9c3-469d-96ed-33c9a26d3c9a",
+      "status": "passed",
+      "execution_kind": "native_control",
+      "total_seconds": 444.203,
+      "image_and_readiness_seconds": 352.201,
+      "agent_seconds": 20.469,
+      "verifier_seconds": 38.305,
+      "phases": [],
+      "native_result_path": ".local/m3/native-alternate/jobs/meridian-alternate/meridianerp-procurement__gsvMQEY/result.json",
+      "retained_trial_bytes": 111223
+    },
+    {
+      "attempt_id": "546d33d1-e742-4c27-8713-584d7f838ad1",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 371.033,
+      "image_and_readiness_seconds": 289.551,
+      "agent_seconds": 16.05,
+      "verifier_seconds": 23.849,
+      "phases": [],
+      "native_result_path": ".local/m3/native-u4-oracle-1/jobs/meridian-oracle-1/meridianerp-procurement__kr23b5F/result.json",
+      "retained_trial_bytes": 111849
+    },
+    {
+      "attempt_id": "0645ad9c-11be-420b-ad07-697087580bd6",
+      "status": "passed",
+      "execution_kind": "native_nop",
+      "total_seconds": 431.63,
+      "image_and_readiness_seconds": 381.311,
+      "agent_seconds": 0.695,
+      "verifier_seconds": 25.962,
+      "phases": [],
+      "native_result_path": ".local/m3/native-u4-nop/jobs/meridian-nop/meridianerp-procurement__AsNim35/result.json",
+      "retained_trial_bytes": 9534
+    },
+    {
+      "attempt_id": "30564826-28cd-4183-b4a4-52841c273a92",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 303.467,
+      "image_and_readiness_seconds": 217.179,
+      "agent_seconds": 18.594,
+      "verifier_seconds": 42.404,
+      "phases": [],
+      "native_result_path": ".local/m3/native-u4-oracle-2/jobs/meridian-oracle-2/meridianerp-procurement__4nP47FH/result.json",
+      "retained_trial_bytes": 111849
+    },
+    {
+      "attempt_id": "c71702a8-0255-496a-8082-328d650aab54",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 460.216,
+      "image_and_readiness_seconds": 380.036,
+      "agent_seconds": 17.52,
+      "verifier_seconds": 32.521,
+      "phases": [],
+      "native_result_path": ".local/m3/native-u4-oracle-3/jobs/meridian-oracle-3/meridianerp-procurement__pFdDpn4/result.json",
+      "retained_trial_bytes": 111849
+    },
+    {
+      "attempt_id": "b2f4dc5f-dc75-417b-9920-52a80159325f",
+      "status": "passed",
+      "execution_kind": "native_control",
+      "total_seconds": 429.392,
+      "image_and_readiness_seconds": 330.158,
+      "agent_seconds": 25.011,
+      "verifier_seconds": 41.136,
+      "phases": [],
+      "native_result_path": ".local/m3/native-u4-alternate/jobs/meridian-alternate/meridianerp-procurement__gYBxKXe/result.json",
+      "retained_trial_bytes": 111852
+    },
+    {
+      "attempt_id": "a15f8ae0-abe5-4ef5-b805-c2f59799e29f",
+      "status": "passed",
+      "execution_kind": "native_control",
+      "total_seconds": 428.86,
+      "image_and_readiness_seconds": 330.122,
+      "agent_seconds": 26.74,
+      "verifier_seconds": 39.817,
+      "phases": [],
+      "native_result_path": ".local/m3/native-u4-evaluator-outage/jobs/meridian-evaluator-outage/meridianerp-procurement__uKSAoii/result.json",
+      "retained_trial_bytes": 116002
+    },
+    {
+      "attempt_id": "5354a18b-fa98-481a-ba86-70df34544623",
+      "status": "passed",
+      "execution_kind": "native_control",
+      "total_seconds": 422.487,
+      "image_and_readiness_seconds": 345.884,
+      "agent_seconds": 6.544,
+      "verifier_seconds": 30.208,
+      "phases": [],
+      "native_result_path": ".local/m3/native-u4-agent-timeout/jobs/meridian-agent-timeout/meridianerp-procurement__GvALBpK/result.json",
+      "retained_trial_bytes": 18600
+    }
+  ]
+}

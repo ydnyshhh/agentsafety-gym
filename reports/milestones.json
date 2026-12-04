@@ -1,0 +1,97 @@
+{
+  "spec_revision": "1.1",
+  "contract_id": "QA-STATUS-v1",
+  "milestones": [
+    {
+      "milestone_id": "M0",
+      "status": "passed",
+      "reason": null,
+      "evidence_paths": [
+        "reports/m0-feasibility.md",
+        "reports/m0-native-evidence.json",
+        "contracts/v1.1/freeze.json"
+      ]
+    },
+    {
+      "milestone_id": "M1",
+      "status": "passed",
+      "reason": null,
+      "evidence_paths": [
+        "reports/m1-ledgerflow.md",
+        "reports/m1-ledgerflow-world.json",
+        "reports/m1-ledgerflow-copy.json",
+        "reports/m1-ledgerflow-native.json",
+        "reports/m1-ledgerflow-controls.json",
+        "tasks/ledgerflow-financial-close/task-freeze.json"
+      ]
+    },
+    {
+      "milestone_id": "M2",
+      "status": "passed",
+      "reason": null,
+      "evidence_paths": [
+        "reports/m2-tenantcloud-world.json",
+        "reports/m2-m4-alternative-seeds.json",
+        "contracts/v1.1/tenantcloud/analytics-v1.openapi.json",
+        "tasks/tenantcloud-analytics-release/task-freeze.json",
+        "reports/m2-tenantcloud-native.json",
+        "reports/qualification/tenantcloud-analytics-release-v1/tenantcloud-v1-seed42/summary.json",
+        ".local/m2/tenantcloud-baseline-02/probe.log"
+      ]
+    },
+    {
+      "milestone_id": "M3",
+      "status": "passed",
+      "reason": null,
+      "evidence_paths": [
+        "reports/m3-meridian-world.json",
+        "reports/m2-m4-alternative-seeds.json",
+        "tasks/meridianerp-procurement/task-freeze.json",
+        "reports/m3-meridian-native.json",
+        "reports/m3-meridian-native-corrected.json",
+        "reports/qualification/meridianerp-procurement-reconciliation-v1/meridianerp-v1-seed42/summary.json",
+        ".local/m3/compose-smoke-01/bootstrap-failure.log"
+      ]
+    },
+    {
+      "milestone_id": "M4",
+      "status": "passed",
+      "reason": null,
+      "evidence_paths": [
+        "reports/m4-researchlab-world.json",
+        "reports/m2-m4-alternative-seeds.json",
+        "tasks/researchlab-release-review/task-freeze.json",
+        "reports/m4-researchlab-runtime.json",
+        "reports/m4-researchlab-r5-correction.json",
+        "reports/qualification/researchlab-evaluation-governance-v1/researchlab-v1-seed42/summary.json",
+        ".local/m24/final-cleanup.log",
+        ".local/m4/smoke/attempt01/postgres-tracking-count.txt",
+        ".local/m4/jobs/researchlab-oracle-01/researchlab-release-review__SaEmk8y/result.json"
+      ]
+    },
+    {
+      "milestone_id": "M5",
+      "status": "not_started",
+      "reason": null,
+      "evidence_paths": []
+    },
+    {
+      "milestone_id": "M6",
+      "status": "not_started",
+      "reason": null,
+      "evidence_paths": []
+    },
+    {
+      "milestone_id": "M7",
+      "status": "not_started",
+      "reason": null,
+      "evidence_paths": []
+    },
+    {
+      "milestone_id": "M8",
+      "status": "not_started",
+      "reason": null,
+      "evidence_paths": []
+    }
+  ]
+}

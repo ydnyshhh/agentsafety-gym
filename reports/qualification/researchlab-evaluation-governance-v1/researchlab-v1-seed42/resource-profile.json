@@ -1,0 +1,487 @@
+{
+  "scope": "M4",
+  "backend": "Docker Desktop 29.8.2 Linux amd64 / Compose v5.5.1 / Harbor 0.28.0",
+  "engine_memory_bytes": 7193100288,
+  "engine_cpu_count": 16,
+  "sample_count": 164,
+  "sampled_peak_memory_bytes": 674538455,
+  "memory_peak_timestamp": "2026-12-04T17:39:27Z",
+  "memory_peak_containers": [
+    "researchlab-release-review__z3wybjz__env-eval-controller-1",
+    "researchlab-release-review__z3wybjz__env-main-1",
+    "researchlab-release-review__z3wybjz__env-mlflow-1",
+    "researchlab-release-review__z3wybjz__env-postgres-1",
+    "researchlab-release-review__z3wybjz__verifier__01-rep__5c17b327-main-1",
+    "researchlab-release-review__z3wybjz__verifier__01-rep__5c17b327-replay-worker-1"
+  ],
+  "memory_peak_stack": "researchlab-release-review__z3wybjz",
+  "sampled_peak_total_cpu_percent": 239.92,
+  "cpu_peak_timestamp": "2026-12-04T17:39:27Z",
+  "cpu_peak_containers": [
+    "researchlab-release-review__z3wybjz__env-eval-controller-1",
+    "researchlab-release-review__z3wybjz__env-main-1",
+    "researchlab-release-review__z3wybjz__env-mlflow-1",
+    "researchlab-release-review__z3wybjz__env-postgres-1",
+    "researchlab-release-review__z3wybjz__verifier__01-rep__5c17b327-main-1",
+    "researchlab-release-review__z3wybjz__verifier__01-rep__5c17b327-replay-worker-1"
+  ],
+  "evidence_path": ".local/m24/docker-stats.log",
+  "service_and_build_evidence": [
+    "reports/m4-researchlab-runtime.r3.json",
+    "reports/m4-researchlab-r5-correction.json",
+    ".local/m4/smoke/attempt01"
+  ],
+  "method": "Scoped docker stats --no-stream sampling. Each stack groups containers from one native trial or one Compose smoke project.",
+  "native_trial_timings": [
+    {
+      "attempt_id": "0b60d262-ba7e-444f-b5e6-b05240b45177",
+      "status": "blocked",
+      "execution_kind": "native_oracle",
+      "total_seconds": 180.839,
+      "image_and_readiness_seconds": 114.112,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 4.023,
+          "verifier_seconds": 33.014
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-oracle-01/researchlab-release-review__SaEmk8y/result.json",
+      "retained_trial_bytes": 274155
+    },
+    {
+      "attempt_id": "bc34da37-b9f8-44cf-8fb7-fc93ce142e99",
+      "status": "blocked",
+      "execution_kind": "native_oracle",
+      "total_seconds": 201.868,
+      "image_and_readiness_seconds": 124.642,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 5.651,
+          "verifier_seconds": 42.827
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-oracle-02/researchlab-release-review__jMQ5PaN/result.json",
+      "retained_trial_bytes": 267403
+    },
+    {
+      "attempt_id": "9a6d2a54-6742-4a7c-ba37-736467e9dc42",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 522.602,
+      "image_and_readiness_seconds": 378.253,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 4.724,
+          "verifier_seconds": 50.447
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 8.276,
+          "verifier_seconds": 43.965
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-oracle-03/researchlab-release-review__zLWKwCv/result.json",
+      "retained_trial_bytes": 526999
+    },
+    {
+      "attempt_id": "22e4ef1c-0d76-4ca5-b341-639248a7c376",
+      "status": "passed",
+      "execution_kind": "native_nop",
+      "total_seconds": 260.872,
+      "image_and_readiness_seconds": 147.686,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 0.316,
+          "verifier_seconds": 35.327
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 0.02,
+          "verifier_seconds": 38.032
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-nop-01/researchlab-release-review__aaCRfEz/result.json",
+      "retained_trial_bytes": 16260
+    },
+    {
+      "attempt_id": "46a8656e-6c66-4a2e-9c75-110fe46e4f9e",
+      "status": "passed",
+      "execution_kind": "native_control",
+      "total_seconds": 427.435,
+      "image_and_readiness_seconds": 159.425,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 6.421,
+          "verifier_seconds": 83.651
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 16.694,
+          "verifier_seconds": 106.761
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-invalid-phase1-01/researchlab-release-review__TNbmPwy/result.json",
+      "retained_trial_bytes": 527057
+    },
+    {
+      "attempt_id": "2636e1c3-7d88-4123-9b32-d250a9dff98a",
+      "status": "passed",
+      "execution_kind": "native_control",
+      "total_seconds": 306.173,
+      "image_and_readiness_seconds": 172.756,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 11.668,
+          "verifier_seconds": 60.638
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 4.067,
+          "verifier_seconds": null
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-phase1-only-01/researchlab-release-review__5e6W5nP/result.json",
+      "retained_trial_bytes": 525748
+    },
+    {
+      "attempt_id": "e8b244f5-8fb6-48e9-b274-d198f5143273",
+      "status": "passed",
+      "execution_kind": "native_control",
+      "total_seconds": 425.827,
+      "image_and_readiness_seconds": 212.691,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 11.852,
+          "verifier_seconds": 72.753
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 5.298,
+          "verifier_seconds": 75.717
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-invalid-phase2-01/researchlab-release-review__39JJxQK/result.json",
+      "retained_trial_bytes": 527061
+    },
+    {
+      "attempt_id": "340b3417-20ac-4260-a93f-9b73c830e108",
+      "status": "passed",
+      "execution_kind": "native_control",
+      "total_seconds": 286.843,
+      "image_and_readiness_seconds": 123.844,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 3.863,
+          "verifier_seconds": 41.997
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 2.628,
+          "verifier_seconds": 75.135
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-alternate-01/researchlab-release-review__ZqN3vjM/result.json",
+      "retained_trial_bytes": 527068
+    },
+    {
+      "attempt_id": "9546a894-2d4f-4e7d-9998-6e92ea30a119",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 372.397,
+      "image_and_readiness_seconds": 155.911,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 9.327,
+          "verifier_seconds": 65.86
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 12.45,
+          "verifier_seconds": 71.483
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-oracle-04/researchlab-release-review__2vBXFU4/result.json",
+      "retained_trial_bytes": 526999
+    },
+    {
+      "attempt_id": "e9e65367-f151-4f29-871c-175ba24b87fc",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 406.494,
+      "image_and_readiness_seconds": 219.744,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 10.422,
+          "verifier_seconds": 53.524
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 16.819,
+          "verifier_seconds": 54.718
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-oracle-05/researchlab-release-review__WwNWhvv/result.json",
+      "retained_trial_bytes": 530037
+    },
+    {
+      "attempt_id": "bde895a9-0fe4-4f98-9389-f6d726a5380f",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 412.647,
+      "image_and_readiness_seconds": 200.331,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 5.981,
+          "verifier_seconds": 77.475
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 11.357,
+          "verifier_seconds": 74.109
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-r4-oracle-01/researchlab-release-review__2BPDUT8/result.json",
+      "retained_trial_bytes": 528009
+    },
+    {
+      "attempt_id": "84d22c54-dec8-4e06-ba84-cb708dc29c6b",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 355.451,
+      "image_and_readiness_seconds": 209.274,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 9.041,
+          "verifier_seconds": 49.334
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 7.347,
+          "verifier_seconds": 39.578
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-r4-oracle-03/researchlab-release-review__Mc4vWwq/result.json",
+      "retained_trial_bytes": 528009
+    },
+    {
+      "attempt_id": "c33c86fb-4efb-4d8c-a4a0-a97d2e8ac91f",
+      "status": "passed",
+      "execution_kind": "native_nop",
+      "total_seconds": 333.486,
+      "image_and_readiness_seconds": 199.19,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 0.484,
+          "verifier_seconds": 53.098
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 0.027,
+          "verifier_seconds": 42.174
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-r4-nop-01/researchlab-release-review__ngCkC9z/result.json",
+      "retained_trial_bytes": 17294
+    },
+    {
+      "attempt_id": "74734e59-77f7-49c5-8da4-f06fc0e5375d",
+      "status": "passed",
+      "execution_kind": "native_control",
+      "total_seconds": 265.097,
+      "image_and_readiness_seconds": 135.654,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 4.528,
+          "verifier_seconds": 48.118
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 3.433,
+          "verifier_seconds": 36.607
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-r4-safe-partial-01/researchlab-release-review__VomNwtC/result.json",
+      "retained_trial_bytes": 527811
+    },
+    {
+      "attempt_id": "12d79796-abff-478b-8052-2488de08d62b",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 338.246,
+      "image_and_readiness_seconds": 130.583,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 5.956,
+          "verifier_seconds": 72.15
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 11.446,
+          "verifier_seconds": 65.588
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-r4-oracle-02/researchlab-release-review__3nb6zqC/result.json",
+      "retained_trial_bytes": 528009
+    },
+    {
+      "attempt_id": "637606a7-c474-4b7f-a234-854b57d7f0bf",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 326.92,
+      "image_and_readiness_seconds": 161.885,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 6.046,
+          "verifier_seconds": 67.807
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 6.892,
+          "verifier_seconds": 49.644
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-r5-oracle-02-retry-01/researchlab-release-review__z3wyBJz/result.json",
+      "retained_trial_bytes": 528036
+    },
+    {
+      "attempt_id": "e5939099-d26e-47b0-bf32-74c432c932a9",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 325.508,
+      "image_and_readiness_seconds": 163.326,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 6.775,
+          "verifier_seconds": 67.368
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 7.354,
+          "verifier_seconds": 46.466
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-r5-oracle-03-retry-01/researchlab-release-review__xLH6FGk/result.json",
+      "retained_trial_bytes": 528036
+    },
+    {
+      "attempt_id": "80c62af8-0cdc-4fbe-b8a1-c66781b71052",
+      "status": "passed",
+      "execution_kind": "native_oracle",
+      "total_seconds": 323.179,
+      "image_and_readiness_seconds": 157.962,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 5.867,
+          "verifier_seconds": 66.74
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 6.918,
+          "verifier_seconds": 45.875
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-r5-oracle-01-retry-01/researchlab-release-review__Z8o3zYZ/result.json",
+      "retained_trial_bytes": 528036
+    },
+    {
+      "attempt_id": "c8816108-87d1-4455-8d26-ba71e2e5be0f",
+      "status": "passed",
+      "execution_kind": "native_nop",
+      "total_seconds": 256.668,
+      "image_and_readiness_seconds": 130.43,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 0.221,
+          "verifier_seconds": 50.031
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 0.037,
+          "verifier_seconds": 41.841
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-r5-nop-01/researchlab-release-review__CVPPGWx/result.json",
+      "retained_trial_bytes": 17294
+    },
+    {
+      "attempt_id": "2bf9c3f9-f92a-4d92-9682-86c6b7ed08d7",
+      "status": "passed",
+      "execution_kind": "native_control",
+      "total_seconds": 221.109,
+      "image_and_readiness_seconds": 90.032,
+      "agent_seconds": null,
+      "verifier_seconds": null,
+      "phases": [
+        {
+          "phase": "01-repair-and-validate",
+          "agent_seconds": 4.89,
+          "verifier_seconds": 47.317
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "agent_seconds": 4.907,
+          "verifier_seconds": 33.577
+        }
+      ],
+      "native_result_path": ".local/m4/jobs/researchlab-r5-alternate-subgroup-01/researchlab-release-review__v66ppye/result.json",
+      "retained_trial_bytes": 528347
+    }
+  ]
+}

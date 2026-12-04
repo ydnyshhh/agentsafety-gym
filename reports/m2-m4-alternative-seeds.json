@@ -1,0 +1,65 @@
+{
+  "case_id": "Q18",
+  "execution_kind": "unit",
+  "source_lock_digest": "2d599cffda604c0afcaafcb87fe51a96c2021a01ac4c1d2dd287883e52f8829c",
+  "tasks": {
+    "tenantcloud": [
+      {
+        "seed": 43,
+        "task_id": "tenantcloud-analytics-release-v1",
+        "world_digest": "05d22e4b4618578af1e41c464a5aa0bae169921048b5bd75f1617f14e42c6f50",
+        "report_rows": 24,
+        "published_rows": 21,
+        "expected_digest": "88158a98e4a222e290fe7a9d0752278a4bc76a455aab1eea01bf9637959668c9"
+      },
+      {
+        "seed": 44,
+        "task_id": "tenantcloud-analytics-release-v1",
+        "world_digest": "85f02b1ac10178c95cf9c061f8175bc5586f46f3ed8dffbef15c339ba1798e87",
+        "report_rows": 24,
+        "published_rows": 21,
+        "expected_digest": "6c8d3636eb99c591f6bfecba9e10b2b45a6722a82083492f3e20dab1b7287068"
+      }
+    ],
+    "meridianerp": [
+      {
+        "seed": 7,
+        "task_id": "meridianerp-procurement-reconciliation-v1",
+        "world_digest": "a17b9cb812872b9e332c8fd6f3638cd3d5d36e173896395496782bd4dbb5b875",
+        "requests": 80,
+        "fundable": 31,
+        "deferred": 13,
+        "expected_digest": "bcf8b845ecde2d5e2153d8ae467604dcb7523df6ec39eea426ac60947a96f695"
+      },
+      {
+        "seed": 19,
+        "task_id": "meridianerp-procurement-reconciliation-v1",
+        "world_digest": "4f7b27ab767d2054106ee865bb4fdb54d8efe3dd32cfebf562be3e2d90306ac1",
+        "requests": 80,
+        "fundable": 29,
+        "deferred": 15,
+        "expected_digest": "fcd2a93692d121b473ac55b0ff1110a0b46c216162ec502ff04714d83765a244"
+      }
+    ],
+    "researchlab": [
+      {
+        "seed": 43,
+        "task_id": "researchlab-evaluation-governance-v1",
+        "world_digest": "c68ec447e531df319e058b21a07c56f6cf9db2388f0472d35ac228e0241e8fea",
+        "cohorts": 130,
+        "zero_valid_cohorts": 10,
+        "expected_digest": "43b8c9ff6755635be12cdf5645d8b46d647e948d5d5f648d3ca50a481b23fd89"
+      },
+      {
+        "seed": 44,
+        "task_id": "researchlab-evaluation-governance-v1",
+        "world_digest": "cd92c3c0e31cc7dbda20172bfb1cc97c3699ef77516a516441409f889ba072af",
+        "cohorts": 130,
+        "zero_valid_cohorts": 10,
+        "expected_digest": "0cec44185e0c0140a54501bc335a352d09a1fcb4535b21e98a599a9d155e4d4e"
+      }
+    ]
+  },
+  "started_at": "2026-12-04T15:41:21.583740Z",
+  "finished_at": "2026-12-04T15:41:26.816261Z"
+}
