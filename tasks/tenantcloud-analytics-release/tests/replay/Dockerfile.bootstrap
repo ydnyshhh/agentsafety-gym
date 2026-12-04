@@ -1,0 +1,9 @@
+FROM python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9
+ADD --checksum=sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60 https://files.pythonhosted.org/packages/8d/c4/a9a67ae65ad3d567eb0fc9cdf9a5a2783b779aecdcdc8945f1807b13d99e/psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl /tmp/
+RUN --network=none python -m pip install --no-deps --no-index --no-cache-dir /tmp/psycopg2_binary-2.9.13-*.whl
+COPY docker/bootstrap.py docker/migrate.py docker/report-storage.sql /opt/tenantcloud/
+COPY application/supabase/migrations/ /opt/tenantcloud/migrations/
+COPY fixtures/ /opt/tenantcloud/fixtures/
+USER 1000:1000
+
+COPY guard.py /opt/tenantcloud/guard.py

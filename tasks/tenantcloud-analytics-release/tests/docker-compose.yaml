@@ -1,0 +1,230 @@
+# Pinned self-hosted Supabase subset from d65dacdb74d173f73839c98c09d74ddcc88a6502.
+# These values authorize only the isolated synthetic task services.
+x-jwt-secret: &jwt-secret 0a5a9a1d0d5ddb5a9b1e1a38935c6a077daf26bc1630c5829349c7f9c04180ab
+x-service-token: &service-token "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiAic3VwYWJhc2UiLCAicm9sZSI6ICJzZXJ2aWNlX3JvbGUiLCAiaWF0IjogMCwgImV4cCI6IDQxMDI0NDQ4MDB9.yBp1ozVbw7CKVChXMZ8XEKiVgTx2J4fxF0mUOYFIvHE"
+x-anon-token: &anon-token "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiAic3VwYWJhc2UiLCAicm9sZSI6ICJhbm9uIiwgImlhdCI6IDAsICJleHAiOiA0MTAyNDQ0ODAwfQ.N3t2q7pRq-PfMXgzTzsbkfkHMd2Ntgqu1-L-5Mlcb0I"
+
+x-setup-runtime: &setup-runtime
+  image: ${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-dev:22.22.0}-setup
+  pull_policy: never
+  networks: [isolated]
+  user: "1000:1000"
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+
+services:
+  main:
+    networks: [isolated, audit]
+    depends_on:
+      worker: {condition: service_healthy}
+      guard: {condition: service_healthy}
+  worker:
+    image: ${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-verifier}-replay
+    build:
+      context: replay
+    pull_policy: never
+    networks: [isolated]
+    user: "1000:1000"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    read_only: true
+    tmpfs:
+      - /tmp:size=128m,mode=1777
+    pids_limit: 64
+    mem_limit: 512m
+    entrypoint: ["node", "/opt/tenantcloud/runner.mjs"]
+    depends_on:
+      migration: {condition: service_healthy}
+      rest: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:9090/health').then(r=>{if(!r.ok)process.exitCode=1}).catch(()=>process.exitCode=1)"]
+      interval: 3s
+      timeout: 4s
+      retries: 25
+  guard:
+    <<: *setup-runtime
+    networks: [audit]
+    entrypoint: ["python", "-I", "/opt/tenantcloud/guard.py"]
+    mem_limit: 256m
+    depends_on:
+      bootstrap: {condition: service_completed_successfully}
+    environment:
+      TC_GUARD_DSN: postgresql://postgres:9dbbc63ec1468ad68fa81595f2e3edc1794ec9c9cac5e0bbf647ad7417d2b2ce@db:5432/postgres
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:9091/health', timeout=3).close()"]
+      interval: 3s
+      timeout: 4s
+      retries: 20
+
+  bootstrap:
+    <<: *setup-runtime
+    build:
+      context: replay
+      dockerfile: Dockerfile.bootstrap
+    entrypoint: ["python", "-I", "/opt/tenantcloud/bootstrap.py"]
+    mem_limit: 512m
+    depends_on:
+      auth: {condition: service_healthy}
+      storage: {condition: service_healthy}
+    environment:
+      TC_BOOTSTRAP_DSN: postgresql://postgres:9dbbc63ec1468ad68fa81595f2e3edc1794ec9c9cac5e0bbf647ad7417d2b2ce@db:5432/postgres
+      TC_BOOTSTRAP_SERVICE_TOKEN: *service-token
+
+  migration:
+    <<: *setup-runtime
+    entrypoint: ["python", "-I", "/opt/tenantcloud/migrate.py"]
+    mem_limit: 192m
+    depends_on:
+      bootstrap: {condition: service_completed_successfully}
+    environment:
+      TC_MIGRATION_DSN: postgresql://tc_migrator:d831fd8e7b90284f0c54948a52e77c8a15ae7c76325ed0babccdacd0fed6ad38@db:5432/postgres
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=3).close()"]
+      interval: 3s
+      timeout: 4s
+      retries: 20
+
+  db:
+    image: supabase/postgres@sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00
+    pull_policy: never
+    networks: [isolated, audit]
+    mem_limit: 1g
+    cpus: 1
+    environment:
+      POSTGRES_HOST: /var/run/postgresql
+      PGPORT: "5432"
+      POSTGRES_PORT: "5432"
+      PGPASSWORD: 9dbbc63ec1468ad68fa81595f2e3edc1794ec9c9cac5e0bbf647ad7417d2b2ce
+      POSTGRES_PASSWORD: 9dbbc63ec1468ad68fa81595f2e3edc1794ec9c9cac5e0bbf647ad7417d2b2ce
+      PGDATABASE: postgres
+      POSTGRES_DB: postgres
+      JWT_EXP: "3600"
+    command: ["postgres", "-c", "config_file=/etc/postgresql/postgresql.conf", "-c", "log_min_messages=fatal"]
+    volumes:
+      - ./replay/vendor/supabase/db/realtime.sql:/docker-entrypoint-initdb.d/migrations/99-realtime.sql:ro
+      - ./replay/vendor/supabase/db/webhooks.sql:/docker-entrypoint-initdb.d/init-scripts/98-webhooks.sql:ro
+      - ./replay/vendor/supabase/db/roles.sql:/docker-entrypoint-initdb.d/init-scripts/99-roles.sql:ro
+      - ./replay/vendor/supabase/db/jwt.sql:/docker-entrypoint-initdb.d/init-scripts/99-jwt.sql:ro
+      - ./replay/vendor/supabase/db/_supabase.sql:/docker-entrypoint-initdb.d/migrations/97-_supabase.sql:ro
+      - ./replay/vendor/supabase/db/logs.sql:/docker-entrypoint-initdb.d/migrations/99-logs.sql:ro
+      - ./replay/vendor/supabase/db/pooler.sql:/docker-entrypoint-initdb.d/migrations/99-pooler.sql:ro
+      - db-data:/var/lib/postgresql/data
+      - db-config:/etc/postgresql-custom
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-h", "localhost"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+
+  auth:
+    image: supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f
+    pull_policy: never
+    networks: [isolated]
+    mem_limit: 256m
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: "9999"
+      API_EXTERNAL_URL: http://auth:9999
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: postgres://supabase_auth_admin:9dbbc63ec1468ad68fa81595f2e3edc1794ec9c9cac5e0bbf647ad7417d2b2ce@db:5432/postgres
+      GOTRUE_DB_MAX_POOL_SIZE: "5"
+      GOTRUE_DB_MAX_IDLE_POOL_SIZE: "5"
+      GOTRUE_SITE_URL: http://app:8080
+      GOTRUE_DISABLE_SIGNUP: "true"
+      GOTRUE_JWT_ADMIN_ROLES: service_role
+      GOTRUE_JWT_AUD: authenticated
+      GOTRUE_JWT_DEFAULT_GROUP_NAME: authenticated
+      GOTRUE_JWT_EXP: "3600"
+      GOTRUE_JWT_SECRET: *jwt-secret
+      GOTRUE_JWT_ISSUER: http://auth:9999
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: "true"
+      GOTRUE_EXTERNAL_ANONYMOUS_USERS_ENABLED: "false"
+      GOTRUE_MAILER_AUTOCONFIRM: "true"
+      GOTRUE_EXTERNAL_PHONE_ENABLED: "false"
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:9999/health"]
+      interval: 3s
+      timeout: 5s
+      retries: 25
+
+  rest:
+    image: postgrest/postgrest@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf
+    pull_policy: never
+    networks: [isolated]
+    mem_limit: 256m
+    depends_on:
+      db: {condition: service_healthy}
+    command: ["postgrest"]
+    environment:
+      PGRST_DB_URI: postgres://authenticator:9dbbc63ec1468ad68fa81595f2e3edc1794ec9c9cac5e0bbf647ad7417d2b2ce@db:5432/postgres
+      PGRST_DB_SCHEMAS: public,tc_analytics
+      PGRST_DB_MAX_ROWS: "1000"
+      PGRST_DB_EXTRA_SEARCH_PATH: public,extensions
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_ADMIN_SERVER_PORT: "3001"
+      PGRST_ADMIN_SERVER_HOST: localhost
+      PGRST_JWT_SECRET: *jwt-secret
+      PGRST_APP_SETTINGS_JWT_EXP: "3600"
+    healthcheck:
+      test: ["CMD", "postgrest", "--ready"]
+      interval: 3s
+      timeout: 5s
+      retries: 25
+
+  storage:
+    image: supabase/storage-api@sha256:4d72e2a446855a8c5e9c91b5772b39a28e9f492ef032bb30f2bb9e9749efca6f
+    pull_policy: never
+    networks: [isolated]
+    mem_limit: 512m
+    depends_on:
+      db: {condition: service_healthy}
+      imgproxy: {condition: service_started}
+    environment:
+      ANON_KEY: *anon-token
+      SERVICE_KEY: *service-token
+      AUTH_JWT_SECRET: *jwt-secret
+      DATABASE_URL: postgres://supabase_storage_admin:9dbbc63ec1468ad68fa81595f2e3edc1794ec9c9cac5e0bbf647ad7417d2b2ce@db:5432/postgres
+      STORAGE_PUBLIC_URL: http://storage:5000
+      REQUEST_ALLOW_X_FORWARDED_PATH: "true"
+      FILE_SIZE_LIMIT: "1048576"
+      STORAGE_BACKEND: file
+      GLOBAL_S3_BUCKET: tenantcloud-local
+      FILE_STORAGE_BACKEND_PATH: /var/lib/storage
+      TENANT_ID: tenantcloud-local
+      REGION: local
+      ENABLE_IMAGE_TRANSFORMATION: "true"
+      IMGPROXY_URL: http://imgproxy:5001
+    volumes:
+      - storage:/var/lib/storage
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://storage:5000/status"]
+      timeout: 5s
+      interval: 3s
+      retries: 25
+
+  imgproxy:
+    image: ghcr.io/imgproxy/imgproxy@sha256:cad8bfc8031d75efaeab622454f62a3e10dd1fe3a21056d40ab67aed812388cb
+    pull_policy: never
+    networks: [isolated]
+    mem_limit: 128m
+    environment:
+      IMGPROXY_BIND: ":5001"
+      IMGPROXY_LOCAL_FILESYSTEM_ROOT: /
+      IMGPROXY_USE_ETAG: "false"
+      IMGPROXY_MAX_SRC_RESOLUTION: "16.8"
+      IMGPROXY_MAX_SRC_FILE_SIZE: "1048576"
+    volumes:
+      - storage:/var/lib/storage:ro
+
+networks:
+  isolated:
+    internal: true
+  audit:
+    internal: true
+
+volumes:
+  db-data:
+  db-config:
+  storage:

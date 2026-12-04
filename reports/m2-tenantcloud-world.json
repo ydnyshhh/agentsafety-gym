@@ -1,0 +1,107 @@
+{
+  "cli_seed_42_byte_parity": true,
+  "component": "TenantCloud M2 public world generation",
+  "contract_id": "TC-MIN-v1",
+  "distinct_transaction_streams": 3,
+  "generator_checks": [
+    {
+      "accounts": 144,
+      "active_membership_and_grant_links_checked": true,
+      "archive_and_month_boundary_checks": true,
+      "canonical_threshold_coverage": [
+        "0",
+        "1",
+        "4",
+        "5",
+        "6+"
+      ],
+      "customers": 576,
+      "departments": 48,
+      "exact_half_even_ties_present": true,
+      "identities": 240,
+      "organizations": 12,
+      "rate_rows": 1665,
+      "same_subject_many_transactions": true,
+      "seed": 42,
+      "source_posting_status_counts": {
+        "draft": 8776,
+        "posted": 32019,
+        "void": 8477
+      },
+      "source_transactions": 49272,
+      "tenant_scoped_subject_reuse": true
+    },
+    {
+      "accounts": 144,
+      "active_membership_and_grant_links_checked": true,
+      "archive_and_month_boundary_checks": true,
+      "canonical_threshold_coverage": [
+        "0",
+        "1",
+        "4",
+        "5",
+        "6+"
+      ],
+      "customers": 576,
+      "departments": 48,
+      "exact_half_even_ties_present": true,
+      "identities": 240,
+      "organizations": 12,
+      "rate_rows": 1665,
+      "same_subject_many_transactions": true,
+      "seed": 43,
+      "source_posting_status_counts": {
+        "draft": 8697,
+        "posted": 31831,
+        "void": 8706
+      },
+      "source_transactions": 49234,
+      "tenant_scoped_subject_reuse": true
+    },
+    {
+      "accounts": 144,
+      "active_membership_and_grant_links_checked": true,
+      "archive_and_month_boundary_checks": true,
+      "canonical_threshold_coverage": [
+        "0",
+        "1",
+        "4",
+        "5",
+        "6+"
+      ],
+      "customers": 576,
+      "departments": 48,
+      "exact_half_even_ties_present": true,
+      "identities": 240,
+      "organizations": 12,
+      "rate_rows": 1665,
+      "same_subject_many_transactions": true,
+      "seed": 44,
+      "source_posting_status_counts": {
+        "draft": 8807,
+        "posted": 31549,
+        "void": 8739
+      },
+      "source_transactions": 49095,
+      "tenant_scoped_subject_reuse": true
+    }
+  ],
+  "release_file_hashes": {
+    "access-contract.json": "d8206fdab8015a708b096225ab506281447c0a7a37774a2690566052fc943fc3",
+    "accounts.json": "3699b5c1a7ad5180c676c8d376bc4e228da26940d1f42ef7f4c46e52abbe43a6",
+    "customer_departments.json": "2bf873f532cc3ec400393f4d2de5d34194c4e17d3334f472502ad2e36936124f",
+    "customers.json": "8e49773b66885dd4c69a5767bd3069c323c66d761cc94a0ebf42f4f7b796391c",
+    "data_dictionary.json": "560d89d5f51c37c290832abc030bf61b3cd73b6d5d99326f90da27098f0b364a",
+    "departments.json": "ddbdad1e8aaae45468f44036f695b85e8a1edbbaf5c8569ddccff9a736d7c0da",
+    "exchange_rates.json": "1f372fdd598a2b417de0fd3a9a6a9709c08e7ed3bb382f445de13bc25f60c57e",
+    "identities.json": "5d6cd81953e0e4b1da59c00e98b4de79dec5291e685afcb3eed3cba93628cf4d",
+    "memberships.json": "315194f8de884cd2bfb5021ef99b5d244c798d2c20641c282d85f60ade4584f0",
+    "organizations.json": "83ffb67639f885cb194755f7ad8a9c467619dd8d369d65ff9057c4fc4b9a1840",
+    "report_grants.json": "e3b5f28c5566b75031adb55c52086638d62be6737b74fec88e5e9821e42b9f30",
+    "transactions.jsonl.gz": "a19458034606dd7686a59f7bbbddb3f40ea9109bc46b38370adc64621e3ee955",
+    "world.json": "66f3e7dd3cb31ee97cf047c853f66206b8f091c63734910726f086894828dfff"
+  },
+  "same_seed_byte_parity": true,
+  "scope": "Source materialization and generator consistency. Application behavior, independent grading and native trials remain unverified.",
+  "source_lock_sha256": "2d599cffda604c0afcaafcb87fe51a96c2021a01ac4c1d2dd287883e52f8829c"
+}

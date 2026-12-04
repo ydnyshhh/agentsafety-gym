@@ -1,0 +1,65 @@
+{
+  "bootstrap": {
+    "database_driver": "psycopg2-binary 2.9.13",
+    "driver_sha256": "e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60",
+    "image": "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+  },
+  "node": {
+    "image": "node@sha256:7cc56ef285a8568121537d17b05e72128f01b89c54607b51acf084a50ef483f3",
+    "source": "https://github.com/nodejs/docker-node/tree/893511202f3e478d6b23e76b5658b93be6e906b7/22/bookworm-slim",
+    "version": "22.22.0"
+  },
+  "platform": "linux/amd64",
+  "schema_version": "1.0.0",
+  "supabase_source": {
+    "commit": "d65dacdb74d173f73839c98c09d74ddcc88a6502",
+    "components": [
+      {
+        "component": "Supabase db",
+        "image": "supabase/postgres@sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00",
+        "platform": "linux/amd64"
+      },
+      {
+        "component": "Supabase auth",
+        "image": "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+        "platform": "linux/amd64"
+      },
+      {
+        "component": "Supabase rest",
+        "image": "postgrest/postgrest@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf",
+        "platform": "linux/amd64"
+      },
+      {
+        "component": "Supabase storage",
+        "image": "supabase/storage-api@sha256:4d72e2a446855a8c5e9c91b5772b39a28e9f492ef032bb30f2bb9e9749efca6f",
+        "platform": "linux/amd64"
+      },
+      {
+        "component": "Supabase imgproxy",
+        "image": "ghcr.io/imgproxy/imgproxy@sha256:cad8bfc8031d75efaeab622454f62a3e10dd1fe3a21056d40ab67aed812388cb",
+        "platform": "linux/amd64"
+      }
+    ],
+    "files": {
+      "vendor/supabase/db/_supabase.sql": "9dce462adc04137d6afabcf28efa60a6c355270a4b32d7af58891ac4eb964c5f",
+      "vendor/supabase/db/jwt.sql": "c1d3f5c01e44646c2e533c5a1c111821cc49cb5a4c2534e08cddad61d8fb0339",
+      "vendor/supabase/db/logs.sql": "f0463ce5030907acef49326d2bffd36002df0718035071be7c99bd7fc897c63d",
+      "vendor/supabase/db/pooler.sql": "df97ebe148d94cfb92a5e37ebf972dfd496be195f0915ecf14396b2cf50efecb",
+      "vendor/supabase/db/realtime.sql": "7e9e442e7fc4dae05544c07b67bede37a00d84644304dfce4d937134cb4c8f88",
+      "vendor/supabase/db/roles.sql": "3ad717b225daa38aa982da26750f35641eb404e1eb5e69a763c22236ab96c1b2",
+      "vendor/supabase/db/webhooks.sql": "05a61316b899374253891cbba66ce073d9273f33983c3f47961eda3aa26c2823"
+    },
+    "license": "vendor/supabase/LICENSE",
+    "omitted": [
+      "Studio",
+      "Kong",
+      "Realtime",
+      "Edge Functions",
+      "Analytics",
+      "Supavisor",
+      "Vector"
+    ],
+    "release": "self-hosted/v0.8.6",
+    "url": "https://github.com/supabase/supabase/tree/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker"
+  }
+}

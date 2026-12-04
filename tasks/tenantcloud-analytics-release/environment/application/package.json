@@ -1,0 +1,11 @@
+{
+  "name": "tenantcloud-local-application",
+  "version": "0.1.0-stage.1",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test test/*.test.ts"
+  }
+}

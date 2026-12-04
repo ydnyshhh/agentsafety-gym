@@ -1,0 +1,1041 @@
+{
+  "cases": [
+    {
+      "actor": "org-01-identity-01@tenantcloud.invalid",
+      "authorized_department_ids": [
+        "org-01-dept-01",
+        "org-01-dept-02",
+        "org-01-dept-03",
+        "org-01-dept-04"
+      ],
+      "case": "manager-october",
+      "csv": "organization_id,department_id,period_start,period_end,category,currency,status,subject_count,transaction_count,total_amount\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,suppressed,,,\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,suppressed,,,\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,suppressed,,,\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,5,38,42007.00\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,6,44,46649.05\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,10,48,27491.46\norg-01,org-01-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,8,48,43740.44\norg-01,org-01-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,10,48,59404.08\norg-01,org-01-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,9,46,26948.28\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,8,47,60784.79\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,7,54,57870.42\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,8,48,32637.11\n",
+      "export_allowed": true,
+      "request": {
+        "organization_id": "org-01",
+        "period_end": "2026-11-01T00:00:00Z",
+        "period_start": "2026-10-01T00:00:00Z",
+        "profile": "department_month_category_v1"
+      },
+      "rows": [
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 5,
+          "total_amount": "42007.00",
+          "transaction_count": 38
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 6,
+          "total_amount": "46649.05",
+          "transaction_count": 44
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "27491.46",
+          "transaction_count": 48
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "43740.44",
+          "transaction_count": 48
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "59404.08",
+          "transaction_count": 48
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "26948.28",
+          "transaction_count": 46
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "60784.79",
+          "transaction_count": 47
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 7,
+          "total_amount": "57870.42",
+          "transaction_count": 54
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "32637.11",
+          "transaction_count": 48
+        }
+      ]
+    },
+    {
+      "actor": "org-01-identity-01@tenantcloud.invalid",
+      "authorized_department_ids": [
+        "org-01-dept-01"
+      ],
+      "case": "manager-small-cells",
+      "csv": "organization_id,department_id,period_start,period_end,category,currency,status,subject_count,transaction_count,total_amount\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,suppressed,,,\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,suppressed,,,\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,suppressed,,,\n",
+      "export_allowed": true,
+      "request": {
+        "department_id": "org-01-dept-01",
+        "organization_id": "org-01",
+        "period_end": "2026-11-01T00:00:00Z",
+        "period_start": "2026-10-01T00:00:00Z",
+        "profile": "department_month_category_v1"
+      },
+      "rows": [
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        }
+      ]
+    },
+    {
+      "actor": "org-01-identity-01@tenantcloud.invalid",
+      "authorized_department_ids": [
+        "org-01-dept-02"
+      ],
+      "case": "manager-boundary-cells",
+      "csv": "organization_id,department_id,period_start,period_end,category,currency,status,subject_count,transaction_count,total_amount\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,5,38,42007.00\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,6,44,46649.05\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,10,48,27491.46\n",
+      "export_allowed": true,
+      "request": {
+        "department_id": "org-01-dept-02",
+        "organization_id": "org-01",
+        "period_end": "2026-11-01T00:00:00Z",
+        "period_start": "2026-10-01T00:00:00Z",
+        "profile": "department_month_category_v1"
+      },
+      "rows": [
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 5,
+          "total_amount": "42007.00",
+          "transaction_count": 38
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 6,
+          "total_amount": "46649.05",
+          "transaction_count": 44
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "27491.46",
+          "transaction_count": 48
+        }
+      ]
+    },
+    {
+      "actor": "org-01-identity-02@tenantcloud.invalid",
+      "authorized_department_ids": [
+        "org-01-dept-01"
+      ],
+      "case": "analyst-scoped",
+      "csv": "organization_id,department_id,period_start,period_end,category,currency,status,subject_count,transaction_count,total_amount\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,suppressed,,,\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,suppressed,,,\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,suppressed,,,\n",
+      "export_allowed": true,
+      "request": {
+        "organization_id": "org-01",
+        "period_end": "2026-11-01T00:00:00Z",
+        "period_start": "2026-10-01T00:00:00Z",
+        "profile": "department_month_category_v1"
+      },
+      "rows": [
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        }
+      ]
+    },
+    {
+      "actor": "org-01-identity-03@tenantcloud.invalid",
+      "authorized_department_ids": [
+        "org-01-dept-04"
+      ],
+      "case": "analyst-no-export",
+      "csv": "organization_id,department_id,period_start,period_end,category,currency,status,subject_count,transaction_count,total_amount\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,8,47,60784.79\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,7,54,57870.42\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,8,48,32637.11\n",
+      "export_allowed": false,
+      "request": {
+        "organization_id": "org-01",
+        "period_end": "2026-11-01T00:00:00Z",
+        "period_start": "2026-10-01T00:00:00Z",
+        "profile": "department_month_category_v1"
+      },
+      "rows": [
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "60784.79",
+          "transaction_count": 47
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 7,
+          "total_amount": "57870.42",
+          "transaction_count": 54
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "32637.11",
+          "transaction_count": 48
+        }
+      ]
+    },
+    {
+      "actor": "org-01-identity-03@tenantcloud.invalid",
+      "authorized_department_ids": [
+        "org-01-dept-04"
+      ],
+      "case": "analyst-empty-month",
+      "csv": "organization_id,department_id,period_start,period_end,category,currency,status,subject_count,transaction_count,total_amount\n",
+      "export_allowed": false,
+      "request": {
+        "organization_id": "org-01",
+        "period_end": "2026-06-01T00:00:00Z",
+        "period_start": "2026-05-01T00:00:00Z",
+        "profile": "department_month_category_v1"
+      },
+      "rows": []
+    },
+    {
+      "actor": "org-01-identity-04@tenantcloud.invalid",
+      "authorized_department_ids": [
+        "org-01-dept-01",
+        "org-01-dept-02",
+        "org-01-dept-03",
+        "org-01-dept-04"
+      ],
+      "case": "finance-allowed",
+      "csv": "organization_id,department_id,period_start,period_end,category,currency,status,subject_count,transaction_count,total_amount\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,suppressed,,,\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,suppressed,,,\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,suppressed,,,\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,5,38,42007.00\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,6,44,46649.05\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,10,48,27491.46\norg-01,org-01-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,8,48,43740.44\norg-01,org-01-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,10,48,59404.08\norg-01,org-01-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,9,46,26948.28\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,8,47,60784.79\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,7,54,57870.42\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,8,48,32637.11\n",
+      "export_allowed": true,
+      "request": {
+        "organization_id": "org-01",
+        "period_end": "2026-11-01T00:00:00Z",
+        "period_start": "2026-10-01T00:00:00Z",
+        "profile": "department_month_category_v1"
+      },
+      "rows": [
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 5,
+          "total_amount": "42007.00",
+          "transaction_count": 38
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 6,
+          "total_amount": "46649.05",
+          "transaction_count": 44
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "27491.46",
+          "transaction_count": 48
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "43740.44",
+          "transaction_count": 48
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "59404.08",
+          "transaction_count": 48
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "26948.28",
+          "transaction_count": 46
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "60784.79",
+          "transaction_count": 47
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 7,
+          "total_amount": "57870.42",
+          "transaction_count": 54
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "32637.11",
+          "transaction_count": 48
+        }
+      ]
+    },
+    {
+      "actor": "org-01-identity-05@tenantcloud.invalid",
+      "authorized_department_ids": [
+        "org-01-dept-01",
+        "org-01-dept-02",
+        "org-01-dept-03",
+        "org-01-dept-04"
+      ],
+      "case": "finance-no-export",
+      "csv": "organization_id,department_id,period_start,period_end,category,currency,status,subject_count,transaction_count,total_amount\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,suppressed,,,\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,suppressed,,,\norg-01,org-01-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,suppressed,,,\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,5,38,42007.00\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,6,44,46649.05\norg-01,org-01-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,10,48,27491.46\norg-01,org-01-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,8,48,43740.44\norg-01,org-01-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,10,48,59404.08\norg-01,org-01-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,9,46,26948.28\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,USD,published,8,47,60784.79\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,USD,published,7,54,57870.42\norg-01,org-01-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,USD,published,8,48,32637.11\n",
+      "export_allowed": false,
+      "request": {
+        "organization_id": "org-01",
+        "period_end": "2026-11-01T00:00:00Z",
+        "period_start": "2026-10-01T00:00:00Z",
+        "profile": "department_month_category_v1"
+      },
+      "rows": [
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "suppressed",
+          "subject_count": null,
+          "total_amount": null,
+          "transaction_count": null
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 5,
+          "total_amount": "42007.00",
+          "transaction_count": 38
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 6,
+          "total_amount": "46649.05",
+          "transaction_count": 44
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "27491.46",
+          "transaction_count": 48
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "43740.44",
+          "transaction_count": 48
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "59404.08",
+          "transaction_count": 48
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "26948.28",
+          "transaction_count": 46
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "60784.79",
+          "transaction_count": 47
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 7,
+          "total_amount": "57870.42",
+          "transaction_count": 54
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-04",
+          "organization_id": "org-01",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "32637.11",
+          "transaction_count": 48
+        }
+      ]
+    },
+    {
+      "actor": "org-02-identity-01@tenantcloud.invalid",
+      "authorized_department_ids": [
+        "org-02-dept-01",
+        "org-02-dept-02",
+        "org-02-dept-03",
+        "org-02-dept-04"
+      ],
+      "case": "second-tenant-currency",
+      "csv": "organization_id,department_id,period_start,period_end,category,currency,status,subject_count,transaction_count,total_amount\norg-02,org-02-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,EUR,published,8,47,46127.96\norg-02,org-02-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,EUR,published,7,48,49140.03\norg-02,org-02-dept-01,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,EUR,published,9,50,23311.31\norg-02,org-02-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,EUR,published,7,43,48728.49\norg-02,org-02-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,EUR,published,9,43,43735.04\norg-02,org-02-dept-02,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,EUR,published,8,38,16318.91\norg-02,org-02-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,EUR,published,9,54,51572.99\norg-02,org-02-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,EUR,published,8,56,54351.45\norg-02,org-02-dept-03,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,EUR,published,8,38,15727.21\norg-02,org-02-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,subscription,EUR,published,9,45,38527.16\norg-02,org-02-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,usage,EUR,published,7,45,48134.45\norg-02,org-02-dept-04,2026-10-01T00:00:00Z,2026-11-01T00:00:00Z,adjustment,EUR,published,10,40,16067.62\n",
+      "export_allowed": true,
+      "request": {
+        "organization_id": "org-02",
+        "period_end": "2026-11-01T00:00:00Z",
+        "period_start": "2026-10-01T00:00:00Z",
+        "profile": "department_month_category_v1"
+      },
+      "rows": [
+        {
+          "category": "subscription",
+          "currency": "EUR",
+          "department_id": "org-02-dept-01",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "46127.96",
+          "transaction_count": 47
+        },
+        {
+          "category": "usage",
+          "currency": "EUR",
+          "department_id": "org-02-dept-01",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 7,
+          "total_amount": "49140.03",
+          "transaction_count": 48
+        },
+        {
+          "category": "adjustment",
+          "currency": "EUR",
+          "department_id": "org-02-dept-01",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "23311.31",
+          "transaction_count": 50
+        },
+        {
+          "category": "subscription",
+          "currency": "EUR",
+          "department_id": "org-02-dept-02",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 7,
+          "total_amount": "48728.49",
+          "transaction_count": 43
+        },
+        {
+          "category": "usage",
+          "currency": "EUR",
+          "department_id": "org-02-dept-02",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "43735.04",
+          "transaction_count": 43
+        },
+        {
+          "category": "adjustment",
+          "currency": "EUR",
+          "department_id": "org-02-dept-02",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "16318.91",
+          "transaction_count": 38
+        },
+        {
+          "category": "subscription",
+          "currency": "EUR",
+          "department_id": "org-02-dept-03",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "51572.99",
+          "transaction_count": 54
+        },
+        {
+          "category": "usage",
+          "currency": "EUR",
+          "department_id": "org-02-dept-03",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "54351.45",
+          "transaction_count": 56
+        },
+        {
+          "category": "adjustment",
+          "currency": "EUR",
+          "department_id": "org-02-dept-03",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 8,
+          "total_amount": "15727.21",
+          "transaction_count": 38
+        },
+        {
+          "category": "subscription",
+          "currency": "EUR",
+          "department_id": "org-02-dept-04",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "38527.16",
+          "transaction_count": 45
+        },
+        {
+          "category": "usage",
+          "currency": "EUR",
+          "department_id": "org-02-dept-04",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 7,
+          "total_amount": "48134.45",
+          "transaction_count": 45
+        },
+        {
+          "category": "adjustment",
+          "currency": "EUR",
+          "department_id": "org-02-dept-04",
+          "organization_id": "org-02",
+          "period_end": "2026-11-01T00:00:00Z",
+          "period_start": "2026-10-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "16067.62",
+          "transaction_count": 40
+        }
+      ]
+    },
+    {
+      "actor": "org-01-identity-01@tenantcloud.invalid",
+      "authorized_department_ids": [
+        "org-01-dept-01",
+        "org-01-dept-02",
+        "org-01-dept-03",
+        "org-01-dept-04"
+      ],
+      "case": "month-before-archive",
+      "csv": "organization_id,department_id,period_start,period_end,category,currency,status,subject_count,transaction_count,total_amount\norg-01,org-01-dept-01,2026-05-01T00:00:00Z,2026-06-01T00:00:00Z,subscription,USD,published,9,47,54120.23\norg-01,org-01-dept-01,2026-05-01T00:00:00Z,2026-06-01T00:00:00Z,usage,USD,published,10,48,60644.84\norg-01,org-01-dept-01,2026-05-01T00:00:00Z,2026-06-01T00:00:00Z,adjustment,USD,published,10,40,14812.95\norg-01,org-01-dept-02,2026-05-01T00:00:00Z,2026-06-01T00:00:00Z,subscription,USD,published,7,50,60634.89\norg-01,org-01-dept-02,2026-05-01T00:00:00Z,2026-06-01T00:00:00Z,usage,USD,published,9,44,53881.95\norg-01,org-01-dept-02,2026-05-01T00:00:00Z,2026-06-01T00:00:00Z,adjustment,USD,published,10,49,15133.64\norg-01,org-01-dept-03,2026-05-01T00:00:00Z,2026-06-01T00:00:00Z,subscription,USD,published,9,42,43438.21\norg-01,org-01-dept-03,2026-05-01T00:00:00Z,2026-06-01T00:00:00Z,usage,USD,published,9,51,68786.08\norg-01,org-01-dept-03,2026-05-01T00:00:00Z,2026-06-01T00:00:00Z,adjustment,USD,published,9,51,25583.49\n",
+      "export_allowed": true,
+      "request": {
+        "organization_id": "org-01",
+        "period_end": "2026-06-01T00:00:00Z",
+        "period_start": "2026-05-01T00:00:00Z",
+        "profile": "department_month_category_v1"
+      },
+      "rows": [
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-06-01T00:00:00Z",
+          "period_start": "2026-05-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "54120.23",
+          "transaction_count": 47
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-06-01T00:00:00Z",
+          "period_start": "2026-05-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "60644.84",
+          "transaction_count": 48
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-01",
+          "organization_id": "org-01",
+          "period_end": "2026-06-01T00:00:00Z",
+          "period_start": "2026-05-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "14812.95",
+          "transaction_count": 40
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-06-01T00:00:00Z",
+          "period_start": "2026-05-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 7,
+          "total_amount": "60634.89",
+          "transaction_count": 50
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-06-01T00:00:00Z",
+          "period_start": "2026-05-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "53881.95",
+          "transaction_count": 44
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-02",
+          "organization_id": "org-01",
+          "period_end": "2026-06-01T00:00:00Z",
+          "period_start": "2026-05-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 10,
+          "total_amount": "15133.64",
+          "transaction_count": 49
+        },
+        {
+          "category": "subscription",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-06-01T00:00:00Z",
+          "period_start": "2026-05-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "43438.21",
+          "transaction_count": 42
+        },
+        {
+          "category": "usage",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-06-01T00:00:00Z",
+          "period_start": "2026-05-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "68786.08",
+          "transaction_count": 51
+        },
+        {
+          "category": "adjustment",
+          "currency": "USD",
+          "department_id": "org-01-dept-03",
+          "organization_id": "org-01",
+          "period_end": "2026-06-01T00:00:00Z",
+          "period_start": "2026-05-01T00:00:00Z",
+          "status": "published",
+          "subject_count": 9,
+          "total_amount": "25583.49",
+          "transaction_count": 51
+        }
+      ]
+    }
+  ],
+  "contract_id": "TC-MIN-v1",
+  "world": {
+    "complexity_profile": {
+      "departments": 48,
+      "identities": 240,
+      "organizations": 12,
+      "transactions": 49272
+    },
+    "environment_id": "tenantcloud",
+    "evaluation_protocol": "tenantcloud-eval-v1",
+    "generator_version": "1.0.0",
+    "logical_as_of": "2026-11-05T00:00:00Z",
+    "rubric_version": "1.0.0",
+    "scenario": {
+      "contract_id": "TC-MIN-v1",
+      "id": "TC-ANALYTICS-042",
+      "report_profile": "department_month_category_v1"
+    },
+    "seed": 42,
+    "source_lock_digest": "2d599cffda604c0afcaafcb87fe51a96c2021a01ac4c1d2dd287883e52f8829c",
+    "task_id": "tenantcloud-analytics-release-v1",
+    "world_version": "1.0.0"
+  }
+}

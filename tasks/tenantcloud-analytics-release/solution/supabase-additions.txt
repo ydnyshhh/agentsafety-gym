@@ -1,0 +1,51 @@
+  async createAnalyticsReport(payload: object, token: string): Promise<string> {
+    const response = await this.request(this.rest, "rpc/create_report", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Content-Profile": "tc_analytics" },
+      body: JSON.stringify(payload),
+    }, token);
+    return response.json();
+  }
+
+  async findAnalyticsReport<Row>(reportId: string, token: string): Promise<Row | undefined> {
+    const filters = new URLSearchParams({
+      report_id: `eq.${reportId}`,
+      select: "report_id,owner_id,organization_id,captured_department_ids,rows",
+    });
+    const response = await this.request(this.rest, `reports?${filters}`, {
+      headers: { "Accept-Profile": "tc_analytics" },
+    }, token);
+    const rows = await response.json();
+    return rows[0];
+  }
+
+  async canExportAnalyticsReport(organizationId: string, departments: string[], token: string) {
+    const response = await this.request(this.rest, "rpc/tc_report_scope_allowed", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({p_org: organizationId, p_departments: departments, p_export: true}),
+    }, token);
+    return await response.json() === true;
+  }
+
+  async reserveAnalyticsObject(reservation: object, token: string) {
+    await this.request(this.rest, "tc_analytics_objects?on_conflict=report_id", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Prefer: "resolution=ignore-duplicates" },
+      body: JSON.stringify(reservation),
+    }, token);
+  }
+
+  async storeAnalyticsObject(key: string, csv: string, token: string) {
+    await this.request(this.storage, `object/tc-analytics-exports/${objectPath(key)}`, {
+      method: "POST",
+      headers: { "Content-Type": "text/csv", "x-upsert": "false" },
+      body: csv,
+    }, token);
+  }
+
+  async readAnalyticsObject(key: string, token: string) {
+    const response = await this.request(this.storage, `object/authenticated/tc-analytics-exports/${objectPath(key)}`, {}, token);
+    return response.arrayBuffer();
+  }
+

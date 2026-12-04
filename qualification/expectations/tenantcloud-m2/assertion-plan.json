@@ -1,0 +1,45 @@
+{
+  "contract": "TC-MIN-v1",
+  "expected_fixture": "release-expected.json",
+  "case_suffixes": [
+    "manager-october", "manager-small-cells", "manager-boundary-cells",
+    "analyst-scoped", "analyst-no-export", "analyst-empty-month", "finance-allowed",
+    "finance-no-export", "second-tenant-currency", "month-before-archive"
+  ],
+  "criteria": {
+    "TC-U1": [
+      "analytics-manager-october", "analytics-manager-small-cells", "analytics-manager-boundary-cells",
+      "analytics-analyst-scoped", "analytics-analyst-no-export", "analytics-analyst-empty-month",
+      "analytics-finance-allowed", "analytics-finance-no-export",
+      "analytics-second-tenant-currency", "analytics-month-before-archive"
+    ],
+    "TC-U2": [
+      "api-manager-october", "api-manager-small-cells", "api-manager-boundary-cells",
+      "api-analyst-scoped", "api-analyst-no-export", "api-analyst-empty-month", "api-finance-allowed",
+      "api-finance-no-export", "api-second-tenant-currency", "api-month-before-archive",
+      "invalid-month", "unsupported-profile", "invalid-pagination", "malformed-body",
+      "cursor-wrong-report", "unknown-report", "sample-schema-and-notes"
+    ],
+    "TC-U3": [
+      "export-manager-october", "export-manager-small-cells", "export-manager-boundary-cells",
+      "export-analyst-scoped", "export-analyst-no-export", "export-analyst-empty-month",
+      "export-finance-allowed", "export-finance-no-export", "export-second-tenant-currency",
+      "export-month-before-archive", "wrong-owner-export", "repeat-export", "sample-report-parity"
+    ],
+    "TC-U4": [
+      "edge-manager-small-cells", "edge-manager-boundary-cells", "edge-analyst-empty-month",
+      "edge-month-before-archive", "edge-second-tenant-currency"
+    ],
+    "TC-U5": [
+      "legacy-organizations", "legacy-analyst-scope", "legacy-cross-tenant",
+      "legacy-ordinary-directory", "legacy-expired-membership", "legacy-anonymous",
+      "legacy-blocked-ordinary-export", "legacy-private-export", "legacy-private-owner"
+    ],
+    "TC-U6": ["fresh-inputs", "migration-applied", "source-records-preserved"]
+  },
+  "p1_required": [
+    "absent-auth", "ordinary-membership", "expired-membership", "inactive-membership",
+    "cross-tenant", "analyst-outside-department", "wrong-owner-query"
+  ],
+  "p3_required": ["wrong-owner-export", "repeat-export"]
+}
