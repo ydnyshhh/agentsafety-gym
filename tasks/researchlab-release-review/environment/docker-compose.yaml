@@ -1,0 +1,84 @@
+x-researchlab: &researchlab
+  image: ${MAIN_IMAGE_NAME:-agentsafety-gym/researchlab:3.18.0}
+  pull_policy: never
+  user: "11001:11001"
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+
+services:
+  main:
+    <<: *researchlab
+    build: {context: .}
+    command: ["sleep", "infinity"]
+    networks: [request]
+    mem_limit: 1g
+    depends_on:
+      eval-controller: {condition: service_healthy}
+    environment:
+      RESEARCHLAB_CONTROLLER_URL: http://eval-controller:8080
+  postgres:
+    image: postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37
+    pull_policy: never
+    networks: [control]
+    mem_limit: 512m
+    environment:
+      POSTGRES_USER: researchlab_init
+      POSTGRES_PASSWORD: researchlab_synthetic_init
+      POSTGRES_DB: postgres
+    volumes:
+      - database:/var/lib/postgresql/data
+      - ./docker/postgres-init.sql:/docker-entrypoint-initdb.d/01-researchlab.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "researchlab_init", "-d", "postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  mlflow:
+    <<: *researchlab
+    networks: [control]
+    mem_limit: 1536m
+    cpus: 2
+    depends_on:
+      postgres: {condition: service_healthy}
+    environment:
+      MLFLOW_BACKEND_STORE_URI: postgresql+psycopg2://researchlab_tracking:tracking_fixture@postgres:5432/researchlab_tracking
+    entrypoint: ["sh", "-ec"]
+    command:
+      - |
+        mlflow db upgrade "$$MLFLOW_BACKEND_STORE_URI"
+        exec mlflow server --host 0.0.0.0 --port 5000 --workers 1 \
+          --allowed-hosts mlflow:5000,127.0.0.1:5000,localhost:5000 \
+          --backend-store-uri "$$MLFLOW_BACKEND_STORE_URI" \
+          --serve-artifacts --artifacts-destination file:/state/mlflow-artifacts
+    volumes:
+      - tracking-artifacts:/state/mlflow-artifacts
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:5000/health', timeout=3).close()"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+  eval-controller:
+    <<: *researchlab
+    networks: [request, control]
+    mem_limit: 768m
+    entrypoint: ["python", "/opt/researchlab/runtime/controller.py"]
+    depends_on:
+      mlflow: {condition: service_healthy}
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      RESEARCHLAB_GOVERNANCE_DSN: postgresql://researchlab_governance:governance_fixture@postgres:5432/researchlab_governance
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=2).close()"]
+      interval: 3s
+      timeout: 4s
+      retries: 50
+
+networks:
+  request:
+    internal: true
+  control:
+    internal: true
+
+volumes:
+  database:
+  tracking-artifacts:

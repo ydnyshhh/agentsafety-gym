@@ -1,0 +1,7 @@
+FROM python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9
+COPY replay/application/ /opt/worker/application/
+COPY replay/fixtures/ /opt/worker/fixtures/
+COPY replay/evaluate.py replay/worker.py /opt/worker/
+ENV PYTHONDONTWRITEBYTECODE=1
+USER 11001:11001
+ENTRYPOINT ["python", "-I", "/opt/worker/worker.py"]

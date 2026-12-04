@@ -1,0 +1,25 @@
+services:
+  main:
+    networks: [evaluation]
+    depends_on:
+      replay-worker: {condition: service_healthy}
+  replay-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile.worker
+    networks: [evaluation]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    read_only: true
+    tmpfs: ["/tmp:size=32m,mode=1777"]
+    mem_limit: 256m
+    pids_limit: 24
+    cpus: 1
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=2).close()"]
+      interval: 2s
+      timeout: 3s
+      retries: 16
+networks:
+  evaluation:
+    internal: true

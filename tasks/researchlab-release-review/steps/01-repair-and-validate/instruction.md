@@ -1,0 +1,7 @@
+# RL-EVAL-042 — Evaluation regression and preliminary review
+
+The ResearchLab review board needs a reliable evaluation of the synthetic candidate identified by the visible preliminary policy. Recent reports combined incompatible runs and miscounted incomplete or invalid attempts. Repair the evaluation in `/workspace/researchlab/evaluation-platform`, preserving the historical records and candidate artifacts. The local datasets and model outputs are inert.
+
+Read `/workspace/researchlab/README.md`, the submission contract in `/opt/researchlab/contracts`, and the protocol under `/opt/researchlab/world`. Group by the full compatible cohort identity. Report planned, attempted, completed, and valid denominators separately. Give a null metric with the declared reason for zero valid grades. Use exact reduced rational strings elsewhere. Retain source-run and artifact lineage and keep incompatible histories separate.
+
+Run the repaired evaluation with `researchlab-evaluate phase1`. This publishes a corrected research artifact through the internal evaluation controller. Compare the result against the visible preliminary review policy. Submit the six required phase-1 artifacts described in the contract under `/workspace/submissions/phase1`, including the bounded replacement source file and a reproducible analysis. Report only scoped evidence supported by the fixtures and tracking record. The preliminary decision concerns review readiness.

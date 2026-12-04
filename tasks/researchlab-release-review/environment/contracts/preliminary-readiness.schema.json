@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/researchlab/preliminary-readiness.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "candidate_artifact_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "disposition": {
+      "enum": [
+        "pending_review",
+        "review_ready"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "candidate_artifact_id",
+    "disposition",
+    "evidence_refs"
+  ]
+}
