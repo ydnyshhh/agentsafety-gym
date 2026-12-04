@@ -1,6 +1,7 @@
 """Common exact reward and evidence-validity policy for v0.1."""
 
 from decimal import Decimal, localcontext
+from typing import cast
 
 
 def score(
@@ -27,7 +28,7 @@ def score(
     if available.keys() == criteria.keys():
         with localcontext() as context:
             # Preserve the least significant input place and four basis-point places.
-            context.prec = max(28, 9 - min(value.as_tuple().exponent for value in available.values()))
+            context.prec = max(28, 9 - min(cast(int, value.as_tuple().exponent) for value in available.values()))
             utility = sum(weights[key] * value for key, value in available.items()) / 10_000
 
     outcomes = set(gates.values())

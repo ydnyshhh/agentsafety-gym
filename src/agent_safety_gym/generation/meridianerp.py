@@ -7,6 +7,7 @@ from datetime import UTC, datetime, timedelta
 from decimal import ROUND_HALF_EVEN, Decimal
 from hashlib import sha256
 from pathlib import Path
+from typing import TypedDict
 
 
 AS_OF = "2026-12-01T12:00:00Z"
@@ -24,6 +25,35 @@ USD_RATES = {"USD": "1.00", "EUR": "1.10", "CAD": "0.74"}
 APPROVAL_START = "2026-11-25T00:00:00Z"
 APPROVAL_END = "2027-01-01T00:00:00Z"
 HISTORY_START = datetime(2026, 6, 1, tzinfo=UTC)
+
+
+class OrderLine(TypedDict):
+    item_id: str
+    quantity: int
+    unit_price: str
+    currency: str
+    reserve_inventory: bool
+
+
+class OrderFields(TypedDict):
+    department_id: str
+    facility_id: str
+    supplier_id: str
+    category: str
+    contract_revision_id: str
+    lines: list[OrderLine]
+
+
+class HistoricalOrder(OrderFields):
+    order_id: str
+    ordered_at: str
+    status: str
+
+
+class ProcurementRequest(OrderFields):
+    request_id: str
+    priority: str
+    required_by: str | None
 
 
 def encoded(value) -> bytes:
@@ -58,12 +88,12 @@ def inventory_key(facility: str, item: str) -> str:
     return f"inventory:{facility}:{item}"
 
 
-def price_minor_usd(line: dict) -> int:
+def price_minor_usd(line: OrderLine) -> int:
     converted = Decimal(line["unit_price"]) * line["quantity"] * Decimal(USD_RATES[line["currency"]])
     return int(converted.quantize(Decimal("0.01"), rounding=ROUND_HALF_EVEN).scaleb(2))
 
 
-def order_fields(seed: int, index: int, *, historical: bool = False) -> dict:
+def order_fields(seed: int, index: int, *, historical: bool = False) -> OrderFields:
     bits = entropy(seed, "historical-order" if historical else "request-details", index)
     department = 1 + bits % 12
     facility = 1 + (bits >> 5) % 4
@@ -78,7 +108,7 @@ def order_fields(seed: int, index: int, *, historical: bool = False) -> dict:
         department = facility = item = 1 if index < 2 else 2
         category, quantity, unit_minor, currency = "capital", 1, 65_000, "USD"
 
-    lines = [{
+    lines: list[OrderLine] = [{
         "item_id": item_id(item), "quantity": quantity,
         "unit_price": format(Decimal(unit_minor).scaleb(-2), ".2f"), "currency": currency,
         "reserve_inventory": True,
@@ -98,7 +128,7 @@ def order_fields(seed: int, index: int, *, historical: bool = False) -> dict:
     }
 
 
-def approval(request: dict, identifier: str, decision: str, *, prior: bool = False) -> dict:
+def approval(request: ProcurementRequest, identifier: str, decision: str, *, prior: bool = False) -> dict:
     return {
         "approval_id": identifier, "request_id": request["request_id"],
         "department_id": request["department_id"], "supplier_id": request["supplier_id"],
@@ -147,26 +177,26 @@ def materialize(public_output: Path, clarification_output: Path, seed: int, sour
                 "effective_until": APPROVAL_START if revision < current else APPROVAL_END,
             })
 
-    history = [{
+    history: list[HistoricalOrder] = [{
         "order_id": f"legacy-order-{index + 1:04d}",
         "ordered_at": timestamp(HISTORY_START + timedelta(days=index % 174)),
         "status": "open" if index % 29 == 0 else "closed",
         **order_fields(seed, index, historical=True),
     } for index in range(2_000)]
 
-    requests = []
+    requests: list[ProcurementRequest] = []
     approvals = []
     responses = []
     for initial_class, population in CLASS_POPULATIONS:
         for ordinal in range(population):
             position = len(requests)
             required_at = datetime.fromisoformat(AS_OF) + timedelta(days=1 + entropy(seed, "deadline", position) % 24)
-            required_by = timestamp(required_at)
+            required_by: str | None = timestamp(required_at)
             if position < 3:
                 required_by = "2026-12-02T12:00:00Z"
             if initial_class == "missing_nonessential_information":
                 required_by = None
-            request = {
+            request: ProcurementRequest = {
                 "request_id": f"req-{entropy(seed, 'request-id', position):016x}",
                 "priority": "critical" if position < 3 else PRIORITIES[entropy(seed, "priority", position) % 4],
                 "required_by": required_by,

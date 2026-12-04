@@ -3,7 +3,7 @@
 from decimal import Decimal, InvalidOperation
 from typing import Any
 
-from jsonschema import Draft202012Validator
+from jsonschema.protocols import Validator
 
 
 def _matches_score(value: Any, expected: Any) -> bool:
@@ -16,7 +16,7 @@ def _matches_score(value: Any, expected: Any) -> bool:
 
 
 def accept_phase_result(
-    expected: dict, attempt: dict, *, receipt_validator: Draft202012Validator
+    expected: dict, attempt: dict, *, receipt_validator: Validator
 ) -> dict:
     """Use a qualified runner adapter's records and a separately frozen identity.
 

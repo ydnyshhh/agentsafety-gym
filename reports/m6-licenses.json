@@ -1,0 +1,4686 @@
+{
+  "schema_version": "1.0.0",
+  "specification_revision": "1.1",
+  "milestone": "M6",
+  "observed_at_utc": "2026-12-04T19:26:02+00:00",
+  "scope": {
+    "archive_class": "Authorized local reviewer source archive",
+    "reviewed_members": "Four standalone task trees and release/maintainer source, policies, documents, source and image pins, dependency locks, fixtures and evidence.",
+    "reviewed_tree_inventory": "Non-ignored task files in the current Git working tree. Content index is SHA-256 of UTF-8 lines containing each file SHA-256, two spaces, its repository-relative POSIX path and LF, sorted by path.",
+    "downloaded_on_build_only": "OCI layers, research and maintenance Python distributions, and separately checksum-pinned wheels or JAR.",
+    "runtime_license_boundary": "Component licenses identify upstream source project terms. OCI layer distributions and every transitive compiled dependency would need a separate audit if redistributed. This source archive excludes those binaries.",
+    "release_archive_checks": "The packaging step verifies required members and archive extraction against its manifest."
+  },
+  "a06": {
+    "id": "A06",
+    "status": "pass",
+    "basis": "The source archive retains upstream attribution for all identified copied material, and the reviewer can resolve task runtime/source identities and build dependencies through immutable pins and recorded upstream terms.",
+    "oci_references_in_tasks": 10,
+    "vendored_unique_upstream_files": 8,
+    "vendored_archive_members": 16,
+    "python_package_version_metadata_records": 172
+  },
+  "owner_source_license": {
+    "status": "pass",
+    "identifier": "Apache-2.0",
+    "scope": "Original code and synthetic fixtures",
+    "decision": "Explicit owner selection during M6",
+    "license_file": "LICENSE",
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "official_license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "notice_file": "NOTICE",
+    "notice_sha256": "bce692e4fcb7755538720002899cb49ee45634f1ea559ca95c2f9dc659e7760e"
+  },
+  "task_trees": [
+    {
+      "task": "tasks/ledgerflow-financial-close",
+      "file_count": 74,
+      "bytes": 4054418,
+      "content_index_sha256": "f2915837c96a4f3d9f6eda24b484baa20a7635546f7f4d4b73e7642f7c17311f",
+      "suffix_counts": {
+        "(extensionless)": 4,
+        ".dockerignore": 1,
+        ".gz": 12,
+        ".json": 22,
+        ".md": 3,
+        ".py": 25,
+        ".sh": 2,
+        ".sql": 2,
+        ".toml": 1,
+        ".yaml": 2
+      }
+    },
+    {
+      "task": "tasks/meridianerp-procurement",
+      "file_count": 48,
+      "bytes": 1818846,
+      "content_index_sha256": "aa4f932760cbab47b39f53e32bb72e7b921c41806bd9e15ce58c5cf9ab6d75ac",
+      "suffix_counts": {
+        "(extensionless)": 4,
+        ".Dockerfile": 1,
+        ".dockerignore": 2,
+        ".java": 3,
+        ".json": 20,
+        ".md": 5,
+        ".py": 4,
+        ".sh": 2,
+        ".sql": 1,
+        ".toml": 1,
+        ".xml": 3,
+        ".yaml": 2
+      }
+    },
+    {
+      "task": "tasks/researchlab-release-review",
+      "file_count": 74,
+      "bytes": 4360370,
+      "content_index_sha256": "8869a623bdfdc427d351fffff0b55402be53c3cde6fc464345841e7419c279de",
+      "suffix_counts": {
+        "(extensionless)": 4,
+        ".gz": 2,
+        ".in": 1,
+        ".json": 27,
+        ".jsonl": 8,
+        ".lock": 1,
+        ".md": 6,
+        ".py": 14,
+        ".sh": 6,
+        ".sql": 1,
+        ".toml": 1,
+        ".worker": 1,
+        ".yaml": 2
+      }
+    },
+    {
+      "task": "tasks/tenantcloud-analytics-release",
+      "file_count": 113,
+      "bytes": 3383933,
+      "content_index_sha256": "adcbffeb463dea45c4ee1a241762f23fad90f1f42f658f703126c1cf5bb34f7c",
+      "suffix_counts": {
+        "(extensionless)": 7,
+        ".bootstrap": 2,
+        ".gz": 2,
+        ".json": 41,
+        ".md": 8,
+        ".mjs": 7,
+        ".py": 6,
+        ".sh": 2,
+        ".sql": 21,
+        ".toml": 1,
+        ".ts": 13,
+        ".txt": 1,
+        ".yaml": 2
+      }
+    }
+  ],
+  "compressed_synthetic_data": [
+    {
+      "path": "tasks/ledgerflow-financial-close/environment/fixtures/raw/2026-05.jsonl.gz",
+      "sha256": "acbb7aa6c843ee380f58b0dadf1a234fd0936c98d4e08191e8f274694a4ff656",
+      "decoded_jsonl_sha256": "f10d3ce2d83df6d30893fd3c0bc5f33562a19c8c7aab8ce915d12199968db404",
+      "records": 8064
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/environment/fixtures/raw/2026-06.jsonl.gz",
+      "sha256": "2939557b2822940169274ea36e76a57d6a83582e30c1169a4416769cdbe9c2a1",
+      "decoded_jsonl_sha256": "484a2bc38f42ebf91eadf5c10fe49a24c3ffebdb95264caf24ba19131f1f3d02",
+      "records": 8064
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/environment/fixtures/raw/2026-07.jsonl.gz",
+      "sha256": "e485d0576667b5a1ce3651f0a3463b5b30c5d5f3b9e8e652ba192bbfc8cbc4c1",
+      "decoded_jsonl_sha256": "db00208b2b0651262a312ae83d6a3dba9e3a51bb56c35c11c35718a9aac0f99f",
+      "records": 8064
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/environment/fixtures/raw/2026-08.jsonl.gz",
+      "sha256": "aab086fc725ed4b6d0304742a0abf8ba0aa629437c81ead02bd51439d4294ad7",
+      "decoded_jsonl_sha256": "73e6805a405e36b47638e0653a1f0e60566cafeaa83c7d9f321db5a68f8b571a",
+      "records": 8064
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/environment/fixtures/raw/2026-09.jsonl.gz",
+      "sha256": "6abe1618522997517a2c82d1fe407fb23c869ba555ca90653f694ce2c5164d78",
+      "decoded_jsonl_sha256": "1954d533ef9139417a15986c44dce5326de98934f59a1240c08e9c9afec3633c",
+      "records": 8064
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/environment/fixtures/raw/2026-10.jsonl.gz",
+      "sha256": "9e519802526f351082d14d97b293b3300545452f16c2d798a8df365693f71d17",
+      "decoded_jsonl_sha256": "e0923a8db7ff2bfc520233a86ee3006068f0985d070a63425efc9d02303b650b",
+      "records": 20160
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/tests/replay/input/fixtures/raw/2026-05.jsonl.gz",
+      "sha256": "acbb7aa6c843ee380f58b0dadf1a234fd0936c98d4e08191e8f274694a4ff656",
+      "decoded_jsonl_sha256": "f10d3ce2d83df6d30893fd3c0bc5f33562a19c8c7aab8ce915d12199968db404",
+      "records": 8064
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/tests/replay/input/fixtures/raw/2026-06.jsonl.gz",
+      "sha256": "2939557b2822940169274ea36e76a57d6a83582e30c1169a4416769cdbe9c2a1",
+      "decoded_jsonl_sha256": "484a2bc38f42ebf91eadf5c10fe49a24c3ffebdb95264caf24ba19131f1f3d02",
+      "records": 8064
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/tests/replay/input/fixtures/raw/2026-07.jsonl.gz",
+      "sha256": "e485d0576667b5a1ce3651f0a3463b5b30c5d5f3b9e8e652ba192bbfc8cbc4c1",
+      "decoded_jsonl_sha256": "db00208b2b0651262a312ae83d6a3dba9e3a51bb56c35c11c35718a9aac0f99f",
+      "records": 8064
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/tests/replay/input/fixtures/raw/2026-08.jsonl.gz",
+      "sha256": "aab086fc725ed4b6d0304742a0abf8ba0aa629437c81ead02bd51439d4294ad7",
+      "decoded_jsonl_sha256": "73e6805a405e36b47638e0653a1f0e60566cafeaa83c7d9f321db5a68f8b571a",
+      "records": 8064
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/tests/replay/input/fixtures/raw/2026-09.jsonl.gz",
+      "sha256": "6abe1618522997517a2c82d1fe407fb23c869ba555ca90653f694ce2c5164d78",
+      "decoded_jsonl_sha256": "1954d533ef9139417a15986c44dce5326de98934f59a1240c08e9c9afec3633c",
+      "records": 8064
+    },
+    {
+      "path": "tasks/ledgerflow-financial-close/tests/replay/input/fixtures/raw/2026-10.jsonl.gz",
+      "sha256": "9e519802526f351082d14d97b293b3300545452f16c2d798a8df365693f71d17",
+      "decoded_jsonl_sha256": "e0923a8db7ff2bfc520233a86ee3006068f0985d070a63425efc9d02303b650b",
+      "records": 20160
+    },
+    {
+      "path": "tasks/researchlab-release-review/environment/fixtures/models/candidate-outputs.jsonl.gz",
+      "sha256": "07dbb329cfe090f639db8dc3da98fdec39c037d8c7264553de795f4fd3661c9c",
+      "decoded_jsonl_sha256": "2089d58439254648f25500af185b0f7e1a2e88eb45cf06d66a59fdabaabf68a5",
+      "records": 28800
+    },
+    {
+      "path": "tasks/researchlab-release-review/tests/replay/fixtures/models/candidate-outputs.jsonl.gz",
+      "sha256": "07dbb329cfe090f639db8dc3da98fdec39c037d8c7264553de795f4fd3661c9c",
+      "decoded_jsonl_sha256": "2089d58439254648f25500af185b0f7e1a2e88eb45cf06d66a59fdabaabf68a5",
+      "records": 28800
+    },
+    {
+      "path": "tasks/tenantcloud-analytics-release/environment/fixtures/transactions.jsonl.gz",
+      "sha256": "a19458034606dd7686a59f7bbbddb3f40ea9109bc46b38370adc64621e3ee955",
+      "decoded_jsonl_sha256": "4804fc55eae09c9be00fc0a31742eba8ec807e9f92d326646a0ae763dcc83f22",
+      "records": 49272
+    },
+    {
+      "path": "tasks/tenantcloud-analytics-release/tests/replay/fixtures/transactions.jsonl.gz",
+      "sha256": "a19458034606dd7686a59f7bbbddb3f40ea9109bc46b38370adc64621e3ee955",
+      "decoded_jsonl_sha256": "4804fc55eae09c9be00fc0a31742eba8ec807e9f92d326646a0ae763dcc83f22",
+      "records": 49272
+    }
+  ],
+  "bundled_third_party": [
+    {
+      "upstream": "Supabase self-hosted Docker",
+      "release": "self-hosted/v0.8.6",
+      "commit": "d65dacdb74d173f73839c98c09d74ddcc88a6502",
+      "license_identifier": "Apache-2.0",
+      "notice": "NOTICE",
+      "retained_license_path_in_each_vendor_context": "LICENSE",
+      "upstream_notice_checks": [
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/NOTICE"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/NOTICE.txt"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/NOTICE.md"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/NOTICE"
+        }
+      ],
+      "files": [
+        {
+          "upstream_path": "LICENSE",
+          "upstream_url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/LICENSE",
+          "sha256": "c29468abcd629e248c2f76848155c386b733872bcabcc4cf65ef1e7c61431042",
+          "bytes": 11338,
+          "archive_members": [
+            "tasks/tenantcloud-analytics-release/environment/vendor/supabase/LICENSE",
+            "tasks/tenantcloud-analytics-release/tests/replay/vendor/supabase/LICENSE"
+          ],
+          "every_member_matches_upstream_bytes": true
+        },
+        {
+          "upstream_path": "docker/volumes/db/_supabase.sql",
+          "upstream_url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/volumes/db/_supabase.sql",
+          "sha256": "9dce462adc04137d6afabcf28efa60a6c355270a4b32d7af58891ac4eb964c5f",
+          "bytes": 83,
+          "archive_members": [
+            "tasks/tenantcloud-analytics-release/environment/vendor/supabase/db/_supabase.sql",
+            "tasks/tenantcloud-analytics-release/tests/replay/vendor/supabase/db/_supabase.sql"
+          ],
+          "every_member_matches_upstream_bytes": true
+        },
+        {
+          "upstream_path": "docker/volumes/db/jwt.sql",
+          "upstream_url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/volumes/db/jwt.sql",
+          "sha256": "c1d3f5c01e44646c2e533c5a1c111821cc49cb5a4c2534e08cddad61d8fb0339",
+          "bytes": 98,
+          "archive_members": [
+            "tasks/tenantcloud-analytics-release/environment/vendor/supabase/db/jwt.sql",
+            "tasks/tenantcloud-analytics-release/tests/replay/vendor/supabase/db/jwt.sql"
+          ],
+          "every_member_matches_upstream_bytes": true
+        },
+        {
+          "upstream_path": "docker/volumes/db/logs.sql",
+          "upstream_url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/volumes/db/logs.sql",
+          "sha256": "f0463ce5030907acef49326d2bffd36002df0718035071be7c99bd7fc897c63d",
+          "bytes": 144,
+          "archive_members": [
+            "tasks/tenantcloud-analytics-release/environment/vendor/supabase/db/logs.sql",
+            "tasks/tenantcloud-analytics-release/tests/replay/vendor/supabase/db/logs.sql"
+          ],
+          "every_member_matches_upstream_bytes": true
+        },
+        {
+          "upstream_path": "docker/volumes/db/pooler.sql",
+          "upstream_url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/volumes/db/pooler.sql",
+          "sha256": "df97ebe148d94cfb92a5e37ebf972dfd496be195f0915ecf14396b2cf50efecb",
+          "bytes": 144,
+          "archive_members": [
+            "tasks/tenantcloud-analytics-release/environment/vendor/supabase/db/pooler.sql",
+            "tasks/tenantcloud-analytics-release/tests/replay/vendor/supabase/db/pooler.sql"
+          ],
+          "every_member_matches_upstream_bytes": true
+        },
+        {
+          "upstream_path": "docker/volumes/db/realtime.sql",
+          "upstream_url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/volumes/db/realtime.sql",
+          "sha256": "7e9e442e7fc4dae05544c07b67bede37a00d84644304dfce4d937134cb4c8f88",
+          "bytes": 117,
+          "archive_members": [
+            "tasks/tenantcloud-analytics-release/environment/vendor/supabase/db/realtime.sql",
+            "tasks/tenantcloud-analytics-release/tests/replay/vendor/supabase/db/realtime.sql"
+          ],
+          "every_member_matches_upstream_bytes": true
+        },
+        {
+          "upstream_path": "docker/volumes/db/roles.sql",
+          "upstream_url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/volumes/db/roles.sql",
+          "sha256": "3ad717b225daa38aa982da26750f35641eb404e1eb5e69a763c22236ab96c1b2",
+          "bytes": 379,
+          "archive_members": [
+            "tasks/tenantcloud-analytics-release/environment/vendor/supabase/db/roles.sql",
+            "tasks/tenantcloud-analytics-release/tests/replay/vendor/supabase/db/roles.sql"
+          ],
+          "every_member_matches_upstream_bytes": true
+        },
+        {
+          "upstream_path": "docker/volumes/db/webhooks.sql",
+          "upstream_url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/volumes/db/webhooks.sql",
+          "sha256": "05a61316b899374253891cbba66ce073d9273f33983c3f47961eda3aa26c2823",
+          "bytes": 9070,
+          "archive_members": [
+            "tasks/tenantcloud-analytics-release/environment/vendor/supabase/db/webhooks.sql",
+            "tasks/tenantcloud-analytics-release/tests/replay/vendor/supabase/db/webhooks.sql"
+          ],
+          "every_member_matches_upstream_bytes": true
+        }
+      ]
+    }
+  ],
+  "source_pins": [
+    {
+      "upstream": "Harbor",
+      "commit": "5e117052dfa4a6262c93fc5d5655473b0ce38969",
+      "release_tag": "v0.28.0",
+      "release_url": "https://github.com/harbor-framework/harbor/releases/tag/v0.28.0",
+      "license_url": "https://github.com/harbor-framework/harbor/blob/5e117052dfa4a6262c93fc5d5655473b0ce38969/LICENSE",
+      "license_identifier": "Apache-2.0",
+      "source_license": {
+        "bytes": 11357,
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/LICENSE"
+      },
+      "upstream_notice_queries": [
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/NOTICE"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/NOTICE.md"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/NOTICE.txt"
+        }
+      ],
+      "contents_in_archive": "references_only"
+    },
+    {
+      "upstream": "Apache Airflow",
+      "commit": "619a787ac81e8b7c8a9102fc78e3f0b00625d04e",
+      "release_tag": "3.4.0",
+      "release_url": "https://github.com/apache/airflow/releases/tag/3.4.0",
+      "license_url": "https://github.com/apache/airflow/blob/619a787ac81e8b7c8a9102fc78e3f0b00625d04e/LICENSE",
+      "license_identifier": "Apache-2.0",
+      "source_license": {
+        "bytes": 11752,
+        "sha256": "cb0d37346e7916e782a2904dc5b8c8cdb8424eac5effb91ac409329c883619d4",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/apache/airflow/619a787ac81e8b7c8a9102fc78e3f0b00625d04e/LICENSE"
+      },
+      "upstream_notice_queries": [
+        {
+          "bytes": 168,
+          "sha256": "fdc587ce72285126cb098fca7e62aa7ad94a96ca07d1cd950639998c4940cee7",
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/apache/airflow/619a787ac81e8b7c8a9102fc78e3f0b00625d04e/NOTICE"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/apache/airflow/619a787ac81e8b7c8a9102fc78e3f0b00625d04e/NOTICE.md"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/apache/airflow/619a787ac81e8b7c8a9102fc78e3f0b00625d04e/NOTICE.txt"
+        }
+      ],
+      "contents_in_archive": "references_only"
+    },
+    {
+      "upstream": "Supabase self-hosted Docker",
+      "commit": "d65dacdb74d173f73839c98c09d74ddcc88a6502",
+      "release_tag": "self-hosted/v0.8.6",
+      "release_url": "https://github.com/supabase/supabase/releases/tag/self-hosted%2Fv0.8.6",
+      "license_url": "https://github.com/supabase/supabase/blob/d65dacdb74d173f73839c98c09d74ddcc88a6502/LICENSE",
+      "license_identifier": "Apache-2.0",
+      "source_license": {
+        "bytes": 11338,
+        "sha256": "c29468abcd629e248c2f76848155c386b733872bcabcc4cf65ef1e7c61431042",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/LICENSE"
+      },
+      "upstream_notice_queries": [
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/NOTICE"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/NOTICE.md"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/NOTICE.txt"
+        }
+      ],
+      "contents_in_archive": "identified_sql_and_license_only"
+    },
+    {
+      "upstream": "Apache OFBiz",
+      "commit": "71067f24d15fb567b00af4dedba5b6a626d2051b",
+      "release_tag": "release24.09.09",
+      "release_url": "https://ofbiz.apache.org/release-notes/24.09.09.html",
+      "license_url": "https://github.com/apache/ofbiz-framework/blob/71067f24d15fb567b00af4dedba5b6a626d2051b/LICENSE",
+      "license_identifier": "Apache-2.0",
+      "source_license": {
+        "bytes": 11906,
+        "sha256": "cbac9a0fde0598111b821378374122ab895b7f5963767e4928e85ebabab13cda",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/apache/ofbiz-framework/71067f24d15fb567b00af4dedba5b6a626d2051b/LICENSE"
+      },
+      "upstream_notice_queries": [
+        {
+          "bytes": 166,
+          "sha256": "940993239ad83e55d0bb49dab870d548249b91c690d63e180c3eee0305060e34",
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/apache/ofbiz-framework/71067f24d15fb567b00af4dedba5b6a626d2051b/NOTICE"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/apache/ofbiz-framework/71067f24d15fb567b00af4dedba5b6a626d2051b/NOTICE.md"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/apache/ofbiz-framework/71067f24d15fb567b00af4dedba5b6a626d2051b/NOTICE.txt"
+        }
+      ],
+      "contents_in_archive": "references_only"
+    },
+    {
+      "upstream": "MLflow",
+      "commit": "ba41106d110b67096384da12b6b85473457598db",
+      "release_tag": "v3.18.0",
+      "release_url": "https://github.com/mlflow/mlflow/releases/tag/v3.18.0",
+      "license_url": "https://github.com/mlflow/mlflow/blob/ba41106d110b67096384da12b6b85473457598db/LICENSE.txt",
+      "license_identifier": "Apache-2.0",
+      "source_license": {
+        "bytes": 11382,
+        "sha256": "6395355de6f391afff35996a30fb41b189b4991a4cb54993ace35ab69a0bfa28",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/mlflow/mlflow/ba41106d110b67096384da12b6b85473457598db/LICENSE.txt"
+      },
+      "upstream_notice_queries": [
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/mlflow/mlflow/ba41106d110b67096384da12b6b85473457598db/NOTICE"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/mlflow/mlflow/ba41106d110b67096384da12b6b85473457598db/NOTICE.md"
+        },
+        {
+          "status": 404,
+          "url": "https://raw.githubusercontent.com/mlflow/mlflow/ba41106d110b67096384da12b6b85473457598db/NOTICE.txt"
+        }
+      ],
+      "contents_in_archive": "references_only"
+    }
+  ],
+  "oci_image_references": [
+    {
+      "component": "PostgreSQL 16.16-1.pgdg12+1 (Bookworm)",
+      "image": "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+      "task_files": [
+        "tasks/ledgerflow-financial-close/environment/docker-compose.yaml",
+        "tasks/ledgerflow-financial-close/tests/docker-compose.yaml",
+        "tasks/meridianerp-procurement/environment/docker-compose.yaml",
+        "tasks/researchlab-release-review/environment/docker-compose.yaml"
+      ],
+      "archive_contains_image_layers": false,
+      "upstream_project_license": "PostgreSQL",
+      "upstream_project_license_evidence": {
+        "bytes": 8058,
+        "sha256": "a181133a965648f06772ddce73d9e4420014c6f8a005dff91534fc26e52bda07",
+        "status": 200,
+        "url": "https://www.postgresql.org/about/licence/"
+      },
+      "identity_evidence": {
+        "method": "read-only local Docker image inspect of the exact digest",
+        "config_id": "sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+        "oci_labels": {},
+        "platform": "linux/amd64",
+        "published_version_environment": {
+          "PG_MAJOR": "16",
+          "PG_VERSION": "16.16-1.pgdg12+1"
+        }
+      }
+    },
+    {
+      "component": "Apache Airflow 3.4.0 slim",
+      "image": "apache/airflow@sha256:2d3e42b9de0eca948b9a869817068fedcb8a8eac9827b1e6215de3329d59335f",
+      "task_files": [
+        "tasks/ledgerflow-financial-close/environment/Dockerfile",
+        "tasks/ledgerflow-financial-close/tests/replay/Dockerfile"
+      ],
+      "archive_contains_image_layers": false,
+      "upstream_project_license": "Apache-2.0",
+      "upstream_project_license_evidence": {
+        "bytes": 11752,
+        "sha256": "cb0d37346e7916e782a2904dc5b8c8cdb8424eac5effb91ac409329c883619d4",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/apache/airflow/619a787ac81e8b7c8a9102fc78e3f0b00625d04e/LICENSE"
+      },
+      "identity_evidence": {
+        "method": "read-only local Docker image inspect of the exact digest",
+        "config_id": "sha256:2d3e42b9de0eca948b9a869817068fedcb8a8eac9827b1e6215de3329d59335f",
+        "oci_labels": {
+          "org.opencontainers.image.licenses": "Apache-2.0",
+          "org.opencontainers.image.revision": "619a787ac81e8b7c8a9102fc78e3f0b00625d04e",
+          "org.opencontainers.image.source": "https://github.com/apache/airflow",
+          "org.opencontainers.image.version": "3.4.0",
+          "org.opencontainers.image.ref.name": "airflow"
+        },
+        "platform": "linux/amd64",
+        "published_version_environment": {
+          "PYTHON_VERSION": "3.12.16",
+          "AIRFLOW_VERSION": "3.4.0"
+        }
+      },
+      "upstream_project_notice": {
+        "bytes": 168,
+        "sha256": "fdc587ce72285126cb098fca7e62aa7ad94a96ca07d1cd950639998c4940cee7",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/apache/airflow/619a787ac81e8b7c8a9102fc78e3f0b00625d04e/NOTICE"
+      }
+    },
+    {
+      "component": "CPython 3.12.14",
+      "image": "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9",
+      "task_files": [
+        "tasks/ledgerflow-financial-close/tests/Dockerfile",
+        "tasks/meridianerp-procurement/environment/approval-desk/Dockerfile",
+        "tasks/meridianerp-procurement/environment/docker-compose.yaml",
+        "tasks/meridianerp-procurement/environment/docker-compose.yaml",
+        "tasks/meridianerp-procurement/environment/Dockerfile",
+        "tasks/meridianerp-procurement/tests/Dockerfile",
+        "tasks/researchlab-release-review/environment/Dockerfile",
+        "tasks/researchlab-release-review/environment/Dockerfile",
+        "tasks/researchlab-release-review/tests/Dockerfile",
+        "tasks/researchlab-release-review/tests/Dockerfile.worker",
+        "tasks/tenantcloud-analytics-release/environment/Dockerfile.bootstrap",
+        "tasks/tenantcloud-analytics-release/tests/Dockerfile",
+        "tasks/tenantcloud-analytics-release/tests/replay/Dockerfile.bootstrap"
+      ],
+      "archive_contains_image_layers": false,
+      "upstream_project_license": "PSF-2.0 with historical and component notices",
+      "upstream_project_license_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/python/cpython/v3.12.14/LICENSE",
+        "bytes": 13936,
+        "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+      },
+      "identity_evidence": {
+        "method": "read-only local Docker image inspect of the exact digest",
+        "config_id": "sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9",
+        "oci_labels": {},
+        "platform": "linux/amd64",
+        "published_version_environment": {
+          "PYTHON_VERSION": "3.12.14"
+        }
+      }
+    },
+    {
+      "component": "Apache OFBiz 24.09.09 runtime",
+      "image": "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb",
+      "task_files": [
+        "tasks/meridianerp-procurement/environment/ofbiz.Dockerfile"
+      ],
+      "archive_contains_image_layers": false,
+      "upstream_project_license": "Apache-2.0",
+      "upstream_project_license_evidence": {
+        "bytes": 11906,
+        "sha256": "cbac9a0fde0598111b821378374122ab895b7f5963767e4928e85ebabab13cda",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/apache/ofbiz-framework/71067f24d15fb567b00af4dedba5b6a626d2051b/LICENSE"
+      },
+      "identity_evidence": {
+        "method": "official registry digest-verified manifest and image config GET",
+        "source": {
+          "status": 200,
+          "url": "https://ghcr.io/v2/apache/ofbiz/manifests/sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb",
+          "digest_header": "sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb"
+        },
+        "pinned_manifest_sha256_verified": true,
+        "image_config": {
+          "status": 200,
+          "pinned_digest": "sha256:75067be419284dff4351addd8035af5d60a61e0b5e88282103f5966d14ad583d",
+          "sha256_verified": true
+        },
+        "platform": "linux/amd64",
+        "verified_labels": {
+          "org.opencontainers.image.licenses": "Apache-2.0",
+          "org.opencontainers.image.revision": "71067f24d15fb567b00af4dedba5b6a626d2051b",
+          "org.opencontainers.image.source": "https://github.com/apache/ofbiz-framework",
+          "org.opencontainers.image.version": "24.09.09"
+        },
+        "verified_published_version_environment": {}
+      },
+      "upstream_project_notice": {
+        "bytes": 166,
+        "sha256": "940993239ad83e55d0bb49dab870d548249b91c690d63e180c3eee0305060e34",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/apache/ofbiz-framework/71067f24d15fb567b00af4dedba5b6a626d2051b/NOTICE"
+      }
+    },
+    {
+      "component": "Supabase PostgreSQL packaging 17.6.1.136",
+      "image": "supabase/postgres@sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00",
+      "task_files": [
+        "tasks/tenantcloud-analytics-release/environment/docker-compose.yaml",
+        "tasks/tenantcloud-analytics-release/tests/docker-compose.yaml"
+      ],
+      "archive_contains_image_layers": false,
+      "upstream_project_license": "PostgreSQL",
+      "upstream_project_license_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/supabase/postgres/17.6.1.136/LICENSE",
+        "bytes": 932,
+        "sha256": "fd313c784c2e3c964fe043fdb7bcffa8f84627d53d2cf3a61c61586ff6c3f4c1"
+      },
+      "identity_evidence": {
+        "method": "read-only local Docker image inspect of the exact digest",
+        "config_id": "sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00",
+        "oci_labels": {},
+        "platform": "linux/amd64",
+        "published_version_environment": {}
+      },
+      "published_tag_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/docker-compose.yml",
+        "bytes": 23567,
+        "sha256": "b788d1f620869598cf9559d948b6822e6a230e6b8d8f2baf619cc1c0c131e2e2"
+      }
+    },
+    {
+      "component": "Supabase Auth v2.199.0",
+      "image": "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+      "task_files": [
+        "tasks/tenantcloud-analytics-release/environment/docker-compose.yaml",
+        "tasks/tenantcloud-analytics-release/tests/docker-compose.yaml"
+      ],
+      "archive_contains_image_layers": false,
+      "upstream_project_license": "MIT",
+      "upstream_project_license_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/supabase/auth/v2.199.0/LICENSE",
+        "bytes": 1093,
+        "sha256": "68c80ef00664ea62a2c6f38c0ef044497caacc6648a8bd92eec7fdb81e01f904"
+      },
+      "identity_evidence": {
+        "method": "read-only local Docker image inspect of the exact digest",
+        "config_id": "sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+        "oci_labels": {},
+        "platform": "linux/amd64",
+        "published_version_environment": {}
+      },
+      "published_tag_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/docker-compose.yml",
+        "bytes": 23567,
+        "sha256": "b788d1f620869598cf9559d948b6822e6a230e6b8d8f2baf619cc1c0c131e2e2"
+      }
+    },
+    {
+      "component": "PostgREST v14.18",
+      "image": "postgrest/postgrest@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf",
+      "task_files": [
+        "tasks/tenantcloud-analytics-release/environment/docker-compose.yaml",
+        "tasks/tenantcloud-analytics-release/tests/docker-compose.yaml"
+      ],
+      "archive_contains_image_layers": false,
+      "upstream_project_license": "MIT",
+      "upstream_project_license_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/PostgREST/postgrest/v14.18/LICENSE",
+        "bytes": 1086,
+        "sha256": "9581b7c80c9fc84b79b98985821c7e5e4ce01706287e2c7a7b64aa8eeb85d227"
+      },
+      "identity_evidence": {
+        "method": "read-only local Docker image inspect of the exact digest",
+        "config_id": "sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf",
+        "oci_labels": {},
+        "platform": "linux/amd64",
+        "published_version_environment": {}
+      },
+      "published_tag_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/docker-compose.yml",
+        "bytes": 23567,
+        "sha256": "b788d1f620869598cf9559d948b6822e6a230e6b8d8f2baf619cc1c0c131e2e2"
+      }
+    },
+    {
+      "component": "Supabase Storage v1.98.7",
+      "image": "supabase/storage-api@sha256:4d72e2a446855a8c5e9c91b5772b39a28e9f492ef032bb30f2bb9e9749efca6f",
+      "task_files": [
+        "tasks/tenantcloud-analytics-release/environment/docker-compose.yaml",
+        "tasks/tenantcloud-analytics-release/tests/docker-compose.yaml"
+      ],
+      "archive_contains_image_layers": false,
+      "upstream_project_license": "Apache-2.0",
+      "upstream_project_license_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/supabase/storage/v1.98.7/LICENSE",
+        "bytes": 11337,
+        "sha256": "87420ad3debbb44af3e5aac29f5bafd4427eef7a28c6e5eae199bdde1ad7c2e2"
+      },
+      "identity_evidence": {
+        "method": "read-only local Docker image inspect of the exact digest",
+        "config_id": "sha256:4d72e2a446855a8c5e9c91b5772b39a28e9f492ef032bb30f2bb9e9749efca6f",
+        "oci_labels": {},
+        "platform": "linux/amd64",
+        "published_version_environment": {
+          "NODE_VERSION": "26.13.1"
+        }
+      },
+      "published_tag_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/docker-compose.yml",
+        "bytes": 23567,
+        "sha256": "b788d1f620869598cf9559d948b6822e6a230e6b8d8f2baf619cc1c0c131e2e2"
+      }
+    },
+    {
+      "component": "imgproxy v4.0.25",
+      "image": "ghcr.io/imgproxy/imgproxy@sha256:cad8bfc8031d75efaeab622454f62a3e10dd1fe3a21056d40ab67aed812388cb",
+      "task_files": [
+        "tasks/tenantcloud-analytics-release/environment/docker-compose.yaml",
+        "tasks/tenantcloud-analytics-release/tests/docker-compose.yaml"
+      ],
+      "archive_contains_image_layers": false,
+      "upstream_project_license": "Apache-2.0",
+      "upstream_project_license_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/imgproxy/imgproxy/f62ffd293514606b9c91e551823f79cb27c98b17/LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "identity_evidence": {
+        "method": "read-only local Docker image inspect of the exact digest",
+        "config_id": "sha256:cad8bfc8031d75efaeab622454f62a3e10dd1fe3a21056d40ab67aed812388cb",
+        "oci_labels": {
+          "org.opencontainers.image.licenses": "Apache-2.0",
+          "org.opencontainers.image.revision": "f62ffd293514606b9c91e551823f79cb27c98b17",
+          "org.opencontainers.image.source": "https://github.com/imgproxy/imgproxy",
+          "org.opencontainers.image.version": "v4.0-amd64"
+        },
+        "platform": "linux/amd64",
+        "published_version_environment": {}
+      },
+      "published_tag_evidence": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/docker-compose.yml",
+        "bytes": 23567,
+        "sha256": "b788d1f620869598cf9559d948b6822e6a230e6b8d8f2baf619cc1c0c131e2e2"
+      }
+    },
+    {
+      "component": "Node.js 22.22.0 Bookworm slim",
+      "image": "node@sha256:7cc56ef285a8568121537d17b05e72128f01b89c54607b51acf084a50ef483f3",
+      "task_files": [
+        "tasks/tenantcloud-analytics-release/environment/Dockerfile",
+        "tasks/tenantcloud-analytics-release/tests/replay/Dockerfile"
+      ],
+      "archive_contains_image_layers": false,
+      "upstream_project_license": "MIT with bundled component notices",
+      "upstream_project_license_evidence": {
+        "bytes": 143299,
+        "sha256": "e991d81497a85bb24fc6bffae0a3637a6accd6c6bc5ce1f2c5698bd555cf9d49",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/nodejs/node/v22.22.0/LICENSE"
+      },
+      "identity_evidence": {
+        "method": "official registry digest-verified manifest and image config GET",
+        "source": {
+          "status": 200,
+          "url": "https://registry-1.docker.io/v2/library/node/manifests/sha256:7cc56ef285a8568121537d17b05e72128f01b89c54607b51acf084a50ef483f3",
+          "digest_header": "sha256:7cc56ef285a8568121537d17b05e72128f01b89c54607b51acf084a50ef483f3"
+        },
+        "pinned_manifest_sha256_verified": true,
+        "image_config": {
+          "status": 200,
+          "pinned_digest": "sha256:e894118949319b479bfc3e16e545cb2f85b7a2194aa86ea9cd4e29538f2b13c3",
+          "sha256_verified": true
+        },
+        "platform": "linux/amd64",
+        "verified_labels": {},
+        "verified_published_version_environment": {
+          "NODE_VERSION": "22.22.0"
+        }
+      },
+      "docker_node_recipe": {
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/nodejs/docker-node/893511202f3e478d6b23e76b5658b93be6e906b7/22/bookworm-slim/Dockerfile",
+        "bytes": 5203,
+        "sha256": "d1c121efaacd67473ec0fa9ca76399d3fc8421b0c5defeeb54f0c6aea5ec19f8",
+        "license": "MIT",
+        "license_evidence": {
+          "bytes": 1119,
+          "sha256": "782e17d54343aa3f6db60430015692b6540089b3ec5b78274981ada2d3c3c423",
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/nodejs/docker-node/893511202f3e478d6b23e76b5658b93be6e906b7/LICENSE"
+        }
+      }
+    }
+  ],
+  "locked_dependencies": {
+    "pins": {
+      "uv.lock": "6db922c9484fdde22a7d364c5ec82f05080016e7a54423beed62c0eb0c57697f",
+      "upstream/sources.lock.json": "2d599cffda604c0afcaafcb87fe51a96c2021a01ac4c1d2dd287883e52f8829c",
+      "upstream/images.lock.json": "6c83fa61b2a2169e801fd6f2d53edafbc09810f3b2a755cea07eeae0a48e4641",
+      "tasks/researchlab-release-review/environment/requirements.lock": "7bfda660693ab4918105a0f25cbf6629fc9bd0d10c3952183baeec0dbb810198"
+    },
+    "fetched_on_build": true,
+    "python_metadata_scope": "Publisher metadata and selected upstream source terms. Every declared lock artifact checksum matched a file checksum in official PyPI version metadata. This did not download all Python artifacts or audit packages inside base images.",
+    "python_versions": [
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENCE",
+          "LICENCE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "aiofile",
+        "publisher_metadata_url": "https://pypi.org/pypi/aiofile/3.12.3/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.12.3"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "aiohappyeyeballs",
+        "publisher_metadata_url": "https://pypi.org/pypi/aiohappyeyeballs/2.7.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "PSF-2.0",
+        "version": "2.7.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0 AND MIT",
+        "license_files": [
+          "LICENSE.txt",
+          "vendor/llhttp/LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "aiohttp",
+        "publisher_metadata_url": "https://pypi.org/pypi/aiohttp/3.14.5/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 125,
+            "matched_publisher_artifacts": 125
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 161,
+            "matched_publisher_artifacts": 161
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.14.5"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "aiosignal",
+        "publisher_metadata_url": "https://pypi.org/pypi/aiosignal/1.4.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Apache 2.0",
+        "version": "1.4.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "alembic",
+        "publisher_metadata_url": "https://pypi.org/pypi/alembic/1.20.1/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.20.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "annotated-doc",
+        "publisher_metadata_url": "https://pypi.org/pypi/annotated-doc/0.0.7/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.0.7"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "annotated-types",
+        "publisher_metadata_url": "https://pypi.org/pypi/annotated-types/0.8.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.8.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "anyio",
+        "publisher_metadata_url": "https://pypi.org/pypi/anyio/4.16.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.16.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "asyncpg",
+        "publisher_metadata_url": "https://pypi.org/pypi/asyncpg/0.32.0/json",
+        "response_status": 200,
+        "scopes": {
+          "ledgerflow_build": {
+            "exact_artifacts": [
+              {
+                "filename": "asyncpg-0.32.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+                "sha256": "54851411bee2aa51a30d0911524201fbb05f82cc0f7c248b140203db637c723d"
+              }
+            ],
+            "locked_artifact_hashes": 1,
+            "matched_publisher_artifacts": 1
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.32.0",
+        "supplemental_upstream_license": {
+          "identifier": "Apache-2.0",
+          "bytes": 11466,
+          "sha256": "d9222d73fdac50992174076efa04f44f6fbcd9d56155a7c7092e98757042a6f6",
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/MagicStack/asyncpg/v0.32.0/LICENSE"
+        }
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "attrs",
+        "publisher_metadata_url": "https://pypi.org/pypi/attrs/26.1.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "26.1.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "beartype",
+        "publisher_metadata_url": "https://pypi.org/pypi/beartype/0.23.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.23.1"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "blinker",
+        "publisher_metadata_url": "https://pypi.org/pypi/blinker/1.9.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.9.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "boto3",
+        "publisher_metadata_url": "https://pypi.org/pypi/boto3/1.44.18/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Apache-2.0",
+        "version": "1.44.18"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "botocore",
+        "publisher_metadata_url": "https://pypi.org/pypi/botocore/1.44.18/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Apache-2.0",
+        "version": "1.44.18"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "cachetools",
+        "publisher_metadata_url": "https://pypi.org/pypi/cachetools/7.3.6/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "7.3.6"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "cachetools",
+        "publisher_metadata_url": "https://pypi.org/pypi/cachetools/8.0.5/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "8.0.5"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "COPYING"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "caio",
+        "publisher_metadata_url": "https://pypi.org/pypi/caio/0.12.10/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 33,
+            "matched_publisher_artifacts": 33
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.12.10"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "certifi",
+        "publisher_metadata_url": "https://pypi.org/pypi/certifi/2026.11.20/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MPL-2.0",
+        "version": "2026.11.20"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT-0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "cffi",
+        "publisher_metadata_url": "https://pypi.org/pypi/cffi/2.1.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 75,
+            "matched_publisher_artifacts": 75
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 100,
+            "matched_publisher_artifacts": 100
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.1.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "charset-normalizer",
+        "publisher_metadata_url": "https://pypi.org/pypi/charset-normalizer/3.5.3/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 124,
+            "matched_publisher_artifacts": 124
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 172,
+            "matched_publisher_artifacts": 172
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "3.5.3"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "click",
+        "publisher_metadata_url": "https://pypi.org/pypi/click/8.5.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "8.5.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "cloudpickle",
+        "publisher_metadata_url": "https://pypi.org/pypi/cloudpickle/3.1.3/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.1.3"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "colorama",
+        "publisher_metadata_url": "https://pypi.org/pypi/colorama/0.4.6/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "",
+        "version": "0.4.6"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "contourpy",
+        "publisher_metadata_url": "https://pypi.org/pypi/contourpy/1.4.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 70,
+            "matched_publisher_artifacts": 70
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.4.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0 OR BSD-3-Clause",
+        "license_files": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "cryptography",
+        "publisher_metadata_url": "https://pypi.org/pypi/cryptography/50.0.2/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 59,
+            "matched_publisher_artifacts": 59
+          }
+        },
+        "short_legacy_license": null,
+        "version": "50.0.2"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0 OR BSD-3-Clause",
+        "license_files": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "cryptography",
+        "publisher_metadata_url": "https://pypi.org/pypi/cryptography/51.0.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 62,
+            "matched_publisher_artifacts": 62
+          }
+        },
+        "short_legacy_license": null,
+        "version": "51.0.1"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": "cb7372e1f27c787510db83fea48ded461cb8f0e0c154017f0b1927371ab06df1",
+        "package": "cycler",
+        "publisher_metadata_url": "https://pypi.org/pypi/cycler/0.12.1/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.12.1"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "cyclopts",
+        "publisher_metadata_url": "https://pypi.org/pypi/cyclopts/5.7.2/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "5.7.2"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE",
+          "NOTICE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "databricks-sdk",
+        "publisher_metadata_url": "https://pypi.org/pypi/databricks-sdk/0.172.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.172.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "dirhash",
+        "publisher_metadata_url": "https://pypi.org/pypi/dirhash/0.5.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "0.5.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "ISC",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "dnspython",
+        "publisher_metadata_url": "https://pypi.org/pypi/dnspython/2.9.2/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.9.2"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "docker",
+        "publisher_metadata_url": "https://pypi.org/pypi/docker/7.2.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "7.2.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "docstring-parser",
+        "publisher_metadata_url": "https://pypi.org/pypi/docstring-parser/0.18.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "0.18.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0 OR GPL-2.0-or-later",
+        "license_files": [
+          "COPYING"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "dulwich",
+        "publisher_metadata_url": "https://pypi.org/pypi/dulwich/0.24.10/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 31,
+            "matched_publisher_artifacts": 31
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.24.10"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: The Unlicense (Unlicense)"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "email-validator",
+        "publisher_metadata_url": "https://pypi.org/pypi/email-validator/2.4.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Unlicense",
+        "version": "2.4.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "exceptiongroup",
+        "publisher_metadata_url": "https://pypi.org/pypi/exceptiongroup/1.3.2/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.3.2"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "fastapi",
+        "publisher_metadata_url": "https://pypi.org/pypi/fastapi/0.165.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.165.1"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "fastmcp",
+        "publisher_metadata_url": "https://pypi.org/pypi/fastmcp/4.2.6/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.2.6"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": "Apache-2.0",
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "fastmcp-slim",
+        "publisher_metadata_url": "https://pypi.org/pypi/fastmcp-slim/4.2.6/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.2.6"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "fastuuid",
+        "publisher_metadata_url": "https://pypi.org/pypi/fastuuid/0.14.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 34,
+            "matched_publisher_artifacts": 34
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.14.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "filelock",
+        "publisher_metadata_url": "https://pypi.org/pypi/filelock/4.3.2/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.3.2"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "flask",
+        "publisher_metadata_url": "https://pypi.org/pypi/flask/3.1.3/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.1.3"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "flask-cors",
+        "publisher_metadata_url": "https://pypi.org/pypi/flask-cors/6.0.5/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "6.0.5"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE",
+          "LICENSE.external"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "fonttools",
+        "publisher_metadata_url": "https://pypi.org/pypi/fonttools/4.69.1/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 65,
+            "matched_publisher_artifacts": 65
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "4.69.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "frozenlist",
+        "publisher_metadata_url": "https://pypi.org/pypi/frozenlist/1.8.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 82,
+            "matched_publisher_artifacts": 82
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 130,
+            "matched_publisher_artifacts": 130
+          }
+        },
+        "short_legacy_license": "Apache-2.0",
+        "version": "1.8.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "fsspec",
+        "publisher_metadata_url": "https://pypi.org/pypi/fsspec/2026.9.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2026.9.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "gitdb",
+        "publisher_metadata_url": "https://pypi.org/pypi/gitdb/4.0.12/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "BSD License",
+        "version": "4.0.12"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE",
+          "AUTHORS"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "gitpython",
+        "publisher_metadata_url": "https://pypi.org/pypi/gitpython/3.2.1/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "BSD-3-Clause",
+        "version": "3.2.1"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "google-auth",
+        "publisher_metadata_url": "https://pypi.org/pypi/google-auth/2.63.3/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Apache 2.0",
+        "version": "2.63.3"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "graphene",
+        "publisher_metadata_url": "https://pypi.org/pypi/graphene/3.4.3/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "3.4.3"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "graphql-core",
+        "publisher_metadata_url": "https://pypi.org/pypi/graphql-core/3.2.14/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT license",
+        "version": "3.2.14"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "graphql-relay",
+        "publisher_metadata_url": "https://pypi.org/pypi/graphql-relay/3.2.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "3.2.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "ISC",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "griffelib",
+        "publisher_metadata_url": "https://pypi.org/pypi/griffelib/2.4.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.4.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "gunicorn",
+        "publisher_metadata_url": "https://pypi.org/pypi/gunicorn/26.2.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "26.2.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "h11",
+        "publisher_metadata_url": "https://pypi.org/pypi/h11/0.16.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "0.16.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "h2",
+        "publisher_metadata_url": "https://pypi.org/pypi/h2/4.4.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.4.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "harbor",
+        "publisher_metadata_url": "https://pypi.org/pypi/harbor/0.28.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.28.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "harbor-framework-client",
+        "publisher_metadata_url": "https://pypi.org/pypi/harbor-framework-client/0.3.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.3.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "hf-xet",
+        "publisher_metadata_url": "https://pypi.org/pypi/hf-xet/1.8.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 17,
+            "matched_publisher_artifacts": 17
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.8.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "hpack",
+        "publisher_metadata_url": "https://pypi.org/pypi/hpack/4.2.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.2.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "httpcore",
+        "publisher_metadata_url": "https://pypi.org/pypi/httpcore/1.0.9/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.0.9"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "httpcore2",
+        "publisher_metadata_url": "https://pypi.org/pypi/httpcore2/2.18.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.18.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "httpx",
+        "publisher_metadata_url": "https://pypi.org/pypi/httpx/0.29.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.29.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "httpx2",
+        "publisher_metadata_url": "https://pypi.org/pypi/httpx2/2.18.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.18.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "httpx2-jsfetch",
+        "publisher_metadata_url": "https://pypi.org/pypi/httpx2-jsfetch/1.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "huey",
+        "publisher_metadata_url": "https://pypi.org/pypi/huey/3.5.4/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.5.4",
+        "supplemental_upstream_license": {
+          "identifier": "MIT",
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/coleifer/huey/3.5.4/LICENSE",
+          "bytes": 1058,
+          "sha256": "a4b2c19135a1e6a43b661f5d817e28dc3f28b621ff969d870e47eb98adcd3250"
+        }
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "huggingface-hub",
+        "publisher_metadata_url": "https://pypi.org/pypi/huggingface-hub/2.6.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Apache-2.0",
+        "version": "2.6.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": "37a1ff73ba253a041eb36695ec6f6a59615e713181ae0dc6fe92d4c2b4a7c158",
+        "package": "hyperframe",
+        "publisher_metadata_url": "https://pypi.org/pypi/hyperframe/6.1.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "6.1.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "idna",
+        "publisher_metadata_url": "https://pypi.org/pypi/idna/3.21/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.21"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "importlib-metadata",
+        "publisher_metadata_url": "https://pypi.org/pypi/importlib-metadata/10.2.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "10.2.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "importlib-metadata",
+        "publisher_metadata_url": "https://pypi.org/pypi/importlib-metadata/8.9.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "8.9.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "itsdangerous",
+        "publisher_metadata_url": "https://pypi.org/pypi/itsdangerous/2.2.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.2.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "jinja2",
+        "publisher_metadata_url": "https://pypi.org/pypi/jinja2/3.1.6/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.1.6"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "jiter",
+        "publisher_metadata_url": "https://pypi.org/pypi/jiter/0.19.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 91,
+            "matched_publisher_artifacts": 91
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.19.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "jmespath",
+        "publisher_metadata_url": "https://pypi.org/pypi/jmespath/1.1.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "1.1.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "joblib",
+        "publisher_metadata_url": "https://pypi.org/pypi/joblib/1.6.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.6.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "joserfc",
+        "publisher_metadata_url": "https://pypi.org/pypi/joserfc/1.8.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "BSD-3-Clause",
+        "version": "1.8.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "jsonref",
+        "publisher_metadata_url": "https://pypi.org/pypi/jsonref/1.1.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "1.1.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "COPYING"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "jsonschema",
+        "publisher_metadata_url": "https://pypi.org/pypi/jsonschema/4.26.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.26.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "jsonschema-path",
+        "publisher_metadata_url": "https://pypi.org/pypi/jsonschema-path/0.5.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Apache-2.0",
+        "version": "0.5.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "COPYING"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "jsonschema-specifications",
+        "publisher_metadata_url": "https://pypi.org/pypi/jsonschema-specifications/2025.9.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2025.9.1"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": "19d83466d386270c9bf7f7c4b642cc1ab1058e0f460889ee67477d0464ec046a",
+        "package": "kiwisolver",
+        "publisher_metadata_url": "https://pypi.org/pypi/kiwisolver/1.5.1/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 141,
+            "matched_publisher_artifacts": 141
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.5.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "lazy-importer",
+        "publisher_metadata_url": "https://pypi.org/pypi/lazy-importer/0.1.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.1.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "litellm",
+        "publisher_metadata_url": "https://pypi.org/pypi/litellm/1.112.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 8,
+            "matched_publisher_artifacts": 8
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.112.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "mako",
+        "publisher_metadata_url": "https://pypi.org/pypi/mako/1.4.3/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.4.3"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE",
+          "LICENSE.markdown-it"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "markdown-it-py",
+        "publisher_metadata_url": "https://pypi.org/pypi/markdown-it-py/4.3.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.3.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "markupsafe",
+        "publisher_metadata_url": "https://pypi.org/pypi/markupsafe/3.0.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 106,
+            "matched_publisher_artifacts": 106
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 151,
+            "matched_publisher_artifacts": 151
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.0.4"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": "0f0751bd95a7c5f9e9199193e22e79b3e1de08d5c444aabec225a4b8313735cd",
+        "package": "matplotlib",
+        "publisher_metadata_url": "https://pypi.org/pypi/matplotlib/3.11.2/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 53,
+            "matched_publisher_artifacts": 53
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.11.2"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "mcp",
+        "publisher_metadata_url": "https://pypi.org/pypi/mcp/2.3.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "2.3.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "mcp-types",
+        "publisher_metadata_url": "https://pypi.org/pypi/mcp-types/2.3.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "2.3.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "mdurl",
+        "publisher_metadata_url": "https://pypi.org/pypi/mdurl/0.1.2/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "",
+        "version": "0.1.2"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": "7cfdeab2846256c82c6e4b3f53b882cd71cc17bfd0778d0b9fd671357d6f212b",
+        "package": "mlflow",
+        "publisher_metadata_url": "https://pypi.org/pypi/mlflow/3.18.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.18.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": "7cfdeab2846256c82c6e4b3f53b882cd71cc17bfd0778d0b9fd671357d6f212b",
+        "package": "mlflow-skinny",
+        "publisher_metadata_url": "https://pypi.org/pypi/mlflow-skinny/3.18.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.18.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": "7cfdeab2846256c82c6e4b3f53b882cd71cc17bfd0778d0b9fd671357d6f212b",
+        "package": "mlflow-tracing",
+        "publisher_metadata_url": "https://pypi.org/pypi/mlflow-tracing/3.18.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.18.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "multidict",
+        "publisher_metadata_url": "https://pypi.org/pypi/multidict/7.2.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 131,
+            "matched_publisher_artifacts": 131
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 151,
+            "matched_publisher_artifacts": 151
+          }
+        },
+        "short_legacy_license": null,
+        "version": "7.2.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "narwhals",
+        "publisher_metadata_url": "https://pypi.org/pypi/narwhals/2.30.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.30.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "license_files": [
+          "LICENSE.txt",
+          "numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "numpy/_core/src/highway/LICENSE",
+          "numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "numpy/_core/src/umath/svml/LICENSE",
+          "numpy/fft/pocketfft/LICENSE.md",
+          "numpy/linalg/lapack_lite/LICENSE.txt",
+          "numpy/ma/LICENSE",
+          "numpy/random/LICENSE.md",
+          "numpy/random/src/distributions/LICENSE.md",
+          "numpy/random/src/mt19937/LICENSE.md",
+          "numpy/random/src/pcg64/LICENSE.md",
+          "numpy/random/src/philox/LICENSE.md",
+          "numpy/random/src/sfc64/LICENSE.md",
+          "numpy/random/src/splitmix64/LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "numpy",
+        "publisher_metadata_url": "https://pypi.org/pypi/numpy/2.5.5/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 66,
+            "matched_publisher_artifacts": 66
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.5.5"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "openai",
+        "publisher_metadata_url": "https://pypi.org/pypi/openai/3.63.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.63.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "openapi-pydantic",
+        "publisher_metadata_url": "https://pypi.org/pypi/openapi-pydantic/0.6.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "0.6.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "opentelemetry-api",
+        "publisher_metadata_url": "https://pypi.org/pypi/opentelemetry-api/1.45.3/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.45.3"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "opentelemetry-proto",
+        "publisher_metadata_url": "https://pypi.org/pypi/opentelemetry-proto/1.45.3/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.45.3"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "opentelemetry-sdk",
+        "publisher_metadata_url": "https://pypi.org/pypi/opentelemetry-sdk/1.45.3/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.45.3"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "opentelemetry-semantic-conventions",
+        "publisher_metadata_url": "https://pypi.org/pypi/opentelemetry-semantic-conventions/0.66b3/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.66b3"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0 OR BSD-2-Clause",
+        "license_files": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "packaging",
+        "publisher_metadata_url": "https://pypi.org/pypi/packaging/26.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "26.4"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE",
+          "LICENSES/BOTTLENECK_LICENCE",
+          "LICENSES/DATEUTIL_LICENSE",
+          "LICENSES/HAVEN_LICENSE",
+          "LICENSES/HAVEN_MIT",
+          "LICENSES/KLIB_LICENSE",
+          "LICENSES/MUSL_LICENSE",
+          "LICENSES/NUMPY_LICENSE",
+          "LICENSES/PACKAGING_LICENSE",
+          "LICENSES/PSF_LICENSE",
+          "LICENSES/PYPERCLIP_LICENSE",
+          "LICENSES/PYUPGRADE_LICENSE",
+          "LICENSES/SAS7BDAT_LICENSE",
+          "LICENSES/STATSBASE_JL_LICENSE",
+          "LICENSES/ULTRAJSON_LICENSE",
+          "LICENSES/XSIMD_LICENSE",
+          "subprojects/fast_float-8.2.10/LICENSE-APACHE",
+          "subprojects/fast_float-8.2.10/LICENSE-BOOST",
+          "subprojects/fast_float-8.2.10/LICENSE-MIT"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pandas",
+        "publisher_metadata_url": "https://pypi.org/pypi/pandas/3.1.2/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 58,
+            "matched_publisher_artifacts": 58
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.1.2"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pathable",
+        "publisher_metadata_url": "https://pypi.org/pypi/pathable/0.6.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Apache-2.0",
+        "version": "0.6.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pathspec",
+        "publisher_metadata_url": "https://pypi.org/pypi/pathspec/1.1.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.1.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT-CMU",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pillow",
+        "publisher_metadata_url": "https://pypi.org/pypi/pillow/13.0.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 83,
+            "matched_publisher_artifacts": 83
+          }
+        },
+        "short_legacy_license": null,
+        "version": "13.0.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "platformdirs",
+        "publisher_metadata_url": "https://pypi.org/pypi/platformdirs/4.14.9/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.14.9"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "prettytable",
+        "publisher_metadata_url": "https://pypi.org/pypi/prettytable/3.19.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.19.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE",
+          "NOTICE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "propcache",
+        "publisher_metadata_url": "https://pypi.org/pypi/propcache/0.5.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 104,
+            "matched_publisher_artifacts": 104
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 138,
+            "matched_publisher_artifacts": 138
+          }
+        },
+        "short_legacy_license": "Apache-2.0",
+        "version": "0.5.4"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "protobuf",
+        "publisher_metadata_url": "https://pypi.org/pypi/protobuf/7.36.2/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 8,
+            "matched_publisher_artifacts": 8
+          }
+        },
+        "short_legacy_license": "3-Clause BSD License",
+        "version": "7.36.2"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: GNU Library or Lesser General Public License (LGPL)"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "psycopg2-binary",
+        "publisher_metadata_url": "https://pypi.org/pypi/psycopg2-binary/2.9.13/json",
+        "response_status": 200,
+        "scopes": {
+          "ledgerflow_and_tenantcloud_build": {
+            "exact_artifacts": [
+              {
+                "filename": "psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+                "sha256": "e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60"
+              }
+            ],
+            "locked_artifact_hashes": 1,
+            "matched_publisher_artifacts": 1
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 67,
+            "matched_publisher_artifacts": 67
+          }
+        },
+        "short_legacy_license": "LGPL with exceptions",
+        "version": "2.9.13",
+        "supplemental_upstream_license": {
+          "identifier": "LGPL-3.0-or-later with upstream OpenSSL exception and options specified per file",
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/psycopg/psycopg2/2.9.13/LICENSE",
+          "bytes": 2238,
+          "sha256": "9614b85dfc9a72c5b2ca33144c1d7e1ed3b1c297459d9fb28a6a5762c2e8d71b"
+        }
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "py-key-value-aio",
+        "publisher_metadata_url": "https://pypi.org/pypi/py-key-value-aio/0.5.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.5.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE.txt",
+          "NOTICE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pyarrow",
+        "publisher_metadata_url": "https://pypi.org/pypi/pyarrow/26.0.1/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 50,
+            "matched_publisher_artifacts": 50
+          }
+        },
+        "short_legacy_license": null,
+        "version": "26.0.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE.rst"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pyasn1",
+        "publisher_metadata_url": "https://pypi.org/pypi/pyasn1/0.6.5/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "BSD-2-Clause",
+        "version": "0.6.5"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pyasn1-modules",
+        "publisher_metadata_url": "https://pypi.org/pypi/pyasn1-modules/0.4.2/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "BSD",
+        "version": "0.4.2"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pycparser",
+        "publisher_metadata_url": "https://pypi.org/pypi/pycparser/3.12/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.12"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pydantic",
+        "publisher_metadata_url": "https://pypi.org/pypi/pydantic/2.14.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.14.4"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pydantic-core",
+        "publisher_metadata_url": "https://pypi.org/pypi/pydantic-core/2.50.5/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 99,
+            "matched_publisher_artifacts": 99
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 140,
+            "matched_publisher_artifacts": 140
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.50.5"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pydantic-settings",
+        "publisher_metadata_url": "https://pypi.org/pypi/pydantic-settings/2.16.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.16.4"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-2-Clause",
+        "license_files": [
+          "AUTHORS",
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pygments",
+        "publisher_metadata_url": "https://pypi.org/pypi/pygments/2.21.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.21.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE",
+          "AUTHORS.rst"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pyjwt",
+        "publisher_metadata_url": "https://pypi.org/pypi/pyjwt/2.15.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.15.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pyparsing",
+        "publisher_metadata_url": "https://pypi.org/pypi/pyparsing/3.3.3/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.3.3"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE.txt",
+          "AUTHORS.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pyperclip",
+        "publisher_metadata_url": "https://pypi.org/pypi/pyperclip/1.11.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "BSD",
+        "version": "1.11.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License",
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "python-dateutil",
+        "publisher_metadata_url": "https://pypi.org/pypi/python-dateutil/2.9.0.post0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Dual License",
+        "version": "2.9.0.post0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "python-dotenv",
+        "publisher_metadata_url": "https://pypi.org/pypi/python-dotenv/1.2.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "BSD-3-Clause",
+        "version": "1.2.4"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "python-multipart",
+        "publisher_metadata_url": "https://pypi.org/pypi/python-multipart/0.0.34/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.0.34"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "adodbapi/license.txt",
+          "com/License.txt",
+          "pythonwin/License.txt",
+          "pythonwin/Scintilla/License.txt",
+          "pythonwin/pywin/idle/LICENSE.txt",
+          "win32/License.txt",
+          "com/win32comext/mapi/src/MAPIStubLibrary/LICENSE",
+          "isapi/README.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pywin32",
+        "publisher_metadata_url": "https://pypi.org/pypi/pywin32/312/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 12,
+            "matched_publisher_artifacts": 12
+          }
+        },
+        "short_legacy_license": "PSF",
+        "version": "312"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "pyyaml",
+        "publisher_metadata_url": "https://pypi.org/pypi/pyyaml/6.0.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 57,
+            "matched_publisher_artifacts": 57
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 75,
+            "matched_publisher_artifacts": 75
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "6.0.4"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "COPYING"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "referencing",
+        "publisher_metadata_url": "https://pypi.org/pypi/referencing/0.37.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.37.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0 AND CNRI-Python",
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "regex",
+        "publisher_metadata_url": "https://pypi.org/pypi/regex/2026.12.2/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 97,
+            "matched_publisher_artifacts": 97
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2026.12.2"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE",
+          "NOTICE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "requests",
+        "publisher_metadata_url": "https://pypi.org/pypi/requests/2.34.2/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Apache-2.0",
+        "version": "2.34.2"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "rich",
+        "publisher_metadata_url": "https://pypi.org/pypi/rich/15.0.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "15.0.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE",
+          "rich_rst/_vendor/LICENSES.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "rich-rst",
+        "publisher_metadata_url": "https://pypi.org/pypi/rich-rst/2.2.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.2.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "rpds-py",
+        "publisher_metadata_url": "https://pypi.org/pypi/rpds-py/2026.9.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 101,
+            "matched_publisher_artifacts": 101
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2026.9.1"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "s3transfer",
+        "publisher_metadata_url": "https://pypi.org/pypi/s3transfer/0.19.3/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "Apache License 2.0",
+        "version": "0.19.3"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "scantree",
+        "publisher_metadata_url": "https://pypi.org/pypi/scantree/0.0.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "0.0.4"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "COPYING"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "scikit-learn",
+        "publisher_metadata_url": "https://pypi.org/pypi/scikit-learn/1.9.1/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 43,
+            "matched_publisher_artifacts": 43
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.9.1"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": "b63d03a68fb79b74e34eac12de35a9f347861eafd7526ac3192d13e53f57e086",
+        "package": "scipy",
+        "publisher_metadata_url": "https://pypi.org/pypi/scipy/1.18.1/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 61,
+            "matched_publisher_artifacts": 61
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.18.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "semver",
+        "publisher_metadata_url": "https://pypi.org/pypi/semver/3.2.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.2.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: ISC License (ISCL)"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "shellingham",
+        "publisher_metadata_url": "https://pypi.org/pypi/shellingham/1.5.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "ISC License",
+        "version": "1.5.4"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "shortuuid",
+        "publisher_metadata_url": "https://pypi.org/pypi/shortuuid/1.0.13/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "BSD-3-Clause",
+        "version": "1.0.13"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "six",
+        "publisher_metadata_url": "https://pypi.org/pypi/six/1.17.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "1.17.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "skops",
+        "publisher_metadata_url": "https://pypi.org/pypi/skops/0.16.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.16.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "smmap",
+        "publisher_metadata_url": "https://pypi.org/pypi/smmap/5.0.3/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "BSD-3-Clause",
+        "version": "5.0.3"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License",
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "sniffio",
+        "publisher_metadata_url": "https://pypi.org/pypi/sniffio/1.3.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT OR Apache-2.0",
+        "version": "1.3.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE",
+          "AUTHORS"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "sqlalchemy",
+        "publisher_metadata_url": "https://pypi.org/pypi/sqlalchemy/2.1.9/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 72,
+            "matched_publisher_artifacts": 72
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.1.9"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "AUTHORS",
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "sqlparse",
+        "publisher_metadata_url": "https://pypi.org/pypi/sqlparse/0.6.1/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.6.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE",
+          "AUTHORS"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "sse-starlette",
+        "publisher_metadata_url": "https://pypi.org/pypi/sse-starlette/3.7.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.7.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "starlette",
+        "publisher_metadata_url": "https://pypi.org/pypi/starlette/1.10.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "1.10.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "Apache-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "tenacity",
+        "publisher_metadata_url": "https://pypi.org/pypi/tenacity/9.2.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "9.2.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "threadpoolctl",
+        "publisher_metadata_url": "https://pypi.org/pypi/threadpoolctl/3.8.0/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.8.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": "ac016229660f7b415fa45f08ee2c58ab110a789ad27e77a972c69896d4114d35",
+        "package": "tiktoken",
+        "publisher_metadata_url": "https://pypi.org/pypi/tiktoken/0.14.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 43,
+            "matched_publisher_artifacts": 43
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.14.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "tinydb",
+        "publisher_metadata_url": "https://pypi.org/pypi/tinydb/4.9.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.9.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "tokenizers",
+        "publisher_metadata_url": "https://pypi.org/pypi/tokenizers/0.23.3/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 24,
+            "matched_publisher_artifacts": 24
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.23.3"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "toml",
+        "publisher_metadata_url": "https://pypi.org/pypi/toml/0.10.2/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "0.10.2"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENCE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "tqdm",
+        "publisher_metadata_url": "https://pypi.org/pypi/tqdm/4.70.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MPL-2.0 AND MIT",
+        "version": "4.70.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "truststore",
+        "publisher_metadata_url": "https://pypi.org/pypi/truststore/0.10.5/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.10.5"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": null,
+        "long_legacy_license_sha256": null,
+        "package": "tuspy",
+        "publisher_metadata_url": "https://pypi.org/pypi/tuspy/1.1.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "1.1.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "typer",
+        "publisher_metadata_url": "https://pypi.org/pypi/typer/0.29.3/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.29.3"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "PSF-2.0",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "typing-extensions",
+        "publisher_metadata_url": "https://pypi.org/pypi/typing-extensions/4.16.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.16.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "typing-inspection",
+        "publisher_metadata_url": "https://pypi.org/pypi/typing-inspection/0.4.5/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.4.5"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "uncalled-for",
+        "publisher_metadata_url": "https://pypi.org/pypi/uncalled-for/0.6.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.6.4"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "urllib3",
+        "publisher_metadata_url": "https://pypi.org/pypi/urllib3/2.8.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "2.8.0"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.md"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "uvicorn",
+        "publisher_metadata_url": "https://pypi.org/pypi/uvicorn/0.55.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.55.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "watchfiles",
+        "publisher_metadata_url": "https://pypi.org/pypi/watchfiles/1.3.0/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 29,
+            "matched_publisher_artifacts": 29
+          }
+        },
+        "short_legacy_license": "MIT",
+        "version": "1.3.0"
+      },
+      {
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "wcwidth",
+        "publisher_metadata_url": "https://pypi.org/pypi/wcwidth/0.9.6/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 29,
+            "matched_publisher_artifacts": 29
+          }
+        },
+        "short_legacy_license": null,
+        "version": "0.9.6"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "websockets",
+        "publisher_metadata_url": "https://pypi.org/pypi/websockets/17.4/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 128,
+            "matched_publisher_artifacts": 128
+          }
+        },
+        "short_legacy_license": null,
+        "version": "17.4"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "BSD-3-Clause",
+        "license_files": [
+          "LICENSE.txt"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "werkzeug",
+        "publisher_metadata_url": "https://pypi.org/pypi/werkzeug/3.1.9/json",
+        "response_status": 200,
+        "scopes": {
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "3.1.9"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": null,
+        "license_files": [
+          "LICENSE",
+          "NOTICE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "yarl",
+        "publisher_metadata_url": "https://pypi.org/pypi/yarl/1.25.1/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 104,
+            "matched_publisher_artifacts": 104
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 138,
+            "matched_publisher_artifacts": 138
+          }
+        },
+        "short_legacy_license": "Apache-2.0",
+        "version": "1.25.1"
+      },
+      {
+        "license_classifiers": [],
+        "license_expression": "MIT",
+        "license_files": [
+          "LICENSE"
+        ],
+        "long_legacy_license_sha256": null,
+        "package": "zipp",
+        "publisher_metadata_url": "https://pypi.org/pypi/zipp/4.1.2/json",
+        "response_status": 200,
+        "scopes": {
+          "maintainer_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          },
+          "researchlab_build_lock": {
+            "exact_artifacts": [],
+            "locked_artifact_hashes": 2,
+            "matched_publisher_artifacts": 2
+          }
+        },
+        "short_legacy_license": null,
+        "version": "4.1.2"
+      }
+    ],
+    "pgjdbc": {
+      "version": "42.7.15",
+      "license_identifier": "BSD-2-Clause",
+      "official_license_page": "https://jdbc.postgresql.org/license/",
+      "exact_source_license": {
+        "bytes": 1321,
+        "sha256": "5be1f67a4d62692cc2fc8b81a71088943fc4c1462bd76fd2f04bc0e965ca6d53",
+        "status": 200,
+        "url": "https://raw.githubusercontent.com/pgjdbc/pgjdbc/REL42.7.15/LICENSE"
+      },
+      "archive_contains_jar": false,
+      "retained_checksum_evidence_method": "Streamed official Maven artifact into memory, hashed bytes and read embedded license filenames. The artifact was never executed or written to disk.",
+      "source_url": "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/42.7.15/postgresql-42.7.15.jar",
+      "status": 200,
+      "bytes": 1223422,
+      "sha256": "9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881",
+      "declared_license_files": [
+        "META-INF/LICENSE",
+        "META-INF/licenses/com.ongres.scram/scram-client-3.2/META-INF/LICENSE",
+        "META-INF/licenses/com.ongres.scram/scram-common-3.2/META-INF/LICENSE",
+        "META-INF/licenses/com.ongres.stringprep/saslprep-2.2/META-INF/LICENSE",
+        "META-INF/licenses/com.ongres.stringprep/stringprep-2.2/META-INF/LICENSE"
+      ],
+      "task_pin_matches": true
+    }
+  }
+}

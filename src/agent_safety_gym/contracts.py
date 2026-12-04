@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from jsonschema import Draft202012Validator, FormatChecker
+from jsonschema.protocols import Validator
 from referencing import Registry, Resource
 
 
@@ -14,7 +15,7 @@ def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"), parse_constant=reject_constant)
 
 
-def schema_validators(directory: Path) -> dict[str, Draft202012Validator]:
+def schema_validators(directory: Path) -> dict[str, Validator]:
     schemas = {}
     registry = Registry()
     for path in sorted(directory.rglob("*.schema.json")):

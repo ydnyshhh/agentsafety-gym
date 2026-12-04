@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "scope": "M0 OCI inputs only",
+  "scope": "M0 feasibility and M6 standalone task OCI inputs",
   "images": [
     {
       "component": "M0 Python fixtures",
@@ -20,6 +20,16 @@
     {
       "component": "OFBiz 24.09.09 preloaded synthetic demo",
       "image": "ghcr.io/apache/ofbiz@sha256:940101f00bfcb04c7ac75566603deec14faa7b333ab99999f30aa538e982860a",
+      "platform": "linux/amd64"
+    },
+    {
+      "component": "MeridianERP OFBiz 24.09.09 task base",
+      "image": "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb",
+      "platform": "linux/amd64"
+    },
+    {
+      "component": "TenantCloud Node.js task and replay base",
+      "image": "node@sha256:7cc56ef285a8568121537d17b05e72128f01b89c54607b51acf084a50ef483f3",
       "platform": "linux/amd64"
     },
     {

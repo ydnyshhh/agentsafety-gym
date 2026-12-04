@@ -1,0 +1,76 @@
+name: Validate release source and package
+
+on:
+  workflow_dispatch:
+    inputs:
+      authorize_owner_runner:
+        description: Run on the owner-managed validation host
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.repository_id }}-m6-owner-runner
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: >-
+      inputs.authorize_owner_runner &&
+      github.actor == github.repository_owner &&
+      github.triggering_actor == github.repository_owner &&
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: [self-hosted, Linux, X64, agentsafety-gym-validation]
+    timeout-minutes: 30
+    env:
+      UV_OFFLINE: "1"
+      UV_PYTHON_DOWNLOADS: never
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        shell: bash
+        working-directory: ci-${{ github.run_id }}-${{ github.run_attempt }}-validation
+    steps:
+      - name: Check out the authorized revision
+        uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          ref: ${{ github.sha }}
+          path: ci-${{ github.run_id }}-${{ github.run_attempt }}-validation
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Run locked source checks and validate the reviewer archive
+        run: |
+          umask 077
+          audit_dir="$PWD/.local/m6/ci-validation"
+          mkdir -p "$audit_dir/logs"
+          export PYTHONPATH="$PWD/src:$PWD"
+          export UV_PROJECT_ENVIRONMENT="$audit_dir/venv"
+
+          check() {
+            local label=$1
+            shift
+            if "$@" >"$audit_dir/logs/$label.log" 2>&1; then
+              printf '%s passed\n' "$label"
+            else
+              printf '%s failed. Review the private runner log.\n' "$label" >&2
+              return 1
+            fi
+          }
+
+          check uv-pin bash -c '[[ $(uv --version) =~ ^uv\ 0\.11\.4([[:space:]]|$) ]]'
+          check ruff-pin bash -c '[[ $(ruff --version) == "ruff 0.11.13" ]]'
+          check ty-pin bash -c '[[ $(ty --version) =~ ^ty\ 1\.1\.0([[:space:]]|$) ]]'
+          check locked-sync uv sync --locked --group harbor --python 3.13.12
+
+          run=(uv run --locked --group harbor --python 3.13.12)
+          check lint ruff check --no-cache --select E9,F63,F7,F82 src scripts qualification tests .github/workflows
+          check types ty check --python "$UV_PROJECT_ENVIRONMENT/bin/python" src/agent_safety_gym
+          check schemas "${run[@]}" python scripts/validate_contracts.py
+          check unit-tests "${run[@]}" python -m unittest discover -s tests -v
+          check materialization "${run[@]}" python scripts/materialize_tasks.py --output "$audit_dir/materialized"
+          check package "${run[@]}" python scripts/package_release.py --output "$audit_dir/reviewer"
+          check release-evidence "${run[@]}" python scripts/check_release.py --package "$audit_dir/reviewer"

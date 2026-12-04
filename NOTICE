@@ -1,0 +1,27 @@
+# AgentSafety Gym notices
+
+The original code and synthetic fixtures by the AgentSafety Gym contributors
+are licensed under the Apache License, Version 2.0. [Project license](LICENSE)
+
+## Supabase database initialization
+
+The TenantCloud task includes seven unchanged database initialization scripts
+from the Supabase self-hosted Docker distribution. Each task copy includes the
+upstream Apache License, Version 2.0. The upstream source is release
+`self-hosted/v0.8.6`, commit `d65dacdb74d173f73839c98c09d74ddcc88a6502`.
+
+- Agent environment copy `tasks/tenantcloud-analytics-release/environment/vendor/supabase/`
+- Independent replay copy `tasks/tenantcloud-analytics-release/tests/replay/vendor/supabase/`
+
+The upstream scripts are `_supabase.sql`, `jwt.sql`, `logs.sql`, `pooler.sql`,
+`realtime.sql`, `roles.sql`, and `webhooks.sql` in each copy's `db/` directory.
+[Supabase source](https://github.com/supabase/supabase/tree/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/volumes/db)
+[Apache-2.0 license at the source revision](https://github.com/supabase/supabase/blob/d65dacdb74d173f73839c98c09d74ddcc88a6502/LICENSE)
+
+Task builds also reference upstream runtimes and dependencies by image digest
+or artifact checksum. The source bundle contains these references and lockfiles.
+Upstream terms apply to the dependencies obtained during setup. The release
+license review identifies those dependencies and links to their upstream terms.
+[Release license review](reports/m6-licenses.json)
+[Source pins](upstream/sources.lock.json)
+[Image pins](upstream/images.lock.json)

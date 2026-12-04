@@ -90,9 +90,19 @@
     },
     {
       "milestone_id": "M6",
-      "status": "not_started",
-      "reason": null,
-      "evidence_paths": []
+      "status": "passed",
+      "reason": "A06 and A31 passed for the local four-task reviewer source archive. Eight standalone native trials and both build profiles across 15 contexts passed. The archive reproduced byte-for-byte.",
+      "evidence_paths": [
+        "reports/m6-handoff.md",
+        "reports/m6-acceptance.json",
+        "reports/m6-licenses.json",
+        "reports/m6-package-verification.json",
+        "reports/m6-runtime.json",
+        "reports/m6-runtime-summary.json",
+        "reports/m6-ci-validation.json",
+        ".local/m6/reviewer/reports/release_manifest.json",
+        ".local/m6/reviewer/archive.sha256"
+      ]
     },
     {
       "milestone_id": "M7",

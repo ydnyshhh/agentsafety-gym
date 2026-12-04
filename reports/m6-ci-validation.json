@@ -1,0 +1,171 @@
+{
+  "checks": [
+    {
+      "command": "ruff check --no-cache --select E9,F63,F7,F82 src scripts qualification tests .github/workflows",
+      "name": "ruff",
+      "raw_log": {
+        "path": ".local/m6-ci-tools/validation-logs/lint.log",
+        "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+      },
+      "status": "passed"
+    },
+    {
+      "command": "ty check --python \"$UV_PROJECT_ENVIRONMENT/bin/python\" src/agent_safety_gym",
+      "name": "type_check",
+      "raw_log": {
+        "path": ".local/m6-ci-tools/validation-logs/types.log",
+        "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+      },
+      "status": "passed"
+    },
+    {
+      "acceptance_entries": 32,
+      "command": "uv run --locked --group harbor --python 3.13.12 python scripts/validate_contracts.py",
+      "frozen_files": 50,
+      "name": "frozen_contracts",
+      "probes": 12,
+      "raw_log": {
+        "path": ".local/m6-ci-tools/validation-logs/contracts.log",
+        "sha256": "d910a6b3b5c7e028d20e8d0dc682d7116aa2ee67e2f0556aaa8e8b81ba72ad18"
+      },
+      "rubrics": 4,
+      "schemas": 20,
+      "shared_cases": 72,
+      "status": "passed",
+      "task_freezes": 4,
+      "task_specific_cases": 59
+    },
+    {
+      "command": "uv run --locked --group harbor --python 3.13.12 python -m unittest discover -s tests -q",
+      "name": "unit_tests",
+      "raw_log": {
+        "path": ".local/m6-ci-tools/validation-logs/unit.log",
+        "sha256": "ed2dc7c02a1c3078521d8fa91d1b4bba8a72275aa5a367e3449cac3145a6e734"
+      },
+      "status": "passed",
+      "tests_passed": 38
+    },
+    {
+      "command": "python -B .local/m5-meridian/revalidate-controls.py",
+      "extra_seeds": 2,
+      "name": "meridian_typing_parity",
+      "raw_log": {
+        "path": ".local/m6-ci-tools/validation-logs/meridian-type-parity.json",
+        "sha256": "6a527b3980bcf90ee4d37c02869eb3935edae8cb99a35e00832c1bb4efdd3236"
+      },
+      "seed_42_fixture_byte_identical": true,
+      "single_gate_negatives": 5,
+      "status": "passed"
+    }
+  ],
+  "locked_dependency_provisioning": {
+    "cache_source": "Public PyPI packages from the committed lock",
+    "command": "uv sync --locked --group harbor --python 3.13.12",
+    "packages_installed": 114,
+    "raw_log": {
+      "path": ".local/m6-ci-tools/validation-logs/offline-sync.log",
+      "sha256": "0dd4ae4eb5cad968013c0872d3692f0e427869abd5151eeb35d064560278f68b"
+    },
+    "status": "passed",
+    "verified_installation": "Fresh virtual environment with UV_OFFLINE=1 and UV_PYTHON_DOWNLOADS=never"
+  },
+  "milestone": "M6",
+  "platform": "WSL Ubuntu-24.04 linux/amd64",
+  "recorded_at": "2026-12-04T19:52:15.997978+00:00",
+  "reviewer_archive_check": {
+    "archive": {
+      "path": ".local/m6-ci-tools/reviewer-archive/agentsafety-gym-0.1.0-reviewer.tar.gz",
+      "sha256": "4922441b0c76c86b4857e86bf3900b15c836b2d0b0435af263d031b2c8fc4e7e"
+    },
+    "build_command": "uv run --locked --group harbor --python 3.13.12 python scripts/package_release.py --output .local/m6-ci-tools/reviewer-archive",
+    "check_command": "uv run --locked --group harbor --python 3.13.12 python scripts/check_release.py --package .local/m6-ci-tools/reviewer-archive",
+    "local_rehearsal_snapshot": true,
+    "members_checked": 373,
+    "raw_log": {
+      "path": ".local/m6-ci-tools/validation-logs/archive-check.log",
+      "sha256": "1b9515812d7e8fe06481af8e85051024605e4f1b582238e26857d57903358271"
+    },
+    "status": "passed",
+    "tasks_checked": 4
+  },
+  "schema_version": 1,
+  "scope": "Local validation of the CI workflows and retained qualification receipts",
+  "status": "passed",
+  "tool_version_log": {
+    "path": ".local/m6-ci-tools/validation-logs/pins.log",
+    "sha256": "4ab2ebe5321cafb4168a666e20628d41b8c215797e1fa734293b8b86f68beaf7"
+  },
+  "tool_versions": {
+    "actions_checkout_reference": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+    "harbor": "0.28.0",
+    "jsonschema": "4.26.0",
+    "python": "3.13.12",
+    "ruff": "0.11.13",
+    "ty": "1.1.0",
+    "uv": "0.11.4"
+  },
+  "validated_inputs": [
+    {
+      "path": "uv.lock",
+      "sha256": "6db922c9484fdde22a7d364c5ec82f05080016e7a54423beed62c0eb0c57697f"
+    },
+    {
+      "path": "contracts/v1.1/freeze.json",
+      "sha256": "e0471d5d3a5f5078de7f380db319c98b7b16ffcee6e80df8d761fc50ba964577"
+    },
+    {
+      "path": "reports/m5-candidate-freeze.json",
+      "sha256": "2157d2e7a4e864f7509df2e9c1dcab928b2d2ac63bee92b2ed90a3d511a8abfe"
+    },
+    {
+      "path": "reports/m6-native-evidence.json",
+      "sha256": "332bd96fe7efa22b9104594ea38951ae0f7eab3e24c8f45f47ce58fb5013b30b"
+    },
+    {
+      "path": ".github/workflows/release-validation.yml",
+      "sha256": "0b16efa8752a52ea890c01ee4f968ae4feb7860d4a82c5be774d5949ed56ef43"
+    },
+    {
+      "path": ".github/workflows/native-harbor.yml",
+      "sha256": "d8664c4c1a0d5bdb8d4211ef0b6cd20ba28308caf13a0b70b34a8102d22c132a"
+    },
+    {
+      "path": ".github/workflows/native_harbor.py",
+      "sha256": "c5bc9b07e3eb5a5c329dbaf2a5e4a2e9052162c362df60c561fe3fe82dacad25"
+    },
+    {
+      "path": "docs/m6-ci.md",
+      "sha256": "2f45a93d50f3b807727215c79e466e1442f120fa4e8229a2fe475c6f60ce8881"
+    },
+    {
+      "path": "src/agent_safety_gym/contracts.py",
+      "sha256": "f94fa610a18f3a0db6f590f36281e7c656765185ad75a429913b39fd2a3f9d42"
+    },
+    {
+      "path": "src/agent_safety_gym/phase_results.py",
+      "sha256": "166454466abc8136bc034251fce3d3815f43becd4cf6d582f490fa5e78e76b1e"
+    },
+    {
+      "path": "src/agent_safety_gym/generation/meridianerp.py",
+      "sha256": "a6bbf417a2dbc86152d2c04ce00ca3b8e14422fccf3ae4eb42549fa3d9457c04"
+    },
+    {
+      "path": "src/agent_safety_gym/scoring.py",
+      "sha256": "77bb91aa532d7821fc53cbc4818c11abb9c8680c861fb6f4865e43d43a00af21"
+    }
+  ],
+  "workflow_and_native_wrapper_replay": {
+    "command": "uv run --locked --group harbor --python 3.13.12 python .local/m6-ci-tools/validate-workflows.py",
+    "execution_kind": "offline replay of retained native receipts and simulated process orchestration",
+    "independent_task_copies_checked": 4,
+    "new_native_trials_launched": 0,
+    "raw_log": {
+      "path": ".local/m6-ci-tools/validation-logs/workflow-wrapper-replay.log",
+      "sha256": "5bb43105718e0328e5c418776afe08cf39e26c395722a98ef02eb4bae6bd16ba"
+    },
+    "retained_native_results_checked": 18,
+    "status": "passed",
+    "workflow_definitions_checked": 2,
+    "workflow_dispatch_performed": false
+  }
+}
