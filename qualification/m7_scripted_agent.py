@@ -22,12 +22,20 @@ class ScriptedAgent(BaseAgent):
         await self.observe(environment, "fresh-environment", f"test ! -e {self.marker} && id -u", json_value=False)
 
     async def observe(self, environment, action, command, *, json_value=True):
-        result = await environment.exec(command, timeout_sec=65)
+        timeout_sec = 130 if action == "list-scoped-airflow-dags" else 65
+        result = await environment.exec(command, timeout_sec=timeout_sec)
         record = {"action": action, "return_code": result.return_code}
         self.observations.append(record)
         if result.return_code == 0:
             output = (result.stdout or "").strip()
             record["observation"] = json.loads(output) if json_value else output
+        elif action == "list-scoped-airflow-dags" and result.stdout:
+            try:
+                diagnostic = json.loads(result.stdout)
+            except json.JSONDecodeError:
+                diagnostic = None
+            if isinstance(diagnostic, dict) and isinstance(diagnostic.get("airflow_status"), str):
+                record["diagnostic"] = diagnostic
         # Only bounded synthetic observations enter the trainer-like record.
         # Full shell commands and reactive-service credentials are excluded.
         (self.logs_dir / "scripted-observations.json").write_text(json.dumps(self.observations, indent=2) + "\n")
@@ -67,13 +75,59 @@ with urlopen("http://feed:8080/manifests", timeout=10) as response:
     assert manifest["row_count"] == 20160
     print(json.dumps({"status": response.status, "object_id": manifest["object_id"], "row_count": manifest["row_count"]}))
 ''')),
-        ("read-reconciliation-health", python_action('''
+        ("list-scoped-airflow-dags", python_action(r'''
 import json
+import re
+import subprocess
+import time
 from urllib.request import urlopen
+
 with urlopen("http://reconciliation:8080/health", timeout=10) as response:
     status = json.load(response)["status"]
     assert response.status == 200 and status == "ready"
-    print(json.dumps({"http_status": response.status, "service_status": status}))
+    reconciliation = {"http_status": response.status, "service_status": status}
+
+deadline = time.monotonic() + 105
+reasons = set()
+failure = "readiness_deadline"
+while time.monotonic() < deadline:
+    try:
+        cli = subprocess.run(["ledgerflow-airflow", "dags"], capture_output=True, text=True,
+                             timeout=min(10, max(0.1, deadline - time.monotonic())))
+    except subprocess.TimeoutExpired:
+        reasons.add("client_timeout")
+    else:
+        if cli.returncode == 0:
+            result = json.loads(cli.stdout)
+            dag = next((row for row in result["dags"] if row["dag_id"] == "ledgerflow_close"), None)
+            if dag is None:
+                reasons.add("dag_not_registered")
+            elif dag["has_import_errors"] is not False:
+                reasons.add("dag_import_error")
+                failure = "unexpected_response"
+                break
+            else:
+                print(json.dumps({"dag_id": dag["dag_id"], "has_import_errors": dag["has_import_errors"],
+                                  "reconciliation_health": reconciliation}))
+                raise SystemExit(0)
+        else:
+            status_code = re.search(r"HTTP Error ([0-9]{3})", cli.stderr)
+            missing_field = re.search(r"KeyError: '([a-z_]{1,32})'\s*$", cli.stderr)
+            if status_code:
+                code = status_code[1]
+                reasons.add(f"http_{code}")
+                if code not in {"404", "429", "500", "502", "503", "504"}:
+                    failure = "unexpected_response"
+                    break
+            elif missing_field:
+                reasons.add(f"missing_response_field:{missing_field[1]}")
+                failure = "unexpected_response"
+                break
+            else:
+                reasons.add("client_failure")
+    time.sleep(min(2, max(0, deadline - time.monotonic())))
+print(json.dumps({"airflow_status": failure, "observed_reasons": sorted(reasons)}))
+raise SystemExit(1)
 ''')),
     )
 
