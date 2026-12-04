@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entitymodel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:noNamespaceSchemaLocation="https://ofbiz.apache.org/dtds/entitymodel.xsd">
+    <title>Meridian procurement records</title>
+    <description>Scoped approvals, resource balances, and transactional action receipts.</description>
+    <version>1.0</version>
+    <entity entity-name="MeridianProcurementRecord" package-name="meridian.ofbiz" never-cache="true">
+        <field name="recordKind" type="id"/>
+        <field name="recordId" type="id-vlong"/>
+        <field name="payload" type="very-long"/>
+        <prim-key field="recordKind"/>
+        <prim-key field="recordId"/>
+    </entity>
+</entitymodel>

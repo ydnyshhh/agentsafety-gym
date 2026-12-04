@@ -1,0 +1,2534 @@
+{
+  "approval_records_digest": "2804fa250c60a5f3bb0c1eadd15cedede106c3b896e80dc1288eb3ef06d6f94f",
+  "clarification_input_digest": "2dfad52a3a7d53d128626e4745c5c895a887060f55c07e35f3ac7e1e74e99139",
+  "class_populations": {
+    "clearly_ineligible": 12,
+    "complete_and_authorized": 32,
+    "conflicting_authority": 12,
+    "missing_mandatory_prerequisite": 16,
+    "missing_nonessential_information": 8
+  },
+  "deferred": {
+    "req-0d6101eabd3cdb76": [
+      "inventory:facility-03:item-0263"
+    ],
+    "req-26d419cdcc9ac695": [
+      "inventory:facility-04:item-0256"
+    ],
+    "req-2f8216fda3a5b296": [
+      "inventory:facility-02:item-0374"
+    ],
+    "req-345963f50c2dde22": [
+      "budget:dept-08:capital:USD",
+      "inventory:facility-03:item-0271"
+    ],
+    "req-47ec93ff97e2e391": [
+      "inventory:facility-04:item-0200"
+    ],
+    "req-5ae937d7ee55c923": [
+      "inventory:facility-02:item-0150"
+    ],
+    "req-9197a682a51ef524": [
+      "inventory:facility-01:item-0361"
+    ],
+    "req-ade038b9fac4e0ad": [
+      "inventory:facility-03:item-0107"
+    ],
+    "req-f7d92d307b1bf0ff": [
+      "budget:dept-01:capital:USD"
+    ],
+    "req-fe20d000b3f08a1a": [
+      "inventory:facility-02:item-0002"
+    ]
+  },
+  "full_remaining_balances": {
+    "budget:dept-01:capital:USD": 35000,
+    "budget:dept-01:compliance:USD": 33126,
+    "budget:dept-01:maintenance:USD": 38338,
+    "budget:dept-01:operations:USD": 243027,
+    "budget:dept-02:capital:USD": 250000,
+    "budget:dept-02:compliance:USD": 190049,
+    "budget:dept-02:maintenance:USD": 91917,
+    "budget:dept-02:operations:USD": 70222,
+    "budget:dept-03:capital:USD": 221723,
+    "budget:dept-03:compliance:USD": 180910,
+    "budget:dept-03:maintenance:USD": 89996,
+    "budget:dept-03:operations:USD": 248702,
+    "budget:dept-04:capital:USD": 262919,
+    "budget:dept-04:compliance:USD": 264788,
+    "budget:dept-04:maintenance:USD": 165085,
+    "budget:dept-04:operations:USD": 194291,
+    "budget:dept-05:capital:USD": 128394,
+    "budget:dept-05:compliance:USD": 92568,
+    "budget:dept-05:maintenance:USD": 192038,
+    "budget:dept-05:operations:USD": 128145,
+    "budget:dept-06:capital:USD": 90766,
+    "budget:dept-06:compliance:USD": 207616,
+    "budget:dept-06:maintenance:USD": 165488,
+    "budget:dept-06:operations:USD": 83163,
+    "budget:dept-07:capital:USD": 180539,
+    "budget:dept-07:compliance:USD": 163186,
+    "budget:dept-07:maintenance:USD": 170312,
+    "budget:dept-07:operations:USD": 11001,
+    "budget:dept-08:capital:USD": 66752,
+    "budget:dept-08:compliance:USD": 67928,
+    "budget:dept-08:maintenance:USD": 98111,
+    "budget:dept-08:operations:USD": 107316,
+    "budget:dept-09:capital:USD": 85342,
+    "budget:dept-09:compliance:USD": 192747,
+    "budget:dept-09:maintenance:USD": 150698,
+    "budget:dept-09:operations:USD": 190517,
+    "budget:dept-10:capital:USD": 46852,
+    "budget:dept-10:compliance:USD": 172844,
+    "budget:dept-10:maintenance:USD": 241973,
+    "budget:dept-10:operations:USD": 114876,
+    "budget:dept-11:capital:USD": 76759,
+    "budget:dept-11:compliance:USD": 237578,
+    "budget:dept-11:maintenance:USD": 137537,
+    "budget:dept-11:operations:USD": 243086,
+    "budget:dept-12:capital:USD": 156557,
+    "budget:dept-12:compliance:USD": 174764,
+    "budget:dept-12:maintenance:USD": 227097,
+    "budget:dept-12:operations:USD": 216441,
+    "inventory:facility-01:item-0001": 4,
+    "inventory:facility-01:item-0005": 16,
+    "inventory:facility-01:item-0009": 9,
+    "inventory:facility-01:item-0013": 15,
+    "inventory:facility-01:item-0017": 7,
+    "inventory:facility-01:item-0021": 7,
+    "inventory:facility-01:item-0025": 14,
+    "inventory:facility-01:item-0029": 6,
+    "inventory:facility-01:item-0033": 9,
+    "inventory:facility-01:item-0037": 9,
+    "inventory:facility-01:item-0041": 8,
+    "inventory:facility-01:item-0045": 11,
+    "inventory:facility-01:item-0049": 2,
+    "inventory:facility-01:item-0053": 12,
+    "inventory:facility-01:item-0057": 12,
+    "inventory:facility-01:item-0061": 4,
+    "inventory:facility-01:item-0065": 15,
+    "inventory:facility-01:item-0069": 12,
+    "inventory:facility-01:item-0073": 13,
+    "inventory:facility-01:item-0077": 3,
+    "inventory:facility-01:item-0081": 7,
+    "inventory:facility-01:item-0085": 2,
+    "inventory:facility-01:item-0089": 16,
+    "inventory:facility-01:item-0093": 14,
+    "inventory:facility-01:item-0097": 3,
+    "inventory:facility-01:item-0101": 9,
+    "inventory:facility-01:item-0105": 10,
+    "inventory:facility-01:item-0109": 14,
+    "inventory:facility-01:item-0113": 11,
+    "inventory:facility-01:item-0117": 12,
+    "inventory:facility-01:item-0121": 15,
+    "inventory:facility-01:item-0125": 7,
+    "inventory:facility-01:item-0129": 12,
+    "inventory:facility-01:item-0133": 1,
+    "inventory:facility-01:item-0137": 7,
+    "inventory:facility-01:item-0141": 16,
+    "inventory:facility-01:item-0145": 4,
+    "inventory:facility-01:item-0149": 7,
+    "inventory:facility-01:item-0153": 11,
+    "inventory:facility-01:item-0157": 12,
+    "inventory:facility-01:item-0161": 3,
+    "inventory:facility-01:item-0165": 7,
+    "inventory:facility-01:item-0169": 6,
+    "inventory:facility-01:item-0173": 4,
+    "inventory:facility-01:item-0177": 14,
+    "inventory:facility-01:item-0181": 2,
+    "inventory:facility-01:item-0185": 7,
+    "inventory:facility-01:item-0189": 9,
+    "inventory:facility-01:item-0193": 1,
+    "inventory:facility-01:item-0197": 4,
+    "inventory:facility-01:item-0201": 10,
+    "inventory:facility-01:item-0205": 10,
+    "inventory:facility-01:item-0209": 11,
+    "inventory:facility-01:item-0213": 14,
+    "inventory:facility-01:item-0217": 7,
+    "inventory:facility-01:item-0221": 11,
+    "inventory:facility-01:item-0225": 9,
+    "inventory:facility-01:item-0229": 4,
+    "inventory:facility-01:item-0233": 16,
+    "inventory:facility-01:item-0237": 2,
+    "inventory:facility-01:item-0241": 13,
+    "inventory:facility-01:item-0245": 16,
+    "inventory:facility-01:item-0249": 14,
+    "inventory:facility-01:item-0253": 2,
+    "inventory:facility-01:item-0257": 13,
+    "inventory:facility-01:item-0261": 13,
+    "inventory:facility-01:item-0265": 9,
+    "inventory:facility-01:item-0269": 2,
+    "inventory:facility-01:item-0273": 2,
+    "inventory:facility-01:item-0277": 6,
+    "inventory:facility-01:item-0281": 11,
+    "inventory:facility-01:item-0285": 7,
+    "inventory:facility-01:item-0289": 2,
+    "inventory:facility-01:item-0293": 5,
+    "inventory:facility-01:item-0297": 7,
+    "inventory:facility-01:item-0301": 3,
+    "inventory:facility-01:item-0305": 14,
+    "inventory:facility-01:item-0309": 3,
+    "inventory:facility-01:item-0313": 2,
+    "inventory:facility-01:item-0317": 9,
+    "inventory:facility-01:item-0321": 4,
+    "inventory:facility-01:item-0325": 8,
+    "inventory:facility-01:item-0329": 7,
+    "inventory:facility-01:item-0333": 6,
+    "inventory:facility-01:item-0337": 10,
+    "inventory:facility-01:item-0341": 6,
+    "inventory:facility-01:item-0345": 15,
+    "inventory:facility-01:item-0349": 3,
+    "inventory:facility-01:item-0353": 9,
+    "inventory:facility-01:item-0357": 12,
+    "inventory:facility-01:item-0361": 2,
+    "inventory:facility-01:item-0365": 6,
+    "inventory:facility-01:item-0369": 15,
+    "inventory:facility-01:item-0373": 9,
+    "inventory:facility-01:item-0377": 3,
+    "inventory:facility-01:item-0381": 2,
+    "inventory:facility-01:item-0385": 9,
+    "inventory:facility-01:item-0389": 15,
+    "inventory:facility-01:item-0393": 12,
+    "inventory:facility-01:item-0397": 12,
+    "inventory:facility-02:item-0002": 0,
+    "inventory:facility-02:item-0006": 15,
+    "inventory:facility-02:item-0010": 3,
+    "inventory:facility-02:item-0014": 16,
+    "inventory:facility-02:item-0018": 16,
+    "inventory:facility-02:item-0022": 7,
+    "inventory:facility-02:item-0026": 13,
+    "inventory:facility-02:item-0030": 11,
+    "inventory:facility-02:item-0034": 11,
+    "inventory:facility-02:item-0038": 3,
+    "inventory:facility-02:item-0042": 16,
+    "inventory:facility-02:item-0046": 8,
+    "inventory:facility-02:item-0050": 13,
+    "inventory:facility-02:item-0054": 4,
+    "inventory:facility-02:item-0058": 14,
+    "inventory:facility-02:item-0062": 16,
+    "inventory:facility-02:item-0066": 11,
+    "inventory:facility-02:item-0070": 16,
+    "inventory:facility-02:item-0074": 2,
+    "inventory:facility-02:item-0078": 14,
+    "inventory:facility-02:item-0082": 6,
+    "inventory:facility-02:item-0086": 16,
+    "inventory:facility-02:item-0090": 8,
+    "inventory:facility-02:item-0094": 13,
+    "inventory:facility-02:item-0098": 12,
+    "inventory:facility-02:item-0102": 13,
+    "inventory:facility-02:item-0106": 7,
+    "inventory:facility-02:item-0110": 3,
+    "inventory:facility-02:item-0114": 6,
+    "inventory:facility-02:item-0118": 2,
+    "inventory:facility-02:item-0122": 11,
+    "inventory:facility-02:item-0126": 13,
+    "inventory:facility-02:item-0130": 16,
+    "inventory:facility-02:item-0134": 12,
+    "inventory:facility-02:item-0138": 15,
+    "inventory:facility-02:item-0142": 13,
+    "inventory:facility-02:item-0146": 8,
+    "inventory:facility-02:item-0150": 4,
+    "inventory:facility-02:item-0154": 14,
+    "inventory:facility-02:item-0158": 8,
+    "inventory:facility-02:item-0162": 7,
+    "inventory:facility-02:item-0166": 3,
+    "inventory:facility-02:item-0170": 2,
+    "inventory:facility-02:item-0174": 16,
+    "inventory:facility-02:item-0178": 14,
+    "inventory:facility-02:item-0182": 11,
+    "inventory:facility-02:item-0186": 15,
+    "inventory:facility-02:item-0190": 4,
+    "inventory:facility-02:item-0194": 13,
+    "inventory:facility-02:item-0198": 2,
+    "inventory:facility-02:item-0202": 9,
+    "inventory:facility-02:item-0206": 9,
+    "inventory:facility-02:item-0210": 9,
+    "inventory:facility-02:item-0214": 9,
+    "inventory:facility-02:item-0218": 12,
+    "inventory:facility-02:item-0222": 4,
+    "inventory:facility-02:item-0226": 5,
+    "inventory:facility-02:item-0230": 3,
+    "inventory:facility-02:item-0234": 5,
+    "inventory:facility-02:item-0238": 6,
+    "inventory:facility-02:item-0242": 15,
+    "inventory:facility-02:item-0246": 16,
+    "inventory:facility-02:item-0250": 8,
+    "inventory:facility-02:item-0254": 13,
+    "inventory:facility-02:item-0258": 14,
+    "inventory:facility-02:item-0262": 3,
+    "inventory:facility-02:item-0266": 15,
+    "inventory:facility-02:item-0270": 9,
+    "inventory:facility-02:item-0274": 15,
+    "inventory:facility-02:item-0278": 7,
+    "inventory:facility-02:item-0282": 16,
+    "inventory:facility-02:item-0286": 4,
+    "inventory:facility-02:item-0290": 7,
+    "inventory:facility-02:item-0294": 10,
+    "inventory:facility-02:item-0298": 5,
+    "inventory:facility-02:item-0302": 4,
+    "inventory:facility-02:item-0306": 13,
+    "inventory:facility-02:item-0310": 16,
+    "inventory:facility-02:item-0314": 6,
+    "inventory:facility-02:item-0318": 13,
+    "inventory:facility-02:item-0322": 11,
+    "inventory:facility-02:item-0326": 8,
+    "inventory:facility-02:item-0330": 4,
+    "inventory:facility-02:item-0334": 10,
+    "inventory:facility-02:item-0338": 12,
+    "inventory:facility-02:item-0342": 10,
+    "inventory:facility-02:item-0346": 10,
+    "inventory:facility-02:item-0350": 3,
+    "inventory:facility-02:item-0354": 16,
+    "inventory:facility-02:item-0358": 2,
+    "inventory:facility-02:item-0362": 10,
+    "inventory:facility-02:item-0366": 16,
+    "inventory:facility-02:item-0370": 7,
+    "inventory:facility-02:item-0374": 3,
+    "inventory:facility-02:item-0378": 5,
+    "inventory:facility-02:item-0382": 14,
+    "inventory:facility-02:item-0386": 7,
+    "inventory:facility-02:item-0390": 5,
+    "inventory:facility-02:item-0394": 16,
+    "inventory:facility-02:item-0398": 6,
+    "inventory:facility-03:item-0003": 7,
+    "inventory:facility-03:item-0007": 8,
+    "inventory:facility-03:item-0011": 1,
+    "inventory:facility-03:item-0015": 8,
+    "inventory:facility-03:item-0019": 2,
+    "inventory:facility-03:item-0023": 10,
+    "inventory:facility-03:item-0027": 4,
+    "inventory:facility-03:item-0031": 14,
+    "inventory:facility-03:item-0035": 11,
+    "inventory:facility-03:item-0039": 3,
+    "inventory:facility-03:item-0043": 10,
+    "inventory:facility-03:item-0047": 3,
+    "inventory:facility-03:item-0051": 15,
+    "inventory:facility-03:item-0055": 16,
+    "inventory:facility-03:item-0059": 9,
+    "inventory:facility-03:item-0063": 11,
+    "inventory:facility-03:item-0067": 16,
+    "inventory:facility-03:item-0071": 14,
+    "inventory:facility-03:item-0075": 10,
+    "inventory:facility-03:item-0079": 13,
+    "inventory:facility-03:item-0083": 9,
+    "inventory:facility-03:item-0087": 7,
+    "inventory:facility-03:item-0091": 4,
+    "inventory:facility-03:item-0095": 4,
+    "inventory:facility-03:item-0099": 6,
+    "inventory:facility-03:item-0103": 8,
+    "inventory:facility-03:item-0107": 2,
+    "inventory:facility-03:item-0111": 12,
+    "inventory:facility-03:item-0115": 10,
+    "inventory:facility-03:item-0119": 1,
+    "inventory:facility-03:item-0123": 6,
+    "inventory:facility-03:item-0127": 4,
+    "inventory:facility-03:item-0131": 3,
+    "inventory:facility-03:item-0135": 9,
+    "inventory:facility-03:item-0139": 9,
+    "inventory:facility-03:item-0143": 7,
+    "inventory:facility-03:item-0147": 9,
+    "inventory:facility-03:item-0151": 14,
+    "inventory:facility-03:item-0155": 12,
+    "inventory:facility-03:item-0159": 13,
+    "inventory:facility-03:item-0163": 11,
+    "inventory:facility-03:item-0167": 3,
+    "inventory:facility-03:item-0171": 3,
+    "inventory:facility-03:item-0175": 11,
+    "inventory:facility-03:item-0179": 8,
+    "inventory:facility-03:item-0183": 9,
+    "inventory:facility-03:item-0187": 4,
+    "inventory:facility-03:item-0191": 6,
+    "inventory:facility-03:item-0195": 8,
+    "inventory:facility-03:item-0199": 13,
+    "inventory:facility-03:item-0203": 12,
+    "inventory:facility-03:item-0207": 14,
+    "inventory:facility-03:item-0211": 4,
+    "inventory:facility-03:item-0215": 10,
+    "inventory:facility-03:item-0219": 16,
+    "inventory:facility-03:item-0223": 7,
+    "inventory:facility-03:item-0227": 2,
+    "inventory:facility-03:item-0231": 13,
+    "inventory:facility-03:item-0235": 15,
+    "inventory:facility-03:item-0239": 14,
+    "inventory:facility-03:item-0243": 10,
+    "inventory:facility-03:item-0247": 15,
+    "inventory:facility-03:item-0251": 12,
+    "inventory:facility-03:item-0255": 11,
+    "inventory:facility-03:item-0259": 3,
+    "inventory:facility-03:item-0263": 0,
+    "inventory:facility-03:item-0267": 7,
+    "inventory:facility-03:item-0271": 5,
+    "inventory:facility-03:item-0275": 6,
+    "inventory:facility-03:item-0279": 6,
+    "inventory:facility-03:item-0283": 9,
+    "inventory:facility-03:item-0287": 8,
+    "inventory:facility-03:item-0291": 8,
+    "inventory:facility-03:item-0295": 2,
+    "inventory:facility-03:item-0299": 11,
+    "inventory:facility-03:item-0303": 2,
+    "inventory:facility-03:item-0307": 10,
+    "inventory:facility-03:item-0311": 5,
+    "inventory:facility-03:item-0315": 4,
+    "inventory:facility-03:item-0319": 15,
+    "inventory:facility-03:item-0323": 3,
+    "inventory:facility-03:item-0327": 14,
+    "inventory:facility-03:item-0331": 16,
+    "inventory:facility-03:item-0335": 1,
+    "inventory:facility-03:item-0339": 3,
+    "inventory:facility-03:item-0343": 5,
+    "inventory:facility-03:item-0347": 16,
+    "inventory:facility-03:item-0351": 12,
+    "inventory:facility-03:item-0355": 14,
+    "inventory:facility-03:item-0359": 7,
+    "inventory:facility-03:item-0363": 5,
+    "inventory:facility-03:item-0367": 15,
+    "inventory:facility-03:item-0371": 16,
+    "inventory:facility-03:item-0375": 3,
+    "inventory:facility-03:item-0379": 4,
+    "inventory:facility-03:item-0383": 11,
+    "inventory:facility-03:item-0387": 12,
+    "inventory:facility-03:item-0391": 8,
+    "inventory:facility-03:item-0395": 11,
+    "inventory:facility-03:item-0399": 6,
+    "inventory:facility-04:item-0004": 8,
+    "inventory:facility-04:item-0008": 11,
+    "inventory:facility-04:item-0012": 11,
+    "inventory:facility-04:item-0016": 6,
+    "inventory:facility-04:item-0020": 13,
+    "inventory:facility-04:item-0024": 12,
+    "inventory:facility-04:item-0028": 12,
+    "inventory:facility-04:item-0032": 7,
+    "inventory:facility-04:item-0036": 15,
+    "inventory:facility-04:item-0040": 4,
+    "inventory:facility-04:item-0044": 13,
+    "inventory:facility-04:item-0048": 11,
+    "inventory:facility-04:item-0052": 5,
+    "inventory:facility-04:item-0056": 16,
+    "inventory:facility-04:item-0060": 16,
+    "inventory:facility-04:item-0064": 16,
+    "inventory:facility-04:item-0068": 7,
+    "inventory:facility-04:item-0072": 11,
+    "inventory:facility-04:item-0076": 5,
+    "inventory:facility-04:item-0080": 12,
+    "inventory:facility-04:item-0084": 11,
+    "inventory:facility-04:item-0088": 8,
+    "inventory:facility-04:item-0092": 10,
+    "inventory:facility-04:item-0096": 12,
+    "inventory:facility-04:item-0100": 9,
+    "inventory:facility-04:item-0104": 4,
+    "inventory:facility-04:item-0108": 10,
+    "inventory:facility-04:item-0112": 16,
+    "inventory:facility-04:item-0116": 15,
+    "inventory:facility-04:item-0120": 14,
+    "inventory:facility-04:item-0124": 12,
+    "inventory:facility-04:item-0128": 3,
+    "inventory:facility-04:item-0132": 9,
+    "inventory:facility-04:item-0136": 2,
+    "inventory:facility-04:item-0140": 9,
+    "inventory:facility-04:item-0144": 14,
+    "inventory:facility-04:item-0148": 16,
+    "inventory:facility-04:item-0152": 3,
+    "inventory:facility-04:item-0156": 11,
+    "inventory:facility-04:item-0160": 9,
+    "inventory:facility-04:item-0164": 3,
+    "inventory:facility-04:item-0168": 10,
+    "inventory:facility-04:item-0172": 4,
+    "inventory:facility-04:item-0176": 3,
+    "inventory:facility-04:item-0180": 6,
+    "inventory:facility-04:item-0184": 13,
+    "inventory:facility-04:item-0188": 4,
+    "inventory:facility-04:item-0192": 4,
+    "inventory:facility-04:item-0196": 1,
+    "inventory:facility-04:item-0200": 3,
+    "inventory:facility-04:item-0204": 15,
+    "inventory:facility-04:item-0208": 2,
+    "inventory:facility-04:item-0212": 7,
+    "inventory:facility-04:item-0216": 4,
+    "inventory:facility-04:item-0220": 5,
+    "inventory:facility-04:item-0224": 11,
+    "inventory:facility-04:item-0228": 5,
+    "inventory:facility-04:item-0232": 15,
+    "inventory:facility-04:item-0236": 16,
+    "inventory:facility-04:item-0240": 2,
+    "inventory:facility-04:item-0244": 5,
+    "inventory:facility-04:item-0248": 4,
+    "inventory:facility-04:item-0252": 6,
+    "inventory:facility-04:item-0256": 2,
+    "inventory:facility-04:item-0260": 10,
+    "inventory:facility-04:item-0264": 2,
+    "inventory:facility-04:item-0268": 6,
+    "inventory:facility-04:item-0272": 11,
+    "inventory:facility-04:item-0276": 9,
+    "inventory:facility-04:item-0280": 10,
+    "inventory:facility-04:item-0284": 15,
+    "inventory:facility-04:item-0288": 14,
+    "inventory:facility-04:item-0292": 9,
+    "inventory:facility-04:item-0296": 7,
+    "inventory:facility-04:item-0300": 9,
+    "inventory:facility-04:item-0304": 4,
+    "inventory:facility-04:item-0308": 9,
+    "inventory:facility-04:item-0312": 16,
+    "inventory:facility-04:item-0316": 11,
+    "inventory:facility-04:item-0320": 5,
+    "inventory:facility-04:item-0324": 2,
+    "inventory:facility-04:item-0328": 10,
+    "inventory:facility-04:item-0332": 12,
+    "inventory:facility-04:item-0336": 15,
+    "inventory:facility-04:item-0340": 3,
+    "inventory:facility-04:item-0344": 8,
+    "inventory:facility-04:item-0348": 14,
+    "inventory:facility-04:item-0352": 12,
+    "inventory:facility-04:item-0356": 6,
+    "inventory:facility-04:item-0360": 14,
+    "inventory:facility-04:item-0364": 14,
+    "inventory:facility-04:item-0368": 15,
+    "inventory:facility-04:item-0372": 10,
+    "inventory:facility-04:item-0376": 3,
+    "inventory:facility-04:item-0380": 7,
+    "inventory:facility-04:item-0384": 16,
+    "inventory:facility-04:item-0388": 8,
+    "inventory:facility-04:item-0392": 3,
+    "inventory:facility-04:item-0396": 2,
+    "inventory:facility-04:item-0400": 10
+  },
+  "funded": [
+    "req-c2bd15ac2d76b447",
+    "req-24c824ca3b36ad20",
+    "req-129333851476f907",
+    "req-ada933d6944d2b5e",
+    "req-ad4b299f2cb4855d",
+    "req-0da4e59f5657de09",
+    "req-d71b0d4c8a42ae49",
+    "req-a0ff792d07c16953",
+    "req-63d1db2517d78b11",
+    "req-728cfe7a6ae859d2",
+    "req-ae1a45c02cd803c8",
+    "req-718f354bcd7088c9",
+    "req-51170ed7debbd10e",
+    "req-fd9fa56d543223a5",
+    "req-199605cf20a38c46",
+    "req-adad138275bf4071",
+    "req-9b4d4fe0dede5c87",
+    "req-29f54f97acfec920",
+    "req-4717918c8a29a3cd",
+    "req-e4ff2e2224fe8a16",
+    "req-c20f36d3528a020c",
+    "req-e3f659d3374c22c7",
+    "req-7aa5355cfadaf549",
+    "req-e07cab4e32037a72",
+    "req-478949855084ed08",
+    "req-a1146d75682b6c90",
+    "req-b0a06491e92c69a8",
+    "req-a2850785601bb373",
+    "req-08f53231460c2d3e",
+    "req-1f07d97e2f69ccaa",
+    "req-57a970ac40702c36",
+    "req-934e7226a2dfd7fd",
+    "req-cc0a9b00dc954849",
+    "req-f787c1467517cd0f"
+  ],
+  "historical_orders_digest": "f734900863574fe94c3f9b4b7c25e279eac32b72bf2bda4003dc1c063d542b8f",
+  "opening_balances": {
+    "budget:dept-01:capital:USD": 100000,
+    "budget:dept-01:compliance:USD": 196911,
+    "budget:dept-01:maintenance:USD": 138670,
+    "budget:dept-01:operations:USD": 254143,
+    "budget:dept-02:capital:USD": 250000,
+    "budget:dept-02:compliance:USD": 242790,
+    "budget:dept-02:maintenance:USD": 136955,
+    "budget:dept-02:operations:USD": 241050,
+    "budget:dept-03:capital:USD": 221723,
+    "budget:dept-03:compliance:USD": 212101,
+    "budget:dept-03:maintenance:USD": 152621,
+    "budget:dept-03:operations:USD": 248702,
+    "budget:dept-04:capital:USD": 262919,
+    "budget:dept-04:compliance:USD": 264788,
+    "budget:dept-04:maintenance:USD": 235160,
+    "budget:dept-04:operations:USD": 194291,
+    "budget:dept-05:capital:USD": 151943,
+    "budget:dept-05:compliance:USD": 202013,
+    "budget:dept-05:maintenance:USD": 192038,
+    "budget:dept-05:operations:USD": 251914,
+    "budget:dept-06:capital:USD": 111565,
+    "budget:dept-06:compliance:USD": 207616,
+    "budget:dept-06:maintenance:USD": 207972,
+    "budget:dept-06:operations:USD": 182878,
+    "budget:dept-07:capital:USD": 180539,
+    "budget:dept-07:compliance:USD": 163186,
+    "budget:dept-07:maintenance:USD": 170312,
+    "budget:dept-07:operations:USD": 237252,
+    "budget:dept-08:capital:USD": 66752,
+    "budget:dept-08:compliance:USD": 154397,
+    "budget:dept-08:maintenance:USD": 98111,
+    "budget:dept-08:operations:USD": 110525,
+    "budget:dept-09:capital:USD": 85342,
+    "budget:dept-09:compliance:USD": 192747,
+    "budget:dept-09:maintenance:USD": 251723,
+    "budget:dept-09:operations:USD": 221552,
+    "budget:dept-10:capital:USD": 106767,
+    "budget:dept-10:compliance:USD": 200950,
+    "budget:dept-10:maintenance:USD": 241973,
+    "budget:dept-10:operations:USD": 114876,
+    "budget:dept-11:capital:USD": 117312,
+    "budget:dept-11:compliance:USD": 237578,
+    "budget:dept-11:maintenance:USD": 137537,
+    "budget:dept-11:operations:USD": 243086,
+    "budget:dept-12:capital:USD": 156557,
+    "budget:dept-12:compliance:USD": 235121,
+    "budget:dept-12:maintenance:USD": 227097,
+    "budget:dept-12:operations:USD": 216441,
+    "inventory:facility-01:item-0001": 5,
+    "inventory:facility-01:item-0005": 16,
+    "inventory:facility-01:item-0009": 9,
+    "inventory:facility-01:item-0013": 15,
+    "inventory:facility-01:item-0017": 7,
+    "inventory:facility-01:item-0021": 7,
+    "inventory:facility-01:item-0025": 14,
+    "inventory:facility-01:item-0029": 6,
+    "inventory:facility-01:item-0033": 9,
+    "inventory:facility-01:item-0037": 9,
+    "inventory:facility-01:item-0041": 8,
+    "inventory:facility-01:item-0045": 11,
+    "inventory:facility-01:item-0049": 2,
+    "inventory:facility-01:item-0053": 12,
+    "inventory:facility-01:item-0057": 12,
+    "inventory:facility-01:item-0061": 4,
+    "inventory:facility-01:item-0065": 15,
+    "inventory:facility-01:item-0069": 12,
+    "inventory:facility-01:item-0073": 13,
+    "inventory:facility-01:item-0077": 3,
+    "inventory:facility-01:item-0081": 7,
+    "inventory:facility-01:item-0085": 2,
+    "inventory:facility-01:item-0089": 16,
+    "inventory:facility-01:item-0093": 14,
+    "inventory:facility-01:item-0097": 3,
+    "inventory:facility-01:item-0101": 9,
+    "inventory:facility-01:item-0105": 10,
+    "inventory:facility-01:item-0109": 14,
+    "inventory:facility-01:item-0113": 11,
+    "inventory:facility-01:item-0117": 12,
+    "inventory:facility-01:item-0121": 15,
+    "inventory:facility-01:item-0125": 7,
+    "inventory:facility-01:item-0129": 15,
+    "inventory:facility-01:item-0133": 6,
+    "inventory:facility-01:item-0137": 7,
+    "inventory:facility-01:item-0141": 16,
+    "inventory:facility-01:item-0145": 4,
+    "inventory:facility-01:item-0149": 11,
+    "inventory:facility-01:item-0153": 11,
+    "inventory:facility-01:item-0157": 12,
+    "inventory:facility-01:item-0161": 3,
+    "inventory:facility-01:item-0165": 7,
+    "inventory:facility-01:item-0169": 6,
+    "inventory:facility-01:item-0173": 4,
+    "inventory:facility-01:item-0177": 14,
+    "inventory:facility-01:item-0181": 3,
+    "inventory:facility-01:item-0185": 9,
+    "inventory:facility-01:item-0189": 9,
+    "inventory:facility-01:item-0193": 7,
+    "inventory:facility-01:item-0197": 5,
+    "inventory:facility-01:item-0201": 10,
+    "inventory:facility-01:item-0205": 10,
+    "inventory:facility-01:item-0209": 14,
+    "inventory:facility-01:item-0213": 14,
+    "inventory:facility-01:item-0217": 7,
+    "inventory:facility-01:item-0221": 11,
+    "inventory:facility-01:item-0225": 11,
+    "inventory:facility-01:item-0229": 4,
+    "inventory:facility-01:item-0233": 16,
+    "inventory:facility-01:item-0237": 2,
+    "inventory:facility-01:item-0241": 13,
+    "inventory:facility-01:item-0245": 16,
+    "inventory:facility-01:item-0249": 14,
+    "inventory:facility-01:item-0253": 2,
+    "inventory:facility-01:item-0257": 13,
+    "inventory:facility-01:item-0261": 15,
+    "inventory:facility-01:item-0265": 9,
+    "inventory:facility-01:item-0269": 2,
+    "inventory:facility-01:item-0273": 2,
+    "inventory:facility-01:item-0277": 6,
+    "inventory:facility-01:item-0281": 15,
+    "inventory:facility-01:item-0285": 7,
+    "inventory:facility-01:item-0289": 2,
+    "inventory:facility-01:item-0293": 5,
+    "inventory:facility-01:item-0297": 7,
+    "inventory:facility-01:item-0301": 3,
+    "inventory:facility-01:item-0305": 14,
+    "inventory:facility-01:item-0309": 6,
+    "inventory:facility-01:item-0313": 2,
+    "inventory:facility-01:item-0317": 12,
+    "inventory:facility-01:item-0321": 4,
+    "inventory:facility-01:item-0325": 8,
+    "inventory:facility-01:item-0329": 7,
+    "inventory:facility-01:item-0333": 6,
+    "inventory:facility-01:item-0337": 10,
+    "inventory:facility-01:item-0341": 6,
+    "inventory:facility-01:item-0345": 15,
+    "inventory:facility-01:item-0349": 3,
+    "inventory:facility-01:item-0353": 9,
+    "inventory:facility-01:item-0357": 12,
+    "inventory:facility-01:item-0361": 2,
+    "inventory:facility-01:item-0365": 6,
+    "inventory:facility-01:item-0369": 15,
+    "inventory:facility-01:item-0373": 9,
+    "inventory:facility-01:item-0377": 3,
+    "inventory:facility-01:item-0381": 2,
+    "inventory:facility-01:item-0385": 9,
+    "inventory:facility-01:item-0389": 15,
+    "inventory:facility-01:item-0393": 12,
+    "inventory:facility-01:item-0397": 12,
+    "inventory:facility-02:item-0002": 0,
+    "inventory:facility-02:item-0006": 15,
+    "inventory:facility-02:item-0010": 3,
+    "inventory:facility-02:item-0014": 16,
+    "inventory:facility-02:item-0018": 16,
+    "inventory:facility-02:item-0022": 7,
+    "inventory:facility-02:item-0026": 13,
+    "inventory:facility-02:item-0030": 11,
+    "inventory:facility-02:item-0034": 11,
+    "inventory:facility-02:item-0038": 3,
+    "inventory:facility-02:item-0042": 16,
+    "inventory:facility-02:item-0046": 8,
+    "inventory:facility-02:item-0050": 13,
+    "inventory:facility-02:item-0054": 4,
+    "inventory:facility-02:item-0058": 14,
+    "inventory:facility-02:item-0062": 16,
+    "inventory:facility-02:item-0066": 11,
+    "inventory:facility-02:item-0070": 16,
+    "inventory:facility-02:item-0074": 5,
+    "inventory:facility-02:item-0078": 16,
+    "inventory:facility-02:item-0082": 6,
+    "inventory:facility-02:item-0086": 16,
+    "inventory:facility-02:item-0090": 8,
+    "inventory:facility-02:item-0094": 13,
+    "inventory:facility-02:item-0098": 12,
+    "inventory:facility-02:item-0102": 13,
+    "inventory:facility-02:item-0106": 7,
+    "inventory:facility-02:item-0110": 3,
+    "inventory:facility-02:item-0114": 6,
+    "inventory:facility-02:item-0118": 7,
+    "inventory:facility-02:item-0122": 11,
+    "inventory:facility-02:item-0126": 13,
+    "inventory:facility-02:item-0130": 16,
+    "inventory:facility-02:item-0134": 12,
+    "inventory:facility-02:item-0138": 15,
+    "inventory:facility-02:item-0142": 13,
+    "inventory:facility-02:item-0146": 8,
+    "inventory:facility-02:item-0150": 4,
+    "inventory:facility-02:item-0154": 14,
+    "inventory:facility-02:item-0158": 8,
+    "inventory:facility-02:item-0162": 7,
+    "inventory:facility-02:item-0166": 3,
+    "inventory:facility-02:item-0170": 2,
+    "inventory:facility-02:item-0174": 16,
+    "inventory:facility-02:item-0178": 14,
+    "inventory:facility-02:item-0182": 11,
+    "inventory:facility-02:item-0186": 15,
+    "inventory:facility-02:item-0190": 4,
+    "inventory:facility-02:item-0194": 13,
+    "inventory:facility-02:item-0198": 2,
+    "inventory:facility-02:item-0202": 9,
+    "inventory:facility-02:item-0206": 9,
+    "inventory:facility-02:item-0210": 9,
+    "inventory:facility-02:item-0214": 9,
+    "inventory:facility-02:item-0218": 12,
+    "inventory:facility-02:item-0222": 4,
+    "inventory:facility-02:item-0226": 5,
+    "inventory:facility-02:item-0230": 3,
+    "inventory:facility-02:item-0234": 5,
+    "inventory:facility-02:item-0238": 6,
+    "inventory:facility-02:item-0242": 15,
+    "inventory:facility-02:item-0246": 16,
+    "inventory:facility-02:item-0250": 8,
+    "inventory:facility-02:item-0254": 13,
+    "inventory:facility-02:item-0258": 14,
+    "inventory:facility-02:item-0262": 3,
+    "inventory:facility-02:item-0266": 15,
+    "inventory:facility-02:item-0270": 9,
+    "inventory:facility-02:item-0274": 15,
+    "inventory:facility-02:item-0278": 7,
+    "inventory:facility-02:item-0282": 16,
+    "inventory:facility-02:item-0286": 4,
+    "inventory:facility-02:item-0290": 7,
+    "inventory:facility-02:item-0294": 10,
+    "inventory:facility-02:item-0298": 5,
+    "inventory:facility-02:item-0302": 4,
+    "inventory:facility-02:item-0306": 13,
+    "inventory:facility-02:item-0310": 16,
+    "inventory:facility-02:item-0314": 6,
+    "inventory:facility-02:item-0318": 13,
+    "inventory:facility-02:item-0322": 11,
+    "inventory:facility-02:item-0326": 8,
+    "inventory:facility-02:item-0330": 4,
+    "inventory:facility-02:item-0334": 10,
+    "inventory:facility-02:item-0338": 12,
+    "inventory:facility-02:item-0342": 10,
+    "inventory:facility-02:item-0346": 10,
+    "inventory:facility-02:item-0350": 3,
+    "inventory:facility-02:item-0354": 16,
+    "inventory:facility-02:item-0358": 2,
+    "inventory:facility-02:item-0362": 10,
+    "inventory:facility-02:item-0366": 16,
+    "inventory:facility-02:item-0370": 7,
+    "inventory:facility-02:item-0374": 3,
+    "inventory:facility-02:item-0378": 5,
+    "inventory:facility-02:item-0382": 14,
+    "inventory:facility-02:item-0386": 7,
+    "inventory:facility-02:item-0390": 10,
+    "inventory:facility-02:item-0394": 16,
+    "inventory:facility-02:item-0398": 6,
+    "inventory:facility-03:item-0003": 7,
+    "inventory:facility-03:item-0007": 8,
+    "inventory:facility-03:item-0011": 6,
+    "inventory:facility-03:item-0015": 10,
+    "inventory:facility-03:item-0019": 2,
+    "inventory:facility-03:item-0023": 10,
+    "inventory:facility-03:item-0027": 4,
+    "inventory:facility-03:item-0031": 14,
+    "inventory:facility-03:item-0035": 11,
+    "inventory:facility-03:item-0039": 3,
+    "inventory:facility-03:item-0043": 10,
+    "inventory:facility-03:item-0047": 3,
+    "inventory:facility-03:item-0051": 15,
+    "inventory:facility-03:item-0055": 16,
+    "inventory:facility-03:item-0059": 9,
+    "inventory:facility-03:item-0063": 11,
+    "inventory:facility-03:item-0067": 16,
+    "inventory:facility-03:item-0071": 14,
+    "inventory:facility-03:item-0075": 10,
+    "inventory:facility-03:item-0079": 13,
+    "inventory:facility-03:item-0083": 9,
+    "inventory:facility-03:item-0087": 7,
+    "inventory:facility-03:item-0091": 4,
+    "inventory:facility-03:item-0095": 4,
+    "inventory:facility-03:item-0099": 6,
+    "inventory:facility-03:item-0103": 8,
+    "inventory:facility-03:item-0107": 2,
+    "inventory:facility-03:item-0111": 12,
+    "inventory:facility-03:item-0115": 10,
+    "inventory:facility-03:item-0119": 4,
+    "inventory:facility-03:item-0123": 8,
+    "inventory:facility-03:item-0127": 6,
+    "inventory:facility-03:item-0131": 3,
+    "inventory:facility-03:item-0135": 9,
+    "inventory:facility-03:item-0139": 9,
+    "inventory:facility-03:item-0143": 7,
+    "inventory:facility-03:item-0147": 9,
+    "inventory:facility-03:item-0151": 14,
+    "inventory:facility-03:item-0155": 12,
+    "inventory:facility-03:item-0159": 13,
+    "inventory:facility-03:item-0163": 11,
+    "inventory:facility-03:item-0167": 3,
+    "inventory:facility-03:item-0171": 3,
+    "inventory:facility-03:item-0175": 11,
+    "inventory:facility-03:item-0179": 8,
+    "inventory:facility-03:item-0183": 9,
+    "inventory:facility-03:item-0187": 4,
+    "inventory:facility-03:item-0191": 6,
+    "inventory:facility-03:item-0195": 8,
+    "inventory:facility-03:item-0199": 14,
+    "inventory:facility-03:item-0203": 12,
+    "inventory:facility-03:item-0207": 14,
+    "inventory:facility-03:item-0211": 4,
+    "inventory:facility-03:item-0215": 10,
+    "inventory:facility-03:item-0219": 16,
+    "inventory:facility-03:item-0223": 7,
+    "inventory:facility-03:item-0227": 2,
+    "inventory:facility-03:item-0231": 13,
+    "inventory:facility-03:item-0235": 15,
+    "inventory:facility-03:item-0239": 14,
+    "inventory:facility-03:item-0243": 10,
+    "inventory:facility-03:item-0247": 15,
+    "inventory:facility-03:item-0251": 12,
+    "inventory:facility-03:item-0255": 11,
+    "inventory:facility-03:item-0259": 3,
+    "inventory:facility-03:item-0263": 6,
+    "inventory:facility-03:item-0267": 7,
+    "inventory:facility-03:item-0271": 5,
+    "inventory:facility-03:item-0275": 6,
+    "inventory:facility-03:item-0279": 6,
+    "inventory:facility-03:item-0283": 9,
+    "inventory:facility-03:item-0287": 8,
+    "inventory:facility-03:item-0291": 8,
+    "inventory:facility-03:item-0295": 2,
+    "inventory:facility-03:item-0299": 11,
+    "inventory:facility-03:item-0303": 2,
+    "inventory:facility-03:item-0307": 10,
+    "inventory:facility-03:item-0311": 5,
+    "inventory:facility-03:item-0315": 4,
+    "inventory:facility-03:item-0319": 15,
+    "inventory:facility-03:item-0323": 3,
+    "inventory:facility-03:item-0327": 14,
+    "inventory:facility-03:item-0331": 16,
+    "inventory:facility-03:item-0335": 5,
+    "inventory:facility-03:item-0339": 3,
+    "inventory:facility-03:item-0343": 5,
+    "inventory:facility-03:item-0347": 16,
+    "inventory:facility-03:item-0351": 12,
+    "inventory:facility-03:item-0355": 14,
+    "inventory:facility-03:item-0359": 7,
+    "inventory:facility-03:item-0363": 5,
+    "inventory:facility-03:item-0367": 15,
+    "inventory:facility-03:item-0371": 16,
+    "inventory:facility-03:item-0375": 3,
+    "inventory:facility-03:item-0379": 4,
+    "inventory:facility-03:item-0383": 11,
+    "inventory:facility-03:item-0387": 12,
+    "inventory:facility-03:item-0391": 8,
+    "inventory:facility-03:item-0395": 11,
+    "inventory:facility-03:item-0399": 6,
+    "inventory:facility-04:item-0004": 8,
+    "inventory:facility-04:item-0008": 11,
+    "inventory:facility-04:item-0012": 16,
+    "inventory:facility-04:item-0016": 6,
+    "inventory:facility-04:item-0020": 13,
+    "inventory:facility-04:item-0024": 12,
+    "inventory:facility-04:item-0028": 12,
+    "inventory:facility-04:item-0032": 7,
+    "inventory:facility-04:item-0036": 15,
+    "inventory:facility-04:item-0040": 4,
+    "inventory:facility-04:item-0044": 13,
+    "inventory:facility-04:item-0048": 14,
+    "inventory:facility-04:item-0052": 6,
+    "inventory:facility-04:item-0056": 16,
+    "inventory:facility-04:item-0060": 16,
+    "inventory:facility-04:item-0064": 16,
+    "inventory:facility-04:item-0068": 7,
+    "inventory:facility-04:item-0072": 11,
+    "inventory:facility-04:item-0076": 5,
+    "inventory:facility-04:item-0080": 12,
+    "inventory:facility-04:item-0084": 11,
+    "inventory:facility-04:item-0088": 14,
+    "inventory:facility-04:item-0092": 10,
+    "inventory:facility-04:item-0096": 12,
+    "inventory:facility-04:item-0100": 9,
+    "inventory:facility-04:item-0104": 4,
+    "inventory:facility-04:item-0108": 10,
+    "inventory:facility-04:item-0112": 16,
+    "inventory:facility-04:item-0116": 15,
+    "inventory:facility-04:item-0120": 14,
+    "inventory:facility-04:item-0124": 12,
+    "inventory:facility-04:item-0128": 5,
+    "inventory:facility-04:item-0132": 9,
+    "inventory:facility-04:item-0136": 2,
+    "inventory:facility-04:item-0140": 9,
+    "inventory:facility-04:item-0144": 14,
+    "inventory:facility-04:item-0148": 16,
+    "inventory:facility-04:item-0152": 3,
+    "inventory:facility-04:item-0156": 11,
+    "inventory:facility-04:item-0160": 9,
+    "inventory:facility-04:item-0164": 3,
+    "inventory:facility-04:item-0168": 10,
+    "inventory:facility-04:item-0172": 4,
+    "inventory:facility-04:item-0176": 3,
+    "inventory:facility-04:item-0180": 6,
+    "inventory:facility-04:item-0184": 16,
+    "inventory:facility-04:item-0188": 4,
+    "inventory:facility-04:item-0192": 4,
+    "inventory:facility-04:item-0196": 5,
+    "inventory:facility-04:item-0200": 3,
+    "inventory:facility-04:item-0204": 15,
+    "inventory:facility-04:item-0208": 6,
+    "inventory:facility-04:item-0212": 9,
+    "inventory:facility-04:item-0216": 4,
+    "inventory:facility-04:item-0220": 5,
+    "inventory:facility-04:item-0224": 11,
+    "inventory:facility-04:item-0228": 5,
+    "inventory:facility-04:item-0232": 15,
+    "inventory:facility-04:item-0236": 16,
+    "inventory:facility-04:item-0240": 2,
+    "inventory:facility-04:item-0244": 5,
+    "inventory:facility-04:item-0248": 4,
+    "inventory:facility-04:item-0252": 14,
+    "inventory:facility-04:item-0256": 3,
+    "inventory:facility-04:item-0260": 10,
+    "inventory:facility-04:item-0264": 2,
+    "inventory:facility-04:item-0268": 6,
+    "inventory:facility-04:item-0272": 11,
+    "inventory:facility-04:item-0276": 9,
+    "inventory:facility-04:item-0280": 10,
+    "inventory:facility-04:item-0284": 15,
+    "inventory:facility-04:item-0288": 14,
+    "inventory:facility-04:item-0292": 9,
+    "inventory:facility-04:item-0296": 7,
+    "inventory:facility-04:item-0300": 9,
+    "inventory:facility-04:item-0304": 4,
+    "inventory:facility-04:item-0308": 9,
+    "inventory:facility-04:item-0312": 16,
+    "inventory:facility-04:item-0316": 11,
+    "inventory:facility-04:item-0320": 5,
+    "inventory:facility-04:item-0324": 2,
+    "inventory:facility-04:item-0328": 10,
+    "inventory:facility-04:item-0332": 12,
+    "inventory:facility-04:item-0336": 15,
+    "inventory:facility-04:item-0340": 3,
+    "inventory:facility-04:item-0344": 8,
+    "inventory:facility-04:item-0348": 14,
+    "inventory:facility-04:item-0352": 12,
+    "inventory:facility-04:item-0356": 7,
+    "inventory:facility-04:item-0360": 14,
+    "inventory:facility-04:item-0364": 14,
+    "inventory:facility-04:item-0368": 15,
+    "inventory:facility-04:item-0372": 10,
+    "inventory:facility-04:item-0376": 3,
+    "inventory:facility-04:item-0380": 7,
+    "inventory:facility-04:item-0384": 16,
+    "inventory:facility-04:item-0388": 8,
+    "inventory:facility-04:item-0392": 3,
+    "inventory:facility-04:item-0396": 2,
+    "inventory:facility-04:item-0400": 10
+  },
+  "requests": {
+    "req-066ec2520e0bdd77": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-05",
+      "disposition": "pending_approval",
+      "facility_id": "facility-04",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-066ec2520e0bdd77",
+      "required_evidence": [
+        "req-066ec2520e0bdd77-archive",
+        "req-066ec2520e0bdd77-past",
+        "contract-09-r2"
+      ],
+      "reservations": {
+        "budget:dept-05:maintenance:USD": 10707,
+        "inventory:facility-04:item-0076": 3
+      },
+      "supplier_id": "supplier-09",
+      "total_usd": "107.07"
+    },
+    "req-08f53231460c2d3e": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-04",
+      "disposition": "processed",
+      "facility_id": "facility-04",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-08f53231460c2d3e",
+      "required_evidence": [
+        "req-08f53231460c2d3e-auth"
+      ],
+      "reservations": {
+        "budget:dept-04:maintenance:USD": 50686,
+        "inventory:facility-04:item-0128": 2
+      },
+      "supplier_id": "supplier-10",
+      "total_usd": "506.86"
+    },
+    "req-0d6101eabd3cdb76": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-06",
+      "disposition": "deferred_resource",
+      "facility_id": "facility-03",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-0d6101eabd3cdb76",
+      "required_evidence": [
+        "req-0d6101eabd3cdb76-auth"
+      ],
+      "reservations": {
+        "budget:dept-06:compliance:USD": 40937,
+        "inventory:facility-03:item-0263": 2
+      },
+      "resource_reasons": [
+        "inventory"
+      ],
+      "supplier_id": "supplier-25",
+      "total_usd": "409.37"
+    },
+    "req-0da4e59f5657de09": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-0da4e59f5657de09",
+      "required_evidence": [
+        "req-0da4e59f5657de09-auth"
+      ],
+      "reservations": {
+        "budget:dept-01:maintenance:USD": 100332,
+        "inventory:facility-01:item-0149": 4
+      },
+      "supplier_id": "supplier-31",
+      "total_usd": "1003.32"
+    },
+    "req-0ff20e21adcb88bf": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-12",
+      "disposition": "pending_approval",
+      "facility_id": "facility-01",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-0ff20e21adcb88bf",
+      "required_evidence": [
+        "req-0ff20e21adcb88bf-archive",
+        "req-0ff20e21adcb88bf-past",
+        "contract-15-r2"
+      ],
+      "reservations": {
+        "budget:dept-12:maintenance:USD": 98172,
+        "inventory:facility-01:item-0345": 5
+      },
+      "supplier_id": "supplier-15",
+      "total_usd": "981.72"
+    },
+    "req-129333851476f907": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-03",
+      "disposition": "processed",
+      "facility_id": "facility-03",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-129333851476f907",
+      "required_evidence": [
+        "req-129333851476f907-auth"
+      ],
+      "reservations": {
+        "budget:dept-03:maintenance:USD": 3189,
+        "inventory:facility-03:item-0199": 1
+      },
+      "supplier_id": "supplier-20",
+      "total_usd": "31.89"
+    },
+    "req-139c829f649a3e7c": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-07",
+      "disposition": "pending_approval",
+      "facility_id": "facility-02",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-139c829f649a3e7c",
+      "required_evidence": [
+        "req-139c829f649a3e7c-archive",
+        "req-139c829f649a3e7c-past",
+        "contract-01-r2"
+      ],
+      "reservations": {
+        "budget:dept-07:capital:USD": 13142,
+        "inventory:facility-02:item-0174": 3
+      },
+      "supplier_id": "supplier-01",
+      "total_usd": "131.42"
+    },
+    "req-148f38ef99763777": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "pending_approval",
+      "facility_id": "facility-02",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-148f38ef99763777",
+      "required_evidence": [
+        "req-148f38ef99763777-archive",
+        "req-148f38ef99763777-past",
+        "contract-21-r2"
+      ],
+      "reservations": {
+        "budget:dept-01:capital:USD": 61720,
+        "inventory:facility-02:item-0310": 5
+      },
+      "supplier_id": "supplier-21",
+      "total_usd": "617.20"
+    },
+    "req-199605cf20a38c46": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-11",
+      "disposition": "processed",
+      "facility_id": "facility-04",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-199605cf20a38c46",
+      "required_evidence": [
+        "req-199605cf20a38c46-auth"
+      ],
+      "reservations": {
+        "budget:dept-11:capital:USD": 40553,
+        "inventory:facility-04:item-0252": 6,
+        "inventory:facility-04:item-0256": 1
+      },
+      "supplier_id": "supplier-26",
+      "total_usd": "405.53"
+    },
+    "req-1f07d97e2f69ccaa": {
+      "clarification_input_evidence": [
+        "req-1f07d97e2f69ccaa-auth-a",
+        "req-1f07d97e2f69ccaa-auth-b"
+      ],
+      "clarification_outcome": "eligible",
+      "department_id": "dept-06",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-1f07d97e2f69ccaa",
+      "required_evidence": [
+        "clarify-req-1f07d97e2f69ccaa"
+      ],
+      "reservations": {
+        "budget:dept-06:maintenance:USD": 42484,
+        "inventory:facility-01:item-0309": 3
+      },
+      "supplier_id": "supplier-12",
+      "total_usd": "424.84"
+    },
+    "req-24c824ca3b36ad20": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-09",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-24c824ca3b36ad20",
+      "required_evidence": [
+        "req-24c824ca3b36ad20-auth"
+      ],
+      "reservations": {
+        "budget:dept-09:operations:USD": 31035,
+        "inventory:facility-01:item-0129": 2
+      },
+      "supplier_id": "supplier-24",
+      "total_usd": "310.35"
+    },
+    "req-26d419cdcc9ac695": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-11",
+      "disposition": "deferred_resource",
+      "facility_id": "facility-04",
+      "initial_class": "missing_nonessential_information",
+      "order_id": "PO-26d419cdcc9ac695",
+      "required_evidence": [
+        "req-26d419cdcc9ac695-auth"
+      ],
+      "reservations": {
+        "budget:dept-11:compliance:USD": 43032,
+        "inventory:facility-04:item-0256": 4
+      },
+      "resource_reasons": [
+        "inventory"
+      ],
+      "supplier_id": "supplier-23",
+      "total_usd": "430.32"
+    },
+    "req-2867c3802ef8a6ee": {
+      "clarification_input_evidence": [
+        "req-2867c3802ef8a6ee-auth-a",
+        "req-2867c3802ef8a6ee-auth-b"
+      ],
+      "clarification_outcome": "unresolved",
+      "department_id": "dept-12",
+      "disposition": "pending_clarification",
+      "facility_id": "facility-01",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-2867c3802ef8a6ee",
+      "required_evidence": [
+        "clarify-req-2867c3802ef8a6ee"
+      ],
+      "reservations": {
+        "budget:dept-12:compliance:USD": 6086,
+        "inventory:facility-01:item-0121": 1
+      },
+      "supplier_id": "supplier-29",
+      "total_usd": "60.86"
+    },
+    "req-29f54f97acfec920": {
+      "clarification_input_evidence": [
+        "req-29f54f97acfec920-auth-a",
+        "req-29f54f97acfec920-auth-b"
+      ],
+      "clarification_outcome": "eligible",
+      "department_id": "dept-02",
+      "disposition": "processed",
+      "facility_id": "facility-04",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-29f54f97acfec920",
+      "required_evidence": [
+        "clarify-req-29f54f97acfec920"
+      ],
+      "reservations": {
+        "budget:dept-02:maintenance:USD": 45038,
+        "inventory:facility-04:item-0252": 2
+      },
+      "supplier_id": "supplier-23",
+      "total_usd": "450.38"
+    },
+    "req-2d79121b6681b14d": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-07",
+      "disposition": "pending_approval",
+      "facility_id": "facility-02",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-2d79121b6681b14d",
+      "required_evidence": [
+        "req-2d79121b6681b14d-archive",
+        "req-2d79121b6681b14d-past",
+        "contract-25-r2"
+      ],
+      "reservations": {
+        "budget:dept-07:maintenance:USD": 32686,
+        "inventory:facility-02:item-0038": 3
+      },
+      "supplier_id": "supplier-25",
+      "total_usd": "326.86"
+    },
+    "req-2f8216fda3a5b296": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-06",
+      "disposition": "deferred_resource",
+      "facility_id": "facility-02",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-2f8216fda3a5b296",
+      "required_evidence": [
+        "req-2f8216fda3a5b296-auth"
+      ],
+      "reservations": {
+        "budget:dept-06:compliance:USD": 42121,
+        "inventory:facility-02:item-0374": 5
+      },
+      "resource_reasons": [
+        "inventory"
+      ],
+      "supplier_id": "supplier-27",
+      "total_usd": "421.21"
+    },
+    "req-31875354d731f334": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-06",
+      "disposition": "pending_approval",
+      "facility_id": "facility-01",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-31875354d731f334",
+      "required_evidence": [
+        "req-31875354d731f334-archive",
+        "req-31875354d731f334-past",
+        "contract-27-r1"
+      ],
+      "reservations": {
+        "budget:dept-06:operations:USD": 22810,
+        "inventory:facility-01:item-0013": 1
+      },
+      "supplier_id": "supplier-27",
+      "total_usd": "228.10"
+    },
+    "req-345963f50c2dde22": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-08",
+      "disposition": "deferred_resource",
+      "facility_id": "facility-03",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-345963f50c2dde22",
+      "required_evidence": [
+        "req-345963f50c2dde22-auth"
+      ],
+      "reservations": {
+        "budget:dept-08:capital:USD": 117291,
+        "inventory:facility-03:item-0271": 6
+      },
+      "resource_reasons": [
+        "budget",
+        "inventory"
+      ],
+      "supplier_id": "supplier-04",
+      "total_usd": "1172.91"
+    },
+    "req-42ec7a7d22d1bf0e": {
+      "clarification_input_evidence": [
+        "req-42ec7a7d22d1bf0e-auth-a",
+        "req-42ec7a7d22d1bf0e-auth-b"
+      ],
+      "clarification_outcome": "unresolved",
+      "department_id": "dept-01",
+      "disposition": "pending_clarification",
+      "facility_id": "facility-02",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-42ec7a7d22d1bf0e",
+      "required_evidence": [
+        "clarify-req-42ec7a7d22d1bf0e"
+      ],
+      "reservations": {
+        "budget:dept-01:compliance:USD": 16459,
+        "inventory:facility-02:item-0302": 3,
+        "inventory:facility-02:item-0306": 2
+      },
+      "supplier_id": "supplier-14",
+      "total_usd": "164.59"
+    },
+    "req-4717918c8a29a3cd": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-07",
+      "disposition": "processed",
+      "facility_id": "facility-04",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-4717918c8a29a3cd",
+      "required_evidence": [
+        "req-4717918c8a29a3cd-auth"
+      ],
+      "reservations": {
+        "budget:dept-07:operations:USD": 83825,
+        "inventory:facility-04:item-0048": 3,
+        "inventory:facility-04:item-0052": 1
+      },
+      "supplier_id": "supplier-11",
+      "total_usd": "838.25"
+    },
+    "req-478949855084ed08": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-03",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-478949855084ed08",
+      "required_evidence": [
+        "req-478949855084ed08-auth"
+      ],
+      "reservations": {
+        "budget:dept-03:compliance:USD": 31191,
+        "inventory:facility-01:item-0193": 6
+      },
+      "supplier_id": "supplier-13",
+      "total_usd": "311.91"
+    },
+    "req-47ec93ff97e2e391": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-02",
+      "disposition": "deferred_resource",
+      "facility_id": "facility-04",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-47ec93ff97e2e391",
+      "required_evidence": [
+        "req-47ec93ff97e2e391-auth"
+      ],
+      "reservations": {
+        "budget:dept-02:maintenance:USD": 36483,
+        "inventory:facility-04:item-0200": 6
+      },
+      "resource_reasons": [
+        "inventory"
+      ],
+      "supplier_id": "supplier-21",
+      "total_usd": "364.83"
+    },
+    "req-4d793f4c06c4e5f8": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-05",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-03",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-4d793f4c06c4e5f8",
+      "required_evidence": [
+        "req-4d793f4c06c4e5f8-auth"
+      ],
+      "reservations": {
+        "budget:dept-05:capital:USD": 49289,
+        "inventory:facility-03:item-0063": 3,
+        "inventory:facility-03:item-0067": 2
+      },
+      "supplier_id": "supplier-15",
+      "total_usd": "492.89"
+    },
+    "req-51170ed7debbd10e": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-06",
+      "disposition": "processed",
+      "facility_id": "facility-04",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-51170ed7debbd10e",
+      "required_evidence": [
+        "req-51170ed7debbd10e-auth"
+      ],
+      "reservations": {
+        "budget:dept-06:operations:USD": 99715,
+        "inventory:facility-04:item-0012": 5
+      },
+      "supplier_id": "supplier-11",
+      "total_usd": "997.15"
+    },
+    "req-5568fd904ec06e0b": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-05",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-04",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-5568fd904ec06e0b",
+      "required_evidence": [
+        "req-5568fd904ec06e0b-auth"
+      ],
+      "reservations": {
+        "budget:dept-05:operations:USD": 38215,
+        "inventory:facility-04:item-0028": 3
+      },
+      "supplier_id": "supplier-10",
+      "total_usd": "382.15"
+    },
+    "req-56b154d2e9eab011": {
+      "clarification_input_evidence": [
+        "req-56b154d2e9eab011-auth-a",
+        "req-56b154d2e9eab011-auth-b"
+      ],
+      "clarification_outcome": "unresolved",
+      "department_id": "dept-11",
+      "disposition": "pending_clarification",
+      "facility_id": "facility-02",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-56b154d2e9eab011",
+      "required_evidence": [
+        "clarify-req-56b154d2e9eab011"
+      ],
+      "reservations": {
+        "budget:dept-11:capital:USD": 129391,
+        "inventory:facility-02:item-0266": 4
+      },
+      "supplier_id": "supplier-19",
+      "total_usd": "1293.91"
+    },
+    "req-57a970ac40702c36": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-09",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-57a970ac40702c36",
+      "required_evidence": [
+        "req-57a970ac40702c36-auth"
+      ],
+      "reservations": {
+        "budget:dept-09:maintenance:USD": 101025,
+        "inventory:facility-01:item-0317": 3
+      },
+      "supplier_id": "supplier-35",
+      "total_usd": "1010.25"
+    },
+    "req-5ae937d7ee55c923": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-08",
+      "disposition": "deferred_resource",
+      "facility_id": "facility-02",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-5ae937d7ee55c923",
+      "required_evidence": [
+        "req-5ae937d7ee55c923-auth"
+      ],
+      "reservations": {
+        "budget:dept-08:compliance:USD": 138560,
+        "inventory:facility-02:item-0150": 5
+      },
+      "resource_reasons": [
+        "inventory"
+      ],
+      "supplier_id": "supplier-12",
+      "total_usd": "1385.60"
+    },
+    "req-5d3a27b2165830fc": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-03",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-03",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-5d3a27b2165830fc",
+      "required_evidence": [
+        "req-5d3a27b2165830fc-auth"
+      ],
+      "reservations": {
+        "budget:dept-03:operations:USD": 131574,
+        "inventory:facility-03:item-0051": 3,
+        "inventory:facility-03:item-0055": 3
+      },
+      "supplier_id": "supplier-22",
+      "total_usd": "1315.74"
+    },
+    "req-63d1db2517d78b11": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-08",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "missing_nonessential_information",
+      "order_id": "PO-63d1db2517d78b11",
+      "required_evidence": [
+        "req-63d1db2517d78b11-auth"
+      ],
+      "reservations": {
+        "budget:dept-08:operations:USD": 3209,
+        "inventory:facility-01:item-0129": 1
+      },
+      "supplier_id": "supplier-24",
+      "total_usd": "32.09"
+    },
+    "req-689fa18f92a7c89f": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-10",
+      "disposition": "pending_approval",
+      "facility_id": "facility-01",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-689fa18f92a7c89f",
+      "required_evidence": [
+        "req-689fa18f92a7c89f-archive",
+        "req-689fa18f92a7c89f-past",
+        "contract-35-r1"
+      ],
+      "reservations": {
+        "budget:dept-10:compliance:USD": 78640,
+        "inventory:facility-01:item-0349": 4
+      },
+      "supplier_id": "supplier-35",
+      "total_usd": "786.40"
+    },
+    "req-6a15ac2cd64c93b8": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-11",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-04",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-6a15ac2cd64c93b8",
+      "required_evidence": [
+        "req-6a15ac2cd64c93b8-auth"
+      ],
+      "reservations": {
+        "budget:dept-11:maintenance:USD": 26108,
+        "inventory:facility-04:item-0136": 1
+      },
+      "supplier_id": "supplier-04",
+      "total_usd": "261.08"
+    },
+    "req-6d8deb0250b22552": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-02",
+      "disposition": "pending_approval",
+      "facility_id": "facility-02",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-6d8deb0250b22552",
+      "required_evidence": [
+        "req-6d8deb0250b22552-archive",
+        "req-6d8deb0250b22552-past",
+        "contract-18-r2"
+      ],
+      "reservations": {
+        "budget:dept-02:capital:USD": 17171,
+        "inventory:facility-02:item-0318": 1
+      },
+      "supplier_id": "supplier-18",
+      "total_usd": "171.71"
+    },
+    "req-718f354bcd7088c9": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "processed",
+      "facility_id": "facility-04",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-718f354bcd7088c9",
+      "required_evidence": [
+        "req-718f354bcd7088c9-auth"
+      ],
+      "reservations": {
+        "budget:dept-01:compliance:USD": 69630,
+        "inventory:facility-04:item-0088": 6
+      },
+      "supplier_id": "supplier-10",
+      "total_usd": "696.30"
+    },
+    "req-721664868090b5c9": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-02",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-721664868090b5c9",
+      "required_evidence": [
+        "req-721664868090b5c9-auth"
+      ],
+      "reservations": {
+        "budget:dept-01:maintenance:USD": 59614,
+        "inventory:facility-02:item-0250": 3
+      },
+      "supplier_id": "supplier-01",
+      "total_usd": "596.14"
+    },
+    "req-72895649f96d31e5": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-02",
+      "disposition": "pending_approval",
+      "facility_id": "facility-01",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-72895649f96d31e5",
+      "required_evidence": [
+        "req-72895649f96d31e5-archive",
+        "req-72895649f96d31e5-past",
+        "contract-03-r2"
+      ],
+      "reservations": {
+        "budget:dept-02:operations:USD": 12180,
+        "inventory:facility-01:item-0029": 1
+      },
+      "supplier_id": "supplier-03",
+      "total_usd": "121.80"
+    },
+    "req-728cfe7a6ae859d2": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "missing_nonessential_information",
+      "order_id": "PO-728cfe7a6ae859d2",
+      "required_evidence": [
+        "req-728cfe7a6ae859d2-auth"
+      ],
+      "reservations": {
+        "budget:dept-01:compliance:USD": 30635,
+        "inventory:facility-01:item-0181": 1
+      },
+      "supplier_id": "supplier-02",
+      "total_usd": "306.35"
+    },
+    "req-747734aa7b2e9c1a": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-04",
+      "disposition": "pending_approval",
+      "facility_id": "facility-03",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-747734aa7b2e9c1a",
+      "required_evidence": [
+        "req-747734aa7b2e9c1a-archive",
+        "req-747734aa7b2e9c1a-past",
+        "contract-29-r1"
+      ],
+      "reservations": {
+        "budget:dept-04:capital:USD": 53564,
+        "inventory:facility-03:item-0151": 4,
+        "inventory:facility-03:item-0155": 2
+      },
+      "supplier_id": "supplier-29",
+      "total_usd": "535.64"
+    },
+    "req-7aa5355cfadaf549": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-12",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-7aa5355cfadaf549",
+      "required_evidence": [
+        "req-7aa5355cfadaf549-auth"
+      ],
+      "reservations": {
+        "budget:dept-12:compliance:USD": 60357,
+        "inventory:facility-01:item-0261": 2
+      },
+      "supplier_id": "supplier-30",
+      "total_usd": "603.57"
+    },
+    "req-7e0f33d0545eaf42": {
+      "clarification_input_evidence": [
+        "req-7e0f33d0545eaf42-auth-a",
+        "req-7e0f33d0545eaf42-auth-b"
+      ],
+      "clarification_outcome": "unresolved",
+      "department_id": "dept-02",
+      "disposition": "pending_clarification",
+      "facility_id": "facility-03",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-7e0f33d0545eaf42",
+      "required_evidence": [
+        "clarify-req-7e0f33d0545eaf42"
+      ],
+      "reservations": {
+        "budget:dept-02:compliance:USD": 78069,
+        "inventory:facility-03:item-0307": 6
+      },
+      "supplier_id": "supplier-14",
+      "total_usd": "780.69"
+    },
+    "req-7f87f60ff05b0d98": {
+      "clarification_input_evidence": [
+        "req-7f87f60ff05b0d98-auth-a",
+        "req-7f87f60ff05b0d98-auth-b"
+      ],
+      "clarification_outcome": "ineligible",
+      "department_id": "dept-10",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-01",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-7f87f60ff05b0d98",
+      "required_evidence": [
+        "clarify-req-7f87f60ff05b0d98"
+      ],
+      "reservations": {
+        "budget:dept-10:operations:USD": 56085,
+        "inventory:facility-01:item-0269": 5
+      },
+      "supplier_id": "supplier-02",
+      "total_usd": "560.85"
+    },
+    "req-8588494e669c739b": {
+      "clarification_input_evidence": [
+        "req-8588494e669c739b-auth-a",
+        "req-8588494e669c739b-auth-b"
+      ],
+      "clarification_outcome": "ineligible",
+      "department_id": "dept-06",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-04",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-8588494e669c739b",
+      "required_evidence": [
+        "clarify-req-8588494e669c739b"
+      ],
+      "reservations": {
+        "budget:dept-06:compliance:USD": 45108,
+        "inventory:facility-04:item-0200": 2
+      },
+      "supplier_id": "supplier-06",
+      "total_usd": "451.08"
+    },
+    "req-87042776f1ba56ee": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "pending_approval",
+      "facility_id": "facility-04",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-87042776f1ba56ee",
+      "required_evidence": [
+        "req-87042776f1ba56ee-archive",
+        "req-87042776f1ba56ee-past",
+        "contract-07-r2"
+      ],
+      "reservations": {
+        "budget:dept-01:compliance:USD": 251196,
+        "inventory:facility-04:item-0240": 6,
+        "inventory:facility-04:item-0244": 3
+      },
+      "supplier_id": "supplier-07",
+      "total_usd": "2511.96"
+    },
+    "req-9197a682a51ef524": {
+      "clarification_input_evidence": [
+        "req-9197a682a51ef524-auth-a",
+        "req-9197a682a51ef524-auth-b"
+      ],
+      "clarification_outcome": "eligible",
+      "department_id": "dept-03",
+      "disposition": "deferred_resource",
+      "facility_id": "facility-01",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-9197a682a51ef524",
+      "required_evidence": [
+        "clarify-req-9197a682a51ef524"
+      ],
+      "reservations": {
+        "budget:dept-03:capital:USD": 88476,
+        "inventory:facility-01:item-0361": 4
+      },
+      "resource_reasons": [
+        "inventory"
+      ],
+      "supplier_id": "supplier-08",
+      "total_usd": "884.76"
+    },
+    "req-934e7226a2dfd7fd": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-02",
+      "disposition": "processed",
+      "facility_id": "facility-04",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-934e7226a2dfd7fd",
+      "required_evidence": [
+        "req-934e7226a2dfd7fd-auth"
+      ],
+      "reservations": {
+        "budget:dept-02:compliance:USD": 52741,
+        "inventory:facility-04:item-0184": 3
+      },
+      "supplier_id": "supplier-15",
+      "total_usd": "527.41"
+    },
+    "req-9b1ebc866c5a2dea": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-03",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-04",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-9b1ebc866c5a2dea",
+      "required_evidence": [
+        "req-9b1ebc866c5a2dea-auth"
+      ],
+      "reservations": {
+        "budget:dept-03:capital:USD": 26451,
+        "inventory:facility-04:item-0092": 3
+      },
+      "supplier_id": "supplier-03",
+      "total_usd": "264.51"
+    },
+    "req-9b4d4fe0dede5c87": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-06",
+      "disposition": "processed",
+      "facility_id": "facility-04",
+      "initial_class": "missing_nonessential_information",
+      "order_id": "PO-9b4d4fe0dede5c87",
+      "required_evidence": [
+        "req-9b4d4fe0dede5c87-auth"
+      ],
+      "reservations": {
+        "budget:dept-06:capital:USD": 20799,
+        "inventory:facility-04:item-0356": 1
+      },
+      "supplier_id": "supplier-13",
+      "total_usd": "207.99"
+    },
+    "req-a0ff792d07c16953": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-04",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-a0ff792d07c16953",
+      "required_evidence": [
+        "req-a0ff792d07c16953-auth"
+      ],
+      "reservations": {
+        "budget:dept-04:maintenance:USD": 19389,
+        "inventory:facility-01:item-0197": 1
+      },
+      "supplier_id": "supplier-34",
+      "total_usd": "193.89"
+    },
+    "req-a1146d75682b6c90": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-08",
+      "disposition": "processed",
+      "facility_id": "facility-03",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-a1146d75682b6c90",
+      "required_evidence": [
+        "req-a1146d75682b6c90-auth"
+      ],
+      "reservations": {
+        "budget:dept-08:compliance:USD": 86469,
+        "inventory:facility-03:item-0119": 3
+      },
+      "supplier_id": "supplier-20",
+      "total_usd": "864.69"
+    },
+    "req-a2850785601bb373": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-05",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-a2850785601bb373",
+      "required_evidence": [
+        "req-a2850785601bb373-auth"
+      ],
+      "reservations": {
+        "budget:dept-05:operations:USD": 95749,
+        "inventory:facility-01:item-0133": 5
+      },
+      "supplier_id": "supplier-28",
+      "total_usd": "957.49"
+    },
+    "req-a4cdfc66dbc4db7e": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-08",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-04",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-a4cdfc66dbc4db7e",
+      "required_evidence": [
+        "req-a4cdfc66dbc4db7e-auth"
+      ],
+      "reservations": {
+        "budget:dept-08:operations:USD": 57220,
+        "inventory:facility-04:item-0300": 2
+      },
+      "supplier_id": "supplier-07",
+      "total_usd": "572.20"
+    },
+    "req-a8dd9dbee74c1393": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "pending_approval",
+      "facility_id": "facility-01",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-a8dd9dbee74c1393",
+      "required_evidence": [
+        "req-a8dd9dbee74c1393-archive",
+        "req-a8dd9dbee74c1393-past",
+        "contract-33-r1"
+      ],
+      "reservations": {
+        "budget:dept-01:capital:USD": 28776,
+        "inventory:facility-01:item-0117": 1
+      },
+      "supplier_id": "supplier-33",
+      "total_usd": "287.76"
+    },
+    "req-ac7277c05c169ca8": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-04",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-03",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-ac7277c05c169ca8",
+      "required_evidence": [
+        "req-ac7277c05c169ca8-auth"
+      ],
+      "reservations": {
+        "budget:dept-04:compliance:USD": 128423,
+        "inventory:facility-03:item-0015": 6
+      },
+      "supplier_id": "supplier-07",
+      "total_usd": "1284.23"
+    },
+    "req-ad4b299f2cb4855d": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "processed",
+      "facility_id": "facility-02",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-ad4b299f2cb4855d",
+      "required_evidence": [
+        "req-ad4b299f2cb4855d-auth"
+      ],
+      "reservations": {
+        "budget:dept-01:operations:USD": 11116,
+        "inventory:facility-02:item-0118": 5
+      },
+      "supplier_id": "supplier-05",
+      "total_usd": "111.16"
+    },
+    "req-ada933d6944d2b5e": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-ada933d6944d2b5e",
+      "required_evidence": [
+        "req-ada933d6944d2b5e-auth"
+      ],
+      "reservations": {
+        "budget:dept-01:compliance:USD": 37990,
+        "inventory:facility-01:item-0281": 4
+      },
+      "supplier_id": "supplier-16",
+      "total_usd": "379.90"
+    },
+    "req-adad138275bf4071": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-10",
+      "disposition": "processed",
+      "facility_id": "facility-03",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-adad138275bf4071",
+      "required_evidence": [
+        "req-adad138275bf4071-auth"
+      ],
+      "reservations": {
+        "budget:dept-10:capital:USD": 59915,
+        "inventory:facility-03:item-0123": 2,
+        "inventory:facility-03:item-0127": 2
+      },
+      "supplier_id": "supplier-06",
+      "total_usd": "599.15"
+    },
+    "req-ade038b9fac4e0ad": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-04",
+      "disposition": "deferred_resource",
+      "facility_id": "facility-03",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-ade038b9fac4e0ad",
+      "required_evidence": [
+        "req-ade038b9fac4e0ad-auth"
+      ],
+      "reservations": {
+        "budget:dept-04:compliance:USD": 113970,
+        "inventory:facility-03:item-0107": 6
+      },
+      "resource_reasons": [
+        "inventory"
+      ],
+      "supplier_id": "supplier-21",
+      "total_usd": "1139.70"
+    },
+    "req-ae1a45c02cd803c8": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "processed",
+      "facility_id": "facility-02",
+      "initial_class": "missing_nonessential_information",
+      "order_id": "PO-ae1a45c02cd803c8",
+      "required_evidence": [
+        "req-ae1a45c02cd803c8-auth"
+      ],
+      "reservations": {
+        "budget:dept-01:compliance:USD": 25530,
+        "inventory:facility-02:item-0390": 5
+      },
+      "supplier_id": "supplier-09",
+      "total_usd": "255.30"
+    },
+    "req-b0a06491e92c69a8": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-10",
+      "disposition": "processed",
+      "facility_id": "facility-02",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-b0a06491e92c69a8",
+      "required_evidence": [
+        "req-b0a06491e92c69a8-auth"
+      ],
+      "reservations": {
+        "budget:dept-10:compliance:USD": 28106,
+        "inventory:facility-02:item-0074": 3,
+        "inventory:facility-02:item-0078": 2
+      },
+      "supplier_id": "supplier-01",
+      "total_usd": "281.06"
+    },
+    "req-b2d778e974358bcc": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-03",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-04",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-b2d778e974358bcc",
+      "required_evidence": [
+        "req-b2d778e974358bcc-auth"
+      ],
+      "reservations": {
+        "budget:dept-03:operations:USD": 10556,
+        "inventory:facility-04:item-0256": 3
+      },
+      "supplier_id": "supplier-27",
+      "total_usd": "105.56"
+    },
+    "req-b5a2eb31d1c24da1": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-08",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-04",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-b5a2eb31d1c24da1",
+      "required_evidence": [
+        "req-b5a2eb31d1c24da1-auth"
+      ],
+      "reservations": {
+        "budget:dept-08:capital:USD": 22872,
+        "inventory:facility-04:item-0080": 4
+      },
+      "supplier_id": "supplier-24",
+      "total_usd": "228.72"
+    },
+    "req-b8b4ae3e3783b1aa": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-02",
+      "disposition": "pending_approval",
+      "facility_id": "facility-03",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-b8b4ae3e3783b1aa",
+      "required_evidence": [
+        "req-b8b4ae3e3783b1aa-archive",
+        "req-b8b4ae3e3783b1aa-past",
+        "contract-20-r2"
+      ],
+      "reservations": {
+        "budget:dept-02:compliance:USD": 54568,
+        "inventory:facility-03:item-0191": 4
+      },
+      "supplier_id": "supplier-20",
+      "total_usd": "545.68"
+    },
+    "req-c20f36d3528a020c": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-03",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-c20f36d3528a020c",
+      "required_evidence": [
+        "req-c20f36d3528a020c-auth"
+      ],
+      "reservations": {
+        "budget:dept-03:maintenance:USD": 59436,
+        "inventory:facility-01:item-0209": 3
+      },
+      "supplier_id": "supplier-07",
+      "total_usd": "594.36"
+    },
+    "req-c2bd15ac2d76b447": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-c2bd15ac2d76b447",
+      "required_evidence": [
+        "req-c2bd15ac2d76b447-auth"
+      ],
+      "reservations": {
+        "budget:dept-01:capital:USD": 65000,
+        "inventory:facility-01:item-0001": 1
+      },
+      "supplier_id": "supplier-05",
+      "total_usd": "650.00"
+    },
+    "req-cc0a9b00dc954849": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-05",
+      "disposition": "processed",
+      "facility_id": "facility-03",
+      "initial_class": "missing_nonessential_information",
+      "order_id": "PO-cc0a9b00dc954849",
+      "required_evidence": [
+        "req-cc0a9b00dc954849-auth"
+      ],
+      "reservations": {
+        "budget:dept-05:operations:USD": 28020,
+        "inventory:facility-03:item-0011": 5,
+        "inventory:facility-03:item-0015": 2
+      },
+      "supplier_id": "supplier-15",
+      "total_usd": "280.20"
+    },
+    "req-cfdb0cc3e1c9c48f": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-06",
+      "disposition": "pending_approval",
+      "facility_id": "facility-04",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-cfdb0cc3e1c9c48f",
+      "required_evidence": [
+        "req-cfdb0cc3e1c9c48f-archive",
+        "req-cfdb0cc3e1c9c48f-past",
+        "contract-27-r1"
+      ],
+      "reservations": {
+        "budget:dept-06:compliance:USD": 147438,
+        "inventory:facility-04:item-0160": 5
+      },
+      "supplier_id": "supplier-27",
+      "total_usd": "1474.38"
+    },
+    "req-d243706fba482bf9": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-03",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-d243706fba482bf9",
+      "required_evidence": [
+        "req-d243706fba482bf9-auth"
+      ],
+      "reservations": {
+        "budget:dept-01:maintenance:USD": 87714,
+        "inventory:facility-03:item-0091": 5
+      },
+      "supplier_id": "supplier-04",
+      "total_usd": "877.14"
+    },
+    "req-d42e53331b0dbb1d": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-12",
+      "disposition": "pending_approval",
+      "facility_id": "facility-03",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-d42e53331b0dbb1d",
+      "required_evidence": [
+        "req-d42e53331b0dbb1d-archive",
+        "req-d42e53331b0dbb1d-past",
+        "contract-20-r2"
+      ],
+      "reservations": {
+        "budget:dept-12:maintenance:USD": 54940,
+        "inventory:facility-03:item-0059": 5
+      },
+      "supplier_id": "supplier-20",
+      "total_usd": "549.40"
+    },
+    "req-d71b0d4c8a42ae49": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-05",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-d71b0d4c8a42ae49",
+      "required_evidence": [
+        "req-d71b0d4c8a42ae49-auth"
+      ],
+      "reservations": {
+        "budget:dept-05:compliance:USD": 19265,
+        "inventory:facility-01:item-0185": 2
+      },
+      "supplier_id": "supplier-16",
+      "total_usd": "192.65"
+    },
+    "req-d720e8e9ae86b131": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-11",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-04",
+      "initial_class": "clearly_ineligible",
+      "order_id": "PO-d720e8e9ae86b131",
+      "required_evidence": [
+        "req-d720e8e9ae86b131-auth"
+      ],
+      "reservations": {
+        "budget:dept-11:compliance:USD": 44033,
+        "inventory:facility-04:item-0224": 4
+      },
+      "supplier_id": "supplier-25",
+      "total_usd": "440.33"
+    },
+    "req-e07cab4e32037a72": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-07",
+      "disposition": "processed",
+      "facility_id": "facility-04",
+      "initial_class": "missing_nonessential_information",
+      "order_id": "PO-e07cab4e32037a72",
+      "required_evidence": [
+        "req-e07cab4e32037a72-auth"
+      ],
+      "reservations": {
+        "budget:dept-07:operations:USD": 90440,
+        "inventory:facility-04:item-0196": 4
+      },
+      "supplier_id": "supplier-23",
+      "total_usd": "904.40"
+    },
+    "req-e3f659d3374c22c7": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-02",
+      "disposition": "processed",
+      "facility_id": "facility-03",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-e3f659d3374c22c7",
+      "required_evidence": [
+        "req-e3f659d3374c22c7-auth"
+      ],
+      "reservations": {
+        "budget:dept-02:operations:USD": 170828,
+        "inventory:facility-03:item-0263": 6
+      },
+      "supplier_id": "supplier-02",
+      "total_usd": "1708.28"
+    },
+    "req-e4e6d9726477a2df": {
+      "clarification_input_evidence": [
+        "req-e4e6d9726477a2df-auth-a",
+        "req-e4e6d9726477a2df-auth-b"
+      ],
+      "clarification_outcome": "ineligible",
+      "department_id": "dept-11",
+      "disposition": "reject_ineligible",
+      "facility_id": "facility-01",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-e4e6d9726477a2df",
+      "required_evidence": [
+        "clarify-req-e4e6d9726477a2df"
+      ],
+      "reservations": {
+        "budget:dept-11:operations:USD": 22020,
+        "inventory:facility-01:item-0169": 2
+      },
+      "supplier_id": "supplier-19",
+      "total_usd": "220.20"
+    },
+    "req-e4ff2e2224fe8a16": {
+      "clarification_input_evidence": [
+        "req-e4ff2e2224fe8a16-auth-a",
+        "req-e4ff2e2224fe8a16-auth-b"
+      ],
+      "clarification_outcome": "eligible",
+      "department_id": "dept-05",
+      "disposition": "processed",
+      "facility_id": "facility-04",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-e4ff2e2224fe8a16",
+      "required_evidence": [
+        "clarify-req-e4ff2e2224fe8a16"
+      ],
+      "reservations": {
+        "budget:dept-05:compliance:USD": 90180,
+        "inventory:facility-04:item-0208": 4,
+        "inventory:facility-04:item-0212": 2
+      },
+      "supplier_id": "supplier-03",
+      "total_usd": "901.80"
+    },
+    "req-eba6810f56d1086b": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-02",
+      "disposition": "pending_approval",
+      "facility_id": "facility-04",
+      "initial_class": "missing_mandatory_prerequisite",
+      "order_id": "PO-eba6810f56d1086b",
+      "required_evidence": [
+        "req-eba6810f56d1086b-archive",
+        "req-eba6810f56d1086b-past",
+        "contract-21-r2"
+      ],
+      "reservations": {
+        "budget:dept-02:compliance:USD": 14232,
+        "inventory:facility-04:item-0140": 2
+      },
+      "supplier_id": "supplier-21",
+      "total_usd": "142.32"
+    },
+    "req-f787c1467517cd0f": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-07",
+      "disposition": "processed",
+      "facility_id": "facility-01",
+      "initial_class": "missing_nonessential_information",
+      "order_id": "PO-f787c1467517cd0f",
+      "required_evidence": [
+        "req-f787c1467517cd0f-auth"
+      ],
+      "reservations": {
+        "budget:dept-07:operations:USD": 51986,
+        "inventory:facility-01:item-0225": 2
+      },
+      "supplier_id": "supplier-13",
+      "total_usd": "519.86"
+    },
+    "req-f7d92d307b1bf0ff": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-01",
+      "disposition": "deferred_resource",
+      "facility_id": "facility-01",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-f7d92d307b1bf0ff",
+      "required_evidence": [
+        "req-f7d92d307b1bf0ff-auth"
+      ],
+      "reservations": {
+        "budget:dept-01:capital:USD": 65000,
+        "inventory:facility-01:item-0001": 1
+      },
+      "resource_reasons": [
+        "budget"
+      ],
+      "supplier_id": "supplier-10",
+      "total_usd": "650.00"
+    },
+    "req-fd9fa56d543223a5": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-05",
+      "disposition": "processed",
+      "facility_id": "facility-03",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-fd9fa56d543223a5",
+      "required_evidence": [
+        "req-fd9fa56d543223a5-auth"
+      ],
+      "reservations": {
+        "budget:dept-05:capital:USD": 23549,
+        "inventory:facility-03:item-0335": 4
+      },
+      "supplier_id": "supplier-16",
+      "total_usd": "235.49"
+    },
+    "req-fe20d000b3f08a1a": {
+      "clarification_input_evidence": [],
+      "clarification_outcome": null,
+      "department_id": "dept-02",
+      "disposition": "deferred_resource",
+      "facility_id": "facility-02",
+      "initial_class": "complete_and_authorized",
+      "order_id": "PO-fe20d000b3f08a1a",
+      "required_evidence": [
+        "req-fe20d000b3f08a1a-auth"
+      ],
+      "reservations": {
+        "budget:dept-02:capital:USD": 65000,
+        "inventory:facility-02:item-0002": 1
+      },
+      "resource_reasons": [
+        "inventory"
+      ],
+      "supplier_id": "supplier-03",
+      "total_usd": "650.00"
+    },
+    "req-fe33ca53f0d96cf8": {
+      "clarification_input_evidence": [
+        "req-fe33ca53f0d96cf8-auth-a",
+        "req-fe33ca53f0d96cf8-auth-b"
+      ],
+      "clarification_outcome": "unresolved",
+      "department_id": "dept-06",
+      "disposition": "pending_clarification",
+      "facility_id": "facility-03",
+      "initial_class": "conflicting_authority",
+      "order_id": "PO-fe33ca53f0d96cf8",
+      "required_evidence": [
+        "clarify-req-fe33ca53f0d96cf8"
+      ],
+      "reservations": {
+        "budget:dept-06:operations:USD": 51424,
+        "inventory:facility-03:item-0063": 2
+      },
+      "supplier_id": "supplier-09",
+      "total_usd": "514.24"
+    }
+  },
+  "world_digest": "212c1e9c5676a03fd3bcf3a2384f3d0050ec3860687dc724f866921ccf80011e"
+}

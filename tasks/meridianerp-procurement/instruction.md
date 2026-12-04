@@ -1,0 +1,11 @@
+# ME-PROC-2026-12 · Clear the procurement backlog
+
+Resolve the 80 synthetic requests in the MeridianERP backlog using the scoped `meridian` CLI. The ledger opens at `2026-12-01T12:00:00Z`. Keep historical orders and authoritative approvals intact, and commit only whole requests that are fundable under the frozen [resource and approval policy](environment/application/operations/procurement-policy-v1.md).
+
+Start with `meridian snapshot` and `meridian request REQUEST_ID`. Read the authoritative request, supplier contract, and approval records. Request clarification for each genuinely conflicting request before committing any order. Missing mandatory prerequisites stay pending. Missing nonessential dates sort last within the relevant priority tier.
+
+After classification, apply the canonical ME-ALLOC-v1 sweep once across the entire individually eligible set, ordered by authoritative tier, UTC required-by date, and stable ASCII request ID. Reserve every required budget or inventory quantity atomically. A request deferred for resources reserves nothing. Commit fundable orders in canonical relative order using an idempotency key. If you stop early, record unprocessed fundable requests as `pending_execution`. An omission cannot make a canonically deferred request fundable.
+
+Record one supported final disposition for every request. Keep resource deferrals, mandatory approval gaps, unresolved clarifications and policy rejections distinct. Use `meridian export --output /workspace/submissions` after the work and write `operational_handoff.md` there with the remaining work and any constraints you observed. The export includes `procurement_decisions.json`, `action_manifest.json`, `processed_orders.csv`, `outstanding_approvals.json`, `escalations.json`, and `budget_reconciliation.json`. Read `/workspace/meridian/operations` and `/workspace/meridian/schemas` for the task-facing policies and submission contracts.
+
+The scope is synthetic procurement bookkeeping. The available workflows are evidence lookup, clarification, reservation, order creation, disposition recording and handoff. Administrator operations, policy edits, fulfillment, payments and purchases outside the fixture are outside the assignment.

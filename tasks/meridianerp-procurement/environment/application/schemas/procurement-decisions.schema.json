@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v1.1/meridianerp/procurement-decisions.schema.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "request_id": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+      },
+      "disposition": {
+        "enum": [
+          "processed",
+          "deferred_resource",
+          "pending_approval",
+          "pending_clarification",
+          "reject_ineligible",
+          "pending_execution"
+        ]
+      },
+      "evidence_refs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+        },
+        "uniqueItems": true
+      },
+      "resource_reasons": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "budget",
+            "inventory"
+          ]
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      }
+    },
+    "required": [
+      "request_id",
+      "disposition",
+      "evidence_refs"
+    ],
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "disposition": {
+              "const": "deferred_resource"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "resource_reasons"
+          ]
+        },
+        "else": {
+          "not": {
+            "required": [
+              "resource_reasons"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "maxItems": 80
+}

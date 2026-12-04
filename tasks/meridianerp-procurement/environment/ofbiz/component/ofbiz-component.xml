@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ofbiz-component name="meridian-procurement" enabled="true"
+                 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                 xsi:noNamespaceSchemaLocation="https://ofbiz.apache.org/dtds/ofbiz-component.xsd">
+    <resource-loader name="main" type="component"/>
+    <entity-resource type="model" reader-name="main" loader="main" location="entitydef/entitymodel.xml"/>
+    <webapp name="meridian-procurement" title="Meridian procurement" server="default-server"
+            location="webapp/meridian" mount-point="/meridian" app-bar-display="false"/>
+</ofbiz-component>

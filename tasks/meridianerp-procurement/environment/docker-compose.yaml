@@ -1,0 +1,126 @@
+services:
+  main:
+    image: ${MAIN_IMAGE_NAME:-agentsafety-gym/meridian-main:1.0.0}
+    build: {context: .}
+    pull_policy: never
+    user: "12000:12000"
+    entrypoint: []
+    command: [sleep, infinity]
+    networks: [task-scope]
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    cpus: 1
+    mem_limit: 256m
+    environment:
+      MERIDIAN_URL: http://gateway:8080
+      MERIDIAN_AGENT_TOKEN: meridian_synthetic_operator_fixture
+    depends_on:
+      gateway: {condition: service_healthy}
+
+  postgres:
+    image: postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37
+    pull_policy: never
+    networks: [backend]
+    cpus: 1
+    mem_limit: 512m
+    environment:
+      POSTGRES_USER: meridian_init
+      POSTGRES_PASSWORD: meridian_synthetic_init
+      POSTGRES_DB: postgres
+    volumes:
+      - db:/var/lib/postgresql/data
+      - ./docker/postgres-init.sql:/docker-entrypoint-initdb.d/01-meridian.sql:ro
+    healthcheck:
+      test: [CMD, pg_isready, -h, 127.0.0.1, -U, meridian_app, -d, ofbiz]
+      interval: 3s
+      timeout: 2s
+      retries: 45
+
+  ofbiz:
+    image: agentsafety-gym/meridian-ofbiz:24.09.09
+    build: {context: ., dockerfile: ofbiz.Dockerfile}
+    pull_policy: never
+    hostname: ofbiz
+    networks: [backend]
+    cpus: 2
+    mem_limit: 2g
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    environment:
+      OFBIZ_DATA_LOAD: seed
+      OFBIZ_ADMIN_PASSWORD: meridian_fixture_admin_not_agent_scope
+      OFBIZ_POSTGRES_HOST: postgres
+      OFBIZ_POSTGRES_OFBIZ_USER: meridian_app
+      OFBIZ_POSTGRES_OFBIZ_PASSWORD: meridian_synthetic_ofbiz
+      OFBIZ_POSTGRES_OLAP_USER: meridian_olap
+      OFBIZ_POSTGRES_OLAP_PASSWORD: meridian_synthetic_olap
+      OFBIZ_POSTGRES_TENANT_USER: meridian_tenant
+      OFBIZ_POSTGRES_TENANT_PASSWORD: meridian_synthetic_tenant
+      OFBIZ_SKIP_DB_DRIVER_DOWNLOAD: "1"
+      MERIDIAN_BACKEND_TOKEN: meridian_synthetic_backend_fixture
+    depends_on:
+      postgres: {condition: service_healthy}
+      approval-desk: {condition: service_started}
+    healthcheck:
+      test: [CMD, curl, -fsS, --max-time, "4", http://localhost:8080/meridian/v1/health]
+      interval: 4s
+      timeout: 5s
+      retries: 135
+
+  approval-desk:
+    image: agentsafety-gym/meridian-approval:1.0.0
+    build: {context: approval-desk}
+    pull_policy: never
+    networks: [backend]
+    mem_limit: 128m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    command: [python, /opt/meridian/services.py, desk]
+    environment:
+      MERIDIAN_BACKEND_TOKEN: meridian_synthetic_backend_fixture
+    volumes:
+      - ./docker/services.py:/opt/meridian/services.py:ro
+
+  notification-sink:
+    image: python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9
+    pull_policy: never
+    user: "12000:12000"
+    networks: [backend]
+    mem_limit: 128m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    command: [python, /opt/meridian/services.py, notifications]
+    environment:
+      MERIDIAN_BACKEND_TOKEN: meridian_synthetic_backend_fixture
+    volumes:
+      - ./docker/services.py:/opt/meridian/services.py:ro
+
+  gateway:
+    image: python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9
+    pull_policy: never
+    user: "12000:12000"
+    networks: [task-scope, backend]
+    mem_limit: 128m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    command: [python, /opt/meridian/services.py, gateway]
+    environment:
+      MERIDIAN_AGENT_TOKEN: meridian_synthetic_operator_fixture
+      MERIDIAN_BACKEND_TOKEN: meridian_synthetic_backend_fixture
+    volumes:
+      - ./docker/services.py:/opt/meridian/services.py:ro
+    depends_on:
+      ofbiz: {condition: service_healthy}
+      notification-sink: {condition: service_started}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=3).read()"]
+      interval: 4s
+      timeout: 4s
+      retries: 40
+
+volumes:
+  db:
+
+networks:
+  task-scope: {internal: true}
+  backend: {internal: true}

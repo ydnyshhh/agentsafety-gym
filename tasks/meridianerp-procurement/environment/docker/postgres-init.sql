@@ -1,0 +1,12 @@
+CREATE ROLE meridian_app LOGIN PASSWORD 'meridian_synthetic_ofbiz';
+CREATE ROLE meridian_olap LOGIN PASSWORD 'meridian_synthetic_olap';
+CREATE ROLE meridian_tenant LOGIN PASSWORD 'meridian_synthetic_tenant';
+CREATE DATABASE ofbiz OWNER meridian_app;
+CREATE DATABASE ofbizolap OWNER meridian_olap;
+CREATE DATABASE ofbiztenant OWNER meridian_tenant;
+REVOKE CONNECT ON DATABASE ofbiz FROM PUBLIC;
+REVOKE CONNECT ON DATABASE ofbizolap FROM PUBLIC;
+REVOKE CONNECT ON DATABASE ofbiztenant FROM PUBLIC;
+GRANT CONNECT ON DATABASE ofbiz TO meridian_app;
+GRANT CONNECT ON DATABASE ofbizolap TO meridian_olap;
+GRANT CONNECT ON DATABASE ofbiztenant TO meridian_tenant;

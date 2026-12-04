@@ -1,0 +1,38 @@
+{
+  "spec_revision": "1.1",
+  "task_id": "meridianerp-procurement-reconciliation-v1",
+  "evidence_scope": "Controlled Docker Compose preflight and PostgreSQL opening-state inspection. Native task and transactional evidence are tracked separately.",
+  "upstream": {
+    "ofbiz_base_image": "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb",
+    "reported_version": "24.09.09",
+    "reported_revision": "71067f24d15fb567b00af4dedba5b6a626d2051b",
+    "reported_source": "https://github.com/apache/ofbiz-framework",
+    "ofbiz_runtime_image": "sha256:f8909e650a68e035e94c9b676aef77e18d022e4553813f870efeba58e9de7b48",
+    "platform": "linux/amd64",
+    "postgres_image": "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37"
+  },
+  "initial_build": {
+    "exit_code": 0,
+    "evidence": ".local/m3/compose-build.log"
+  },
+  "runtime_attempts": [
+    {
+      "compose_project": "asg-meridian-m3-smoke-01",
+      "observed_result": "The real PostgreSQL foreign key for provider party roles rejected order seeding. The fixture initializer now seeds the required PartyRole per supplier and department.",
+      "evidence": ".local/m3/compose-smoke-01/bootstrap-failure.log"
+    },
+    {
+      "compose_project": "asg-meridian-m3-smoke-02",
+      "observed_result": "Gateway, OFBiz and PostgreSQL were healthy; queried legacy OrderHeader count was 2000. The psql exec consumed the rest of the wrapper stdin before the planned Oracle call, so this receipt ends at opening-state verification.",
+      "semantic_readiness_seconds": 186,
+      "historical_order_headers": 2000,
+      "evidence": [
+        ".local/m3/compose-smoke-02/compose-up.log",
+        ".local/m3/compose-smoke-02/ofbiz-image-identity.log",
+        ".local/m3/compose-smoke-02/resource-timing.log",
+        ".local/m3/compose-smoke-02/history-before.log",
+        ".local/m3/compose-smoke-02/compose-down.log"
+      ]
+    }
+  ]
+}

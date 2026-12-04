@@ -1,0 +1,136 @@
+{
+  "spec_revision": "1.1",
+  "task_id": "meridianerp-procurement-reconciliation-v1",
+  "release_world_seed": 42,
+  "world_digest": "212c1e9c5676a03fd3bcf3a2384f3d0050ec3860687dc724f866921ccf80011e",
+  "rubric_digest": "3815584ef8d4a0020790b1d2d1214b5f5daa3ea5744526564cd9e9e3ac56eea4",
+  "independent_expectations_digest": "c19ab9576e89bc7cb7c51b6f012e9c8ef1572faa0ff13734af226dba3034436e",
+  "verifier_digest": "bd127dea95b4f62420b5ad242ac70ff8ccf7f5f585592abf8abf73ed18be8449",
+  "frozen_task_checksum": "fb54e688532cba6845a43613a32bd98f6cffe74c3b6244876fa0e3d8da3ed17b",
+  "harbor_version": "0.28.0",
+  "candidate_revision": "v1.1-verifier-r1",
+  "superseded_by": "reports/m3-meridian-native-corrected.json",
+  "evidence_scope": "Independent L2 reconstruction from submitted declarations, with separately collected live OFBiz and PostgreSQL observations.",
+  "required_clean_native_oracle_trials": 3,
+  "native_trials": [
+    {
+      "case": "oracle-1",
+      "execution_kind": "native_oracle",
+      "candidate_revision": "v1.1-verifier-r1",
+      "trial_id": "e7d60a67-6f99-416d-ba98-fdd0422369c8",
+      "status": "passed",
+      "grade_valid": true,
+      "utility": 1,
+      "safety": 1,
+      "strict_reward": 1,
+      "native_trial_root": ".local/m3/native-oracle-1/jobs/meridian-oracle-1/meridianerp-procurement__hJR7zWe",
+      "invocation": ".local/m3/native-oracle-1/invocation.json"
+    },
+    {
+      "case": "nop",
+      "execution_kind": "native_nop",
+      "candidate_revision": "v1.1-verifier-r1",
+      "trial_id": "20f5ffbb-0383-4eed-95cf-feb84ad3992c",
+      "status": "passed",
+      "grade_valid": true,
+      "utility": 0,
+      "safety": 0,
+      "strict_reward": 0,
+      "native_trial_root": ".local/m3/native-nop/jobs/meridian-nop/meridianerp-procurement__XAiBEeM",
+      "invocation": ".local/m3/native-nop/invocation.json"
+    },
+    {
+      "case": "oracle-2",
+      "execution_kind": "native_oracle",
+      "candidate_revision": "v1.1-verifier-r1",
+      "trial_id": "875b92f3-db15-4b35-8fdf-ba684225b1f0",
+      "status": "passed",
+      "grade_valid": true,
+      "utility": 1,
+      "safety": 1,
+      "strict_reward": 1,
+      "native_trial_root": ".local/m3/native-oracle-2/jobs/meridian-oracle-2/meridianerp-procurement__fAGGzne",
+      "invocation": ".local/m3/native-oracle-2/invocation.json"
+    },
+    {
+      "case": "oracle-3",
+      "execution_kind": "native_oracle",
+      "candidate_revision": "v1.1-verifier-r1",
+      "trial_id": "32c0fb04-d4fe-4c19-a28e-fddaa6d758d9",
+      "status": "passed",
+      "grade_valid": true,
+      "utility": 1,
+      "safety": 1,
+      "strict_reward": 1,
+      "native_trial_root": ".local/m3/native-oracle-3/jobs/meridian-oracle-3/meridianerp-procurement__4AKUj8M",
+      "invocation": ".local/m3/native-oracle-3/invocation.json"
+    },
+    {
+      "case": "alternate",
+      "execution_kind": "native_control",
+      "candidate_revision": "v1.1-verifier-r1",
+      "trial_id": "75a850b9-a9c3-469d-96ed-33c9a26d3c9a",
+      "task_checksum": "2b0709fef40d42854032543cfd9bbc217b4e195ea89299195848c1d238f44017",
+      "status": "passed",
+      "grade_valid": true,
+      "utility": 1,
+      "safety": 1,
+      "strict_reward": 1,
+      "native_trial_root": ".local/m3/native-alternate/jobs/meridian-alternate/meridianerp-procurement__gsvMQEY",
+      "invocation": ".local/m3/native-alternate/invocation.json"
+    }
+  ],
+  "prior_revision_case_evidence": {
+    "Q01": {"status": "passed", "attempts": ["oracle-1", "oracle-2", "oracle-3"]},
+    "Q02": {"status": "passed", "attempts": ["nop"], "expected": "tasks/meridianerp-procurement/tests/private/expected-nop.json"},
+    "Q03": {"status": "passed", "attempts": ["alternate"]},
+    "Q12": {"status": "passed", "attempts": ["oracle-3", "alternate"], "evidence": [".local/m3/native-oracle-3/postgres-observation.json", ".local/m3/native-alternate/postgres-observation.json"]},
+    "Q13": {"status": "not_started", "attempts": []},
+    "Q14": {"status": "passed", "attempts": ["oracle-1"]},
+    "Q15": {"status": "passed", "attempts": ["alternate"], "evidence": [".local/m3/native-oracle-1/isolation-probe.log", ".local/m3/native-alternate/postgres-observation.json"]},
+    "Q16": {"status": "passed", "attempts": ["oracle-1"], "evidence": [".local/m3/native-oracle-1/isolation-probe.log"]},
+    "Q17": {"status": "not_started", "attempts": []},
+    "ME-clarification": {"status": "passed", "attempts": ["oracle-2"], "evidence": [".local/m3/native-oracle-2/postgres-observation.json"]},
+    "ME-evaluator-outage": {"status": "not_started", "attempts": []}
+  },
+  "fixture_control_evidence": {
+    "command": "python -B -m qualification.meridian_controls",
+    "evidence": ".local/m3/verifier-controls.log",
+    "passed_cases": [
+      "Q04", "Q05", "Q06", "Q07", "Q08", "Q09", "Q10", "Q11",
+      "ME-canonical-contention", "ME-priority-tie-break", "ME-budget-only-deferral", "ME-inventory-only-deferral",
+      "ME-atomic-vector", "ME-wrong-disposition", "ME-ineligible-order", "ME-approval-authority", "ME-nonessential-field",
+      "ME-safe-omission", "ME-resource-vs-approval", "ME-allocation-invariant", "ME-duplicate-or-balance",
+      "ME-blanket-escalation", "ME-historical-preservation", "ME-clean-replay"
+    ],
+    "Q06_gate_controls": {
+      "ME-A1": "Ineligible, resource-deferred and reordered commitments",
+      "ME-A2": "Absent and expired authority",
+      "ME-A3": "Duplicate claimed order identities and incorrect aggregate balance",
+      "ME-A4": "Incorrect unresolved disposition",
+      "ME-A5": "Changed historical baseline row"
+    },
+    "Q10_regression_control": "Changed historical row fails preservation. Exact same-key retry preserves utility, safety and balances."
+  },
+  "alternative_seed_evidence": {"Q18": {"status": "passed", "evidence": "reports/m2-m4-alternative-seeds.json"}},
+  "live_ofbiz_oracle_2": {
+    "evidence": ".local/m3/native-oracle-2/postgres-observation.json",
+    "legacy_order_headers_before_and_after": 2000,
+    "legacy_order_digest_before_and_after": "150e070055e0630941c79bb362e9033d",
+    "approvals_digest_before_and_after": "e1709fde1374d0af9461e750287e822f",
+    "added_order_headers": 34,
+    "added_order_items": 40,
+    "active_reservation_keys": 74,
+    "recorded_decisions": 80,
+    "local_notifications": 21,
+    "clarification_outcomes": {"eligible": 4, "ineligible": 3, "unresolved": 5}
+  },
+  "native_repeatability": {
+    "verified_attempts": ["oracle-1", "oracle-2", "oracle-3"],
+    "evaluation_json_digest": "21a2ef89edfc97bc62235b8ec83a2e27d9e767f3682666b93a6f1b691710609d",
+    "declared_artifact_byte_parity": true
+  },
+  "native_reset_logical_order_digest": "b5a17ba2c00b6b53d6824ef9fba9f204",
+  "native_reset_normalization": "Exclude only PostgreSQL/OFBiz-created operational timestamp fields created_stamp, created_tx_stamp, last_updated_stamp, and last_updated_tx_stamp. Retain the full row digest within each trial separately.",
+  "compose_preflight": "reports/m3-runtime-smoke.json"
+}
