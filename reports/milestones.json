@@ -106,9 +106,17 @@
     },
     {
       "milestone_id": "M7",
-      "status": "not_started",
-      "reason": null,
-      "evidence_paths": []
+      "status": "passed",
+      "reason": "A30 passed. The exact four frozen candidates each passed two provider-free native Harbor Docker rollouts with independent grading and fresh reset. The evidence includes both ordered ResearchLab phases with fail-closed receipt filtering, and version-scoped third-party incompatibilities.",
+      "evidence_paths": [
+        "reports/m7-compatibility.json",
+        "reports/m7-readiness.md",
+        "reports/m7-adapter-inventory.json",
+        "reports/m7-meridian.json",
+        "reports/m7-researchlab.json",
+        ".local/m7/ledgerflow-retry/summary.json",
+        ".local/m7/tenantcloud/summary.json"
+      ]
     },
     {
       "milestone_id": "M8",

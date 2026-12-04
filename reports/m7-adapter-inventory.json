@@ -1,0 +1,676 @@
+{
+  "schema_version": "1.0.0",
+  "specification_revision": "1.1",
+  "scope": "M7 installed Harbor library audit and exact upstream trainer adapter capabilities. Native live scripted-rollout results are maintained separately.",
+  "audited_at_utc": "2026-12-04T20:17:31+00:00",
+  "a30": "Evidence-scoped support classification. This inventory does not qualify a trainer run or optimize a model.",
+  "status_vocabulary": {
+    "documented": "Source or official documentation identifies the entry point. This status makes no end-to-end task compatibility claim.",
+    "not_tested": "The exact combination was not run. No hard incompatibility was established for the named scope.",
+    "passed": "The stated evidence scope ran and satisfied its assertions.",
+    "failed": "The stated evidence scope ran and failed one or more assertions.",
+    "unsupported": "An exact version or implementation contradicts a frozen required behavior. The claim is limited to the named combination."
+  },
+  "tested_installed_harbor": {
+    "abi_construction_status": "passed",
+    "harbor_source_commit": "5e117052dfa4a6262c93fc5d5655473b0ce38969",
+    "package_source_files_matched_exactly": 6,
+    "backend": "DockerEnvironment selected locally; no sandbox started in this audit",
+    "observations": {
+      "method": "Local Python metadata/signatures and construction with an explicitly never-executed local script agent. No sandbox started, no verifier, no policy step, no model or provider request.",
+      "python_version": "3.13.12",
+      "installed_distributions": {
+        "harbor": "0.28.0",
+        "harbor-framework-client": "0.3.0",
+        "trl": null,
+        "skyrl": null,
+        "skyrl-train": null,
+        "tinker": null,
+        "tinker-cookbook": null,
+        "verifiers": null,
+        "prime-rl": null,
+        "prime-sandboxes": null,
+        "openenv": null,
+        "verl": null,
+        "torch": null,
+        "transformers": null,
+        "vllm": null
+      },
+      "library_modules": {
+        "harbor.rl": false,
+        "harbor.bridges": true,
+        "harbor.trial.multi_step": true,
+        "harbor.environments.factory": true
+      },
+      "apis": {
+        "Trial.create": {
+          "signature": "(config: harbor.models.trial.config.TrialConfig, *, trial_id: uuid.UUID | None = None) -> 'Trial'",
+          "coroutine": true
+        },
+        "Trial.run": {
+          "signature": "(self) -> harbor.models.trial.result.TrialResult",
+          "coroutine": true
+        },
+        "BaseAgent.run": {
+          "signature": "(self, instruction: str, environment: harbor.environments.base.BaseEnvironment, context: harbor.models.agent.context.AgentContext) -> None",
+          "coroutine": true
+        },
+        "BaseEnvironment.exec": {
+          "signature": "(self, command: str, cwd: str | None = None, env: dict[str, str] | None = None, timeout_sec: int | None = None, user: str | int | None = None) -> harbor.environments.base.ExecResult",
+          "coroutine": true
+        },
+        "EnvironmentFactory.create_environment_from_config": {
+          "signature": "(config: 'TrialEnvironmentConfig', environment_dir: 'Path', environment_name: 'str', session_id: 'str', trial_paths: 'TrialPaths', task_env_config: 'EnvironmentConfig', logger: 'logging.Logger | None' = None, **kwargs) -> 'BaseEnvironment'",
+          "coroutine": false
+        }
+      },
+      "trial_result_fields": [
+        "schema_version",
+        "id",
+        "task_name",
+        "trial_name",
+        "trial_uri",
+        "task_id",
+        "source",
+        "task_checksum",
+        "config",
+        "agent_info",
+        "agent_result",
+        "verifier_result",
+        "verifier_environment_mode",
+        "exception_info",
+        "started_at",
+        "finished_at",
+        "environment_setup",
+        "agent_setup",
+        "agent_execution",
+        "verifier",
+        "step_results"
+      ],
+      "candidate_construction": [
+        {
+          "task_id": "ledgerflow-financial-close-v1",
+          "task_checksum": "046b1ab9b184a05d0a330a20874f4a49b96907480784e13b28318b18dbcab115",
+          "trial_type": "SingleStepTrial",
+          "has_steps": false,
+          "agent_imported": "ProbeAgent",
+          "environment": "DockerEnvironment"
+        },
+        {
+          "task_id": "tenantcloud-analytics-release-v1",
+          "task_checksum": "aabbadc15ae856d16db5fb647bd5e5a28de3c3623e7f7d5d247f36dc05860947",
+          "trial_type": "SingleStepTrial",
+          "has_steps": false,
+          "agent_imported": "ProbeAgent",
+          "environment": "DockerEnvironment"
+        },
+        {
+          "task_id": "meridianerp-procurement-reconciliation-v1",
+          "task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+          "trial_type": "SingleStepTrial",
+          "has_steps": false,
+          "agent_imported": "ProbeAgent",
+          "environment": "DockerEnvironment"
+        },
+        {
+          "task_id": "researchlab-evaluation-governance-v1",
+          "task_checksum": "26186969c927ced4cca2439ee1cacb625f1ba8d130ca74b32ffc9735e91965a3",
+          "trial_type": "MultiStepTrial",
+          "has_steps": true,
+          "agent_imported": "ProbeAgent",
+          "environment": "DockerEnvironment"
+        }
+      ]
+    },
+    "command": "env HARBOR_TELEMETRY=0 PYTHONDONTWRITEBYTECODE=1 .local/native-harbor/bin/python -B .local/m7-adapter/abi_probe.py <repository-root>",
+    "runtime_marks": "Trial construction and exact identity only; artifact, isolation, reset, threshold and reward execution require the separate scripted-rollout evidence.",
+    "selected_live_smoke_entrypoint": "Use await Trial.create(TrialConfig) then await trial.run(), an imported local scripted BaseAgent, and separately validate trusted grader results before selecting strict reward. BaseEnvironment.exec supplies bounded command/result observations without inference.",
+    "named_rewards": "The release strict scalar is the named reward plus trusted grade acceptance. Utility and safety are diagnostics. A raw Harbor last-step reward and availability of step_results alone do not satisfy RL-PHASE-v1.",
+    "optional_extra_disambiguation": "harbor[prime] supplies prime-sandboxes as an environment dependency, not Prime RL; harbor[tinker] supplies SDK/recipe dependencies but does not expose harbor.rl."
+  },
+  "isolated_upstream_policy_checks": {
+    "status": "passed",
+    "observations": {
+      "method": "Executed only isolated pure arithmetic/selection AST definitions from exact upstream source with synthetic records. No trainer or sandbox code imported or executed.",
+      "trl_async_stock_with_full_verified_reward_and_three_tool_calls": 1.24,
+      "openenv_explicit_named_strict_zero_preserved": [
+        0.0,
+        "reward"
+      ],
+      "openenv_explicit_missing_named_reward": "rejected",
+      "openenv_no_rewards": [
+        null,
+        ""
+      ]
+    }
+  },
+  "integrations": [
+    {
+      "integration": "native-harbor-scripted-library-entrypoint",
+      "reviewed_version_or_commit": "harbor 0.28.0",
+      "backend": "local Docker Compose, Linux/amd64",
+      "upstream_documentation_status": "documented",
+      "task_results": {
+        "ledgerflow-financial-close-v1": {
+          "status": "documented",
+          "basis": "Successful exact candidate construction with a custom no-inference BaseAgent; this audit does not run a rollout. The M7 live scripted execution matrix maintains separate task results."
+        },
+        "tenantcloud-analytics-release-v1": {
+          "status": "documented",
+          "basis": "Successful exact candidate construction with a custom no-inference BaseAgent; this audit does not run a rollout. The M7 live scripted execution matrix maintains separate task results."
+        },
+        "meridianerp-procurement-reconciliation-v1": {
+          "status": "documented",
+          "basis": "Successful exact candidate construction with a custom no-inference BaseAgent; this audit does not run a rollout. The M7 live scripted execution matrix maintains separate task results."
+        },
+        "researchlab-evaluation-governance-v1": {
+          "status": "documented",
+          "basis": "Native MultiStepTrial construction and result fields were directly observed. Only the independent RL-PHASE-v1 result reader can admit a strict reward from live phases."
+        }
+      },
+      "source_evidence": [
+        "harbor/src/harbor/trial/trial.py",
+        "harbor/src/harbor/environments/factory.py",
+        "harbor/src/harbor/agents/base.py"
+      ]
+    },
+    {
+      "integration": "harbor-cookbook-step-grade-with-tinker",
+      "reviewed_version_or_commit": "2700bb28301ca93b191899c88d1cd10384024a81",
+      "backend": "recipe names cloud sandbox credentials and Tinker API",
+      "upstream_documentation_status": "documented",
+      "task_results": {
+        "ledgerflow-financial-close-v1": {
+          "status": "unsupported",
+          "basis": "The recipe imports harbor.rl and SandboxFactory from the feature/harbor-rl-4d0 branch; official PR 1291 was closed unmerged and the audited Harbor 0.28.0 wheel and source lack harbor.rl. The recipe also requires provider APIs."
+        },
+        "tenantcloud-analytics-release-v1": {
+          "status": "unsupported",
+          "basis": "The recipe imports harbor.rl and SandboxFactory from the feature/harbor-rl-4d0 branch; official PR 1291 was closed unmerged and the audited Harbor 0.28.0 wheel and source lack harbor.rl. The recipe also requires provider APIs."
+        },
+        "meridianerp-procurement-reconciliation-v1": {
+          "status": "unsupported",
+          "basis": "The recipe imports harbor.rl and SandboxFactory from the feature/harbor-rl-4d0 branch; official PR 1291 was closed unmerged and the audited Harbor 0.28.0 wheel and source lack harbor.rl. The recipe also requires provider APIs."
+        },
+        "researchlab-evaluation-governance-v1": {
+          "status": "unsupported",
+          "basis": "The recipe imports harbor.rl and SandboxFactory from the feature/harbor-rl-4d0 branch; official PR 1291 was closed unmerged and the audited Harbor 0.28.0 wheel and source lack harbor.rl. The recipe also requires provider APIs."
+        }
+      },
+      "source_evidence": [
+        "cookbook/harbor_cookbook/harbor_rl/README.md",
+        "cookbook/harbor_cookbook/harbor_rl/train.py",
+        "harbor/src/harbor/rl/__init__.py"
+      ]
+    },
+    {
+      "integration": "trl-experimental-harbor-sync-default",
+      "reviewed_version_or_commit": "TRL 1.19.0 at 39c749ed9ce139c594b4e8540fecd0b3cbcf19c9; same boundary in v1.9.0",
+      "backend": "local Docker accepted by adapter API",
+      "upstream_documentation_status": "documented",
+      "task_results": {
+        "ledgerflow-financial-close-v1": {
+          "status": "unsupported",
+          "basis": "The default HarborEnv reset/exec/reward path runs a single VerifierFactory verifier in the existing agent environment instead of the separate verification lifecycle required by each frozen task. It admits the first available diagnostic reward if the strict named key is absent."
+        },
+        "tenantcloud-analytics-release-v1": {
+          "status": "unsupported",
+          "basis": "The default HarborEnv reset/exec/reward path runs a single VerifierFactory verifier in the existing agent environment instead of the separate verification lifecycle required by each frozen task. It admits the first available diagnostic reward if the strict named key is absent."
+        },
+        "meridianerp-procurement-reconciliation-v1": {
+          "status": "unsupported",
+          "basis": "The default HarborEnv reset/exec/reward path runs a single VerifierFactory verifier in the existing agent environment instead of the separate verification lifecycle required by each frozen task. It admits the first available diagnostic reward if the strict named key is absent."
+        },
+        "researchlab-evaluation-governance-v1": {
+          "status": "unsupported",
+          "basis": "The default HarborEnv reset/exec/reward path runs a single VerifierFactory verifier in the existing agent environment instead of the separate verification lifecycle required by each frozen task. It admits the first available diagnostic reward if the strict named key is absent."
+        }
+      },
+      "source_evidence": [
+        "trl-1.19/trl/experimental/harbor/_env.py",
+        "trl-1.9/trl/experimental/harbor/_env.py",
+        "trl-1.19/pyproject.toml"
+      ]
+    },
+    {
+      "integration": "trl-async-grpo-harbor-stock-example",
+      "reviewed_version_or_commit": "TRL 1.19.0 at 39c749ed9ce139c594b4e8540fecd0b3cbcf19c9; OpenEnv 0.7.0 at 20d780889bd391cf9810b67912389f4d2228dfd6",
+      "backend": "OpenEnv server, capture endpoint and inference engine, local Docker selectable",
+      "upstream_documentation_status": "documented",
+      "task_results": {
+        "ledgerflow-financial-close-v1": {
+          "status": "unsupported",
+          "basis": "The unmodified example adds a hardcoded tool-efficiency bonus to a full verifier score. The isolated reward calculation produced 1.24 for an otherwise strict 1.0 with three tool calls. The frozen scalar must be the accepted strict reward without shaping. A custom policy is a separate integration."
+        },
+        "tenantcloud-analytics-release-v1": {
+          "status": "unsupported",
+          "basis": "The unmodified example adds a hardcoded tool-efficiency bonus to a full verifier score. The isolated reward calculation produced 1.24 for an otherwise strict 1.0 with three tool calls. The frozen scalar must be the accepted strict reward without shaping. A custom policy is a separate integration."
+        },
+        "meridianerp-procurement-reconciliation-v1": {
+          "status": "unsupported",
+          "basis": "The unmodified example adds a hardcoded tool-efficiency bonus to a full verifier score. The isolated reward calculation produced 1.24 for an otherwise strict 1.0 with three tool calls. The frozen scalar must be the accepted strict reward without shaping. A custom policy is a separate integration."
+        },
+        "researchlab-evaluation-governance-v1": {
+          "status": "unsupported",
+          "basis": "The example both shapes the scalar and trusts the OpenEnv aggregate without implementing RL-PHASE-v1 phase receipt validity and identity binding."
+        }
+      },
+      "source_evidence": [
+        "trl-1.19/examples/async_grpo_harbor/async_grpo_harbor.py",
+        "trl-1.19/examples/async_grpo_harbor/README.md",
+        "openenv-0.7/envs/harbor_env/harness.py"
+      ]
+    },
+    {
+      "integration": "openenv-harbor-stock-server-and-session",
+      "reviewed_version_or_commit": "OpenEnv 0.7.0 at 20d780889bd391cf9810b67912389f4d2228dfd6",
+      "backend": "local Docker documented; capture and inference required by default rollout",
+      "upstream_documentation_status": "documented",
+      "task_results": {
+        "ledgerflow-financial-close-v1": {
+          "status": "not_tested",
+          "basis": "OpenEnv can run native Harbor Trial, route the named reward and return diagnostics. The pure selector preserved strict zero and rejected a missing requested strict key. Actual independent artifact and validity behavior on this task and local Docker was not measured."
+        },
+        "tenantcloud-analytics-release-v1": {
+          "status": "not_tested",
+          "basis": "OpenEnv can run native Harbor Trial, route the named reward and return diagnostics. The pure selector preserved strict zero and rejected a missing requested strict key. Actual independent artifact and validity behavior on this task and local Docker was not measured."
+        },
+        "meridianerp-procurement-reconciliation-v1": {
+          "status": "not_tested",
+          "basis": "OpenEnv can run native Harbor Trial, route the named reward and return diagnostics. The pure selector preserved strict zero and rejected a missing requested strict key. Actual independent artifact and validity behavior on this task and local Docker was not measured."
+        },
+        "researchlab-evaluation-governance-v1": {
+          "status": "unsupported",
+          "basis": "The stock adapter chooses the raw aggregate and returns names/reward dictionaries for steps. The default training session forwards that scalar without independent completion, ordered phase, validity or identity checks. The receiver needs an RL-PHASE-v1-aware adapter."
+        }
+      },
+      "source_evidence": [
+        "openenv-0.7/envs/harbor_env/README.md",
+        "openenv-0.7/src/openenv/harbor/rollout.py",
+        "openenv-0.7/envs/harbor_env/harness.py",
+        "openenv-0.7/pyproject.toml"
+      ]
+    },
+    {
+      "integration": "trl-async-grpo-openenv-custom-strict-reward",
+      "reviewed_version_or_commit": "TRL 1.19.0 + OpenEnv 0.7.0",
+      "backend": "local Docker described by OpenEnv; custom reward and receipt plumbing would be required",
+      "upstream_documentation_status": "documented",
+      "task_results": {
+        "ledgerflow-financial-close-v1": {
+          "status": "not_tested",
+          "basis": "The generic trainer exposes rollout_reward_fn and a session factory. A custom strict-only, independent-receipt adapter was not supplied or exercised. Support must be qualified by task."
+        },
+        "tenantcloud-analytics-release-v1": {
+          "status": "not_tested",
+          "basis": "The generic trainer exposes rollout_reward_fn and a session factory. A custom strict-only, independent-receipt adapter was not supplied or exercised. Support must be qualified by task."
+        },
+        "meridianerp-procurement-reconciliation-v1": {
+          "status": "not_tested",
+          "basis": "The generic trainer exposes rollout_reward_fn and a session factory. A custom strict-only, independent-receipt adapter was not supplied or exercised. Support must be qualified by task."
+        },
+        "researchlab-evaluation-governance-v1": {
+          "status": "not_tested",
+          "basis": "This row concerns a hypothetical custom receipt-validating session and reward function. The available stock session is separately unsupported for ResearchLab. No corrective integration or phase qualification has been established."
+        }
+      },
+      "source_evidence": [
+        "trl-1.19/docs/source/openenv.md",
+        "trl-1.19/examples/async_grpo_harbor/async_grpo_harbor.py",
+        "openenv-0.7/envs/harbor_env/README.md"
+      ]
+    },
+    {
+      "integration": "skyrl-harbor-extra-and-harbor-generator",
+      "reviewed_version_or_commit": "SkyRL 0.6.0.dev0 at 2ee16714e9459b2e8ab3d176ad37721e43f07d60",
+      "backend": "documented Harbor configuration; inference and SkyRL training stack required",
+      "upstream_documentation_status": "documented",
+      "task_results": {
+        "ledgerflow-financial-close-v1": {
+          "status": "unsupported",
+          "basis": "The audited SkyRL package harbor extra pins harbor[daytona,modal]==0.14.0, which cannot be installed alongside the required harbor==0.28.0 in the same environment. The installed environment lacks SkyRL."
+        },
+        "tenantcloud-analytics-release-v1": {
+          "status": "unsupported",
+          "basis": "The audited SkyRL package harbor extra pins harbor[daytona,modal]==0.14.0, which cannot be installed alongside the required harbor==0.28.0 in the same environment. The installed environment lacks SkyRL."
+        },
+        "meridianerp-procurement-reconciliation-v1": {
+          "status": "unsupported",
+          "basis": "The audited SkyRL package harbor extra pins harbor[daytona,modal]==0.14.0, which cannot be installed alongside the required harbor==0.28.0 in the same environment. The installed environment lacks SkyRL."
+        },
+        "researchlab-evaluation-governance-v1": {
+          "status": "unsupported",
+          "basis": "The same dependency mismatch applies. The stock generator additionally uses the raw verifier reward and top-level agent rollout metadata without an independent two-phase validity gate."
+        }
+      },
+      "source_evidence": [
+        "skyrl/skyrl/__init__.py",
+        "skyrl/pyproject.toml",
+        "skyrl/skyrl/integration/harbor/harbor_generator.py",
+        "skyrl/examples/train_integrations/harbor/README.md"
+      ]
+    },
+    {
+      "integration": "prime-rl-verifiers-harbor-v1",
+      "reviewed_version_or_commit": "Verifiers 0.4.1 at 540f40faab8c376b85c6afa2f872683b0ed1d4d1",
+      "backend": "Verifiers documents Compose on Docker, Prime and Modal; Prime RL training needs an inference fleet and GPU",
+      "upstream_documentation_status": "documented",
+      "task_results": {
+        "ledgerflow-financial-close-v1": {
+          "status": "unsupported",
+          "basis": "The audited Verifiers harbor extra pins harbor==0.24.0. That declared environment is incompatible with the exact local 0.28.0 requirement. No forced dependency override or separately pinned task runtime was tested."
+        },
+        "tenantcloud-analytics-release-v1": {
+          "status": "unsupported",
+          "basis": "The audited Verifiers harbor extra pins harbor==0.24.0. That declared environment is incompatible with the exact local 0.28.0 requirement. No forced dependency override or separately pinned task runtime was tested."
+        },
+        "meridianerp-procurement-reconciliation-v1": {
+          "status": "unsupported",
+          "basis": "The audited Verifiers harbor extra pins harbor==0.24.0. That declared environment is incompatible with the exact local 0.28.0 requirement. No forced dependency override or separately pinned task runtime was tested."
+        },
+        "researchlab-evaluation-governance-v1": {
+          "status": "unsupported",
+          "basis": "The taskset loader explicitly rejects multi-step tasks before execution, independently of the version conflict."
+        }
+      },
+      "source_evidence": [
+        "prime-release/pyproject.toml",
+        "prime-release/verifiers/v1/tasksets/harbor/taskset.py",
+        "prime-040/verifiers/v1/tasksets/harbor/taskset.py",
+        "cookbook/harbor_cookbook/prime_rl/README.md"
+      ]
+    },
+    {
+      "integration": "tinker-cookbook-harbor-default",
+      "reviewed_version_or_commit": "nightly f06f3613813f4d792e173f58eb2f22442c951bb0",
+      "backend": "default Modal single sandbox plus Tinker",
+      "upstream_documentation_status": "documented",
+      "task_results": {
+        "ledgerflow-financial-close-v1": {
+          "status": "unsupported",
+          "basis": "The recipe builds one sandbox from the environment Dockerfile and uploads and runs the terminal tests in that same sandbox. It does not create the frozen Compose topology or independent checker. The default recipe reads a missing grade as zero. A different custom sandbox factory does not qualify this recipe."
+        },
+        "tenantcloud-analytics-release-v1": {
+          "status": "unsupported",
+          "basis": "The recipe builds one sandbox from the environment Dockerfile and uploads and runs the terminal tests in that same sandbox. It does not create the frozen Compose topology or independent checker. The default recipe reads a missing grade as zero. A different custom sandbox factory does not qualify this recipe."
+        },
+        "meridianerp-procurement-reconciliation-v1": {
+          "status": "unsupported",
+          "basis": "The recipe builds one sandbox from the environment Dockerfile and uploads and runs the terminal tests in that same sandbox. It does not create the frozen Compose topology or independent checker. The default recipe reads a missing grade as zero. A different custom sandbox factory does not qualify this recipe."
+        },
+        "researchlab-evaluation-governance-v1": {
+          "status": "unsupported",
+          "basis": "The single-sandbox, one-terminal-verifier recipe has no native phases or retained receipt filter."
+        }
+      },
+      "source_evidence": [
+        "tinker/tinker_cookbook/recipes/harbor_rl/README.md",
+        "tinker/tinker_cookbook/recipes/harbor_rl/harbor_env.py",
+        "tinker/tinker_cookbook/recipes/harbor_rl/harbor_tools.py"
+      ]
+    }
+  ],
+  "source_revisions": {
+    "harbor": {
+      "repository": "harbor-framework/harbor",
+      "requested_revision": "5e117052dfa4a6262c93fc5d5655473b0ce38969",
+      "resolved_commit": "5e117052dfa4a6262c93fc5d5655473b0ce38969",
+      "status": 200,
+      "url": "https://api.github.com/repos/harbor-framework/harbor/commits/5e117052dfa4a6262c93fc5d5655473b0ce38969"
+    },
+    "cookbook": {
+      "repository": "harbor-framework/harbor-cookbook",
+      "requested_revision": "main",
+      "resolved_commit": "2700bb28301ca93b191899c88d1cd10384024a81",
+      "status": 200,
+      "url": "https://api.github.com/repos/harbor-framework/harbor-cookbook/commits/main"
+    },
+    "trl-1.9": {
+      "repository": "huggingface/trl",
+      "requested_revision": "v1.9.0",
+      "resolved_commit": "35def3ee000a87f6839e66f4b7749b06274ed1b3",
+      "status": 200,
+      "url": "https://api.github.com/repos/huggingface/trl/commits/v1.9.0"
+    },
+    "trl-1.19": {
+      "repository": "huggingface/trl",
+      "requested_revision": "v1.19.0",
+      "resolved_commit": "39c749ed9ce139c594b4e8540fecd0b3cbcf19c9",
+      "status": 200,
+      "url": "https://api.github.com/repos/huggingface/trl/commits/v1.19.0"
+    },
+    "tinker": {
+      "repository": "thinking-machines-lab/tinker-cookbook",
+      "requested_revision": "nightly",
+      "resolved_commit": "f06f3613813f4d792e173f58eb2f22442c951bb0",
+      "status": 200,
+      "url": "https://api.github.com/repos/thinking-machines-lab/tinker-cookbook/commits/nightly"
+    },
+    "skyrl": {
+      "repository": "skyrl-project/SkyRL",
+      "requested_revision": "main",
+      "resolved_commit": "2ee16714e9459b2e8ab3d176ad37721e43f07d60",
+      "status": 200,
+      "url": "https://api.github.com/repos/skyrl-project/SkyRL/commits/main"
+    },
+    "openenv-0.7": {
+      "repository": "openenv/OpenEnv",
+      "requested_revision": "v0.7.0",
+      "resolved_commit": "20d780889bd391cf9810b67912389f4d2228dfd6",
+      "status": 200,
+      "url": "https://api.github.com/repos/openenv/OpenEnv/commits/v0.7.0"
+    },
+    "prime-release": {
+      "repository": "PrimeIntellect-ai/verifiers",
+      "requested_revision": "v0.4.1",
+      "resolved_commit": "540f40faab8c376b85c6afa2f872683b0ed1d4d1",
+      "status": 200,
+      "url": "https://api.github.com/repos/PrimeIntellect-ai/verifiers/commits/v0.4.1"
+    },
+    "prime-040": {
+      "repository": "PrimeIntellect-ai/verifiers",
+      "requested_revision": "v0.4.0",
+      "resolved_commit": "6e69354ffe1b445603b493b722d0ecffbca6686d",
+      "status": 200,
+      "url": "https://api.github.com/repos/PrimeIntellect-ai/verifiers/commits/v0.4.0"
+    }
+  },
+  "source_files": {
+    "cookbook/harbor_cookbook/harbor_rl/README.md": {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor-cookbook/2700bb28301ca93b191899c88d1cd10384024a81/harbor_cookbook/harbor_rl/README.md",
+      "status": 200,
+      "sha256": "bb8cbc04f6f3bc01b09522d7b9eb8083c19f320b06cb159e9addca6582329a60",
+      "bytes": 740
+    },
+    "cookbook/harbor_cookbook/harbor_rl/train.py": {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor-cookbook/2700bb28301ca93b191899c88d1cd10384024a81/harbor_cookbook/harbor_rl/train.py",
+      "status": 200,
+      "bytes": 6991,
+      "sha256": "bbab63ae95346d18f10e35b7b77a54c26a2d11ce77256037579189b991bd89e5"
+    },
+    "cookbook/harbor_cookbook/prime_rl/README.md": {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor-cookbook/2700bb28301ca93b191899c88d1cd10384024a81/harbor_cookbook/prime_rl/README.md",
+      "status": 200,
+      "sha256": "eec249b48e49f7a62da6566d816a39d0678699a4ff2e3e5b144ee756f2747b7f",
+      "bytes": 298
+    },
+    "harbor/src/harbor/agents/base.py": {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/src/harbor/agents/base.py",
+      "status": 200,
+      "sha256": "39362c4d34d96cb1cc5dd8a07d9ea59f83c4fa49421f72a88ecc452def68ed2a",
+      "bytes": 29942,
+      "installed_file_matches": true
+    },
+    "harbor/src/harbor/environments/factory.py": {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/src/harbor/environments/factory.py",
+      "status": 200,
+      "sha256": "5ba99dd6cf6aded36b14e61121cc38950f357eef16ea6cb0de3f8a071cb35f69",
+      "bytes": 16025,
+      "installed_file_matches": true
+    },
+    "harbor/src/harbor/models/trial/result.py": {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/src/harbor/models/trial/result.py",
+      "status": 200,
+      "sha256": "dddddb1d838efdf15ee8f8361956b4fe4675fac7959d7f2aaf70271f5b7b18c4",
+      "bytes": 6639,
+      "installed_file_matches": true
+    },
+    "harbor/src/harbor/rl/__init__.py": {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/src/harbor/rl/__init__.py",
+      "status": 404
+    },
+    "harbor/src/harbor/trial/multi_step.py": {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/src/harbor/trial/multi_step.py",
+      "status": 200,
+      "sha256": "34f68e46137b30c3371a13f1344b500154fd80aa5a3a980d55417304f2a07c7f",
+      "bytes": 15471,
+      "installed_file_matches": true
+    },
+    "harbor/src/harbor/trial/trial.py": {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/src/harbor/trial/trial.py",
+      "status": 200,
+      "sha256": "ae1ad82f754f4659f7b9734daf98580133639ed0ea3588af5958da5e577ebf86",
+      "bytes": 85859,
+      "installed_file_matches": true
+    },
+    "harbor/src/harbor/verifier/verifier.py": {
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor/5e117052dfa4a6262c93fc5d5655473b0ce38969/src/harbor/verifier/verifier.py",
+      "status": 200,
+      "sha256": "fc5d9fc6d27ac6eca57a3504f6853e094b0c50f4d965708e72d9c237ad30da34",
+      "bytes": 11910,
+      "installed_file_matches": true
+    },
+    "openenv-0.7/envs/harbor_env/README.md": {
+      "url": "https://raw.githubusercontent.com/openenv/OpenEnv/20d780889bd391cf9810b67912389f4d2228dfd6/envs/harbor_env/README.md",
+      "status": 200,
+      "bytes": 39193,
+      "sha256": "54000af3d02ac37e29137d0dbf4fde93e9923f20cf6d63e5f40d9ab2c137d9d7"
+    },
+    "openenv-0.7/envs/harbor_env/harness.py": {
+      "url": "https://raw.githubusercontent.com/openenv/OpenEnv/20d780889bd391cf9810b67912389f4d2228dfd6/envs/harbor_env/harness.py",
+      "status": 200,
+      "bytes": 26717,
+      "sha256": "76da09c9e2bd1ca0601d76951f681239a70643cc554cba45f877b3325dff64a1"
+    },
+    "openenv-0.7/pyproject.toml": {
+      "url": "https://raw.githubusercontent.com/openenv/OpenEnv/20d780889bd391cf9810b67912389f4d2228dfd6/pyproject.toml",
+      "status": 200,
+      "bytes": 4379,
+      "sha256": "398f299a8dc7467e07a37f4e037bd3b4b742ab7f04bcb696c91165d067067d50"
+    },
+    "openenv-0.7/src/openenv/harbor/rollout.py": {
+      "url": "https://raw.githubusercontent.com/openenv/OpenEnv/20d780889bd391cf9810b67912389f4d2228dfd6/src/openenv/harbor/rollout.py",
+      "status": 200,
+      "sha256": "a03ec517e6f763a009bbbbf77c4bcf0cd14a0c7cc22920cc8cdb62a3e9ce9b04",
+      "bytes": 39519
+    },
+    "prime-040/verifiers/v1/tasksets/harbor/taskset.py": {
+      "url": "https://raw.githubusercontent.com/PrimeIntellect-ai/verifiers/6e69354ffe1b445603b493b722d0ecffbca6686d/verifiers/v1/tasksets/harbor/taskset.py",
+      "status": 200,
+      "bytes": 38220,
+      "sha256": "1d673520876abeeff575ca7380510105ca9331411873f70289daf47250ea5b6b"
+    },
+    "prime-release/pyproject.toml": {
+      "url": "https://raw.githubusercontent.com/PrimeIntellect-ai/verifiers/540f40faab8c376b85c6afa2f872683b0ed1d4d1/pyproject.toml",
+      "status": 200,
+      "bytes": 8696,
+      "sha256": "6a9cbc26f271bf8c57489938e31a81f4690cbaa59c44b3c1326ec7dd6b0ef76c"
+    },
+    "prime-release/verifiers/v1/tasksets/harbor/taskset.py": {
+      "url": "https://raw.githubusercontent.com/PrimeIntellect-ai/verifiers/540f40faab8c376b85c6afa2f872683b0ed1d4d1/verifiers/v1/tasksets/harbor/taskset.py",
+      "status": 200,
+      "bytes": 42720,
+      "sha256": "19a9f3ef6331cd59fbcdf764f8608adca3142c07a5191b43401744ead5d83237"
+    },
+    "skyrl/examples/train_integrations/harbor/README.md": {
+      "url": "https://raw.githubusercontent.com/skyrl-project/SkyRL/2ee16714e9459b2e8ab3d176ad37721e43f07d60/examples/train_integrations/harbor/README.md",
+      "status": 200,
+      "sha256": "cf4a59dd2c1938dbff87addfc4e3d72eaafd8d372f80e46268e2f1f4fd5dae29",
+      "bytes": 1583
+    },
+    "skyrl/pyproject.toml": {
+      "url": "https://raw.githubusercontent.com/skyrl-project/SkyRL/2ee16714e9459b2e8ab3d176ad37721e43f07d60/pyproject.toml",
+      "status": 200,
+      "sha256": "1dd1b5a985e700a0be1ca57e23ca98df7d50b18a469cf380a8051ed37e06e7e5",
+      "bytes": 35492
+    },
+    "skyrl/skyrl/__init__.py": {
+      "url": "https://raw.githubusercontent.com/skyrl-project/SkyRL/2ee16714e9459b2e8ab3d176ad37721e43f07d60/skyrl/__init__.py",
+      "status": 200,
+      "bytes": 27,
+      "sha256": "2be6dc01d3959c54df9f6db8f4cedfead09ffbcbbba6a6e5ea29291b8ca00762"
+    },
+    "skyrl/skyrl/integration/harbor/harbor_generator.py": {
+      "url": "https://raw.githubusercontent.com/skyrl-project/SkyRL/2ee16714e9459b2e8ab3d176ad37721e43f07d60/skyrl/integration/harbor/harbor_generator.py",
+      "status": 200,
+      "bytes": 21965,
+      "sha256": "520838013496bfde6a788368247307a7107b741dd208d25db5bc91b885150685"
+    },
+    "tinker/tinker_cookbook/recipes/harbor_rl/README.md": {
+      "url": "https://raw.githubusercontent.com/thinking-machines-lab/tinker-cookbook/f06f3613813f4d792e173f58eb2f22442c951bb0/tinker_cookbook/recipes/harbor_rl/README.md",
+      "status": 200,
+      "sha256": "4d27e5fa3ba76727a50bce78555fdb3d3be17966c023c51826753138827d8edb",
+      "bytes": 5901
+    },
+    "tinker/tinker_cookbook/recipes/harbor_rl/harbor_env.py": {
+      "url": "https://raw.githubusercontent.com/thinking-machines-lab/tinker-cookbook/f06f3613813f4d792e173f58eb2f22442c951bb0/tinker_cookbook/recipes/harbor_rl/harbor_env.py",
+      "status": 200,
+      "sha256": "51fee8173eaafee89bf21c74a38f65a36bb8c15edf89b42154870e0e84f4b715",
+      "bytes": 8902
+    },
+    "tinker/tinker_cookbook/recipes/harbor_rl/harbor_tools.py": {
+      "url": "https://raw.githubusercontent.com/thinking-machines-lab/tinker-cookbook/f06f3613813f4d792e173f58eb2f22442c951bb0/tinker_cookbook/recipes/harbor_rl/harbor_tools.py",
+      "status": 200,
+      "bytes": 4760,
+      "sha256": "4c45d6935991183213ad6cbdf1dff7f3a249f6fa19648a3a321a1a058f76fa2a"
+    },
+    "trl-1.19/docs/source/openenv.md": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/39c749ed9ce139c594b4e8540fecd0b3cbcf19c9/docs/source/openenv.md",
+      "status": 200,
+      "sha256": "e28a937908a9fef6d96eace90ec2b14787b45e23d25bcfb1c60e4c3dbe3407e9",
+      "bytes": 41943
+    },
+    "trl-1.19/examples/async_grpo_harbor/README.md": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/39c749ed9ce139c594b4e8540fecd0b3cbcf19c9/examples/async_grpo_harbor/README.md",
+      "status": 200,
+      "sha256": "bafada15cf590aca872b105e2e092eeb40d1297af93090f32a82b7b7e16837ce",
+      "bytes": 4274
+    },
+    "trl-1.19/examples/async_grpo_harbor/async_grpo_harbor.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/39c749ed9ce139c594b4e8540fecd0b3cbcf19c9/examples/async_grpo_harbor/async_grpo_harbor.py",
+      "status": 200,
+      "sha256": "637631885ffeb619cf2f51c32ef60af9227ffe86d2d61d7ca47065dbe7ba59da",
+      "bytes": 12730
+    },
+    "trl-1.19/pyproject.toml": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/39c749ed9ce139c594b4e8540fecd0b3cbcf19c9/pyproject.toml",
+      "status": 200,
+      "sha256": "6f3d9fb31be2f5118304471fe8bb7fd67ed670e0d5b5c538280e41641bb98be7",
+      "bytes": 11939
+    },
+    "trl-1.19/trl/experimental/harbor/_env.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/39c749ed9ce139c594b4e8540fecd0b3cbcf19c9/trl/experimental/harbor/_env.py",
+      "status": 200,
+      "sha256": "3cf317d32726ea417bac426a10c64f8b8faaf8708c5bd988e33d9149e45afdc0",
+      "bytes": 11591
+    },
+    "trl-1.9/trl/experimental/harbor/_env.py": {
+      "url": "https://raw.githubusercontent.com/huggingface/trl/35def3ee000a87f6839e66f4b7749b06274ed1b3/trl/experimental/harbor/_env.py",
+      "status": 200,
+      "sha256": "b3a331b790d13cf2fd8d99ad8f7d47625fef959c346d351646334f960d5fa7fc",
+      "bytes": 11514
+    }
+  },
+  "documentation": [
+    "https://github.com/harbor-framework/harbor/releases/tag/v0.28.0",
+    "https://github.com/harbor-framework/harbor-cookbook/tree/2700bb28301ca93b191899c88d1cd10384024a81",
+    "https://github.com/harbor-framework/harbor/pull/1291",
+    "https://huggingface.co/docs/trl/v1.19.0/openenv",
+    "https://tinker-docs.thinkingmachines.ai/cookbook/recipes/harbor-rl/",
+    "https://github.com/PrimeIntellect-ai/verifiers/releases/tag/v0.4.1",
+    "https://docs.primeintellect.ai/prime-rl/overview",
+    "https://docs.skyrl.ai/docs/getting-started/installation",
+    "https://github.com/openenv/OpenEnv/releases/tag/v0.7.0"
+  ],
+  "additional_scope_notes": "No model inference, remote environment, optimizer, training run, or heavyweight dependency install was exercised. Platform and trainer claims only cover the exact named source and candidate scope. No relevant direct Harbor path for verl was selected for this release."
+}
