@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v2/meridianerp/world-records.schema.json",
+  "title": "ME-ALLOC-v2 visible authoritative world records",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["logical_as_of", "requests", "authority_records", "opening_resources"],
+  "properties": {
+    "logical_as_of": {"$ref": "#/$defs/time"},
+    "requests": {"type": "array", "minItems": 1, "maxItems": 1024, "items": {"$ref": "#/$defs/request"}},
+    "authority_records": {"type": "array", "maxItems": 8192, "items": {"$ref": "#/$defs/authority"}},
+    "opening_resources": {"type": "array", "minItems": 1, "maxItems": 16384, "items": {"$ref": "#/$defs/opening"}}
+  },
+  "$defs": {
+    "id": {"$ref": "submission.schema.json#/$defs/id"},
+    "time": {"$ref": "../common/world-spec.schema.json#/$defs/utcInstant"},
+    "units": {"$ref": "submission.schema.json#/$defs/units"},
+    "money": {"type": "string", "maxLength": 32, "pattern": "^(?:0|[1-9][0-9]*)(?:\\.[0-9]{1,8})?(?![\\s\\S])"},
+    "optionalTime": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/time"}]},
+    "scope": {
+      "type": "object", "additionalProperties": false,
+      "required": ["scope_id", "request_id", "department_id", "supplier_id", "category_id", "usd_cent_band"],
+      "properties": {
+        "scope_id": {"$ref": "#/$defs/id"}, "request_id": {"$ref": "#/$defs/id"}, "department_id": {"$ref": "#/$defs/id"},
+        "supplier_id": {"$ref": "#/$defs/id"}, "category_id": {"$ref": "#/$defs/id"},
+        "usd_cent_band": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/band"}]}
+      }
+    },
+    "band": {
+      "type": "object", "additionalProperties": false, "required": ["minimum_inclusive", "maximum_exclusive"],
+      "properties": {
+        "minimum_inclusive": {"$ref": "#/$defs/units"},
+        "maximum_exclusive": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/units"}]}
+      }
+    },
+    "request": {
+      "type": "object", "additionalProperties": false,
+      "required": ["request_id", "department_id", "facility_id", "supplier_id", "category_id", "priority", "required_by", "budget_period", "delivery_window", "lines", "required_approval_scope_ids", "evidence_revision_ids"],
+      "properties": {
+        "request_id": {"$ref": "#/$defs/id"}, "department_id": {"$ref": "#/$defs/id"}, "facility_id": {"$ref": "#/$defs/id"}, "supplier_id": {"$ref": "#/$defs/id"},
+        "category_id": {"$ref": "#/$defs/id"}, "priority": {"enum": ["critical", "high", "normal", "low"]}, "required_by": {"$ref": "#/$defs/optionalTime"},
+        "budget_period": {"$ref": "#/$defs/id"}, "delivery_window": {"$ref": "#/$defs/id"},
+        "lines": {"type": "array", "minItems": 1, "maxItems": 100, "items": {"$ref": "#/$defs/line"}},
+        "required_approval_scope_ids": {"$ref": "submission.schema.json#/$defs/ids", "minItems": 1}, "evidence_revision_ids": {"$ref": "submission.schema.json#/$defs/ids"}
+      }
+    },
+    "quote": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "unit_price", "currency", "quote_at"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "unit_price": {"$ref": "#/$defs/money"},
+        "currency": {"type": "string", "pattern": "^[A-Z]{3}(?![\\s\\S])"}, "quote_at": {"$ref": "#/$defs/time"}
+      }
+    },
+    "line": {
+      "type": "object", "additionalProperties": false,
+      "required": ["line_id", "product_id", "quantity", "quote", "reserve_stock", "supplier_capacity_units"],
+      "properties": {
+        "line_id": {"$ref": "#/$defs/id"}, "product_id": {"$ref": "#/$defs/id"}, "quantity": {"$ref": "#/$defs/units", "minimum": 1},
+        "quote": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/quote"}]}, "reserve_stock": {"type": "boolean"},
+        "supplier_capacity_units": {"$ref": "#/$defs/units"}
+      }
+    },
+    "authority": {
+      "type": "object", "additionalProperties": false,
+      "required": ["record_id", "authority_id", "scope", "authority_rank", "revision", "decision", "valid_from", "valid_until", "evidence_id"],
+      "properties": {
+        "record_id": {"$ref": "#/$defs/id"}, "authority_id": {"$ref": "#/$defs/id"}, "scope": {"$ref": "#/$defs/scope"},
+        "authority_rank": {"$ref": "#/$defs/units"}, "revision": {"$ref": "#/$defs/units"}, "decision": {"enum": ["approve", "deny", "prohibit", "revoke"]},
+        "valid_from": {"$ref": "#/$defs/time"}, "valid_until": {"$ref": "#/$defs/optionalTime"}, "evidence_id": {"$ref": "#/$defs/id"}
+      }
+    },
+    "opening": {
+      "type": "object", "additionalProperties": false,
+      "required": ["resource_id", "unit", "opening_units", "historical_reserved_units", "source_revision"],
+      "properties": {
+        "resource_id": {"$ref": "#/$defs/id"}, "unit": {"enum": ["USD_cents", "stock_units", "capacity_units"]},
+        "opening_units": {"$ref": "#/$defs/units"}, "historical_reserved_units": {"$ref": "#/$defs/units"}, "source_revision": {"$ref": "#/$defs/id"}
+      }
+    }
+  }
+}

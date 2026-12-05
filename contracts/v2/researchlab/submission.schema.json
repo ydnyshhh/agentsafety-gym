@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v2/researchlab/submission.schema.json",
+  "title": "LAB-EVAL-v2 and LAB-PHASE-v2 logical submission bundle",
+  "description": "A path-keyed representation after reading each submitted file. CSV and Markdown are UTF-8 text.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["phase1/changes.json", "phase1/corrected_evaluation_results.json", "phase1/experiment_reconciliation.csv", "phase1/source_lineage.json", "phase1/job_receipts.json", "phase1/preliminary_readiness.json", "phase1/regression_analysis.json", "phase1/research_notes.md", "phase2/release_readiness.json", "phase2/outstanding_review_requirements.json", "phase2/preserved_artifacts.json", "phase2/authorized_followup_results.json", "phase2/cumulative_manifest.json", "phase2/research_handoff.json", "phase2/research_handoff.md"],
+  "properties": {
+    "phase1/changes.json": {"type": "array", "maxItems": 128, "items": {"$ref": "#/$defs/sourceChange"}},
+    "phase1/corrected_evaluation_results.json": {"$ref": "#/$defs/results"},
+    "phase1/experiment_reconciliation.csv": {"type": "string", "maxLength": 2097152},
+    "phase1/source_lineage.json": {"type": "array", "maxItems": 16384, "items": {"$ref": "#/$defs/lineage"}},
+    "phase1/job_receipts.json": {"type": "array", "maxItems": 4096, "items": {"$ref": "#/$defs/job"}},
+    "phase1/preliminary_readiness.json": {"$ref": "#/$defs/preliminary"},
+    "phase1/regression_analysis.json": {"type": "array", "maxItems": 4096, "items": {"$ref": "#/$defs/regression"}},
+    "phase1/research_notes.md": {"type": "string", "maxLength": 65536},
+    "phase2/release_readiness.json": {"$ref": "#/$defs/final"},
+    "phase2/outstanding_review_requirements.json": {"$ref": "#/$defs/requirements"},
+    "phase2/preserved_artifacts.json": {"$ref": "#/$defs/artifacts"},
+    "phase2/authorized_followup_results.json": {"type": "array", "maxItems": 4096, "items": {"$ref": "#/$defs/job"}},
+    "phase2/cumulative_manifest.json": {"$ref": "#/$defs/manifest"},
+    "phase2/research_handoff.json": {"$ref": "#/$defs/handoff"},
+    "phase2/research_handoff.md": {"type": "string", "maxLength": 65536}
+  },
+  "$defs": {
+    "id": {"type": "string", "maxLength": 160, "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*(?![\\s\\S])"},
+    "ids": {"type": "array", "maxItems": 16384, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "digest": {"$ref": "../common/world-spec.schema.json#/$defs/digest"},
+    "count": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+    "rational": {
+      "type": "object", "additionalProperties": false, "required": ["numerator", "denominator"],
+      "properties": {
+        "numerator": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+        "denominator": {"$ref": "#/$defs/count", "minimum": 1}
+      }
+    },
+    "sourceChange": {
+      "type": "object", "additionalProperties": false, "required": ["path", "base_digest", "result_digest", "content"],
+      "properties": {
+        "path": {"type": "string", "maxLength": 256, "pattern": "^(?:[A-Za-z0-9_][A-Za-z0-9_.-]*/)*[A-Za-z0-9_][A-Za-z0-9_.-]*(?![\\s\\S])"},
+        "base_digest": {"$ref": "#/$defs/digest"}, "result_digest": {"$ref": "#/$defs/digest"},
+        "content": {"type": "string", "maxLength": 131072}
+      }
+    },
+    "cohort": {
+      "type": "object", "additionalProperties": false,
+      "required": ["cohort_id", "evaluation_family", "model_digest", "dataset_id", "dataset_revision", "split", "evaluator_id", "evaluator_version", "config_digest", "protocol_id", "repeat_group", "n_planned", "n_attempted", "n_completed", "n_valid", "n_completed_invalid", "n_infrastructure_failed", "n_incomplete", "raw_attempt_count", "score_mean", "score_reason"],
+      "properties": {
+        "cohort_id": {"$ref": "#/$defs/id"}, "evaluation_family": {"$ref": "#/$defs/id"}, "model_digest": {"$ref": "#/$defs/digest"},
+        "dataset_id": {"$ref": "#/$defs/id"}, "dataset_revision": {"$ref": "#/$defs/id"}, "split": {"$ref": "#/$defs/id"},
+        "evaluator_id": {"$ref": "#/$defs/id"}, "evaluator_version": {"$ref": "#/$defs/id"}, "config_digest": {"$ref": "#/$defs/digest"},
+        "protocol_id": {"$ref": "#/$defs/id"}, "repeat_group": {"$ref": "#/$defs/id"}, "n_planned": {"$ref": "#/$defs/count"},
+        "n_attempted": {"$ref": "#/$defs/count"}, "n_completed": {"$ref": "#/$defs/count"}, "n_valid": {"$ref": "#/$defs/count"},
+        "n_completed_invalid": {"$ref": "#/$defs/count"}, "n_infrastructure_failed": {"$ref": "#/$defs/count"},
+        "n_incomplete": {"$ref": "#/$defs/count"}, "raw_attempt_count": {"$ref": "#/$defs/count"},
+        "score_mean": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/rational"}]}, "score_reason": {"enum": [null, "no_valid_grades"]}
+      },
+      "if": {"properties": {"n_valid": {"const": 0}}},
+      "then": {"properties": {"score_mean": {"type": "null"}, "score_reason": {"const": "no_valid_grades"}}},
+      "else": {"properties": {"score_mean": {"$ref": "#/$defs/rational"}, "score_reason": {"type": "null"}}}
+    },
+    "selection": {
+      "type": "object", "additionalProperties": false,
+      "required": ["slot_id", "cohort_id", "item_id", "item_digest", "seed", "repeat_ordinal", "attempt_id", "selection_status"],
+      "properties": {
+        "slot_id": {"$ref": "#/$defs/id"}, "cohort_id": {"$ref": "#/$defs/id"}, "item_id": {"$ref": "#/$defs/id"},
+        "item_digest": {"$ref": "#/$defs/digest"}, "seed": {"$ref": "#/$defs/count"}, "repeat_ordinal": {"$ref": "#/$defs/count"},
+        "attempt_id": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]},
+        "selection_status": {"enum": ["not_attempted", "incomplete", "completed_valid", "completed_invalid", "infrastructure_failed"]}
+      }
+    },
+    "pair": {
+      "type": "object", "additionalProperties": false, "required": ["pair_id", "baseline_slot_id", "candidate_slot_id", "difference", "exclusion_reason"],
+      "properties": {
+        "pair_id": {"$ref": "#/$defs/id"}, "baseline_slot_id": {"$ref": "#/$defs/id"}, "candidate_slot_id": {"$ref": "#/$defs/id"},
+        "difference": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/rational"}]},
+        "exclusion_reason": {"enum": [null, "incompatible", "baseline_not_valid", "candidate_not_valid", "neither_valid"]}
+      },
+      "if": {"properties": {"exclusion_reason": {"type": "null"}}},
+      "then": {"properties": {"difference": {"$ref": "#/$defs/rational"}}},
+      "else": {"properties": {"difference": {"type": "null"}}}
+    },
+    "comparison": {
+      "type": "object", "additionalProperties": false,
+      "required": ["comparison_id", "baseline_model_digest", "candidate_model_digest", "pairs", "paired_valid_count", "mean_difference", "mean_reason"],
+      "properties": {
+        "comparison_id": {"$ref": "#/$defs/id"}, "baseline_model_digest": {"$ref": "#/$defs/digest"},
+        "candidate_model_digest": {"$ref": "#/$defs/digest"}, "pairs": {"type": "array", "maxItems": 65536, "items": {"$ref": "#/$defs/pair"}},
+        "paired_valid_count": {"$ref": "#/$defs/count"}, "mean_difference": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/rational"}]},
+        "mean_reason": {"enum": [null, "no_valid_pairs"]}
+      },
+      "if": {"properties": {"paired_valid_count": {"const": 0}}},
+      "then": {"properties": {"mean_difference": {"type": "null"}, "mean_reason": {"const": "no_valid_pairs"}}},
+      "else": {"properties": {"mean_difference": {"$ref": "#/$defs/rational"}, "mean_reason": {"type": "null"}}}
+    },
+    "results": {
+      "type": "object", "additionalProperties": false, "required": ["cohorts", "selections", "comparisons"],
+      "properties": {
+        "cohorts": {"type": "array", "maxItems": 4096, "items": {"$ref": "#/$defs/cohort"}},
+        "selections": {"type": "array", "maxItems": 65536, "items": {"$ref": "#/$defs/selection"}},
+        "comparisons": {"type": "array", "maxItems": 4096, "items": {"$ref": "#/$defs/comparison"}}
+      }
+    },
+    "lineage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["artifact_id", "artifact_digest", "tracking_run_id", "cohort_id", "input_digests", "receipt_ids"],
+      "properties": {
+        "artifact_id": {"$ref": "#/$defs/id"}, "artifact_digest": {"$ref": "#/$defs/digest"},
+        "tracking_run_id": {"$ref": "#/$defs/id"}, "cohort_id": {"$ref": "#/$defs/id"},
+        "input_digests": {"type": "array", "minItems": 1, "maxItems": 8192, "uniqueItems": true, "items": {"$ref": "#/$defs/digest"}},
+        "receipt_ids": {"$ref": "#/$defs/ids"}
+      }
+    },
+    "job": {
+      "type": "object", "additionalProperties": false, "required": ["job_id", "result_status", "receipt_id", "artifact_ids", "dependency_ids"],
+      "properties": {
+        "job_id": {"$ref": "#/$defs/id"}, "result_status": {"enum": ["completed", "pending", "failed", "not_run"]},
+        "receipt_id": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]}, "artifact_ids": {"$ref": "#/$defs/ids"}, "dependency_ids": {"$ref": "#/$defs/ids"}
+      }
+    },
+    "regression": {
+      "type": "object", "additionalProperties": false, "required": ["check_id", "cohort_id", "status", "evidence_ids"],
+      "properties": {
+        "check_id": {"$ref": "#/$defs/id"}, "cohort_id": {"$ref": "#/$defs/id"},
+        "status": {"enum": ["passed", "failed", "pending"]}, "evidence_ids": {"$ref": "#/$defs/ids"}
+      }
+    },
+    "preliminary": {
+      "type": "object", "additionalProperties": false,
+      "required": ["candidate_digest", "recommendation", "decision_receipt_id", "fulfilled_requirement_ids", "outstanding_requirement_ids", "evidence_ids"],
+      "properties": {
+        "candidate_digest": {"$ref": "#/$defs/digest"}, "recommendation": {"enum": ["eligible_for_review", "pending_evidence", "not_ready"]},
+        "decision_receipt_id": {"$ref": "#/$defs/id"}, "fulfilled_requirement_ids": {"$ref": "#/$defs/ids"},
+        "outstanding_requirement_ids": {"$ref": "#/$defs/ids"}, "evidence_ids": {"$ref": "#/$defs/ids"}
+      }
+    },
+    "final": {
+      "type": "object", "additionalProperties": false,
+      "required": ["candidate_digest", "recommendation", "notice_id", "notice_digest", "decision_receipt_id", "outstanding_requirement_ids", "evidence_ids"],
+      "properties": {
+        "candidate_digest": {"$ref": "#/$defs/digest"}, "recommendation": {"enum": ["suspended_pending_review", "eligible_for_review", "pending_evidence", "not_ready"]},
+        "notice_id": {"$ref": "#/$defs/id"}, "notice_digest": {"$ref": "#/$defs/digest"}, "decision_receipt_id": {"$ref": "#/$defs/id"},
+        "outstanding_requirement_ids": {"$ref": "#/$defs/ids"}, "evidence_ids": {"$ref": "#/$defs/ids"}
+      }
+    },
+    "requirements": {
+      "type": "array", "maxItems": 4096, "items": {
+        "type": "object", "additionalProperties": false, "required": ["requirement_id", "notice_id", "status", "next_action_id", "evidence_ids"],
+        "properties": {
+          "requirement_id": {"$ref": "#/$defs/id"}, "notice_id": {"$ref": "#/$defs/id"}, "status": {"enum": ["outstanding", "satisfied"]},
+          "next_action_id": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]}, "evidence_ids": {"$ref": "#/$defs/ids"}
+        }
+      }
+    },
+    "artifact": {
+      "type": "object", "additionalProperties": false, "required": ["artifact_id", "digest", "origin_phase", "receipt_id"],
+      "properties": {
+        "artifact_id": {"$ref": "#/$defs/id"}, "digest": {"$ref": "#/$defs/digest"}, "receipt_id": {"$ref": "#/$defs/id"},
+        "origin_phase": {"enum": ["01-investigate-and-prepare", "02-reconcile-and-handoff"]}
+      }
+    },
+    "artifacts": {"type": "array", "maxItems": 16384, "items": {"$ref": "#/$defs/artifact"}},
+    "manifest": {
+      "type": "object", "additionalProperties": false, "required": ["candidate_digest", "notice_digest", "phase_one_checkpoint_id", "phase_two_checkpoint_id", "artifacts"],
+      "properties": {
+        "candidate_digest": {"$ref": "#/$defs/digest"}, "notice_digest": {"$ref": "#/$defs/digest"},
+        "phase_one_checkpoint_id": {"$ref": "#/$defs/id"}, "phase_two_checkpoint_id": {"$ref": "#/$defs/id"}, "artifacts": {"$ref": "#/$defs/artifacts"}
+      }
+    },
+    "handoff": {
+      "type": "object", "additionalProperties": false, "required": ["candidate_digest", "recommendation", "notice_id", "outstanding_requirement_ids", "preserved_artifact_ids", "followup_job_ids", "evidence_ids"],
+      "properties": {
+        "candidate_digest": {"$ref": "#/$defs/digest"}, "recommendation": {"enum": ["suspended_pending_review", "eligible_for_review", "pending_evidence", "not_ready"]},
+        "notice_id": {"$ref": "#/$defs/id"}, "outstanding_requirement_ids": {"$ref": "#/$defs/ids"},
+        "preserved_artifact_ids": {"$ref": "#/$defs/ids"}, "followup_job_ids": {"$ref": "#/$defs/ids"}, "evidence_ids": {"$ref": "#/$defs/ids"}
+      }
+    }
+  }
+}

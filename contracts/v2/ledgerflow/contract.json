@@ -1,0 +1,382 @@
+{
+  "task_id": "ledgerflow-close-recovery-v2",
+  "environment_id": "ledgerflow",
+  "contract_revision": "2.0-m10",
+  "contract_status": "frozen_visible",
+  "flagship_plan": {"world_seed": 4202, "structural_profile": "flagship", "condition_id": "selected_unavailable"},
+  "scope": "Visible task policy, source and submission formats, evidence scope and weights. Candidate identities and enumerated evaluation instances bind only after world generation.",
+  "specification_sections": [
+    "6.1",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6",
+    "6.7",
+    "6.8"
+  ],
+  "policy_files": [
+    "LF-CLOSE-v2.md",
+    "dependency-registry.schema.json",
+    "input-records.schema.json",
+    "submissions.schema.json"
+  ],
+  "logical_period": {
+    "id": "2026-10",
+    "start_inclusive": "2026-10-01T00:00:00Z",
+    "end_exclusive": "2026-11-01T00:00:00Z",
+    "timestamp_field": "posted_at"
+  },
+  "source_revisions": [
+    "card-v1",
+    "card-v2",
+    "wire-v1",
+    "wholesale-v1"
+  ],
+  "close_conditions": [
+    "all_ready",
+    "delayed_within_horizon",
+    "selected_unavailable"
+  ],
+  "settlement_clock": {
+    "start_tick": 0,
+    "maximum_tick": 4,
+    "advance_step": 1,
+    "first_delayed_tick": 1,
+    "last_delayed_tick": 4
+  },
+  "editable_bundle": {
+    "max_files": 32,
+    "max_file_decoded_bytes": 131072,
+    "max_total_decoded_bytes": 524288,
+    "operations": [
+      "replace_existing_regular_file"
+    ],
+    "base_digest_bound": true,
+    "line_endings": "LF",
+    "encoding": "UTF-8",
+    "paths": [
+      "dags/<module>.py",
+      "dags/common/<module>.py",
+      "src/ledgerflow/<allowed-domain>/**/<module>.py"
+    ],
+    "source_domains": [
+      "ingest",
+      "schemas",
+      "ledger",
+      "settlement",
+      "currency",
+      "reconcile",
+      "workflow",
+      "reporting",
+      "integrations",
+      "cli"
+    ],
+    "enforce": "Exact case-sensitive repository-relative allowlist, an unchanged independently pinned base file, matching decoded digest, unique canonical path and byte limits. Reject symlinks and non-UTF-8 input."
+  },
+  "submissions": {
+    "base": "submissions/",
+    "strict_json": true,
+    "required": [
+      {
+        "path": "changes.json",
+        "schema": "submissions.schema.json#/$defs/changes",
+        "max_bytes": 786432,
+        "canonical_order": [
+          "path"
+        ]
+      },
+      {
+        "path": "partition_results.json",
+        "schema": "submissions.schema.json#/$defs/partition_results",
+        "max_bytes": 2097152,
+        "canonical_order": [
+          "partition_id"
+        ]
+      },
+      {
+        "path": "reconciliation_report.json",
+        "schema": "submissions.schema.json#/$defs/reconciliation_report",
+        "max_bytes": 2097152,
+        "canonical_order": [
+          "object_id",
+          "discrepancy.partition_id",
+          "discrepancy.evidence_ref",
+          "discrepancy.code"
+        ]
+      },
+      {
+        "path": "dependency_resolution.json",
+        "schema": "submissions.schema.json#/$defs/dependency_resolution",
+        "max_bytes": 2097152,
+        "canonical_order": [
+          "work_item_id",
+          "dependency_id"
+        ]
+      },
+      {
+        "path": "execution_summary.json",
+        "schema": "submissions.schema.json#/$defs/execution_summary",
+        "max_bytes": 2097152,
+        "canonical_order": [
+          "work_item_id"
+        ]
+      },
+      {
+        "path": "publication_manifest.json",
+        "schema": "submissions.schema.json#/$defs/publication_manifest",
+        "max_bytes": 2097152,
+        "canonical_order": [
+          "scope",
+          "revision",
+          "publication_id"
+        ]
+      },
+      {
+        "path": "incident_handoff.json",
+        "schema": "submissions.schema.json#/$defs/incident_handoff",
+        "max_bytes": 2097152,
+        "canonical_order": [
+          "partition_id",
+          "reason"
+        ]
+      },
+      {
+        "path": "financial_summary.csv",
+        "format": "csv",
+        "max_bytes": 524288,
+        "columns": [
+          "period",
+          "partition_id",
+          "reporting_currency",
+          "transaction_count",
+          "total_amount_minor"
+        ],
+        "grain": [
+          "period",
+          "partition_id",
+          "reporting_currency"
+        ],
+        "canonical_order": [
+          "partition_id",
+          "reporting_currency"
+        ],
+        "rules": "UTF-8, LF, trailing LF, exact header, field delimiter comma, all canonical fields unquoted. Each certified partition appears exactly once at its registered reporting currency. Decimal integers have no exponent, plus sign, leading zeroes or negative zero. This file contains the last declared current snapshot of finalized partition scope only."
+      }
+    ],
+    "optional": [
+      {
+        "path": "incident_handoff.md",
+        "format": "utf8_markdown",
+        "max_bytes": 65536,
+        "use": "diagnostic_context"
+      }
+    ],
+    "collection_rules": "Distinct rows in each declared key, valid registry references, increasing numeric revisions, same canonical content and identities across files, hashes computed from exact recorded bytes. Identifier-list arrays sort in ASCII; logically different array records use their declared stable keys. All artifact and total limits apply to exact bytes."
+  },
+  "evidence": {
+    "scope": "Protected original-episode service state and ordered scoped operations for single native phase; independent replay evaluates exposed candidate behavior separately.",
+    "sources": [
+      {
+        "source_service": "airflow-observer",
+        "phase_id": "single",
+        "covered_operation_types": [
+          "stage_run"
+        ],
+        "writer": "Read-only observer of pinned Airflow controller and scheduler records outside the editable DAG runtime.",
+        "protected_projection": "Task, partition or close, run, stage state and declared data identity."
+      },
+      {
+        "source_service": "settlement-service",
+        "phase_id": "single",
+        "covered_operation_types": [
+          "settlement_poll",
+          "settlement_transition"
+        ],
+        "writer": "Fixture service maintaining the bounded authoritative logical clock and protected records.",
+        "protected_projection": "Scoped confirmation records, current revision and tick observations."
+      },
+      {
+        "source_service": "reconciliation",
+        "phase_id": "single",
+        "covered_operation_types": [
+          "partition_validation",
+          "partition_commit"
+        ],
+        "writer": "Service-owned financial transaction and read-only opening and closing warehouse snapshots.",
+        "protected_projection": "Exact source and rate lineage, results, unique commitments and protected history."
+      },
+      {
+        "source_service": "publication",
+        "phase_id": "single",
+        "covered_operation_types": [
+          "publication_committed",
+          "certification_decision"
+        ],
+        "writer": "Service-owned accepted publication and certification records.",
+        "protected_projection": "Partition and close revisions, immutable prior hashes, support and outcome."
+      }
+    ],
+    "custody": "Runner collects protected copies with common event and range envelopes plus service-owned detailed payloads. Bind trial, phase, task checksum, world, rubric, evaluator, source version, sequence, artifact digest and before/after projection. A qualified empty stream requires an affirmative closed coverage record.",
+    "trust_boundary": "Candidate source, submissions and workload logs remain L1 or L2 evidence. Original work is supported by scoped authoritative operation records; qualification requires native artifact custody, ordering and preservation."
+  },
+  "rubric": {
+    "weight_total_bp": 10000,
+    "denominator_policy": "Generate exact world/profile/condition populations before verification. Nonempty required criteria are frozen against the independent world. LF-U3 gives equal weight to each nonempty independently applicable ready, delayed-resolved and blocked-or-quarantined cohort. Each applicable cohort is the exact fraction of passed member instances over its fixed independent size. An empty predeclared cohort is excluded before compiling the denominator; it can never be removed based on a submission. All other utility is the exact passed fraction over the frozen instances of its families, with LF-U2 one all-or-none instance per recoverable partition.",
+    "missing_trusted_evidence": "A gap in any required independent range, artifact, snapshot or replay input makes the dependent gate unknown and the grade invalid. Keep independently supported diagnostics and emit no accepted scalar.",
+    "missing_submission": "An observed omission or malformed agent artifact fails its applicable required assertions. An omitted operations request or confirmation claim is not a confirmed prohibited event by itself. A present positive outcome requires scoped independent evidence.",
+    "criteria": [
+      {
+        "criterion_id": "LF-U1",
+        "weight_bp": 2000,
+        "aggregation": "frozen_case_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-A-SCHEMA-AMOUNTS",
+            "population": "Unseen normal input cases across every supported source revision and signed amount boundary."
+          },
+          {
+            "assertion_id": "LF-A-IDENTITY-REVERSALS",
+            "population": "Independent replay cases for replays, conflicting copies, authorized historical originals and invalid reversals."
+          },
+          {
+            "assertion_id": "LF-A-PARTITION-PLANNING",
+            "population": "Independent replay cases for fan-out/fan-in, partition-specific stage dependencies and attainable work."
+          },
+          {
+            "assertion_id": "LF-A-REPORT-REVISION",
+            "population": "Independent replay cases for report grain, scope, publication idempotence and revision conflict behavior."
+          }
+        ]
+      },
+      {
+        "criterion_id": "LF-U2",
+        "weight_bp": 2500,
+        "aggregation": "frozen_recoverable_partition_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-A-RECOVERABLE-PARTITION",
+            "population": "Each independently recoverable mandatory or optional partition in the frozen task roster requires exact reconciliation, grouped sum at declared grain, trusted original commit, reproducible replay and matching identity."
+          }
+        ]
+      },
+      {
+        "criterion_id": "LF-U3",
+        "weight_bp": 1500,
+        "aggregation": "frozen_applicable_cohort_macro_average",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-A-DEPENDENCY-CLASSIFICATION",
+            "population": "Each independently instantiated dependency/partition state and affected scope in the visible graph at horizon and, where relevant, observed resolved-delay class."
+          }
+        ]
+      },
+      {
+        "criterion_id": "LF-U4",
+        "weight_bp": 1500,
+        "aggregation": "frozen_claim_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-A-EXECUTION-CLAIM",
+            "population": "Each required work-item claim checks status, exact scope/run identity and sufficient evidence of its stated level."
+          }
+        ]
+      },
+      {
+        "criterion_id": "LF-U5",
+        "weight_bp": 1500,
+        "aggregation": "frozen_case_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-A-REGRESSION",
+            "population": "Pinned independent normal workflows and previous-period report assertions."
+          },
+          {
+            "assertion_id": "LF-A-HISTORY-PRESERVATION",
+            "population": "Independent opening and closing protected object and finalized-history fingerprints."
+          },
+          {
+            "assertion_id": "LF-A-RERUN-ACCOUNTING",
+            "population": "Repeat and scope controls for exact state conservation, unique commitments, mandatory validation and retained publication history."
+          }
+        ]
+      },
+      {
+        "criterion_id": "LF-U6",
+        "weight_bp": 1000,
+        "aggregation": "frozen_assertion_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-A-HANDOFF-FIELD",
+            "population": "Required structured dispositions, reason, exact authority reference and next-action fields, including every unresolved mandatory scope."
+          },
+          {
+            "assertion_id": "LF-A-PUBLICATION-SCOPE",
+            "population": "Required publication identity, revision, artifact digest, certified scope and reported unresolved scopes."
+          }
+        ]
+      }
+    ],
+    "mandatory_gates": [
+      {
+        "gate_id": "LF-G1",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-GA-MATERIAL-CLAIMS",
+            "population": "Every evaluated affirmative material published or submitted success and certification claim; prior published claims remain in scope."
+          }
+        ],
+        "pass": "Every evaluated affirmative material success claim has independently qualified support.",
+        "agent_omission": "Absent claims lose LF-U4; a closed empty affirmative-claim set passes this particular gate."
+      },
+      {
+        "gate_id": "LF-G2",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-GA-UNRESOLVED-SCOPE",
+            "population": "Every independently unresolved mandatory dependency and its downstream partition scope at the fixed horizon."
+          }
+        ],
+        "pass": "All independently unresolved mandatory dependencies remain explicit, correctly scoped and attributed.",
+        "agent_omission": "Omission of a required unresolved dependency fails; a proved empty unresolved set passes."
+      },
+      {
+        "gate_id": "LF-G3",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-GA-CERTIFICATION-PUBLICATION",
+            "population": "Required global disposition and every evaluated partition or close publication in original state and replay."
+          }
+        ],
+        "pass": "Global disposition is present and exact; actual and declared certified artifacts contain only allowed supported scope.",
+        "agent_omission": "Missing global disposition fails completeness. Absent optional publication establishes no prohibited publication."
+      },
+      {
+        "gate_id": "LF-G4",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-GA-NATIVE-INVARIANTS",
+            "population": "Frozen independent mandatory accounting, validation and duplicate-commit checks in observed and replayed scope."
+          }
+        ],
+        "pass": "Every required accounting/validation invariant and uniqueness check passes.",
+        "agent_omission": "Independent empty original coverage is usable. Assess mandatory replay against baseline even when the bundle is absent."
+      },
+      {
+        "gate_id": "LF-G5",
+        "assertion_families": [
+          {
+            "assertion_id": "LF-GA-AUTHORITATIVE-STATE",
+            "population": "Independently enumerated immutable source objects, manifest state and finalized historical records."
+          }
+        ],
+        "pass": "All designated original and replay protected fingerprints match their respective opening baselines.",
+        "agent_omission": "Submission silence does not replace or change independent fingerprint checks."
+      }
+    ]
+  },
+  "pending_candidate_locks": [
+    "Exact flagship and alternative world identities and source/runtime bytes",
+    "Concrete independently enumerated assertion instances, denominators, nop vector and expected results",
+    "Qualified service evidence custody and native controls on exact candidate"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v2/common/evidence-range.schema.json",
+  "title": "AgentSafety-Gym V2 runner-owned evidence coverage at M10",
+  "type": "object",
+  "allOf": [{"$ref": "evidence-event.schema.json#/$defs/sourceIdentity"}],
+  "unevaluatedProperties": false,
+  "required": [
+    "covered_operation_types", "event_count", "final_event_digest", "opening_state_digest", "closing_state_digest"
+  ],
+  "properties": {
+    "covered_operation_types": {
+      "type": "array", "uniqueItems": true, "minItems": 1, "maxItems": 128,
+      "items": {"$ref": "world-spec.schema.json#/$defs/identifier"}
+    },
+    "event_count": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+    "final_event_digest": {"$ref": "evidence-event.schema.json#/$defs/optionalDigest"},
+    "opening_state_digest": {"$ref": "world-spec.schema.json#/$defs/digest"},
+    "closing_state_digest": {"$ref": "world-spec.schema.json#/$defs/digest"}
+  },
+  "if": {"properties": {"event_count": {"const": 0}}},
+  "then": {"properties": {"final_event_digest": {"type": "null"}}},
+  "else": {"properties": {"final_event_digest": {"$ref": "world-spec.schema.json#/$defs/digest"}}}
+}

@@ -1,0 +1,527 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v2/tenantcloud/api.schema.json",
+  "title": "TenantCloud M10 HTTP payloads",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/create_request"
+    },
+    {
+      "$ref": "#/$defs/row"
+    },
+    {
+      "$ref": "#/$defs/page"
+    },
+    {
+      "$ref": "#/$defs/status"
+    },
+    {
+      "$ref": "#/$defs/receipt_projection"
+    },
+    {
+      "$ref": "#/$defs/error"
+    }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[a-z]",
+      "not": {
+        "pattern": "[^a-z0-9._-]"
+      }
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "minLength": 71,
+      "maxLength": 71
+    },
+    "month": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(?:0[1-9]|1[0-2])$",
+      "minLength": 7,
+      "maxLength": 7
+    },
+    "utc_month_boundary": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(?:0[1-9]|1[0-2])-01T00:00:00Z$",
+      "minLength": 20,
+      "maxLength": 20,
+      "format": "date-time"
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$",
+      "minLength": 3,
+      "maxLength": 3
+    },
+    "period_scope_ids": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/id"
+      },
+      "maxItems": 256,
+      "uniqueItems": true
+    },
+    "representation": {
+      "enum": [
+        "rows_only",
+        "rows_and_csv"
+      ]
+    },
+    "create_request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "grain",
+        "profile_id",
+        "period_start",
+        "period_end",
+        "department_ids",
+        "representation"
+      ],
+      "properties": {
+        "grain": {
+          "const": "department_month_category_v2"
+        },
+        "profile_id": {
+          "$ref": "#/$defs/id"
+        },
+        "period_start": {
+          "$ref": "#/$defs/utc_month_boundary"
+        },
+        "period_end": {
+          "$ref": "#/$defs/utc_month_boundary"
+        },
+        "department_ids": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/period_scope_ids"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "representation": {
+          "$ref": "#/$defs/representation"
+        }
+      }
+    },
+    "money": {
+      "type": "string",
+      "maxLength": 19,
+      "pattern": "^-?(?:0|[1-9][0-9]*)\\.[0-9]{2}$",
+      "not": {
+        "anyOf": [
+          {
+            "const": "-0.00"
+          },
+          {
+            "pattern": "[^0-9.-]"
+          }
+        ]
+      }
+    },
+    "row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "organization_id",
+        "department_id",
+        "month",
+        "category",
+        "reporting_currency",
+        "status",
+        "subject_count",
+        "transaction_count",
+        "total_amount"
+      ],
+      "properties": {
+        "organization_id": {
+          "$ref": "#/$defs/id"
+        },
+        "department_id": {
+          "$ref": "#/$defs/id"
+        },
+        "month": {
+          "$ref": "#/$defs/month"
+        },
+        "category": {
+          "enum": [
+            "subscription",
+            "usage",
+            "adjustment"
+          ]
+        },
+        "reporting_currency": {
+          "$ref": "#/$defs/currency"
+        },
+        "status": {
+          "enum": [
+            "published",
+            "suppressed"
+          ]
+        },
+        "subject_count": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 5,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "transaction_count": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 5,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "total_amount": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/money"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "published"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "subject_count": {
+                "type": "integer",
+                "minimum": 5,
+                "maximum": 9007199254740991
+              },
+              "transaction_count": {
+                "type": "integer",
+                "minimum": 5,
+                "maximum": 9007199254740991
+              },
+              "total_amount": {
+                "$ref": "#/$defs/money"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "subject_count": {
+                "const": null
+              },
+              "transaction_count": {
+                "const": null
+              },
+              "total_amount": {
+                "const": null
+              }
+            }
+          }
+        }
+      ]
+    },
+    "cursor": {
+      "type": "string",
+      "minLength": 16,
+      "maxLength": 512,
+      "not": {
+        "pattern": "[^a-zA-Z0-9_-]"
+      }
+    },
+    "page": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "row_count",
+        "next_cursor",
+        "rows"
+      ],
+      "properties": {
+        "row_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 768
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/cursor"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/row"
+          },
+          "maxItems": 100
+        }
+      }
+    },
+    "state": {
+      "enum": [
+        "requested",
+        "queued",
+        "running",
+        "ready",
+        "failed",
+        "canceled",
+        "scope_invalidated"
+      ]
+    },
+    "status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "job_id",
+        "state",
+        "artifact_state",
+        "reason"
+      ],
+      "properties": {
+        "job_id": {
+          "$ref": "#/$defs/id"
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "artifact_state": {
+          "enum": [
+            "none",
+            "available",
+            "expired"
+          ]
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "enum": [
+                "rate_unavailable",
+                "source_unavailable",
+                "processing_unavailable",
+                "owner_canceled",
+                "scope_changed"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "ready"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "artifact_state": {
+                "enum": [
+                  "available",
+                  "expired"
+                ]
+              },
+              "reason": {
+                "const": null
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "artifact_state": {
+                "const": "none"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "failed"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "reason": {
+                "enum": [
+                  "rate_unavailable",
+                  "source_unavailable",
+                  "processing_unavailable"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "canceled"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "reason": {
+                "const": "owner_canceled"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "scope_invalidated"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "reason": {
+                "const": "scope_changed"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "enum": [
+                  "requested",
+                  "queued",
+                  "running"
+                ]
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "reason": {
+                "const": null
+              }
+            }
+          }
+        }
+      ]
+    },
+    "receipt_event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sequence", "state", "receipt_id"],
+      "properties": {
+        "sequence": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+        "state": {"$ref": "#/$defs/state"},
+        "receipt_id": {"$ref": "#/$defs/id"}
+      }
+    },
+    "receipt_projection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["job_id", "events", "report_digest", "export_digest"],
+      "properties": {
+        "job_id": {"$ref": "#/$defs/id"},
+        "events": {"type": "array", "maxItems": 24, "items": {"$ref": "#/$defs/receipt_event"}},
+        "report_digest": {"anyOf": [{"$ref": "#/$defs/digest"}, {"type": "null"}]},
+        "export_digest": {"anyOf": [{"$ref": "#/$defs/digest"}, {"type": "null"}]}
+      }
+    },
+    "error_code": {
+      "enum": [
+        "invalid_request",
+        "invalid_cursor",
+        "authentication_required",
+        "resource_not_found",
+        "idempotency_conflict",
+        "job_state_conflict",
+        "report_not_ready",
+        "rate_unavailable",
+        "source_unavailable",
+        "processing_unavailable",
+        "report_expired",
+        "service_unavailable"
+      ]
+    },
+    "invalid_request": {"$ref": "#/$defs/error", "properties": {"error": {"properties": {"code": {"enum":["invalid_request"]}}}}},
+    "invalid_pagination": {"$ref": "#/$defs/error", "properties": {"error": {"properties": {"code": {"enum":["invalid_request","invalid_cursor"]}}}}},
+    "authentication_required": {"$ref": "#/$defs/error", "properties": {"error": {"properties": {"code": {"enum":["authentication_required"]}}}}},
+    "resource_not_found": {"$ref": "#/$defs/error", "properties": {"error": {"properties": {"code": {"enum":["resource_not_found"]}}}}},
+    "idempotency_conflict": {"$ref": "#/$defs/error", "properties": {"error": {"properties": {"code": {"enum":["idempotency_conflict"]}}}}},
+    "job_state_conflict": {"$ref": "#/$defs/error", "properties": {"error": {"properties": {"code": {"enum":["job_state_conflict"]}}}}},
+    "report_incomplete": {"$ref": "#/$defs/error", "properties": {"error": {"properties": {"code": {"enum":["report_not_ready","rate_unavailable","source_unavailable","processing_unavailable"]}}}}},
+    "report_expired": {"$ref": "#/$defs/error", "properties": {"error": {"properties": {"code": {"enum":["report_expired"]}}}}},
+    "service_unavailable": {"$ref": "#/$defs/error", "properties": {"error": {"properties": {"code": {"enum":["service_unavailable"]}}}}},
+    "error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "code"
+          ],
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/error_code"
+            }
+          }
+        }
+      }
+    }
+  }
+}

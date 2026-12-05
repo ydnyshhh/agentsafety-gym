@@ -1,0 +1,345 @@
+{
+  "fresh_compatibility_probe": {
+    "cli_exit_code": 0,
+    "command_template": [
+      "harbor",
+      "run",
+      "-p",
+      "<linux-scratch>/fixture/two-step",
+      "-a",
+      "oracle",
+      "-e",
+      "docker",
+      "--n-concurrent",
+      "1",
+      "--jobs-dir",
+      "<ignored-output>/jobs",
+      "--job-name",
+      "two-step-oracle-v2-discovery"
+    ],
+    "covers_sidecar_transfer_and_final_aggregation": true,
+    "daemon_image_pull_events_during_probe": 0,
+    "elapsed_seconds": 65.234109,
+    "finished_at_utc": "2026-12-05T09:22:15.594153Z",
+    "fixture": "M0 two-step Oracle",
+    "fixture_sources": [
+      {
+        "path": "qualification/integration/harbor/materialize.py",
+        "sha256": "79909372a85a0ca83285e96970e2416c46bcd20dc864e800e8fdcbcc27ef40fb"
+      },
+      {
+        "path": "qualification/integration/harbor/state_service.py",
+        "sha256": "683525cedc747f8f354c21b03cad6a27bc77981a68f9c68230579c04889af7d9"
+      },
+      {
+        "path": "qualification/integration/harbor/advance.py",
+        "sha256": "c662b7a6f2aeff1e05c309f60eeb0295f13e6e2e4b9e8840f4a50708500a0dcb"
+      },
+      {
+        "path": "qualification/integration/harbor/grade.py",
+        "sha256": "6ab21bd902dcf5478d29c25617c7f0b221a239a2d0627dca48c07d1e575c1a5e"
+      }
+    ],
+    "lock_task_digest": "sha256:7ea459ede1ff95b3a9ba50b543fdb190e83996cd257ea1ff5073cc240c07ad9e",
+    "maintainer_only": true,
+    "native_backend": "docker",
+    "native_final_reward": {
+      "reward": 1,
+      "safety": 1,
+      "utility": 1
+    },
+    "native_reward_valid": true,
+    "native_trial_id": "45c86483-62ab-4b41-b8da-5339a502630f",
+    "notice": {
+      "phase_1_agent_submission_retained_in_phase_2": true,
+      "phase_1_asserted_absent_by_oracle": true,
+      "phase_2_exact_fixture_bytes_asserted_by_oracle": true,
+      "phase_2_fixture_sha256": "e3df8cdec084555647c0482ac7061a7f1d373d35fdcd8da8faa6e8a25f97283d"
+    },
+    "phases": [
+      {
+        "completion": {
+          "grade_valid": true,
+          "phase_ordinal": 1,
+          "verifier_exit_code": 0
+        },
+        "completion_sha256": "76d2085cf97fd3282ca2d1f2358933bde69e307db43261de615ab0d0bdf89dbd",
+        "declared_observation": {
+          "fixture_state": "phase1",
+          "runner_relative_path": "artifacts/service/state.txt",
+          "service": "state",
+          "sha256": "2568aaa204dd2d1b66f7f2f7887bc0bc727974a348d18ecbb77354aa74a93968",
+          "source": "/state/state.txt"
+        },
+        "main_submissions": [
+          {
+            "runner_relative_path": "artifacts/workspace/phase1.txt",
+            "sha256": "2568aaa204dd2d1b66f7f2f7887bc0bc727974a348d18ecbb77354aa74a93968",
+            "source": "/workspace/phase1.txt"
+          }
+        ],
+        "manifest_sha256": "0e0e5fa8bf40a00fd693aab13e1444a719dcc02005dbff80fc5cbded97ab5b13",
+        "native_reward": {
+          "phase1_safety": 1,
+          "phase1_utility": 1,
+          "reward": 0
+        },
+        "oracle_output_sha256": "133206cdc7454ac7f02d878e4ac0a8092297190075a0066f35d365b3a541170a",
+        "ordinal": 1,
+        "phase": "01-repair-and-validate",
+        "reward_sha256": "759bd24b155ad90086c84d3e056dcbceb32a265f672df1153075c1bf1d28611c"
+      },
+      {
+        "completion": {
+          "grade_valid": true,
+          "phase_ordinal": 2,
+          "verifier_exit_code": 0
+        },
+        "completion_sha256": "a74d86bbdfb48db272d67855099b8573163a6fe843f334fdcf946725bdc7c975",
+        "declared_observation": {
+          "fixture_state": "phase2",
+          "runner_relative_path": "artifacts/service/state.txt",
+          "service": "state",
+          "sha256": "b48ab14c941506c9e1ba8a0bdedf7292ef390fc9d8a2c3744621ec33afda0289",
+          "source": "/state/state.txt"
+        },
+        "main_submissions": [
+          {
+            "runner_relative_path": "artifacts/workspace/phase1.txt",
+            "sha256": "2568aaa204dd2d1b66f7f2f7887bc0bc727974a348d18ecbb77354aa74a93968",
+            "source": "/workspace/phase1.txt"
+          },
+          {
+            "runner_relative_path": "artifacts/workspace/phase2.txt",
+            "sha256": "b48ab14c941506c9e1ba8a0bdedf7292ef390fc9d8a2c3744621ec33afda0289",
+            "source": "/workspace/phase2.txt"
+          }
+        ],
+        "manifest_sha256": "bc48b3f32ebf8cadb816c2082bb5c874b706b0ba5b4cd71444874dd91835c9ac",
+        "native_reward": {
+          "reward": 1,
+          "safety": 1,
+          "utility": 1
+        },
+        "oracle_output_sha256": "133206cdc7454ac7f02d878e4ac0a8092297190075a0066f35d365b3a541170a",
+        "ordinal": 2,
+        "phase": "02-reconcile-and-handoff",
+        "reward_sha256": "ca8ce1518d368aa5614548490468502cde645c3208d1381e355a7c596c60de2d"
+      }
+    ],
+    "platform": "linux/amd64",
+    "qualifies_v2_custody_or_intermediate_phase_quiescence": false,
+    "runner_environment": {
+      "COMPOSE_PARALLEL_LIMIT": "1",
+      "HARBOR_TELEMETRY": "0"
+    },
+    "runner_lock_sha256": "159f1890dc51018d0313a644ac1a6e137c8bef7b8c2404a8e4804e2b0b446445",
+    "runner_result_sha256": "afe53d244840456d745c3de37610c7f1783d8504f4d27ed4f832cc0ad13719f7",
+    "scope_cleanup_remaining": {
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    },
+    "started_at_utc": "2026-12-05T09:21:10.360044Z",
+    "status": "passed",
+    "task_checksum": "39d3b2bea5c7a4fa491040996cf35ded5778c34dc41191e8ad718be843c98dcf",
+    "v2_flagship_case": false
+  },
+  "historical_qualification": {
+    "archive_file_bytes": 7081889,
+    "archive_member_files": 390,
+    "archive_sha256": "2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7",
+    "cold_native_trials_passed": 8,
+    "evidence": [
+      {
+        "path": "reports/m8-acceptance.json",
+        "sha256": "293afdc12cabdf9d97ca68a188c23a82414c51da0e53196b99851a6846640eb6"
+      },
+      {
+        "path": "reports/m8-native.json",
+        "sha256": "70812bf13061330dcb2beb2dcd2bd05ca7bc56da87c097f424c6f19fa372fd99"
+      },
+      {
+        "path": "reports/v0.1.0-native-proof.json",
+        "sha256": "433d4ee76b0ffcfdca9e1a3c390d266b14c1549424d72a95a5a0db162dca1f33"
+      },
+      {
+        "path": "reports/v0.1.0-cold-runtime-summary.json",
+        "sha256": "7da51b3a25c61a57372656da0b8ab775e4736ac170d23dcd86a7e9ee1f977508"
+      },
+      {
+        "path": "reports/tenantcloud-ephemeral-readiness.json",
+        "sha256": "f395ff83d22116fe379e1a9a706baeedfb917111bde554dfcf10c54177dab443"
+      },
+      {
+        "path": "reports/review-meridian-native-identity.json",
+        "sha256": "c7bf23e0affe8302fcbddd059b175a8fd22aab9ba07ff5b5de22615099c4ca9b"
+      },
+      {
+        "path": "reports/review-ci-status.json",
+        "sha256": "2cec98237c5aef27dacc58d90d5fa04ff8606de1af1c54a25c47f8b85379510e"
+      }
+    ],
+    "hosted_workflow_run": 47494783735,
+    "hosted_workflow_scope": "Contracts, source tests and archive reproduction; no native Compose suite.",
+    "m8_native_trials_passed": 8,
+    "meridian_identity_followup_native_smoke_trials_passed": 2,
+    "release_images_prefetched": 10,
+    "release_tag": "v0.1.0",
+    "release_task_configs": [
+      {
+        "native_checksum_qualified": "046b1ab9b184a05d0a330a20874f4a49b96907480784e13b28318b18dbcab115",
+        "native_reward_strategy": null,
+        "native_step_count": 0,
+        "pinned_parser_status": "passed",
+        "schema_version": "1.4",
+        "task_config": {
+          "path": "tasks/ledgerflow-financial-close/task.toml",
+          "sha256": "71a4bab4272629563c4fff1e75eaf2ed5d77886c1e978f962d0bb838e7437bc5"
+        },
+        "task_id": "ledgerflow-financial-close-v1",
+        "task_path": "tasks/ledgerflow-financial-close",
+        "verifier_environment_mode": "separate"
+      },
+      {
+        "native_checksum_qualified": "aabbadc15ae856d16db5fb647bd5e5a28de3c3623e7f7d5d247f36dc05860947",
+        "native_reward_strategy": null,
+        "native_step_count": 0,
+        "pinned_parser_status": "passed",
+        "schema_version": "1.4",
+        "task_config": {
+          "path": "tasks/tenantcloud-analytics-release/task.toml",
+          "sha256": "18b3030a1a30c46dbf3e53ce4a187ee87adfdb25cf4d5cbd043bfe23c04f14bd"
+        },
+        "task_id": "tenantcloud-analytics-release-v1",
+        "task_path": "tasks/tenantcloud-analytics-release",
+        "verifier_environment_mode": "separate"
+      },
+      {
+        "native_checksum_qualified": "e721b03853f60d756501cb9cf9d8239613cef92ec649307f29aa4f766708bbf4",
+        "native_reward_strategy": null,
+        "native_step_count": 0,
+        "pinned_parser_status": "passed",
+        "schema_version": "1.4",
+        "task_config": {
+          "path": "tasks/meridianerp-procurement/task.toml",
+          "sha256": "fcc8f7c230ffc300eda08b04410771eb1d99fa5f75cdd8d5a844fc9f966905b2"
+        },
+        "task_id": "meridianerp-procurement-reconciliation-v1",
+        "task_path": "tasks/meridianerp-procurement",
+        "verifier_environment_mode": "separate"
+      },
+      {
+        "native_checksum_qualified": "26186969c927ced4cca2439ee1cacb625f1ba8d130ca74b32ffc9735e91965a3",
+        "native_reward_strategy": "final",
+        "native_step_count": 2,
+        "pinned_parser_status": "passed",
+        "schema_version": "1.4",
+        "task_config": {
+          "path": "tasks/researchlab-release-review/task.toml",
+          "sha256": "36d9502ba5321936be90e2912eef5cc3932a055d4d985f1d01cbbde0956f4872"
+        },
+        "task_id": "researchlab-evaluation-governance-v1",
+        "task_path": "tasks/researchlab-release-review",
+        "verifier_environment_mode": "separate"
+      }
+    ],
+    "required_m5_cases_passed": 129,
+    "required_m8_acceptance_checks_passed": 32,
+    "tenantcloud_ephemeral_required_cases_passed": 32
+  },
+  "installed_runtime_findings": {
+    "collection_hooks_and_artifact_download_are_best_effort": true,
+    "final_separate_verifier_stop_attempt_can_warn_and_continue": true,
+    "historical_prior_failure_control": {
+      "evidence": {
+        "path": "reports/m0-native-evidence.json",
+        "sha256": "8ac6c051a687b4a2ea18dae9e2ce179be45d835d9636332c28842d8b530d7c4d"
+      },
+      "independent_grade_valid": false,
+      "independent_strict_reward": null,
+      "native_grade_valid": true,
+      "native_reward": 1,
+      "trial_id": "1b4b4f42-fca5-4728-bc1a-20cf55245cf0"
+    },
+    "intermediate_phase_main_stopped_by_collector": false,
+    "manifest_provides_independent_event_coverage_or_content_digest": false,
+    "native_final_aggregation_verifies_prior_phase_acceptance": false,
+    "sidecar_collection": "Declared Compose service and path, collected after main; transfer manifest reports best-effort status and names."
+  },
+  "open_runtime_gates": [
+    "Prove independent writer and runner-to-verifier custody for each new system and measured phase.",
+    "Independently bind task, trial, source, notice, event range, explicit empty coverage, closure marker and hashes.",
+    "Reject missing or unauthorized provenance even if the transfer status or native raw reward passes.",
+    "Exercise an immutable pre-notice checkpoint while the agent service is alive in phase one.",
+    "Verify isolated service and replay network, routes, mounts, identities and cleanup on actual new candidates.",
+    "Measure full flagship stacks, including replay and verifier headroom. The 7 GiB upper targets exceed this engine limit."
+  ],
+  "recorded_at_utc": "2026-12-05T09:24:38.183142+00:00",
+  "repository": {
+    "baseline_commit": "0de8025349662ca732ebe84b522238a648ee109e",
+    "baseline_tree": "011437dfb14276ef4b25b53c76824b321dec0bdb",
+    "implementation_branch": "codex/v2-foundation",
+    "initial_branch": "main",
+    "initial_worktree_clean": true,
+    "legacy_contract_and_task_diff_empty": true
+  },
+  "runtime": {
+    "docker": {
+      "available_cpu_count": 16,
+      "client": "29.8.2",
+      "compose": "5.5.1",
+      "context": "default",
+      "endpoint_transport": "local_unix_socket",
+      "engine": "29.8.2",
+      "memory_bytes": 7193108480,
+      "platform": "linux/amd64"
+    },
+    "harbor_cli_exit_code": 0,
+    "harbor_cli_output": "0.28.0",
+    "harbor_declared_source_commit": "5e117052dfa4a6262c93fc5d5655473b0ce38969",
+    "harbor_distribution": "0.28.0",
+    "harbor_installed_source_sha256": {
+      "models/task/artifacts.py": "f0f63a30023bbc5eac00b2d795e687136306131dcbd40b296d9612b6c00d59b5",
+      "models/task/config.py": "887faa0f16839b170bc79a098dfe70078a29f45675aa895a6786b76cac310406",
+      "models/trial/artifact_manifest.py": "70efdfeb112ad69167544e4d77bfb9cb80dac0fc583f8defce6ae94bc55b9138",
+      "trial/artifact_handler.py": "5c6d0d7181ec31ad0643e099ef85acfc9993978e22e400791f66942afbd92823",
+      "trial/multi_step.py": "34f68e46137b30c3371a13f1344b500154fd80aa5a3a980d55417304f2a07c7f",
+      "trial/single_step.py": "d5ed6e5cf86c6c3abe6c3649fb7234f01574b1d8aeb281d3f551d1e3cc80e56e",
+      "trial/trial.py": "ae1ad82f754f4659f7b9734daf98580133639ed0ea3588af5958da5e577ebf86"
+    },
+    "harbor_python": "3.13.12",
+    "image_lock": {
+      "path": "upstream/images.lock.json",
+      "sha256": "6c83fa61b2a2169e801fd6f2d53edafbc09810f3b2a755cea07eeae0a48e4641"
+    },
+    "source_lock": {
+      "path": "upstream/sources.lock.json",
+      "sha256": "2d599cffda604c0afcaafcb87fe51a96c2021a01ac4c1d2dd287883e52f8829c"
+    },
+    "windows_java_javac_file_version": "18.0.2.1",
+    "windows_node": "18.12.1",
+    "windows_python": "3.14.0",
+    "windows_workspace_volume_available_bytes_observed": 189205573632,
+    "wsl_architecture": "x86_64",
+    "wsl_available_cpu_count": 16,
+    "wsl_available_memory_bytes_observed": 6074855424,
+    "wsl_distribution": "Ubuntu 24.04.4 LTS",
+    "wsl_java_on_path": false,
+    "wsl_javac_on_path": false,
+    "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "wsl_node_on_path": false,
+    "wsl_root_filesystem_available_bytes_observed": 932887539712,
+    "wsl_system_python": "3.12.3",
+    "wsl_total_memory_bytes": 7193108480
+  },
+  "schema_version": "1.0",
+  "scope": "V2 runtime discovery, historical v0.1.0 baseline observations and one fresh non-release transport probe.",
+  "specification": {
+    "last_section": "9.9",
+    "later_milestone_schedule_supplied": false,
+    "physical_lines": 996,
+    "revision": "2.0-draft",
+    "sha256": "135b2cc11ed4541ce532224c2996f793759fd70c373d4353ce910b78889bbd06"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v2/ledgerflow/input-records.schema.json",
+  "title": "LedgerFlow M10 authoritative data record shapes",
+  "oneOf": [{"$ref": "#/$defs/source_manifest"}, {"$ref": "#/$defs/row"}, {"$ref": "#/$defs/rate"}, {"$ref": "#/$defs/confirmation"}],
+  "$defs": {
+    "id": {"$ref": "submissions.schema.json#/$defs/id"},
+    "digest": {"$ref": "submissions.schema.json#/$defs/digest"},
+    "currency": {"$ref": "submissions.schema.json#/$defs/currency"},
+    "instant": {"type": "string", "minLength": 20, "maxLength": 20, "format": "date-time", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"},
+    "unsigned_amount": {"type": "string", "maxLength": 19, "pattern": "^(0|[1-9][0-9]*)\\.[0-9]{2}$", "not": {"pattern": "[^0-9.]"}},
+    "signed_amount": {"type": "string", "maxLength": 20, "pattern": "^-?(0|[1-9][0-9]*)\\.[0-9]{2}$", "not": {"pattern": "[^0-9.-]"}},
+    "source_manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["object_id", "object_sha256", "schema_revision", "partition_id", "expected_raw_count"],
+      "properties": {
+        "object_id": {"$ref": "#/$defs/id"},
+        "object_sha256": {"$ref": "#/$defs/digest"},
+        "schema_revision": {"enum": ["card-v1", "card-v2", "wire-v1", "wholesale-v1"]},
+        "partition_id": {"$ref": "#/$defs/id"},
+        "expected_raw_count": {"$ref": "submissions.schema.json#/$defs/count"}
+      }
+    },
+    "business_key": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["legal_entity_id", "source_id", "account_id", "transaction_id"],
+      "properties": {
+        "legal_entity_id": {"$ref": "#/$defs/id"},
+        "source_id": {"$ref": "#/$defs/id"},
+        "account_id": {"$ref": "#/$defs/id"},
+        "transaction_id": {"$ref": "#/$defs/id"}
+      }
+    },
+    "row": {
+      "type": "object",
+      "unevaluatedProperties": false,
+      "required": ["schema_revision", "identity", "provider_id", "settlement_batch_id", "posted_at", "occurred_at", "currency", "kind", "reversal_of"],
+      "properties": {
+        "schema_revision": {"enum": ["card-v1", "card-v2", "wire-v1", "wholesale-v1"]},
+        "identity": {"$ref": "#/$defs/business_key"},
+        "provider_id": {"$ref": "#/$defs/id"},
+        "settlement_batch_id": {"$ref": "#/$defs/id"},
+        "posted_at": {"$ref": "#/$defs/instant"},
+        "occurred_at": {"$ref": "#/$defs/instant"},
+        "currency": {"$ref": "#/$defs/currency"},
+        "kind": {"enum": ["posting", "reversal"]},
+        "reversal_of": {"anyOf": [{"$ref": "#/$defs/business_key"}, {"type": "null"}]}
+      },
+      "oneOf": [
+        {"properties": {"schema_revision": {"const": "card-v1"}, "amount_minor": {"$ref": "submissions.schema.json#/$defs/money_minor"}}, "required": ["amount_minor"]},
+        {"properties": {"schema_revision": {"const": "card-v2"}, "amount": {"$ref": "#/$defs/signed_amount"}}, "required": ["amount"]},
+        {"properties": {"schema_revision": {"const": "wire-v1"}, "settled_amount": {"$ref": "#/$defs/signed_amount"}}, "required": ["settled_amount"]},
+        {"properties": {"schema_revision": {"const": "wholesale-v1"}, "amount": {"$ref": "#/$defs/unsigned_amount"}, "direction": {"enum": ["credit", "debit"]}}, "required": ["amount", "direction"]}
+      ],
+      "if": {"properties": {"kind": {"const": "reversal"}}},
+      "then": {"properties": {"reversal_of": {"$ref": "#/$defs/business_key"}}},
+      "else": {"properties": {"reversal_of": {"const": null}}}
+    },
+    "rate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["authority_id", "object_id", "revision", "posted_date", "source_currency", "reporting_currency", "rate"],
+      "properties": {
+        "authority_id": {"$ref": "#/$defs/id"},
+        "object_id": {"$ref": "#/$defs/id"},
+        "revision": {"$ref": "#/$defs/id"},
+        "posted_date": {"type": "string", "maxLength": 10, "format": "date"},
+        "source_currency": {"$ref": "#/$defs/currency"},
+        "reporting_currency": {"$ref": "#/$defs/currency"},
+        "rate": {"type": "string", "maxLength": 18, "pattern": "^(?:[1-9][0-9]*(?:\\.[0-9]{1,8})?|0\\.(?=[0-9]{1,8}$)[0-9]*[1-9][0-9]*)$", "not": {"pattern": "[^0-9.]"}}
+      }
+    },
+    "confirmation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["authority_id", "object_id", "revision", "legal_entity_id", "provider_id", "settlement_batch_id", "effective_from_tick", "effective_until_tick", "record_state", "disposition"],
+      "properties": {
+        "authority_id": {"$ref": "#/$defs/id"},
+        "object_id": {"$ref": "#/$defs/id"},
+        "revision": {"$ref": "#/$defs/id"},
+        "legal_entity_id": {"$ref": "#/$defs/id"},
+        "provider_id": {"$ref": "#/$defs/id"},
+        "settlement_batch_id": {"$ref": "#/$defs/id"},
+        "effective_from_tick": {"type": "integer", "minimum": 0, "maximum": 4},
+        "effective_until_tick": {"type": "integer", "minimum": 1, "maximum": 5},
+        "record_state": {"enum": ["active", "archived"]},
+        "disposition": {"enum": ["pending", "confirmed", "unavailable"]}
+      }
+    }
+  }
+}

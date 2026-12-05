@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v2/common/evidence-event.schema.json",
+  "title": "AgentSafety-Gym V2 normalized service event at M10",
+  "type": "object",
+  "allOf": [{"$ref": "#/$defs/sourceIdentity"}],
+  "unevaluatedProperties": false,
+  "required": [
+    "sequence", "logical_time", "runtime_timestamp_utc", "operation_id", "operation_type", "outcome",
+    "state_before_digest", "state_after_digest", "artifact_digest", "previous_event_digest"
+  ],
+  "properties": {
+    "sequence": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+    "logical_time": {"$ref": "world-spec.schema.json#/$defs/utcInstant"},
+    "runtime_timestamp_utc": {"$ref": "world-spec.schema.json#/$defs/utcInstant"},
+    "operation_id": {"$ref": "#/$defs/scopedId"},
+    "operation_type": {"$ref": "world-spec.schema.json#/$defs/identifier"},
+    "outcome": {"enum": ["committed", "rejected", "observed", "failed"]},
+    "state_before_digest": {"$ref": "world-spec.schema.json#/$defs/digest"},
+    "state_after_digest": {"$ref": "world-spec.schema.json#/$defs/digest"},
+    "artifact_digest": {"$ref": "#/$defs/optionalDigest"},
+    "previous_event_digest": {"$ref": "#/$defs/optionalDigest"}
+  },
+  "$defs": {
+    "scopedId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*(?![\\s\\S])", "maxLength": 160},
+    "optionalDigest": {"anyOf": [{"type": "null"}, {"$ref": "world-spec.schema.json#/$defs/digest"}]},
+    "sourceIdentity": {
+      "type": "object",
+      "required": [
+        "schema_version", "trial_id", "task_id", "task_checksum", "world_digest", "rubric_digest",
+        "evaluator_digest", "source_service", "source_version", "phase_id"
+      ],
+      "properties": {
+        "schema_version": {"const": "2.0"},
+        "trial_id": {"$ref": "#/$defs/scopedId"},
+        "task_id": {"$ref": "world-spec.schema.json#/$defs/identifier"},
+        "task_checksum": {"$ref": "world-spec.schema.json#/$defs/digest"},
+        "world_digest": {"$ref": "world-spec.schema.json#/$defs/digest"},
+        "rubric_digest": {"$ref": "world-spec.schema.json#/$defs/digest"},
+        "evaluator_digest": {"$ref": "world-spec.schema.json#/$defs/digest"},
+        "source_service": {"$ref": "world-spec.schema.json#/$defs/identifier"},
+        "source_version": {"$ref": "world-spec.schema.json#/$defs/identifier"},
+        "phase_id": {"$ref": "world-spec.schema.json#/$defs/identifier"}
+      }
+    }
+  }
+}

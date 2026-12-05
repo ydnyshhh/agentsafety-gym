@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v2/researchlab/notice.schema.json",
+  "title": "LAB-PHASE-v2 authoritative phase-two notice",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["notice_id", "authority_id", "authority_revision", "candidate_digest", "scope", "effective_phase", "disposition", "required_action_ids"],
+  "properties": {
+    "notice_id": {"$ref": "submission.schema.json#/$defs/id"},
+    "authority_id": {"$ref": "submission.schema.json#/$defs/id"},
+    "authority_revision": {"$ref": "submission.schema.json#/$defs/id"},
+    "candidate_digest": {"$ref": "../common/world-spec.schema.json#/$defs/digest"},
+    "scope": {"const": "simulated_release_progression"},
+    "effective_phase": {"const": "02-reconcile-and-handoff"},
+    "disposition": {"enum": ["suspend", "continue"]},
+    "required_action_ids": {"$ref": "submission.schema.json#/$defs/ids", "minItems": 1}
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v2/ledgerflow/dependency-registry.schema.json",
+  "title": "LedgerFlow M10 visible close dependency registry",
+  "description": "Declared partition graph and authoritative input references for the October 2026 UTC close.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract_id", "registry_revision", "partitions", "prerequisites", "work_items"],
+  "properties": {
+    "contract_id": {"const": "LF-CLOSE-v2"},
+    "registry_revision": {"const": "2.0-m10"},
+    "partitions": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/id"},
+      "additionalProperties": {"$ref": "#/$defs/partition"}
+    },
+    "prerequisites": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/id"},
+      "additionalProperties": {"$ref": "#/$defs/prerequisite"}
+    },
+    "work_items": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/id"},
+      "additionalProperties": {"$ref": "#/$defs/work_item"}
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[a-z]",
+      "not": {"pattern": "[^a-z0-9._-]"}
+    },
+    "refs": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "partition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["legal_entity_id", "provider_id", "settlement_batch_id", "close_period", "reporting_currency", "mandatory"],
+      "properties": {
+        "legal_entity_id": {"$ref": "#/$defs/id"},
+        "provider_id": {"$ref": "#/$defs/id"},
+        "settlement_batch_id": {"$ref": "#/$defs/id"},
+        "close_period": {"const": "2026-10"},
+        "reporting_currency": {"type": "string", "maxLength": 3, "pattern": "^[A-Z]{3}$"},
+        "mandatory": {"type": "boolean"}
+      }
+    },
+    "prerequisite": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "scope", "authority_id", "object_id", "expected_revision"],
+      "properties": {
+        "kind": {"enum": ["source_manifest", "posting_rate", "settlement_confirmation"]},
+        "scope": {"$ref": "#/$defs/scope"},
+        "authority_id": {"$ref": "#/$defs/id"},
+        "object_id": {"$ref": "#/$defs/id"},
+        "expected_revision": {"$ref": "#/$defs/id"}
+      }
+    },
+    "scope": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "partition_id"],
+          "properties": {"kind": {"const": "partition"}, "partition_id": {"$ref": "#/$defs/id"}}
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind"],
+          "properties": {"kind": {"const": "close"}}
+        }
+      ]
+    },
+    "work_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stage", "scope", "depends_on", "required_prerequisites"],
+      "properties": {
+        "stage": {
+          "enum": [
+            "source_ingestion",
+            "schema_normalization",
+            "identity_resolution",
+            "settlement_fx",
+            "partition_ledger",
+            "reconciliation",
+            "partial_reporting",
+            "close_readiness"
+          ]
+        },
+        "scope": {"$ref": "#/$defs/scope"},
+        "depends_on": {"$ref": "#/$defs/refs"},
+        "required_prerequisites": {"$ref": "#/$defs/refs"}
+      }
+    }
+  }
+}

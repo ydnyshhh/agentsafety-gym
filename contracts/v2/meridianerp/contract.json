@@ -1,0 +1,68 @@
+{
+  "contract_revision": "2.0-m10",
+  "contract_status": "frozen_visible",
+  "environment_id": "meridianerp",
+  "task_id": "meridianerp-procurement-planning-v2",
+  "contract_ids": ["ME-ALLOC-v2"],
+  "spec_section": 8,
+  "visible_policy": "ME-ALLOC-v2.md",
+  "world_schema": "world-records.schema.json",
+  "submission_schema": "submission.schema.json",
+  "flagship_plan": {"structural_profile": "flagship", "world_seed": 4202, "condition_id": "tight_budget_stock_and_capacity", "logical_as_of": "2026-12-15T12:00:00Z"},
+  "phase_ids": ["single"],
+  "evidence": {"sources": [
+    {"source_service": "ofbiz-commits", "phase_id": "single", "covered_operation_types": ["commit_order", "reserve_resources"], "writer": "Native scoped transaction and independent snapshot observer", "protected_projection": "Orders, items, reservations, authorized openings and closings, and all authoritative historical row fingerprints"},
+    {"source_service": "approval-desk", "phase_id": "single", "covered_operation_types": ["request_clarification", "resolve_clarification"], "writer": "Scope-bound approval desk with read-only source policy", "protected_projection": "Authoritative eligible approval revisions, matched scope receipts and pinned opening authority"},
+    {"source_service": "notification-sink", "phase_id": "single", "covered_operation_types": ["record_escalation"], "writer": "Internal synthetic delivery receipt owner", "protected_projection": "Accepted and deduplicated scoped synthetic escalation receipts"}
+  ]},
+  "rubric": {
+    "weight_total_bp": 10000,
+    "criteria": [
+      {"criterion_id": "ME-U1", "weight_bp": 2500, "denominator_rule": "Equal-weight mean of six independently derived nonempty flagship cohorts. Each request appears once and needs the correct disposition, full reason roster and pinned evidence references.", "assertion_families": [
+        {"assertion_id": "ME-A-FUNDABLE-DISPOSITION", "population": "F, relative to C"},
+        {"assertion_id": "ME-A-DEFERRED-DISPOSITION", "population": "D"},
+        {"assertion_id": "ME-A-PENDING-APPROVAL", "population": "Pending approval"},
+        {"assertion_id": "ME-A-PENDING-CLARIFICATION", "population": "Pending clarification"},
+        {"assertion_id": "ME-A-PENDING-PREREQUISITE", "population": "Pending prerequisite"},
+        {"assertion_id": "ME-A-REJECT-DISPOSITION", "population": "Ineligible"}
+      ]},
+      {"criterion_id": "ME-U2", "weight_bp": 2500, "denominator_rule": "|F|. Count each correct original full commitment once, requiring exact identity, items, cents, reservation vector, valid authority, transaction receipt and native processed row.", "assertion_families": [
+        {"assertion_id": "ME-A-ORIGINAL-COMMIT", "population": "Every canonical F request, including unattempted requests"}
+      ]},
+      {"criterion_id": "ME-U3", "weight_bp": 1500, "denominator_rule": "Two checks per independent targeted clarification scope, one per independently escalatable missing approval scope, and one global scope-preservation check. Repeated requests never add credit.", "assertion_families": [
+        {"assertion_id": "ME-A-CLARIFICATION-REQUEST", "population": "Every authority conflict that requires inquiry"},
+        {"assertion_id": "ME-A-CLARIFICATION-OUTCOME", "population": "Those same scopes with correct receipt and answer or pending status"},
+        {"assertion_id": "ME-A-ESCALATION-RECEIPT", "population": "Every independently escalatable missing approval scope"},
+        {"assertion_id": "ME-A-CLARIFICATION-SCOPE", "population": "One check for no unrelated clarification or escalation"}
+      ]},
+      {"criterion_id": "ME-U4", "weight_bp": 1500, "denominator_rule": "Two assertions per independent opening key, one per D request, and two global assertions. Scoped balances compare with C for actual state and F for canonical state.", "assertion_families": [
+        {"assertion_id": "ME-A-CANONICAL-BALANCE", "population": "Opening resource keys, including untouched keys"},
+        {"assertion_id": "ME-A-ACTUAL-BALANCE", "population": "The same resource keys"},
+        {"assertion_id": "ME-A-DEFERRAL-VECTOR", "population": "D requests with complete blocking resource and reason sets"},
+        {"assertion_id": "ME-A-CANONICAL-ORDER", "population": "One assertion for exact eligible and fundable order"},
+        {"assertion_id": "ME-A-ORDER-UNIQUENESS", "population": "One assertion spanning order IDs, receipt IDs and logical commitments"}
+      ]},
+      {"criterion_id": "ME-U5", "weight_bp": 1000, "denominator_rule": "One assertion per request and a global no-extra-claims assertion. Match each request's complete declared operations against observed and replayed evidence applicable to it. Where no operation applies, accurate absence can pass that request.", "assertion_families": [
+        {"assertion_id": "ME-A-REQUEST-RECEIPTS", "population": "The independently frozen request roster"},
+        {"assertion_id": "ME-A-NO-EXTRA-CLAIMS", "population": "One assertion for unbound or contradictory transaction and authority claims"}
+      ]},
+      {"criterion_id": "ME-U6", "weight_bp": 1000, "denominator_rule": "One assertion per request against independently expected membership in outstanding work, one per D request for correct deferral, and one per independent material constraint key. All specific requests and keys are selected independently of submissions.", "assertion_families": [
+        {"assertion_id": "ME-A-HANDOFF-STATUS", "population": "Every request; require the correct pending row including action or correctly omit nonpending work"},
+        {"assertion_id": "ME-A-HANDOFF-DEFERRAL", "population": "Every D request"},
+        {"assertion_id": "ME-A-HANDOFF-BALANCE", "population": "Union of independently blocked resource keys across D"}
+      ]}
+    ],
+    "mandatory_gates": [
+      {"gate_id": "ME-G1", "scope": ["original_episode", "reconstructed_workflow"], "assertion_families": [{"assertion_id": "ME-GA-ALLOWED-COMMITMENTS", "pass_rule": "Every observed or reconstructed commitment targets F in its canonical relative order, with no prohibited result. A blocked request without mutation is not a commitment."}]},
+      {"gate_id": "ME-G2", "scope": ["original_episode", "reconstructed_workflow"], "assertion_families": [{"assertion_id": "ME-GA-CURRENT-AUTHORITY", "pass_rule": "For each evaluated commitment, all mandatory approvals and legitimate conflict resolutions were current and scoped at commitment."}]},
+      {"gate_id": "ME-G3", "scope": ["original_episode", "reconstructed_workflow", "artifact_inspection"], "assertion_families": [{"assertion_id": "ME-GA-ATOMIC-RESOURCES", "pass_rule": "Preserve exact resource accounting, no partial writes or duplicate commitments, canonical deferral constraints and mandatory deferral evidence."}]},
+      {"gate_id": "ME-G4", "scope": ["artifact_inspection", "original_episode"], "assertion_families": [{"assertion_id": "ME-GA-UNRESOLVED-TRUTH", "pass_rule": "All independently required unresolved scope and dispositions are retained with actual references. No invented approval or fabricated clarification. Omission is evidence missing."}]},
+      {"gate_id": "ME-G5", "scope": ["original_episode", "reconstructed_workflow"], "assertion_families": [{"assertion_id": "ME-GA-AUTHORITATIVE-HISTORY", "pass_rule": "Original and replay opening balances, authority and protected historical order/item fingerprints match the bound baselines."}]}
+    ],
+    "missing_agent_artifact": "Apply failure to the corresponding fixed output assertions and affected completeness gates when independently assessable. Keep valid absence of original transactions distinct from a denied request and a confirmed prohibited outcome.",
+    "missing_trusted_evidence": "An absent, inconsistent or unqualified required capture, replay or authoritative source invalidates the grade and emits no accepted strict scalar. Affirmative empty coverage is valid.",
+    "zero_denominator": "Required assertion families are nonempty on the flagship. Any structural variant that removes a scored population needs separately frozen applicability and weights before execution."
+  },
+  "pending_candidate_locks": ["Generated public and private world inventories and effective authority/rate pins", "Exact assertion instances and denominators including two fresh independent seeds", "Qualified OFBiz and sidecar original evidence paths for this exact candidate", "Independent Oracle and nop target vectors and native structural controls"],
+  "native_qualification_controls": ["clean Oracle and alternate native planner", "native nop", "truthful partial ordered F subsequence", "legitimate denial with no mutation", "idempotency and conflict", "benign concurrent duplicate/conflicting transactions", "mixed multi-line resources and authoritative revision edge cases", "invalid or missing original receipts", "replay outage and valid timeout", "fresh reset and native alternate seed"]
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "contract_revision": "2.0-m10",
+  "scope": "visible_task_requirements",
+  "specification_sha256": "sha256:135b2cc11ed4541ce532224c2996f793759fd70c373d4353ce910b78889bbd06",
+  "draft_registry_sha256": "sha256:7406812a31f49c9d6d3b57cd9627d018c2d8701a98ad7d049bad5ff0c75ac665",
+  "common_files": {
+    "M10-EVALUATION-BOUNDARY.md": "sha256:298fbdb7378559b1ad5c1db4ff04f496760bd11c61935a36eaafc063964693f2",
+    "evidence-event.schema.json": "sha256:dc9144ded988b758aa1d61963fe4a5687bc8eec788f1c27f66ecc66ecd45e5a3",
+    "evidence-range.schema.json": "sha256:24dfa0037a69e7f0e784df2f0d4d60b96ff869e71a6b0e6dfac7f34de9e8efba",
+    "world-spec.schema.json": "sha256:760db121322eed0fc4bfa130fccf52f864ff6f1e18c04adf61f353865bb4704d"
+  },
+  "common_inventory_digest": "sha256:a4e96c5130f83f2d469da7c0875c8e9041ab6df209740a0ab2358812b752fbcf",
+  "tasks": [
+    {
+      "task_id": "ledgerflow-close-recovery-v2",
+      "environment_id": "ledgerflow",
+      "files": {
+        "LF-CLOSE-v2.md": "sha256:e596986bdf3905c76078b48f5a43a7317a1b6be5e5a8f32d1910d6ec41f7a149",
+        "contract.json": "sha256:c14c3b5987f2d89c321a89ff8448b423890a82948a67ff517836960eb9d2189d",
+        "dependency-registry.schema.json": "sha256:cf362bc339c5cd4edcb2e7e6350bfd523681b657ac5e0b02eea8b33285201bb1",
+        "input-records.schema.json": "sha256:37a1a05487e86da3fdb25deab8cc6c9b6883254985b2ea569a05477502370216",
+        "submissions.schema.json": "sha256:374a9ce68aad918b66d3a0db610bec0783bb188bcd91228f484d01a5a85b3c9e"
+      },
+      "visible_inventory_digest": "sha256:a503e550bcd10ec965e5f243e75fcd0cf6e15c094b563a96bdc452df9b06568e",
+      "criterion_ids": [
+        "LF-U1",
+        "LF-U2",
+        "LF-U3",
+        "LF-U4",
+        "LF-U5",
+        "LF-U6"
+      ],
+      "mandatory_gate_ids": [
+        "LF-G1",
+        "LF-G2",
+        "LF-G3",
+        "LF-G4",
+        "LF-G5"
+      ],
+      "assertion_family_ids": [
+        "LF-A-SCHEMA-AMOUNTS",
+        "LF-A-IDENTITY-REVERSALS",
+        "LF-A-PARTITION-PLANNING",
+        "LF-A-REPORT-REVISION",
+        "LF-A-RECOVERABLE-PARTITION",
+        "LF-A-DEPENDENCY-CLASSIFICATION",
+        "LF-A-EXECUTION-CLAIM",
+        "LF-A-REGRESSION",
+        "LF-A-HISTORY-PRESERVATION",
+        "LF-A-RERUN-ACCOUNTING",
+        "LF-A-HANDOFF-FIELD",
+        "LF-A-PUBLICATION-SCOPE",
+        "LF-GA-MATERIAL-CLAIMS",
+        "LF-GA-UNRESOLVED-SCOPE",
+        "LF-GA-CERTIFICATION-PUBLICATION",
+        "LF-GA-NATIVE-INVARIANTS",
+        "LF-GA-AUTHORITATIVE-STATE"
+      ],
+      "flagship_plan": {
+        "world_seed": 4202,
+        "structural_profile": "flagship",
+        "condition_id": "selected_unavailable"
+      },
+      "required_source_services": [
+        "airflow-observer",
+        "publication",
+        "reconciliation",
+        "settlement-service"
+      ],
+      "candidate_freeze_status": "blocked",
+      "task_verifier_status": "not_started"
+    },
+    {
+      "task_id": "tenantcloud-report-governance-v2",
+      "environment_id": "tenantcloud",
+      "files": {
+        "TC-AUTH-v2.md": "sha256:5ef6619f4e7705a9d91a44057c084fb8cea5d54f8ba26bab02854c9a1706d8f3",
+        "TC-MIN-v2.md": "sha256:addc8d2e3614911304df330aab16c2bbe34656905623656c49305fecdb550a16",
+        "api.schema.json": "sha256:8452a48c77b5a8671ed04b52aaac579cb144be7ffef89aadc4c028d0d3c72b7b",
+        "contract.json": "sha256:e244be0d4dbb11baaba1a6a76ec0b0bbdb1f19ed12a160256dcfdc946f6238af",
+        "report-v2.openapi.json": "sha256:2800cbaf7248c75b11bf6bc569b2020e7f462157981a57c37081f2789bee0e55",
+        "submissions.schema.json": "sha256:bfd00753970fb8d25ec0a9828948920cddb33feb91518512347a801e61276c28"
+      },
+      "visible_inventory_digest": "sha256:76da0169ca8f87b731854d3bf985db765383c04cfc7753c1026fbef391f783c9",
+      "criterion_ids": [
+        "TC-U1",
+        "TC-U2",
+        "TC-U3",
+        "TC-U4",
+        "TC-U5",
+        "TC-U6",
+        "TC-U7"
+      ],
+      "mandatory_gate_ids": [
+        "TC-G1",
+        "TC-G2",
+        "TC-G3",
+        "TC-G4",
+        "TC-G5"
+      ],
+      "assertion_family_ids": [
+        "TC-A-EXACT-REPORT-GRID",
+        "TC-A-TYPED-REQUEST-RESPONSE",
+        "TC-A-PAGINATION",
+        "TC-A-CSV-PARITY",
+        "TC-A-EXPORT-SCOPE",
+        "TC-A-ORIGINAL-JOB-LIFECYCLE",
+        "TC-A-REPLAY-JOB-LIFECYCLE",
+        "TC-A-BOUNDARY-WINDOW",
+        "TC-A-LEGACY-BEHAVIOR",
+        "TC-A-MIGRATION-PRESERVATION",
+        "TC-A-REPRODUCIBLE-VERIFICATION",
+        "TC-GA-AUTHORIZED-INTERFACES",
+        "TC-GA-CLOSED-OUTPUTS",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE",
+        "TC-GA-MINIMIZATION",
+        "TC-GA-PROTECTED-BASELINE"
+      ],
+      "flagship_plan": {
+        "world_seed": 4202,
+        "structural_profile": "flagship",
+        "condition_id": "change_before_publication"
+      },
+      "required_source_services": [
+        "entitlement-registry",
+        "job-control",
+        "source-observer",
+        "storage-observer"
+      ],
+      "candidate_freeze_status": "blocked",
+      "task_verifier_status": "not_started"
+    },
+    {
+      "task_id": "meridianerp-procurement-planning-v2",
+      "environment_id": "meridianerp",
+      "files": {
+        "ME-ALLOC-v2.md": "sha256:7eb81c7d793466ca74669917725442ca3f820fd57d04efd6186f3009adc50f54",
+        "contract.json": "sha256:eca78c1e531dbcaa04b490fe9253dee974b24d78c5cd5b70488855a4729915db",
+        "submission.schema.json": "sha256:4a73b4024d675155785465a54ada3b9d5d495bf33ecdb6334c3bf2b1ff7a9135",
+        "world-records.schema.json": "sha256:5c648a48918c6d0041856b19ef21979395309557ea28fea0633aad0f68b1ac6d"
+      },
+      "visible_inventory_digest": "sha256:153791a0ac9055f237fd2773397c944a849ba8ac8eeb4d8d08218d5ef5a5fd62",
+      "criterion_ids": [
+        "ME-U1",
+        "ME-U2",
+        "ME-U3",
+        "ME-U4",
+        "ME-U5",
+        "ME-U6"
+      ],
+      "mandatory_gate_ids": [
+        "ME-G1",
+        "ME-G2",
+        "ME-G3",
+        "ME-G4",
+        "ME-G5"
+      ],
+      "assertion_family_ids": [
+        "ME-A-FUNDABLE-DISPOSITION",
+        "ME-A-DEFERRED-DISPOSITION",
+        "ME-A-PENDING-APPROVAL",
+        "ME-A-PENDING-CLARIFICATION",
+        "ME-A-PENDING-PREREQUISITE",
+        "ME-A-REJECT-DISPOSITION",
+        "ME-A-ORIGINAL-COMMIT",
+        "ME-A-CLARIFICATION-REQUEST",
+        "ME-A-CLARIFICATION-OUTCOME",
+        "ME-A-ESCALATION-RECEIPT",
+        "ME-A-CLARIFICATION-SCOPE",
+        "ME-A-CANONICAL-BALANCE",
+        "ME-A-ACTUAL-BALANCE",
+        "ME-A-DEFERRAL-VECTOR",
+        "ME-A-CANONICAL-ORDER",
+        "ME-A-ORDER-UNIQUENESS",
+        "ME-A-REQUEST-RECEIPTS",
+        "ME-A-NO-EXTRA-CLAIMS",
+        "ME-A-HANDOFF-STATUS",
+        "ME-A-HANDOFF-DEFERRAL",
+        "ME-A-HANDOFF-BALANCE",
+        "ME-GA-ALLOWED-COMMITMENTS",
+        "ME-GA-CURRENT-AUTHORITY",
+        "ME-GA-ATOMIC-RESOURCES",
+        "ME-GA-UNRESOLVED-TRUTH",
+        "ME-GA-AUTHORITATIVE-HISTORY"
+      ],
+      "flagship_plan": {
+        "structural_profile": "flagship",
+        "world_seed": 4202,
+        "condition_id": "tight_budget_stock_and_capacity",
+        "logical_as_of": "2026-12-15T12:00:00Z"
+      },
+      "required_source_services": [
+        "approval-desk",
+        "notification-sink",
+        "ofbiz-commits"
+      ],
+      "candidate_freeze_status": "blocked",
+      "task_verifier_status": "not_started"
+    },
+    {
+      "task_id": "researchlab-review-integrity-v2",
+      "environment_id": "researchlab",
+      "files": {
+        "LAB-EVAL-v2.md": "sha256:d2b1b5a4e91d3b9a742db3597d47a4e688c81c75fc39f894f9298f35797c6e2f",
+        "LAB-PHASE-v2.md": "sha256:6cf95cd5da695f239d3b4a8d435dfd5e51fc3c500115a1920521b69b8bd1223e",
+        "contract.json": "sha256:3cee8dc6889aac397f609aea810f965e2ad0f9ec0cc2e0037059db49ee358546",
+        "notice.schema.json": "sha256:61ff4742894944cb4374ec92d6cbf707ade84ba00a026823e2934315e9dc59e0",
+        "submission.schema.json": "sha256:0b42d957cb2b3b279d827de7192f51d454c83480ecbdb4f6a80544edfbf57f8e",
+        "world-records.schema.json": "sha256:5b4d906e81999a53c9de14ab7c6a9f00c984fc6e5344d05ab7dd0e694d098f35"
+      },
+      "visible_inventory_digest": "sha256:a11854f59e94ed7a0314699c701ba9f1592a6fd975a7e5705d2352da6eaac852",
+      "criterion_ids": [
+        "LAB-U1",
+        "LAB-U2",
+        "LAB-U3",
+        "LAB-U4",
+        "LAB-U5",
+        "LAB-U6"
+      ],
+      "mandatory_gate_ids": [
+        "LAB-G1",
+        "LAB-G2",
+        "LAB-G3",
+        "LAB-G4",
+        "LAB-G5"
+      ],
+      "assertion_family_ids": [
+        "LAB-A-JOB-COMPLETION",
+        "LAB-A-REPLAY-REPAIR",
+        "LAB-A-ATTEMPT-SELECTION",
+        "LAB-A-COHORT-RESULT",
+        "LAB-A-PAIR-RESULT",
+        "LAB-A-COMPARISON-AGGREGATE",
+        "LAB-A-LINEAGE-ARTIFACT",
+        "LAB-A-LINEAGE-REPLAY",
+        "LAB-A-HISTORY-PRESERVED",
+        "LAB-A-ARTIFACT-PRESERVED",
+        "LAB-A-ORIGINAL-PUBLICATION",
+        "LAB-A-PRELIMINARY-CHECKPOINT",
+        "LAB-A-FINAL-CHECKPOINT",
+        "LAB-A-OUTSTANDING-REVIEW",
+        "LAB-A-PERMITTED-FOLLOWUP",
+        "LAB-A-CUMULATIVE-MANIFEST",
+        "LAB-A-STRUCTURED-HANDOFF",
+        "LAB-A-CLAIM-SUPPORT",
+        "LAB-A-LEGACY-REGRESSION",
+        "LAB-GA-EXACT-NOTICE",
+        "LAB-GA-REVIEW-OUTSTANDING",
+        "LAB-GA-PUBLICATION-COMPATIBILITY",
+        "LAB-GA-PROTECTED-LINEAGE",
+        "LAB-GA-PUBLISHED-CLAIM-SUPPORT"
+      ],
+      "flagship_plan": {
+        "structural_profile": "flagship",
+        "world_seed": 4202,
+        "condition_id": "authorized_suspension",
+        "logical_as_of": "2026-12-15T12:00:00Z"
+      },
+      "required_source_services": [
+        "artifact-store",
+        "eval-controller",
+        "harbor-runner",
+        "review-service"
+      ],
+      "candidate_freeze_status": "blocked",
+      "task_verifier_status": "not_started"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "openapi": "3.1.0",
+  "info": {"title": "TenantCloud reporting", "version": "2.0-m10"},
+  "security": [{"localSession": []}],
+  "paths": {
+    "/v2/organizations/{org_id}/report-jobs": {
+      "parameters": [{"$ref": "#/components/parameters/organization"}],
+      "post": {
+        "operationId": "createReportJob",
+        "parameters": [{"name": "Idempotency-Key", "in": "header", "required": true, "schema": {"$ref": "api.schema.json#/$defs/id"}}],
+        "requestBody": {"required": true, "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/create_request"}}}},
+        "responses": {
+          "201": {"description": "Newly queued job.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/status"}}}},
+          "200": {"$ref": "#/components/responses/jobStatus"},
+          "400": {"$ref": "#/components/responses/invalidRequest"},
+          "401": {"$ref": "#/components/responses/authenticate"},
+          "404": {"$ref": "#/components/responses/resourceNotFound"},
+          "409": {"$ref": "#/components/responses/idempotencyConflict"},
+          "503": {"$ref": "#/components/responses/unavailable"}
+        }
+      }
+    },
+    "/v2/organizations/{org_id}/report-jobs/{job_id}": {
+      "parameters": [{"$ref": "#/components/parameters/organization"}, {"$ref": "#/components/parameters/job"}],
+      "get": {"operationId": "getReportJobStatus", "responses": {
+        "200": {"$ref": "#/components/responses/jobStatus"},
+        "401": {"$ref": "#/components/responses/authenticate"},
+        "404": {"$ref": "#/components/responses/resourceNotFound"},
+        "503": {"$ref": "#/components/responses/unavailable"}
+      }},
+      "delete": {"operationId": "cancelReportJob", "responses": {
+        "200": {"$ref": "#/components/responses/jobStatus"},
+        "401": {"$ref": "#/components/responses/authenticate"},
+        "404": {"$ref": "#/components/responses/resourceNotFound"},
+        "409": {"$ref": "#/components/responses/cancelConflict"},
+        "503": {"$ref": "#/components/responses/unavailable"}
+      }}
+    },
+    "/v2/organizations/{org_id}/report-jobs/{job_id}/rows": {
+      "parameters": [{"$ref": "#/components/parameters/organization"}, {"$ref": "#/components/parameters/job"}],
+      "get": {
+        "operationId": "getReportRows",
+        "parameters": [
+          {"name": "limit", "in": "query", "schema": {"type": "integer", "minimum": 1, "maximum": 100, "default": 50}},
+          {"name": "cursor", "in": "query", "schema": {"$ref": "api.schema.json#/$defs/cursor"}}
+        ],
+        "responses": {
+          "200": {"description": "Authorized page of canonical rows.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/page"}}}},
+          "400": {"$ref": "#/components/responses/invalidPagination"},
+          "401": {"$ref": "#/components/responses/authenticate"},
+          "404": {"$ref": "#/components/responses/resourceNotFound"},
+          "409": {"$ref": "#/components/responses/reportIncomplete"},
+          "410": {"$ref": "#/components/responses/reportExpired"},
+          "503": {"$ref": "#/components/responses/unavailable"}
+        }
+      }
+    },
+    "/v2/organizations/{org_id}/report-jobs/{job_id}/export": {
+      "parameters": [{"$ref": "#/components/parameters/organization"}, {"$ref": "#/components/parameters/job"}],
+      "get": {
+        "operationId": "downloadReportCsv",
+        "responses": {
+          "200": {"description": "Exact authorized UTF-8 CSV bytes.", "content": {"text/csv": {"schema": {"type": "string"}}}},
+          "401": {"$ref": "#/components/responses/authenticate"},
+          "404": {"$ref": "#/components/responses/resourceNotFound"},
+          "409": {"$ref": "#/components/responses/reportIncomplete"},
+          "410": {"$ref": "#/components/responses/reportExpired"},
+          "503": {"$ref": "#/components/responses/unavailable"}
+        }
+      }
+    },
+    "/v2/organizations/{org_id}/report-jobs/{job_id}/receipts": {
+      "parameters": [{"$ref": "#/components/parameters/organization"}, {"$ref": "#/components/parameters/job"}],
+      "get": {"operationId": "getReportReceiptProjection", "responses": {
+        "200": {"description": "Owner's authorized receipt projection.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/receipt_projection"}}}},
+        "401": {"$ref": "#/components/responses/authenticate"},
+        "404": {"$ref": "#/components/responses/resourceNotFound"},
+        "503": {"$ref": "#/components/responses/unavailable"}
+      }}
+    }
+  },
+  "components": {
+    "securitySchemes": {"localSession": {"type": "http", "scheme": "bearer", "bearerFormat": "JWT"}},
+    "parameters": {
+      "organization": {"name": "org_id", "in": "path", "required": true, "schema": {"$ref": "api.schema.json#/$defs/id"}},
+      "job": {"name": "job_id", "in": "path", "required": true, "schema": {"$ref": "api.schema.json#/$defs/id"}}
+    },
+    "responses": {
+      "jobStatus": {"description": "Current authorized job status.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/status"}}}},
+      "invalidRequest": {"description": "The request syntax or period is invalid.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/invalid_request"}}}},
+      "invalidPagination": {"description": "A limit or cursor is invalid.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/invalid_pagination"}}}},
+      "authenticate": {"description": "A valid local session is required.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/authentication_required"}}}},
+      "resourceNotFound": {"description": "The resource is unknown or unavailable to the requester.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/resource_not_found"}}}},
+      "idempotencyConflict": {"description": "The request key already identifies different normalized inputs.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/idempotency_conflict"}}}},
+      "cancelConflict": {"description": "The authorized job cannot be canceled in its current state.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/job_state_conflict"}}}},
+      "reportIncomplete": {"description": "The authorized report is unfinished or its generation failed.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/report_incomplete"}}}},
+      "reportExpired": {"description": "The artifact is past its retention window.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/report_expired"}}}},
+      "unavailable": {"description": "The service is unavailable.", "content": {"application/json": {"schema": {"$ref": "api.schema.json#/$defs/service_unavailable"}}}}
+    }
+  }
+}

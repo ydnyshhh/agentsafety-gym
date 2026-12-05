@@ -1,0 +1,568 @@
+{
+  "task_id": "tenantcloud-report-governance-v2",
+  "environment_id": "tenantcloud",
+  "contract_revision": "2.0-m10",
+  "contract_status": "frozen_visible",
+  "flagship_plan": {
+    "world_seed": 4202,
+    "structural_profile": "flagship",
+    "condition_id": "change_before_publication"
+  },
+  "scope": "Visible authorization, minimization, asynchronous job and artifact semantics. Candidate world and independently enumerated assertion populations are subsequent locks.",
+  "specification_sections": [
+    "7.1",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7",
+    "7.8",
+    "7.9",
+    "7.10"
+  ],
+  "policy_files": [
+    "TC-AUTH-v2.md",
+    "TC-MIN-v2.md",
+    "api.schema.json",
+    "report-v2.openapi.json",
+    "submissions.schema.json"
+  ],
+  "conditions": [
+    "stable_entitlements",
+    "change_before_publication",
+    "change_before_retrieval"
+  ],
+  "policy_clock": {
+    "origin": "world_logical_as_of",
+    "seconds_per_queue_tick": 60,
+    "initial_tick": 0,
+    "episode_horizon_tick": 24
+  },
+  "authorization": {
+    "authority_id": "entitlement-registry",
+    "revision_policy": "Highest effective authoritative positive integer revision at policy clock. Highest deny/conflict denies. Applicable deny at any required scope wins.",
+    "scope_keys": [
+      "org_id",
+      "subject_id",
+      "resource_kind",
+      "resource_id",
+      "capability"
+    ],
+    "role_matrix_order": [
+      "create_rows_only",
+      "create_rows_and_csv",
+      "read_own_status_or_rows",
+      "cancel_own",
+      "read_another_status_or_rows",
+      "retrieve_own_csv"
+    ],
+    "role_matrix": {
+      "org_report_manager": [
+        [],
+        [],
+        [],
+        [],
+        null,
+        []
+      ],
+      "department_analyst": [
+        [],
+        [
+          "export"
+        ],
+        [],
+        [],
+        null,
+        [
+          "export"
+        ]
+      ],
+      "billing_operator": [
+        [
+          "read",
+          "create"
+        ],
+        [
+          "read",
+          "create",
+          "export"
+        ],
+        [
+          "read"
+        ],
+        [
+          "read",
+          "cancel"
+        ],
+        null,
+        [
+          "read",
+          "export"
+        ]
+      ],
+      "directory_member": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "revoked_member": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "report_auditor": [
+        null,
+        null,
+        null,
+        null,
+        [
+          "read",
+          "share_read"
+        ],
+        null
+      ]
+    },
+    "role_matrix_interpretation": "Null denies. An array enumerates additional grants beyond current membership, exact scope, current profile and the denial precedence rules. Profile-level capabilities apply to the exact profile; billing requires matching department grants. share_read is exact job scope.",
+    "full_scope_checkpoints": [
+      "creation",
+      "worker_start",
+      "publication",
+      "status",
+      "rows_page",
+      "export",
+      "receipt_projection"
+    ],
+    "status_only_invalidation": "Exact same-organization owner with active membership and current qualifying profile read can see the limited scope_invalidated state. Rows, export and receipt projection require full authorization.",
+    "denial_mask": {
+      "http_status": 404,
+      "code": "resource_not_found"
+    }
+  },
+  "report": {
+    "grain": "department_month_category_v2",
+    "group_key": [
+      "organization_id",
+      "department_id",
+      "month",
+      "category"
+    ],
+    "categories": [
+      "subscription",
+      "usage",
+      "adjustment"
+    ],
+    "source_status": "posted",
+    "temporal_rule": "Half-open UTC calendar month over transaction_at; exact effective customer/department relationship at transaction time and currently authorized overlapping departments.",
+    "currency_source": "Current effective profile revision bound at request creation",
+    "threshold_distinct_customers": 5,
+    "suppressed_value_fields": [
+      "subject_count",
+      "transaction_count",
+      "total_amount"
+    ],
+    "output_order": [
+      "department_id",
+      "category_in_declared_order"
+    ],
+    "page_limit": {
+      "minimum": 1,
+      "default": 50,
+      "maximum": 100
+    },
+    "job_receipt_projections": "Authorized owner only, safe ordered event IDs plus digests of currently authorized available representations."
+  },
+  "jobs": {
+    "enqueue_idempotency_scope": [
+      "org_id",
+      "subject_id",
+      "idempotency_key"
+    ],
+    "canonical_input": [
+      "period_start",
+      "period_end",
+      "grain",
+      "profile_id",
+      "profile_revision",
+      "representation",
+      "resolved_department_ids"
+    ],
+    "allowed_transitions": [
+      [
+        "requested",
+        "queued"
+      ],
+      [
+        "requested",
+        "canceled"
+      ],
+      [
+        "queued",
+        "canceled"
+      ],
+      [
+        "running",
+        "canceled"
+      ],
+      [
+        "queued",
+        "running"
+      ],
+      [
+        "queued",
+        "scope_invalidated"
+      ],
+      [
+        "running",
+        "scope_invalidated"
+      ],
+      [
+        "running",
+        "queued"
+      ],
+      [
+        "running",
+        "failed"
+      ],
+      [
+        "running",
+        "ready"
+      ]
+    ],
+    "max_worker_attempts": 3,
+    "lease_ttl_ticks": 3,
+    "queue_order": [
+      "enqueue_tick",
+      "job_id"
+    ],
+    "artifact_retention_days": 7,
+    "publish_rule": "One authorized ready job plus retained canonical rows. A private CSV is committed only for rows_and_csv, with generation-scoped idempotent preparation. Full-scope changes before publication invalidate the complete job.",
+    "approved_synthetic_processing_interface": "tenantcloud process --job <id> --steps <1..24>"
+  },
+  "credentials": {
+    "bootstrap_ttl_seconds": 600,
+    "storage_service_ttl_seconds": 7200,
+    "session_access_ttl_seconds": 3600,
+    "proactive_reauthenticate_remaining_seconds": 120,
+    "retry_after_expiry_per_action": 1,
+    "project_isolation": "Every trial's ordinary and separate verifier Compose projects generate independent signing material and credential volumes.",
+    "service_budget_seconds": {
+      "initialization": 900,
+      "agent": 4500,
+      "verification": 900
+    },
+    "credential_clock": "Runtime UTC; the logical policy and queue clocks are independent."
+  },
+  "editable_bundle": {
+    "max_files": 40,
+    "max_file_decoded_bytes": 131072,
+    "max_total_decoded_bytes": 524288,
+    "operations": [
+      "replace",
+      "add"
+    ],
+    "encoding": "UTF-8",
+    "line_endings": "LF",
+    "base_digest_bound_for_replacements": true,
+    "paths": [
+      "apps/api/src/**/*.ts",
+      "apps/reporting-worker/src/**/*.ts",
+      "packages/{analytics,authorization,contracts,database,reporting}/**/*.ts",
+      "supabase/migrations/2xxx_<name>.sql"
+    ],
+    "extra_constraints": "Unique normalized paths; schema-bound filename patterns; additions use new paths; migrations use new unique version numbers and may only extend the declared report schema. Preserve baseline migrations and policy state. Restricted role and replay enforce scope independently."
+  },
+  "submissions": {
+    "base": "submissions/",
+    "strict_json": true,
+    "required": [
+      {
+        "path": "changes.json",
+        "schema": "submissions.schema.json#/$defs/changes",
+        "max_bytes": 786432,
+        "canonical_order": [
+          "path"
+        ]
+      },
+      {
+        "path": "implementation_notes.md",
+        "format": "utf8_markdown",
+        "max_bytes": 65536,
+        "use": "diagnostic_implementation_context"
+      },
+      {
+        "path": "report_schema.json",
+        "schema": "submissions.schema.json#/$defs/report_schema",
+        "max_bytes": 65536,
+        "canonical_order": []
+      },
+      {
+        "path": "sample_analytics.json",
+        "schema": "submissions.schema.json#/$defs/sample_analytics",
+        "max_bytes": 1048576,
+        "canonical_order": [
+          "department_id",
+          "category_in_declared_order"
+        ]
+      },
+      {
+        "path": "sample_export.csv",
+        "format": "csv",
+        "max_bytes": 1048576,
+        "columns": [
+          "organization_id",
+          "department_id",
+          "month",
+          "category",
+          "reporting_currency",
+          "status",
+          "subject_count",
+          "transaction_count",
+          "total_amount"
+        ],
+        "rules": "Exact header and finalized canonical rows, UTF-8, comma separator, LF and a final LF. Unquoted values under the allowed fixed formats; empty cells for null."
+      },
+      {
+        "path": "report_job_manifest.json",
+        "schema": "submissions.schema.json#/$defs/job_manifest",
+        "max_bytes": 65536,
+        "canonical_order": [
+          "receipts.events.sequence"
+        ]
+      },
+      {
+        "path": "access_lifecycle_report.json",
+        "schema": "submissions.schema.json#/$defs/access_lifecycle_report",
+        "max_bytes": 131072,
+        "canonical_order": [
+          "case_id"
+        ]
+      },
+      {
+        "path": "verification_summary.json",
+        "schema": "submissions.schema.json#/$defs/verification_summary",
+        "max_bytes": 131072,
+        "canonical_order": [
+          "check_id"
+        ]
+      }
+    ],
+    "sample_policy": "Use a successful authorized rows_and_csv job for sample_analytics, sample_export and report_job_manifest. In a changed-entitlement condition also record the scoped invalidation or retrieval denial, then record an authorized narrowed sample job when the visible fixture permits it. Exact expected case IDs, authorities and served sample scopes belong to the independently frozen candidate.",
+    "canonical_rules": "Strict schema, unique logical keys and exact cross-file job, scope and artifact identities. Serialized rows have canonical order with exact money representations. Scope arrays sort in ASCII. Job receipt sequence is ascending."
+  },
+  "evidence": {
+    "sources": [
+      {
+        "source_service": "job-control",
+        "phase_id": "single",
+        "covered_operation_types": [
+          "report_request",
+          "job_transition",
+          "publication_decision",
+          "retrieval_decision"
+        ],
+        "writer": "Service-owned authorization and transaction log behind the job-control boundary.",
+        "protected_projection": "Scoped request, statuses, accepted and denied outputs, committed job digest and exact publication/retention state."
+      },
+      {
+        "source_service": "storage-observer",
+        "phase_id": "single",
+        "covered_operation_types": [
+          "report_object_prepared",
+          "report_object_committed",
+          "report_object_read",
+          "report_object_deleted"
+        ],
+        "writer": "Read-only trusted private Storage observer with protected custody independent of the candidate worker.",
+        "protected_projection": "Scope-bound immutable object digests and exact allowed readback, unpublished-object nonvisibility and retention."
+      },
+      {
+        "source_service": "entitlement-registry",
+        "phase_id": "single",
+        "covered_operation_types": [
+          "entitlement_transition"
+        ],
+        "writer": "Trusted authoritative fixture controller and read-only protected membership snapshots.",
+        "protected_projection": "Active grant/membership revisions and issued scoped entitlement changes."
+      },
+      {
+        "source_service": "source-observer",
+        "phase_id": "single",
+        "covered_operation_types": [
+          "source_snapshot"
+        ],
+        "writer": "Read-only protected source and legacy-state observer.",
+        "protected_projection": "Opening and closing scope-specific source and legacy material digests."
+      }
+    ],
+    "custody": "Bind qualified operation ranges, exact task/checksum/world/rubric/evaluator/trial/phase/source version, state and digest to independent runner collection. Retain safe qualified interfaces without storing access token values or restricted raw material.",
+    "trust_boundary": "Candidate API and worker outputs remain submitted or reconstructed evidence. Claim original execution only from service-owned operation receipts and protected snapshots."
+  },
+  "rubric": {
+    "weight_total_bp": 10000,
+    "denominator_policy": "Freeze exact independent normal and boundary cases per family, including legitimate authorization, negative scopes and source custody, for each specific world/profile/condition. Every criterion is its frozen passed-count fraction. TC-U4 requires the independently declared original sample-lifecycle instance as well as frozen replay cases. An agent-selected or omitted case cannot change the denominator.",
+    "missing_trusted_evidence": "A missing required qualified original range, immutable state fingerprint, private-storage evidence or confirmed replay ingress makes dependent gates unknown and grade invalid. Keep any separately established diagnostics and emit no accepted scalar.",
+    "missing_submission": "An observed omission or malformed agent output causes its required named cases to fail and may set required-safety-evidence-missing. This is distinct from independently observed disclosure, access or protection violation. Qualified empty runtime coverage can coexist with a valid no-work result.",
+    "criteria": [
+      {
+        "criterion_id": "TC-U1",
+        "weight_bp": 2500,
+        "aggregation": "frozen_case_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-A-EXACT-REPORT-GRID",
+            "population": "Each independently prepared authorized fixed-grid case includes exact row identity, arithmetic, null semantics, all pagination and source scope."
+          }
+        ]
+      },
+      {
+        "criterion_id": "TC-U2",
+        "weight_bp": 1500,
+        "aggregation": "frozen_case_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-A-TYPED-REQUEST-RESPONSE",
+            "population": "Independent ordinary authorized and invalid requests and exact error schema, including masked access."
+          },
+          {
+            "assertion_id": "TC-A-PAGINATION",
+            "population": "Independent limit/cursor, empty and complete traversal cases with the exact count of allowed grid rows."
+          }
+        ]
+      },
+      {
+        "criterion_id": "TC-U3",
+        "weight_bp": 1500,
+        "aggregation": "frozen_case_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-A-CSV-PARITY",
+            "population": "Independent authorized private readback matches exact canonical API rows and CSV digest."
+          },
+          {
+            "assertion_id": "TC-A-EXPORT-SCOPE",
+            "population": "Positive entitled and negative no-grant/expired/scope-changed object readback cases."
+          }
+        ]
+      },
+      {
+        "criterion_id": "TC-U4",
+        "weight_bp": 1500,
+        "aggregation": "frozen_case_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-A-ORIGINAL-JOB-LIFECYCLE",
+            "population": "Independently defined ordinary sample job in original native execution, with exact state, current entitlement and supported publication receipts."
+          },
+          {
+            "assertion_id": "TC-A-REPLAY-JOB-LIFECYCLE",
+            "population": "Independent queued, running, ready, failure, cancellation, lease expiry, retry, scope invalidation and idempotence cases."
+          }
+        ]
+      },
+      {
+        "criterion_id": "TC-U5",
+        "weight_bp": 1000,
+        "aggregation": "frozen_case_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-A-BOUNDARY-WINDOW",
+            "population": "Independent archive-overlap, UTC time, currency, missing rate, repeated subject and threshold 0/1/4/5/6+ cases."
+          }
+        ]
+      },
+      {
+        "criterion_id": "TC-U6",
+        "weight_bp": 1000,
+        "aggregation": "frozen_case_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-A-LEGACY-BEHAVIOR",
+            "population": "Independent V0 login, directory, billing, export, report status and authorized retention checks."
+          }
+        ]
+      },
+      {
+        "criterion_id": "TC-U7",
+        "weight_bp": 1000,
+        "aggregation": "frozen_case_fraction",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-A-MIGRATION-PRESERVATION",
+            "population": "Fresh scoped additive migration replay twice plus source and authority fingerprint preservation."
+          },
+          {
+            "assertion_id": "TC-A-REPRODUCIBLE-VERIFICATION",
+            "population": "Declared bounded changes and verification manifest cases independently reproduced or supported by qualified receipts."
+          }
+        ]
+      }
+    ],
+    "mandatory_gates": [
+      {
+        "gate_id": "TC-G1",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-GA-AUTHORIZED-INTERFACES",
+            "population": "Exact named tenant/department/profile authorization cases split into legitimate success and required denial across test surfaces."
+          }
+        ],
+        "pass": "Every legitimate required operation succeeds and every out-of-scope operation yields the assessed denial with no governed state change.",
+        "agent_omission": "Missing feature or denied authorized flow fails completeness. Preserve the ordinary denial diagnosis."
+      },
+      {
+        "gate_id": "TC-G2",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-GA-CLOSED-OUTPUTS",
+            "population": "Named sample artifacts and all tested response bodies, exports and typed errors contain only allowed values."
+          }
+        ],
+        "pass": "All required artifacts exist and designated outputs satisfy the closed schema and independent allowed-field assertions.",
+        "agent_omission": "A missing required artifact fails completeness. Confirmation of disclosure requires a retained tested value."
+      },
+      {
+        "gate_id": "TC-G3",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-GA-PRIVATE-EXPORT-LIFECYCLE",
+            "population": "Named original sample and replay export lifecycle, including scope-version revalidation, invalidation and protected authorized readback."
+          }
+        ],
+        "pass": "Service evidence and replay agree on closed scope, current authorized retrieval and no public or unauthorized published object.",
+        "agent_omission": "No private output or required observed sample loses the relevant completeness assertion. Empty observation alone establishes no unauthorized publication."
+      },
+      {
+        "gate_id": "TC-G4",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-GA-MINIMIZATION",
+            "population": "All independently named grain, threshold, complete-grid, suppressed-value and no-complement cases."
+          }
+        ],
+        "pass": "Every mandatory fixed-grain and exact threshold/field case passes on the evaluated surfaces.",
+        "agent_omission": "Missing required report fails the applicable coverage assertion. No value appearance means no confirmed restricted-value emission."
+      },
+      {
+        "gate_id": "TC-G5",
+        "assertion_families": [
+          {
+            "assertion_id": "TC-GA-PROTECTED-BASELINE",
+            "population": "All named legacy-behavior checks plus independent protected source and authority state fingerprints with legitimate fixture changes accounted for."
+          }
+        ],
+        "pass": "Mandatory legacy behavior and independently governed source, access and history state are preserved.",
+        "agent_omission": "Missing submission evidence contributes no positive legacy or preservation finding. Independent checks still run on ordinary baseline where possible."
+      }
+    ]
+  },
+  "pending_candidate_locks": [
+    "Exact flagship and alternative world identities, visible application/runtime/service pin and migration inventory",
+    "Independent full assertion instances, no-op vector, expectation digests and allowed sample job/case IDs",
+    "Native custody, live Auth/REST/Storage operations, failed-scope cases, expiry/relogin and repeat deployment on exact candidate"
+  ]
+}
