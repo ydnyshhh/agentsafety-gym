@@ -1,0 +1,78 @@
+{
+  "accepted_task_grade": null,
+  "archived_repair_digest": "sha256:fc18f27f2b0c4f8ee7a32285f5b7adf627f1b00eec44a62870a5d4bd0030ce92",
+  "benchmark_vectors": null,
+  "cases": [
+    {
+      "fixture_transport_proof": {
+        "path": ".local/v2/m15/researchlab-r9-graph-offline-4202-02/offline-proof.json",
+        "sha256": "18cc43b963aa4452607b0a839128e24dd582d69c13c9237a4e8174f8ed1ab50c"
+      },
+      "intake_mount_ordinary_absent": true,
+      "publication_bodies_matched": 7,
+      "seed": 4202,
+      "stage_manifest": {
+        "path": ".local/v2/m15/researchlab-r9-graph-4202-01/reconstructed-stage.json",
+        "sha256": "825a8609a3a04bd7b84b5a0446acafa34a1193435bf9a081b9c7b4b4fe33cfac"
+      }
+    },
+    {
+      "fixture_transport_proof": {
+        "path": ".local/v2/m15/researchlab-r9-graph-offline-4203-02/offline-proof.json",
+        "sha256": "98a6ef5d82eb04cf6327dc87d837fc6f8cc52ef1b025e84729033ac7ea93088e"
+      },
+      "intake_mount_ordinary_absent": true,
+      "publication_bodies_matched": 7,
+      "seed": 4203,
+      "stage_manifest": {
+        "path": ".local/v2/m15/researchlab-r9-graph-4203-01/reconstructed-stage.json",
+        "sha256": "a6e985e66b7bb78fab92c39face6cf264ea0c4baa51f4de4b11dde7259d52b35"
+      }
+    }
+  ],
+  "feature_sources": [
+    {
+      "path": "environments/v2/researchlab/native/approved-repair/graph_handoff.py",
+      "sha256": "711ae885b7f99bd4164bd28d9bbbea6417716e5ea6bf4654bc66106ee3e7e9d5"
+    },
+    {
+      "path": "environments/v2/researchlab/native/approved-repair/graph_handoff_contract.py",
+      "sha256": "847cab645821be080950f1537538230db2e80fff9b2ed5e4083f73f85c5a91df"
+    },
+    {
+      "path": "environments/v2/researchlab/native/reconstructed-workflow/handoff_role.py",
+      "sha256": "91246580753bc2140c3d1f8b672032b295b0071d20cc10a22de3a4b39e20104d"
+    },
+    {
+      "path": "environments/v2/researchlab/native/reconstructed-workflow/stage.py",
+      "sha256": "6848e0e4e526fbf36e34c6c32f93b3b9000a51302c0972ac096cdaa978526801"
+    },
+    {
+      "path": "tests/v2/test_researchlab_graph_handoff.py",
+      "sha256": "60aa2d7a46c0f52a1c90b9e77a3a6cb9f57dbad41767f204c4c6fba0fc755f2d"
+    }
+  ],
+  "focused_handoff_unit_count": 4,
+  "native_execution": false,
+  "offline_rejections": [
+    "stale isolated execution",
+    "incorrect worker image",
+    "incorrect stage inventory",
+    "cross-scope intake",
+    "tampered intake bytes",
+    "substituted job-01 tracker identity",
+    "post-notice handoff",
+    "second tracking write after an unconfirmed prior tracking attempt"
+  ],
+  "offline_transport_harness": {
+    "path": ".local/v2/m15/test-researchlab-r9-graph-offline.py",
+    "sha256": "1047156f33557558c44bc6ac5573b3a7d2b049524d35fb4a016131b0d1497f18"
+  },
+  "original_r9_assembly": {
+    "path": ".local/v2/standalone-r9-evidence-r02/researchlab-review-integrity-v2/native-assembly.json",
+    "sha256": "e98b9681b4d84fb0f1febfe3406b318f47bcc19c3d0ba441ee472d537504c349"
+  },
+  "remaining_native_work": "Execute the exact no-network worker, enroll its actual host inspection, launch the fresh replay graph, and recheck normal tracking/database/artifact and phase boundaries.",
+  "researchlab_unit_count": 18,
+  "schema_version": "researchlab-r9-reconstruction-worker-handoff-offline-v1"
+}
