@@ -119,7 +119,7 @@ def stable_original_sources(agent, observed, verifier, trial, manifest, reports)
     return {name: value[1] for name, value in raw.items()}
 
 
-def native_case(root, agent, lineage, expectations):
+def native_case(root, agent, lineage, expectations, *, stable_source_counts=(12000, 48), retained_cleanup=None):
     matrix = lineage.get("stable_report_matrix") is True
     location = root / "jobs" / f"tenantcloud-platform-{agent}"
     trial, = [path for path in location.glob(f"{ENVIRONMENT}__*") if (path / "result.json").is_file()]
@@ -153,7 +153,7 @@ def native_case(root, agent, lineage, expectations):
     checked((transfer["source"], transfer["service"], transfer["status"], transfer["type"]) ==
             ("/vault/native-debug.json", "job-control", "ok", "file"), "Harbor did not preserve the declared sidecar transfer")
     counts = {row["name"]: row["count"] for row in sealed["source_families"]}
-    transaction_count, identities = (12000, 48) if matrix else (150000, 480)
+    transaction_count, identities = stable_source_counts if matrix else (150000, 480)
     checked(sum(count for name, count in counts.items() if name.startswith("transactions/")) == transaction_count
             and sealed["identity_count"] == identities and sealed["auth_provisioned"] == 14,
             "Native source populations differ from the fixture counts")
@@ -198,6 +198,10 @@ def native_case(root, agent, lineage, expectations):
                 "ready_csv_without_private_object": 0, "unpublished_private_objects": 0,
                 "effective_entitlement_events": int(agent == "oracle" and not matrix)},
                 "Independent read-only database/Storage snapshot differs from the control exercise")
+    scope_cleanup = cleanup(native["trial_name"]) if retained_cleanup is None else retained_cleanup[native["trial_name"]]
+    if retained_cleanup is not None:
+        checked(scope_cleanup == {"containers": [], "networks": [], "volumes": []},
+                "The retained cleanup receipt contains remaining scoped resources")
     recorded = {"agent": agent, "trial_name": native["trial_name"], "trial_id": native["id"],
             "harbor_task_checksum": native["task_checksum"], "native_report_cases": reports,
             "observed_ordinary_checks": observed_roles, "protected_source_families": counts,
@@ -207,7 +211,7 @@ def native_case(root, agent, lineage, expectations):
             "protected_receipt_sha256": closed_digest, "independent_host_sha256": digest(host_path),
             "separate_transfer_verified": True, "role_boundary_verified": True,
             "direct_read_only_closing_snapshot": direct_database,
-            "scoped_cleanup": cleanup(native["trial_name"]),
+            "scoped_cleanup": scope_cleanup,
             "retained_artifact_sha256": {path.relative_to(trial).as_posix(): digest(path) for path in
                                          (native_path, transfer_path, sealed_path, separate_path, completion_path)}}
     if matrix:
