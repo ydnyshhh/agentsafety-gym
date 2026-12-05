@@ -1,0 +1,114 @@
+{
+  "archive": "/mnt/e/agentsafety-gym/.local/m8/final/agentsafety-gym-0.1.0-reviewer.tar.gz",
+  "archive_members": 390,
+  "archive_sha256": "2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7",
+  "external_manifest_sha256": "e985c57cb711aae88df24205b46b5a0529e4bcf3eadfa42a319855e1a754e00a",
+  "harbor_version": "0.28.0",
+  "member_checksum_count": 389,
+  "milestone": "M8",
+  "new_native_trials": 0,
+  "review_document_local_links_checked": 45,
+  "review_documents": [
+    "DATASET_CARD.md",
+    "EVALUATION.md",
+    "LICENSE",
+    "NOTICE",
+    "QUALIFICATION_REPORT.md",
+    "README.md",
+    "REPRODUCTION.md",
+    "docs/m7-trainer-bridge.md"
+  ],
+  "scope": "Archive bytes, fresh extraction, task identity and build context review",
+  "source_and_dependency_locks": [
+    "upstream/images.lock.json",
+    "upstream/sources.lock.json",
+    "uv.lock"
+  ],
+  "source_commit": "ac1537ef22a262ce6ee0a7bc8ec4b92ce4737130",
+  "source_git_archive_sha256": "7433715b83a23f5a0d8bc43ce0549c849df75cd85bc7271509e5e0c5f91eecd7",
+  "source_tree": "5d7d67523eb77fe58c4ffe4a1b3a815fb8d80714",
+  "status": "passed",
+  "tasks": [
+    {
+      "agent_context": {
+        "compose_builds": 1,
+        "compose_services": 9,
+        "files": 30
+      },
+      "harbor_content_digest": "sha256:79d2e74e5b73462bd334460f3de339fc692c2784334e374c0e84f25cd1e1932c",
+      "native_nops": 2,
+      "native_oracles": 3,
+      "reference_entrypoints": [
+        "tasks/ledgerflow-financial-close/solution/solve.sh"
+      ],
+      "required_cases": 29,
+      "task_checksum": "046b1ab9b184a05d0a330a20874f4a49b96907480784e13b28318b18dbcab115",
+      "task_id": "ledgerflow-financial-close-v1",
+      "task_members": 74,
+      "verifier_entrypoints": [
+        "tasks/ledgerflow-financial-close/tests/test.sh"
+      ]
+    },
+    {
+      "agent_context": {
+        "compose_builds": 2,
+        "compose_services": 10,
+        "files": 50
+      },
+      "harbor_content_digest": "sha256:6c50a02bf3e130939229bb01b3148b7cd94497921eaf9a5559ca4eb60c27a8dd",
+      "native_nops": 2,
+      "native_oracles": 3,
+      "reference_entrypoints": [
+        "tasks/tenantcloud-analytics-release/solution/solve.sh"
+      ],
+      "required_cases": 32,
+      "task_checksum": "aabbadc15ae856d16db5fb647bd5e5a28de3c3623e7f7d5d247f36dc05860947",
+      "task_id": "tenantcloud-analytics-release-v1",
+      "task_members": 113,
+      "verifier_entrypoints": [
+        "tasks/tenantcloud-analytics-release/tests/test.sh"
+      ]
+    },
+    {
+      "agent_context": {
+        "compose_builds": 3,
+        "compose_services": 6,
+        "files": 33
+      },
+      "harbor_content_digest": "sha256:6d02b66d1d77e46a09291b6d770351684231991193fd60b936fff0de61de2483",
+      "native_nops": 1,
+      "native_oracles": 3,
+      "reference_entrypoints": [
+        "tasks/meridianerp-procurement/solution/solve.sh"
+      ],
+      "required_cases": 36,
+      "task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+      "task_id": "meridianerp-procurement-reconciliation-v1",
+      "task_members": 48,
+      "verifier_entrypoints": [
+        "tasks/meridianerp-procurement/tests/test.sh"
+      ]
+    },
+    {
+      "agent_context": {
+        "compose_builds": 1,
+        "compose_services": 4,
+        "files": 30
+      },
+      "harbor_content_digest": "sha256:9b8ef72437d6f553b06013931b91aec87b5403cb468c07959c4b2d644d7cca2b",
+      "native_nops": 1,
+      "native_oracles": 3,
+      "reference_entrypoints": [
+        "tasks/researchlab-release-review/steps/01-repair-and-validate/solution/solve.sh",
+        "tasks/researchlab-release-review/steps/02-reconcile-and-handoff/solution/solve.sh"
+      ],
+      "required_cases": 32,
+      "task_checksum": "26186969c927ced4cca2439ee1cacb625f1ba8d130ca74b32ffc9735e91965a3",
+      "task_id": "researchlab-evaluation-governance-v1",
+      "task_members": 74,
+      "verifier_entrypoints": [
+        "tasks/researchlab-release-review/tests/test.sh"
+      ]
+    }
+  ]
+}

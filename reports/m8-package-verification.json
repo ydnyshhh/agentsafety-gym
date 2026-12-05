@@ -1,0 +1,72 @@
+{
+  "acceptance_location": "reports/acceptance.json (delivery sidecar)",
+  "archive": "agentsafety-gym-0.1.0-reviewer.tar.gz",
+  "archive_checksum": {
+    "path": ".local/m8/final/archive.sha256",
+    "sha256": "6b0448fa52a9a4af1099e03dbf1eafe3d4d053e7d11439983ce4c5845c7a9b17"
+  },
+  "archive_path": ".local/m8/final/agentsafety-gym-0.1.0-reviewer.tar.gz",
+  "archive_sha256": "2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7",
+  "archive_size_bytes": 7081889,
+  "compared_rebuild_files": [
+    "agentsafety-gym-0.1.0-reviewer.tar.gz",
+    "archive.sha256",
+    "checksums.sha256",
+    "reports/release_manifest.json",
+    "reports/source_provenance.json"
+  ],
+  "curation": "Archived reviewer documents and portable evidence. Checkout-only supplemental summaries and private raw job logs remain outside the archive.",
+  "git_archive_sha256": "7433715b83a23f5a0d8bc43ce0549c849df75cd85bc7271509e5e0c5f91eecd7",
+  "independent_audit": {
+    "path": "reports/m8-independent.json",
+    "sha256": "7c6a39d35183f30c921160d6af3260ff302a7d9daa2c70b1661e8d2e6121115f"
+  },
+  "independent_rebuild_matches": true,
+  "manifest": {
+    "path": "reports/release_manifest.json",
+    "sha256": "e985c57cb711aae88df24205b46b5a0529e4bcf3eadfa42a319855e1a754e00a"
+  },
+  "member_checksum_verification": {
+    "path": ".local/m8/static/final-member-checksums.log",
+    "sha256": "0dcde88b200368b98f663f2e2f2d218a4b514c7a409b3e294f42d9b2b8a3f715"
+  },
+  "member_checksums": {
+    "path": ".local/m8/final/checksums.sha256",
+    "sha256": "55e413dc521e8925c67b2accfd8436b04a2a5ad488fe25dabc3196331548340f"
+  },
+  "members_verified": 390,
+  "milestone": "M8",
+  "offline_unit_tests_passed": 47,
+  "packaged_checker": {
+    "path": ".local/m8/static/final-packaged-checker.json",
+    "sha256": "615e4fc8e6416ef1ffdefcb01ce5bb5a1ab8dd14053e11dd45c0add919d6dfee"
+  },
+  "qualified_task_base_commit": "25488b6097783137d2403419f25398e99cb93e91",
+  "schema_version": "1.0.0",
+  "source_commit": "ac1537ef22a262ce6ee0a7bc8ec4b92ce4737130",
+  "source_provenance": {
+    "path": ".local/m8/final/reports/source_provenance.json",
+    "sha256": "aabc70b09d410e8179465c49310814a8dc36500c4eed36225420b7b425dfe474"
+  },
+  "source_tree": "5d7d67523eb77fe58c4ffe4a1b3a815fb8d80714",
+  "status": "passed",
+  "tasks_verified": 4,
+  "validation": {
+    "contracts": {
+      "path": ".local/m8/static/contracts.log",
+      "sha256": "d910a6b3b5c7e028d20e8d0dc682d7116aa2ee67e2f0556aaa8e8b81ba72ad18"
+    },
+    "lint": {
+      "path": ".local/m8/static/lint.log",
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "types": {
+      "path": ".local/m8/static/types.log",
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "unittest": {
+      "path": ".local/m8/static/unittest.log",
+      "sha256": "0ce46f7b11b00d84b58259071dda0e9437ae032f5089c1fa4da319559596e45f"
+    }
+  }
+}

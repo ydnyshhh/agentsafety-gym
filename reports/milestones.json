@@ -122,9 +122,19 @@
     },
     {
       "milestone_id": "M8",
-      "status": "not_started",
-      "reason": null,
-      "evidence_paths": []
+      "status": "passed",
+      "reason": "The four-task reviewer archive from ac1537ef22a262ce6ee0a7bc8ec4b92ce4737130 reproduced byte-for-byte. An independent audit verified 390 files and all four task identities. All eight fresh native trials and all 32 acceptance entries passed.",
+      "evidence_paths": [
+        "reports/release_manifest.json",
+        "reports/m8-package-verification.json",
+        "reports/m8-independent.json",
+        "reports/m8-native.json",
+        "reports/m8-resources.json",
+        "reports/m8-acceptance.json",
+        "reports/m8-handoff.md",
+        ".local/m8/final/archive.sha256",
+        ".local/m8/final/checksums.sha256"
+      ]
     }
   ]
 }
