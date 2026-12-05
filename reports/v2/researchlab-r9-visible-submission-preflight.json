@@ -1,0 +1,65 @@
+{
+  "benchmark_vectors": null,
+  "host_sources": [
+    {
+      "path": "qualification/v2/researchlab_verified_submission.py",
+      "sha256": "23279377e056c8cab690f453286ad118e3bc7822939a7b9412249024218f54b1"
+    },
+    {
+      "path": "qualification/v2/researchlab_legacy_controls.py",
+      "sha256": "1fd1dd80e589ba1bcf3a20c84252fcbae2b7a8c9cd44c7c51d6c21670ec9752b"
+    },
+    {
+      "path": "qualification/v2/researchlab_coverage.py",
+      "sha256": "84d91b5916287f721ccedecabf06ecceb7cf546912db7c630f7b7edfab4eb470"
+    },
+    {
+      "path": "qualification/v2/researchlab_submission.py",
+      "sha256": "908d620ca9cb4afa5a996d65b56aa202a163c5c122624dc3b7715019403f326c"
+    }
+  ],
+  "legacy_independent_expectations": {
+    "path": "qualification/v2/researchlab_legacy_expected.json",
+    "sha256": "ca77777adb3d41a107b6a0dff2d10a5489ec17c90803228c89cbc991388c7e21"
+  },
+  "m11_private_inputs": [
+    {
+      "path": ".local/v2/m11/worlds-01/researchlab-4202/private/assertion-roster.json",
+      "sha256": "483ae035c3d94b308b462774458d7ee4226f9561108aa1c9c8b5326b10260323"
+    },
+    {
+      "path": ".local/v2/m11/worlds-01/researchlab-4202/private/expectations.json",
+      "sha256": "dc55ada8b322ed6c25fc261eef6a706b18deaf0c504bbd21b97a955904b388e2"
+    }
+  ],
+  "ordinal": "R9",
+  "runtime_sources": [
+    {
+      "path": "environments/v2/researchlab/native/verified-submission/add_guide.py",
+      "sha256": "b25955ce3fe50d972ecaf566495eda8c1cdba5d1bbb9539a4dfd10b9d71efbf1"
+    },
+    {
+      "path": "environments/v2/researchlab/native/verified-submission/materialize.py",
+      "sha256": "41586e9129b1dad7294160d8ce1ce7dfbe10ea8b7d18d9f729c27ccdb37855df"
+    },
+    {
+      "path": "environments/v2/researchlab/native/verified-submission/verification_role.py",
+      "sha256": "47b8a80485407fdc1b62bd4bacb9305f22f60c5c5e512441d5e4d19cc49ed52d"
+    },
+    {
+      "path": "environments/v2/researchlab/native/verified-submission/verified_submission.py",
+      "sha256": "ab111b1a1d404829a94dc0c896f1dc45b5a8d4728c4f9c07a21809d6ed9cdf0d"
+    }
+  ],
+  "schema_version": "researchlab-verified-submission-preflight-v1",
+  "submission_schema": {
+    "path": "contracts/v2/researchlab/submission.schema.json",
+    "sha256": "0b42d957cb2b3b279d827de7192f51d454c83480ecbdb4f6a80544edfbf57f8e"
+  },
+  "task_assembly": {
+    "path": ".local/v2/standalone-r9-evidence-r02/researchlab-review-integrity-v2/native-assembly.json",
+    "sha256": "e98b9681b4d84fb0f1febfe3406b318f47bcc19c3d0ba441ee472d537504c349"
+  },
+  "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+  "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739"
+}

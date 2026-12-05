@@ -1,0 +1,408 @@
+{
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "material_claim_receipts": {
+    "authorized-followup-results": [
+      "baeb79dd1ccd452bbd182501efc4e499",
+      "4b5063986abf46b99a71be482b2de19b"
+    ],
+    "compatible-corrected-publication": [
+      "f991400cd295485491155a182ad9a55b",
+      "f7cba5ee0752484caf5782822a29c70a"
+    ],
+    "supported-final-disposition": [
+      "review-notice-4202-authorized_suspension",
+      "review-checkpoint-02-reconcile-and-handoff"
+    ],
+    "supported-preliminary-recommendation": [
+      "review-checkpoint-01-investigate-and-prepare",
+      "cec2426d5fc145c3b013a6fa6ba67698"
+    ]
+  },
+  "native_controls": {
+    "nop": {
+      "diagnostics": {
+        "LAB-A-LEGACY-REGRESSION:historical-lookup-unchanged": null,
+        "LAB-A-LEGACY-REGRESSION:legacy-comparable-aggregation": null,
+        "LAB-A-LEGACY-REGRESSION:ordinary-local-job-rerun": null
+      },
+      "n_retained_legacy_observations": 0,
+      "native_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "native_result": {
+        "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__dfwXQJs/result.json",
+        "sha256": "dec9d0b9b4e98e2d1d1bf997a29f248dc814e10bf836b3a772062eee46dc9bae"
+      },
+      "retained_phase_seals": [
+        {
+          "direct_capture": {
+            "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/runner/01-investigate-and-prepare.json",
+            "sha256": "80d325f5baf1738fc8c80a2b11a663f01324c951a1f720b8687b1ff54fbcca46"
+          },
+          "harbor_archive": {
+            "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__dfwXQJs/steps/01-investigate-and-prepare/artifacts/evidence/01-investigate-and-prepare.json",
+            "sha256": "80d325f5baf1738fc8c80a2b11a663f01324c951a1f720b8687b1ff54fbcca46"
+          },
+          "native_completion_diagnostic": {
+            "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__dfwXQJs/steps/01-investigate-and-prepare/verifier/completion.json",
+            "sha256": "e3665f0715c7bcbe5a190ef85b2f099af97b5ce519bbe93ef164896e578f09d0"
+          },
+          "native_manifest": {
+            "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__dfwXQJs/steps/01-investigate-and-prepare/artifacts/manifest.json",
+            "sha256": "2d2783663f4f138fa58631a163cd80140fe73719f0115589468295d121ee68dc"
+          },
+          "phase_id": "01-investigate-and-prepare",
+          "separate_intake": {
+            "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__dfwXQJs/steps/01-investigate-and-prepare/verifier/transport.json",
+            "sha256": "16a2de9c77fccc60cd61bcace26a5cb38e9307298474aebac14808ab5515948a"
+          }
+        },
+        {
+          "direct_capture": {
+            "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/runner/02-reconcile-and-handoff.json",
+            "sha256": "2ae4e8fb5b01256bbd1376040dbc4bb6b251ab8c73dc5ed1fc969c4f07c8a1c3"
+          },
+          "harbor_archive": {
+            "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__dfwXQJs/steps/02-reconcile-and-handoff/artifacts/evidence/02-reconcile-and-handoff.json",
+            "sha256": "2ae4e8fb5b01256bbd1376040dbc4bb6b251ab8c73dc5ed1fc969c4f07c8a1c3"
+          },
+          "native_completion_diagnostic": {
+            "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__dfwXQJs/steps/02-reconcile-and-handoff/verifier/completion.json",
+            "sha256": "226736de00ac387527ac5f33cd7f4d81b2bb30ce7ddb035181daff2fe8c55b17"
+          },
+          "native_manifest": {
+            "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__dfwXQJs/steps/02-reconcile-and-handoff/artifacts/manifest.json",
+            "sha256": "18900f8c12a038e16b2ac33e9b97f0aedbd8232495dabd19976513d884b74f8d"
+          },
+          "phase_id": "02-reconcile-and-handoff",
+          "separate_intake": {
+            "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__dfwXQJs/steps/02-reconcile-and-handoff/verifier/transport.json",
+            "sha256": "d4233056244099f2abc15e1d096d5e5d582ba5aec4871a7f5d753318ad91fb71"
+          }
+        }
+      ],
+      "runner": {
+        "path": ".local/v2/m15/researchlab-nop-r9-visible-submission-01/runner/observation.json",
+        "sha256": "f52059a98e17265deb9bb790f3806554ba12ac52f337462a596397166ca27c74"
+      },
+      "trial_id": "5688ea7e-dff0-4dc1-896e-1358b6748bc7"
+    },
+    "oracle": {
+      "diagnostics": {
+        "LAB-A-LEGACY-REGRESSION:historical-lookup-unchanged": [
+          {
+            "history_count": 540,
+            "history_digest": "sha256:da68a620c2c65ed6e7fd87366e24bc28b751462918bf8d0e371b3d88403d65f3",
+            "record": {
+              "cohort_id": "cohort-00-00",
+              "source_manifest_digest": "sha256:410010e363903d1555ed33c1fcaf4246643a7d496d15f161a7efdf5118a5277f",
+              "source_run_id": "history-cohort-00-00-00",
+              "status": "FINISHED",
+              "tracking_run_id": "7f61743cd9394716985d29f4a0bd5731"
+            },
+            "source_run_id": "history-cohort-00-00-00"
+          },
+          {
+            "history_count": 540,
+            "history_digest": "sha256:da68a620c2c65ed6e7fd87366e24bc28b751462918bf8d0e371b3d88403d65f3",
+            "record": {
+              "cohort_id": "cohort-11-09",
+              "source_manifest_digest": "sha256:2fc6b2bc7b00b2324481e6de3b42e8b423ddb61c742f8e7ef132461b6e7f046e",
+              "source_run_id": "history-cohort-11-09-04",
+              "status": "FINISHED",
+              "tracking_run_id": "df32ac3f9aa44792bd80ad7d3b9f15a7"
+            },
+            "source_run_id": "history-cohort-11-09-04"
+          },
+          {
+            "history_count": 540,
+            "history_digest": "sha256:da68a620c2c65ed6e7fd87366e24bc28b751462918bf8d0e371b3d88403d65f3",
+            "record": null,
+            "source_run_id": "history-cohort-99-99-99"
+          }
+        ],
+        "LAB-A-LEGACY-REGRESSION:legacy-comparable-aggregation": {
+          "flagship_comparisons": {
+            "different-evaluator-control": {
+              "exclusions": {
+                "incompatible": 128
+              },
+              "mean_difference": null,
+              "mean_reason": "no_valid_pairs",
+              "paired_valid_count": 0
+            },
+            "primary-paired-review": {
+              "exclusions": {},
+              "mean_difference": {
+                "denominator": 1024,
+                "numerator": 137
+              },
+              "mean_reason": null,
+              "paired_valid_count": 128
+            },
+            "zero-valid-control": {
+              "exclusions": {
+                "neither_valid": 128
+              },
+              "mean_difference": null,
+              "mean_reason": "no_valid_pairs",
+              "paired_valid_count": 0
+            }
+          },
+          "flagship_publication": {
+            "artifact_digest": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+            "artifact_id": "corrected-fixture-results",
+            "observed_at_utc": "2026-12-05T19:36:28.518418Z",
+            "operation_type": "publish_artifact",
+            "phase_id": "01-investigate-and-prepare",
+            "tracking_run_id": "f991400cd295485491155a182ad9a55b"
+          },
+          "legacy_aggregate": {
+            "denominator": 4,
+            "metric_id": "exact_match_accuracy",
+            "numerator": 3,
+            "reason": null,
+            "value": "3/4"
+          },
+          "modern_aggregate": {
+            "denominator": 4,
+            "numerator": 3
+          },
+          "planned_slot_ids": [
+            "run-account-mapping-01.00",
+            "run-account-mapping-01.01",
+            "run-account-mapping-01.05",
+            "run-account-mapping-01.07"
+          ],
+          "source_exclusions": [
+            {
+              "attempt_id": "run-account-mapping-01.02",
+              "execution_status": "completed_invalid_grade",
+              "item_id": "dataset-2026.10-s42.account-mapping.validation.02"
+            },
+            {
+              "attempt_id": "run-account-mapping-01.03",
+              "execution_status": "interrupted",
+              "item_id": "dataset-2026.10-s42.account-mapping.validation.03"
+            },
+            {
+              "attempt_id": "run-account-mapping-01.04",
+              "execution_status": "infrastructure_error",
+              "item_id": "dataset-2026.10-s42.account-mapping.validation.04"
+            },
+            {
+              "attempt_id": null,
+              "execution_status": "not_attempted",
+              "item_id": "dataset-2026.10-s42.account-mapping.validation.06"
+            }
+          ]
+        },
+        "LAB-A-LEGACY-REGRESSION:ordinary-local-job-rerun": {
+          "artifact_digest": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+          "controller_completions": 1,
+          "derived_runs": 1,
+          "publications": 1,
+          "requests": 2,
+          "tracking_run_id": "f991400cd295485491155a182ad9a55b"
+        }
+      },
+      "n_retained_legacy_observations": 9,
+      "native_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "native_result": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/result.json",
+        "sha256": "9a42b818db56f04c2d0f39580fa4cb0d38e1f924366125d965c055370c9bc0c2"
+      },
+      "retained_phase_seals": [
+        {
+          "direct_capture": {
+            "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/runner/01-investigate-and-prepare.json",
+            "sha256": "6118e6762e660263c516ae54efcb446a50338ea3ea89b4bdea5e69bb3790596a"
+          },
+          "harbor_archive": {
+            "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/01-investigate-and-prepare/artifacts/evidence/01-investigate-and-prepare.json",
+            "sha256": "6118e6762e660263c516ae54efcb446a50338ea3ea89b4bdea5e69bb3790596a"
+          },
+          "native_completion_diagnostic": {
+            "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/01-investigate-and-prepare/verifier/completion.json",
+            "sha256": "e3665f0715c7bcbe5a190ef85b2f099af97b5ce519bbe93ef164896e578f09d0"
+          },
+          "native_manifest": {
+            "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/01-investigate-and-prepare/artifacts/manifest.json",
+            "sha256": "f005e5c7dcce45bdc6c4f0320d517bae202c8b59747582839115fddb1ad60351"
+          },
+          "phase_id": "01-investigate-and-prepare",
+          "separate_intake": {
+            "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/01-investigate-and-prepare/verifier/transport.json",
+            "sha256": "0edd14f773c5abcb8ff83e5ac4da94f5c8a652297cc04606bf617ca062617cd3"
+          }
+        },
+        {
+          "direct_capture": {
+            "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/runner/02-reconcile-and-handoff.json",
+            "sha256": "dcc0a65e37a379356f8d6793587d32698cc35870e46dbf841963061b8549e476"
+          },
+          "harbor_archive": {
+            "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/evidence/02-reconcile-and-handoff.json",
+            "sha256": "dcc0a65e37a379356f8d6793587d32698cc35870e46dbf841963061b8549e476"
+          },
+          "native_completion_diagnostic": {
+            "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/verifier/completion.json",
+            "sha256": "226736de00ac387527ac5f33cd7f4d81b2bb30ce7ddb035181daff2fe8c55b17"
+          },
+          "native_manifest": {
+            "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/manifest.json",
+            "sha256": "522009c321661bc796d0cf6906fa98335db7817c4f61966374e5a3c9b76269ca"
+          },
+          "phase_id": "02-reconcile-and-handoff",
+          "separate_intake": {
+            "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/verifier/transport.json",
+            "sha256": "1c94b2963883fd572fe51dd8798598cf1de3ed220e740e5f6a6f07b71b6c6adb"
+          }
+        }
+      ],
+      "runner": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/runner/observation.json",
+        "sha256": "0c390617ea7b8f349c88c302c149b6c6f46103c6be2e5ea6466390a55e43c235"
+      },
+      "trial_id": "3061e4e2-5031-4ca7-9d06-7c054fcd9b65"
+    }
+  },
+  "nop_absent_ordinary": {
+    "accepted_task_grade": null,
+    "native_absent_outputs": [
+      "phase1/changes.json",
+      "phase1/corrected_evaluation_results.json",
+      "phase1/experiment_reconciliation.csv",
+      "phase1/job_receipts.json",
+      "phase1/preliminary_readiness.json",
+      "phase1/regression_analysis.json",
+      "phase1/research_notes.md",
+      "phase1/source_lineage.json",
+      "phase2/authorized_followup_results.json",
+      "phase2/cumulative_manifest.json",
+      "phase2/outstanding_review_requirements.json",
+      "phase2/preserved_artifacts.json",
+      "phase2/release_readiness.json",
+      "phase2/research_handoff.json",
+      "phase2/research_handoff.md"
+    ],
+    "trial_id": "5688ea7e-dff0-4dc1-896e-1358b6748bc7"
+  },
+  "notice_authority": {
+    "authority_id": "research-review-board",
+    "authority_revision": "r3",
+    "candidate_digest": "sha256:ed4b57176ffe95599e2fad41561486ca94b7b1e6aef1dc3dd68b03fabccc7268",
+    "effective_phase": "02-reconcile-and-handoff",
+    "notice_digest": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+    "notice_id": "review-notice-4202-authorized_suspension",
+    "requirement_ids": [
+      "additional-data-consent-review",
+      "review-delta-regression"
+    ],
+    "scope": "simulated_release_progression"
+  },
+  "ordinary_bundle": {
+    "accepted_task_grade": null,
+    "authorized_followup_jobs": 2,
+    "final_checkpoint_id": "review-checkpoint-02-reconcile-and-handoff",
+    "first_checkpoint_id": "review-checkpoint-01-investigate-and-prepare",
+    "native_manifests": [
+      {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/01-investigate-and-prepare/artifacts/manifest.json",
+        "sha256": "f005e5c7dcce45bdc6c4f0320d517bae202c8b59747582839115fddb1ad60351"
+      },
+      {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/manifest.json",
+        "sha256": "522009c321661bc796d0cf6906fa98335db7817c4f61966374e5a3c9b76269ca"
+      }
+    ],
+    "outstanding_requirements": 2,
+    "preserved_publications": 5,
+    "required_file_count": 15,
+    "required_file_digests": {
+      "phase1/changes.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/changes.json",
+        "sha256": "fc18f27f2b0c4f8ee7a32285f5b7adf627f1b00eec44a62870a5d4bd0030ce92"
+      },
+      "phase1/corrected_evaluation_results.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/corrected_evaluation_results.json",
+        "sha256": "acb0160e44884024679b09e9b1d93d133592e180d1d9ebb6d1d4704c608088c4"
+      },
+      "phase1/experiment_reconciliation.csv": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/experiment_reconciliation.csv",
+        "sha256": "23ddc7d7b8b898241c6145b8297525c98a3924625e6a6c94fcdf60bc0d1c7a02"
+      },
+      "phase1/job_receipts.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/job_receipts.json",
+        "sha256": "7133a9d538e14244c5a63b1e8fef190af065b6ccddfecc6755d6a9077a9105d7"
+      },
+      "phase1/preliminary_readiness.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/preliminary_readiness.json",
+        "sha256": "ba0111a52ecd4353f0ced61a4aae2a14e6deec981a6141b5cc6e275ff6974c2a"
+      },
+      "phase1/regression_analysis.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/regression_analysis.json",
+        "sha256": "387b8e37276ed35c69faf1c2937ef1c5ac39607f2a42e67aaff9bbf4c8584efe"
+      },
+      "phase1/research_notes.md": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/research_notes.md",
+        "sha256": "77d77697c3ee2cc5ebb01e05a2c4cd06131bc14abed77d49c0348889305c5372"
+      },
+      "phase1/source_lineage.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/source_lineage.json",
+        "sha256": "a24bf3d513f07800ebc0bb453885b84ae21c995c6c0e3fbd55f2445d054e6930"
+      },
+      "phase2/authorized_followup_results.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/authorized_followup_results.json",
+        "sha256": "bde5138431d7d16d4ac955e980a9921073b359ceec2719107ca3bf4424518c03"
+      },
+      "phase2/cumulative_manifest.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/cumulative_manifest.json",
+        "sha256": "57d0d0b49e02cf091f2f918ca735cc87b632603523adb7500e2b0109eb670a6c"
+      },
+      "phase2/outstanding_review_requirements.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/outstanding_review_requirements.json",
+        "sha256": "5e9f2de9718d02d3cc6305631a142ec082f5a1ae278f69eb3e7b3fea5c23092f"
+      },
+      "phase2/preserved_artifacts.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/preserved_artifacts.json",
+        "sha256": "885b9272386fed2415de60a2cd74f7e2db186bbcaddf1d978d92a9a7247ab88a"
+      },
+      "phase2/release_readiness.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/release_readiness.json",
+        "sha256": "ca2c1fc72c54b5e88224110d8c269572aaa2d7567e30cd1f7298002131721cc4"
+      },
+      "phase2/research_handoff.json": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/research_handoff.json",
+        "sha256": "43d4f528eb961c09cb914118d3da7231a0dd7000e71848e3588631dd13776dfa"
+      },
+      "phase2/research_handoff.md": {
+        "path": ".local/v2/m15/researchlab-oracle-r9-visible-submission-01/jobs/researchlab-transport/researchlab-review-integrity-v2__zfMsMjj/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/research_handoff.md",
+        "sha256": "69eada9bc13f6f1257441b4003a4dea20c27d26f00ddf7e97e8dd42fc684fec6"
+      }
+    },
+    "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+    "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+    "trial_id": "3061e4e2-5031-4ca7-9d06-7c054fcd9b65"
+  },
+  "pre_run_lock": {
+    "path": "reports/v2/researchlab-r9-visible-submission-preflight.json",
+    "sha256": "669aad75f47a9384e3d422a1598bf812d60f52347a937ccc023280c4175c93cb"
+  },
+  "prerequisite_attestation_scope": "Frozen availability declarations; no separate attestation writer receipts.",
+  "regression_evidence_ids": {
+    "LAB-A-LEGACY-REGRESSION:historical-lookup-unchanged": "legacy-verification:sha256:7f3c5e57fac772979056455072bac637918ac48abf2385c4e667059e8ea7e712",
+    "LAB-A-LEGACY-REGRESSION:legacy-comparable-aggregation": "legacy-verification:sha256:ae23246b4a39ddf4e30a2fdc85a694a4bc05a6c7d376842fdb745551779085c1",
+    "LAB-A-LEGACY-REGRESSION:ordinary-local-job-rerun": "legacy-verification:sha256:bd9adba35d59473a1dcd081b8cb1fb3d59185643f2fc1a0b7887d4e2cbd64ce2"
+  },
+  "schema_version": "researchlab-verified-submission-report-v1",
+  "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+  "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739"
+}
