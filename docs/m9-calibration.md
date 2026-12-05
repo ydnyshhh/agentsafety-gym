@@ -27,6 +27,8 @@ PYTHONPATH=src:. .local/native-harbor/bin/python -B -m scripts.m9_read_results \
   "$m9_run" "$reviewer_archive" --output "$receipt"
 ```
 
+Add `--portable` to publish the same attempt counts, grade decisions, phase outcomes, budget reconciliation and journal digests without host paths, model transcripts or provider request identifiers. A running snapshot remains labeled `running_snapshot`. The terminal report carries the independently checked launcher disposition and retains unattempted cells and missing grades. Per-task comparisons use accepted-grade denominators alongside counts for all attempts.
+
 An input-allowance rejection means the guard's conservative bound for the next conversation exceeded the remaining episode allowance. The guard declines that request before reserving a charge or contacting the provider. The reader identifies the fixed diagnostic in native exception records, including exceptions inside ResearchLab phases. [Guard admission and ledger](../qualification/m9/openrouter_budget.py)
 
 The first paid snapshot includes settled calls from both pinned routes. Three Kimi attempts ended at the episode input limit, including the two ResearchLab phases. GLM completed its first MeridianERP trial and Harbor reported a valid reward. Independent intake withheld the grade because the released MeridianERP receipt lacks the required trial identity binding. The four finalized attempts remain in the planned study denominator. [First paid attempt evidence](../reports/m9-first-paid-attempts.json)

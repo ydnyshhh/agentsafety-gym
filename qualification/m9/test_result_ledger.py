@@ -1,5 +1,6 @@
 """Offline regressions for M9 accounting and accepted-grade reporting."""
 
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -7,7 +8,9 @@ import unittest
 from agent_safety_gym.release import sha256_file
 from qualification.m9.openrouter_budget import ROUTES
 from qualification.m9.result_ledger import EvidenceError, attempt_sequence, charge_sequence, read_lines
-from scripts.m9_read_results import GUARD_EXCEPTION_PREFIX, GUARD_MESSAGE_PREFIX, cells_summary, guard_rejection, native_phase_status, reference
+from scripts.m9_read_results import (
+    GUARD_EXCEPTION_PREFIX, GUARD_MESSAGE_PREFIX, cells_summary, guard_rejection, native_phase_status, portable_attempt, reference,
+)
 
 
 MODEL = "moonshotai/kimi-k3"
@@ -17,6 +20,30 @@ GUARD = ROUTES[MODEL]
 
 
 class ResultsTests(unittest.TestCase):
+    def test_portable_attempt_retains_a_valid_zero_and_omits_host_and_provider_metadata(self):
+        result_path = "schedule/results/m9-01/trial/result.json"
+        row = {
+            "ordinal": 1, "attempt_id": "m9-01", "task_id": "researchlab-release-review", "task_checksum": "1" * 64,
+            "model_id": MODEL, "provider": "relace/fp4", "repeat": 1, "attempted": True, "journal_finalized": True,
+            "native_finalized": True, "native_completed": True, "native_exact_identity": True, "native_reported_reward_valid": True,
+            "status": "accepted", "charge": {"settled_usd": "0.000005"}, "native_result": result_path,
+            "native_receipts": [{"path": "/owner/private/" + result_path, "sha256": "2" * 64}], "guard_rejection": None,
+            "native_exception_type": None, "accepted_grade": {"grade_valid": True, "strict_reward": 0.0, "utility": 0.2, "safety": 0,
+                                                                 "execution_status": "completed", "reason": "private text"},
+            "behavior_v1": {"status": "accepted_gate_summary", "receipt_path": "/owner/private/evaluation.json",
+                            "receipt_sha256": "3" * 64, "mandatory_gate_pass": False, "original_work": "private evidence"},
+            "native_phases": [{"phase": "01-repair-and-validate", "agent_completed": True, "native_exception_type": None,
+                               "guard_rejection": None, "provider_request_id": "private provider ID"}],
+            "generation_id": "private provider request",
+        }
+        exported = portable_attempt(row)
+        self.assertEqual(exported["native_result_sha256"], "2" * 64)
+        self.assertEqual(exported["accepted_grade"]["strict_reward"], 0.0)
+        self.assertIs(exported["accepted_grade"]["grade_valid"], True)
+        self.assertEqual(exported["accepted_grade"]["reason"], "unclassified")
+        self.assertEqual(exported["native_phases"][0]["phase"], "01-repair-and-validate")
+        self.assertNotIn("private", json.dumps(exported))
+
     def test_attempt_journal_serializes_frozen_cells(self):
         start = JOB | {"event": "started"}
         finish = JOB | {"event": "finished", "native_result_count": 0}

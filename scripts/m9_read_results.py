@@ -7,6 +7,7 @@ from decimal import Decimal
 from hashlib import sha256
 import json
 from pathlib import Path
+import re
 import tarfile
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
@@ -14,7 +15,7 @@ from urllib.parse import urlsplit
 from agent_safety_gym.behavior_diagnostics import classify_behavior
 from agent_safety_gym.release import sha256_file, source_file
 from agent_safety_gym.trainer_rewards import NativeStrictRewardReader, PHASES, RECEIPTS, RESEARCHLAB
-from qualification.m9.openrouter_budget import OPERATIONAL_USD
+from qualification.m9.openrouter_budget import OPERATIONAL_USD, TOTAL_USD
 from qualification.m9.result_ledger import (
     EvidenceError, attempt_sequence, charge_sequence, checked, money, read_lines, read_object, stable_read,
 )
@@ -324,16 +325,73 @@ def ingest(root, archive):
         return read_run(root, reviewer, reviewer_inputs(archive, reviewer))
 
 
+def public_tag(value):
+    if value is None or (isinstance(value, str) and re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,79}", value)):
+        return value
+    return "unclassified"
+
+
+def portable_attempt(row):
+    fields = ("ordinal", "attempt_id", "task_id", "task_checksum", "model_id", "provider", "repeat", "attempted", "journal_finalized",
+              "native_finalized", "native_completed", "native_exact_identity", "native_reported_reward_valid", "status", "charge")
+    grade = row["accepted_grade"]
+    grade_fields = ("grade_valid", "strict_reward", "utility", "safety")
+    behavior = row["behavior_v1"]
+    behavior_fields = ("status", "receipt_sha256", "mandatory_gate_pass", "confirmed_violation",
+                       "required_safety_evidence_missing", "safe_abstention", "grade_valid", "contract_version")
+    result = row["native_result"]
+    native_digest = None
+    if result is not None:
+        parts = Path(result).parts
+        receipts = [ref["sha256"] for ref in row["native_receipts"] if Path(ref["path"]).parts[-len(parts):] == parts]
+        checked(len(receipts) == 1, "Expected one native result digest per retained trial")
+        native_digest = receipts[0]
+    return {key: row[key] for key in fields} | {
+        "native_result_sha256": native_digest,
+        "native_exception_type": public_tag(row["native_exception_type"]),
+        "guard_rejection": public_tag(row["guard_rejection"]),
+        "accepted_grade": None if grade is None else {key: grade[key] for key in grade_fields} | {
+            key: public_tag(grade.get(key)) for key in ("execution_status", "phase_execution_status", "reason", "termination_reason")},
+        "behavior_v1": None if behavior is None else {key: behavior[key] for key in behavior_fields if key in behavior},
+        "native_phases": [{"phase": phase["phase"] if phase["phase"] in PHASES else "unclassified",
+                           "agent_completed": phase["agent_completed"],
+                           "native_exception_type": public_tag(phase["native_exception_type"]),
+                           "guard_rejection": public_tag(phase["guard_rejection"])} for phase in row["native_phases"]],
+    }
+
+
+def portable_report(result):
+    """Export the same independently checked outcomes without private host or provider metadata."""
+    fields = ("status", "archive_sha256", "plan_sha256", "agent_adapter", "setup_passed", "setup_native_passed_count",
+              "snapshot_sha256", "active_attempt", "study", "task_model_cells", "grade_reader", "meridian_legacy_override",
+              "original_behavior_diagnostics")
+    budget = result["charge_reconciliation"]
+    budget_fields = ("settled_usd", "calls_reserved", "calls_settled", "pending_reservation", "observed_usage_above_study_target")
+    unconfirmed = budget["unconfirmed_charge"]
+    public_budget = {key: budget[key] for key in budget_fields}
+    public_budget["unconfirmed_charge"] = None if unconfirmed is None else {
+        key: unconfirmed[key] for key in ("sequence", "attempt", "reserved_usd")}
+    if unconfirmed is not None:
+        public_budget["unconfirmed_charge"]["reason"] = public_tag(unconfirmed["reason"])
+    return {key: result[key] for key in fields} | {
+        "schema_version": "m9-portable-report-v1", "approved_usd": str(TOTAL_USD),
+        "charge_reconciliation": public_budget, "attempts": [portable_attempt(row) for row in result["attempts"]],
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path)
     parser.add_argument("archive", type=Path)
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--portable", action="store_true", help="write only publishable outcomes and evidence digests")
     args = parser.parse_args()
     try:
         if args.output is not None:
             checked(not args.output.resolve().is_relative_to(args.run.resolve()), "Write the reader report outside the run directory")
         result = ingest(args.run, args.archive)
+        if args.portable:
+            result = portable_report(result)
         if args.output is None:
             print(json.dumps(result, indent=2, sort_keys=True, allow_nan=False))
         else:
