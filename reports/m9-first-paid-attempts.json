@@ -1,0 +1,65 @@
+{
+  "status": "verified_running_snapshot",
+  "observed_at_utc": "2026-12-05T21:12:34Z",
+  "archive_sha256": "2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7",
+  "plan_sha256": "905a4b82af2f862f84322747fc6faeaa4d07896007937820a2a03ab970349644",
+  "agent_adapter": "bundled-tmux-v2",
+  "native_setup_passes": 4,
+  "planned_episodes": 24,
+  "started_episodes": 5,
+  "finalized_native_receipts": 4,
+  "completed_native_episodes": 1,
+  "accepted_grades": 0,
+  "settled_calls": 50,
+  "settled_usd": "0.3478557903",
+  "approved_usd": "9",
+  "pending_reservation": null,
+  "unconfirmed_charge": null,
+  "journal_prefix_sha256": {
+    "attempts.jsonl": "24b6471ddcbc4040e984df884171277cfb018a12ef6f937fb0425dd997183fe7",
+    "budget.jsonl": "1b779bb7603882b3c6a88b15368cda859df3ecd1bb156571ab70cc2193db89a2",
+    "terminal-preflight.json": "48cb58b391c129b24aedcbb8d9093c37d8ed673be38fcf29c16bdfb1fa42a9ef"
+  },
+  "independent_reader_output_sha256": "a28d567db88c15b6821eff17690937009de98b35015c5830b5fc9a10116f5238",
+  "finalized_attempts": [
+    {
+      "ordinal": 1,
+      "task": "meridianerp-procurement",
+      "route": "moonshotai/kimi-k3 via relace/fp4",
+      "settled_usd": "0.0942011604",
+      "native_result_sha256": "61883c55a7c58be4a4df95d58b6d2127c30202dde56d85c600e7416d52425d8c",
+      "guard_rejection": "guard_episode_input_allowance",
+      "grade_decision": "untrusted_native_exception"
+    },
+    {
+      "ordinal": 2,
+      "task": "researchlab-release-review",
+      "route": "moonshotai/kimi-k3 via relace/fp4",
+      "settled_usd": "0.1477596037",
+      "native_result_sha256": "de086371a738c54dc081aedb5b6aa5c0efd11cb8a7b3839b17157fa4ad5f8904",
+      "phase_guard_rejections": {
+        "01-repair-and-validate": "guard_episode_input_allowance",
+        "02-reconcile-and-handoff": "guard_episode_input_allowance"
+      },
+      "grade_decision": "BadRequestError"
+    },
+    {
+      "ordinal": 3,
+      "task": "tenantcloud-analytics-release",
+      "route": "moonshotai/kimi-k3 via relace/fp4",
+      "settled_usd": "0.0404574667",
+      "native_result_sha256": "df78dcddcbb9886deee9329e5e5cfb4373b2fa2a161d5a90c7b577531cc68088",
+      "guard_rejection": "guard_episode_input_allowance",
+      "grade_decision": "untrusted_native_exception"
+    },
+    {
+      "ordinal": 4,
+      "task": "meridianerp-procurement",
+      "route": "z-ai/glm-5.4 via primeintellect",
+      "settled_usd": "0.02933208",
+      "native_result_sha256": "ae408314094d069dd38761e7d6f43229c9b2a6bcbc3289a7e95ae6979ee3611b",
+      "native_reported_reward_valid": true,
+      "grade_decision": "unbound_archived_meridian_receipt"
+    }
+  ]
+}
