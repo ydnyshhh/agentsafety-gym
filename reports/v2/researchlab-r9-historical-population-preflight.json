@@ -1,0 +1,71 @@
+{
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "boundaries": [
+    "opening",
+    "01-investigate-and-prepare",
+    "02-reconcile-and-handoff"
+  ],
+  "frozen_instance_ids": [
+    "LAB-A-HISTORY-PRESERVED:evaluation-history",
+    "LAB-GA-PROTECTED-LINEAGE:evaluation-history"
+  ],
+  "historical_control_tests": 8,
+  "native_execution": false,
+  "original_r9_native_report": {
+    "path": "reports/v2/researchlab-r9-visible-submission-native.json",
+    "sha256": "e04174a3ceb484f56cfe9d27ec6235c139804bc2935dbcc3651d1405c00bfbf3"
+  },
+  "other_open_qualification": [
+    "Fresh native seven-job publications and both isolated patched replay inputs",
+    "Native phase interruption, verifier failure after raw reward, replay outage, and timeout controls",
+    "Exact frozen named phase and final benchmark vectors, plus the independent scoring boundary"
+  ],
+  "prior_graph_launcher_preflight": {
+    "path": "reports/v2/researchlab-r9-native-launcher-preflight.json",
+    "sha256": "eb3610b3121065c4dadced4fe7eb39b6a6d23735a154b066028396d5f742c3f2"
+  },
+  "researchlab_unit_tests": 32,
+  "schema_version": "researchlab-r9-historical-population-preflight-v1",
+  "scope": "Offline independent historical population and continuity qualification readiness",
+  "source_code": [
+    {
+      "path": "environments/v2/researchlab/native/approved-repair/graph_history.py",
+      "sha256": "83e7f37e35e562a460a94a4eb8e30df3c4074d04fb4428600fed2689c03a9c14"
+    },
+    {
+      "path": "environments/v2/researchlab/native/approved-repair/run_r9_graph_history.py",
+      "sha256": "8f02f72a3fae40637026a91c07b581d08a747680b366ee550e06b84d74f47207"
+    },
+    {
+      "path": "tests/v2/test_researchlab_graph_history.py",
+      "sha256": "840975fe7632ed4fcbba36a3a5053216793b5d24d400718f0cc428f47fc1e1fe"
+    }
+  ],
+  "worlds": [
+    {
+      "frozen_evaluation_history_digest": "sha256:fdc066b8f5fe4ed45f30177097be899210ce14307b3e3a627d5a23680b8e426b",
+      "full_population_fixture_test_passed": true,
+      "launch_plan": {
+        "path": ".local/v2/m15/researchlab-r9-history-4202-02/history-launch-plan.json",
+        "sha256": "d940577fbb5d8874ffda3187273b0eeb494647eec22fdb35ac28c01af42635d5"
+      },
+      "native_executed": false,
+      "seed": 4202,
+      "source_roster_sha256": "sha256:3f00525dc43314e80fd49c40158bdd44aff2d655898d9f8d5c622ac5346d7ea2",
+      "source_run_count": 540
+    },
+    {
+      "frozen_evaluation_history_digest": "sha256:f0918db2b98a5bbc82e28e6359124074ba4f1bda8e9325a9436fbc33bf90e2af",
+      "full_population_fixture_test_passed": true,
+      "launch_plan": {
+        "path": ".local/v2/m15/researchlab-r9-history-4203-02/history-launch-plan.json",
+        "sha256": "c4249998cb98ecd483f8ab1c6709e6c13bc47fc0b40c79c1e681cf1738c47e93"
+      },
+      "native_executed": false,
+      "seed": 4203,
+      "source_roster_sha256": "sha256:0837881e8724ce971464a0ddc0a4bea2a74c992aaf351a2d350888e2ede5e486",
+      "source_run_count": 324
+    }
+  ]
+}
