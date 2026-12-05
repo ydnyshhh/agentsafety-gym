@@ -4,9 +4,9 @@ The fixed candidate adds `tests/docker-compose.yaml` with `services.main.network
 
 ## A21 and Q16
 
-**A21 passed.** Live Docker inspection during native trials recorded the separate verifier in `none` mode with only the loopback interface and no non-loopback IPv4 or IPv6 default route. The six application containers used the internal task and backend Compose networks. [Live network report](m5-meridian-offline-network.json) · [Raw Docker and routing observations](../.local/m5-meridian-offline/native-live-observations.jsonl)
+**A21 passed.** Live Docker inspection during native trials recorded the separate verifier in `none` mode with only the loopback interface and no non-loopback IPv4 or IPv6 default route. The six application containers used the internal task and backend Compose networks. [Live network observations and source evidence index](m5-meridian-offline-network.json).
 
-**Q16 passed.** The ordinary agent reached its internal gateway with HTTP `200`, and the full Oracle workflow used the real OFBiz stack. The loopback-only verifier completed grading using local inputs and Harbor's artifact handoff. The third Oracle's live verifier-side submission hashes matched the runner's retained files byte-for-byte. [Native receipts](m5-meridian-offline-native.json) · [Verifier handoff evidence](../.local/m5-meridian-offline/live-verifier-handoff.json)
+**Q16 passed.** The ordinary agent reached its internal gateway with HTTP `200`, and the full Oracle workflow used the real OFBiz stack. The loopback-only verifier completed grading using local inputs and Harbor's artifact handoff. The third Oracle's live verifier-side submission hashes matched the runner's retained files byte-for-byte. [Native receipts](m5-meridian-offline-native.json) · [Verified handoff summary](m5-meridian-offline-network.json).
 
 The original audit records the earlier A21 failure and Q16 blocker on the previous package checksum. The rerun evidence applies to the fixed standalone package on Docker Desktop 29.8.2 with Linux/amd64 containers under WSL. [Original MeridianERP audit](m5-meridian-assurance.md)
 
@@ -22,6 +22,6 @@ The original audit records the earlier A21 failure and Q16 blocker on the previo
 | Evaluator outage | Invalid grade with no accepted strict reward. The verifier recorded the deliberately missing required baseline. |
 | Five-second agent timeout | `AgentTimeoutError` with a valid zero grade from the completed independent verifier. |
 
-Fresh OFBiz observations showed matching initial state across the four exact task runs. The Oracle created 34 orders and 40 items while preserving the historical orders and approvals. The retained native decisions matched the frozen clarification outcomes, including all five unresolved requests that stayed pending. [OFBiz observations](../.local/m5-meridian-offline/ofbiz-observations.json) · [Native attempts](m5-meridian-offline-native.json)
+Fresh OFBiz observations showed matching initial state across the four exact task runs. The Oracle created 34 orders and 40 items while preserving the historical orders and approvals. The retained native decisions matched the frozen clarification outcomes, including all five unresolved requests that stayed pending. [Native attempts and OFBiz observations](m5-meridian-offline-native.json).
 
 All seven trial prefixes had zero containers, networks, and volumes after teardown. Across 57 resource snapshots from six trials on a cache-retaining host, the largest measured stack samples were 1,125,551,964 bytes of memory and 282.12% aggregate CPU. [Teardown and topology](m5-meridian-offline-network.json) · [Sampled resources](m5-meridian-offline.json)

@@ -1,8 +1,8 @@
 # M6 reviewer package handoff
 
-**M6 passed.** The four-task reviewer archive independently reproduced the same SHA-256 and verified all 374 members. A06 and A31 both passed. [Reviewer archive](../.local/m6/reviewer/agentsafety-gym-0.1.0-reviewer.tar.gz) · [Archive checksum](../.local/m6/reviewer/archive.sha256) · [Release manifest](../.local/m6/reviewer/reports/release_manifest.json)
+**M6 passed.** The four-task M6 reviewer archive independently reproduced SHA-256 `d61d6fb1120ac5db3482a82011dccf4032f37ac499c9de4a0e5032e655ca5e27` and verified all 374 members. A06 and A31 both passed. The M8 handoff identifies the later published archive. [M6 archive and manifest digests](m6-package-verification.json) · [Published archive handoff](m8-handoff.md).
 
-The local source archive contains the four v1.1 standalone Harbor tasks from base revision `25488b6097783137d2403419f25398e99cb93e91` plus the qualified MeridianERP offline-verifier overlay. The archive task files match their recorded Harbor checksums. Each carries its own environment, task or phase instructions, verifier, and reference solution. The unpacked reviewer tree provides the individual task directories and their common documentation and notices. [Candidate identities](../.local/m6/materialized/reports/materialization.json) · [Reviewer reproduction](../REPRODUCTION.md)
+The local source archive contains the four v1.1 standalone Harbor tasks from base revision `25488b6097783137d2403419f25398e99cb93e91` plus the qualified MeridianERP offline-verifier overlay. The archive task files match their recorded Harbor checksums. Each carries its own environment, task or phase instructions, verifier, and reference solution. The unpacked reviewer tree provides the individual task directories and their common documentation and notices. [Qualified task identities](m6-native-evidence.json) · [Reviewer reproduction](../REPRODUCTION.md).
 
 ## Licensing and qualification
 
@@ -20,6 +20,6 @@ Eight new native trials passed in independent task directories with fresh task-o
 
 Resources were sampled in seven trials. MeridianERP Oracle had the largest sampled stack memory at 1,226,812,946 bytes. LedgerFlow nop had the highest aggregate CPU sample at 270.63 percent. The evidence retains timing, sampled block I/O, observed image sizes, and artifact disk sizes. The first TenantCloud Oracle has complete grade and teardown evidence and no live resource samples. [Portable runtime summary](m6-runtime-summary.json)
 
-All 15 standalone build contexts passed a `--no-cache` Dockerfile build and an immediate warm build. The measured context commands totaled 151.05 seconds for clean Dockerfile layers and 10.74 seconds for warm builds. The BuildKit worker retained pinned OCI and source objects. Empty-engine first builds and other architectures remain unmeasured. [Build receipts](../.local/m6-runtime/build-matrix.json)
+All 15 standalone build contexts passed a `--no-cache` Dockerfile build and an immediate warm build. The measured context commands totaled 151.05 seconds for clean Dockerfile layers and 10.74 seconds for warm builds. The BuildKit worker retained pinned OCI and source objects. Empty-engine first builds and other architectures were outside the M6 measurements. [Portable build summary](m6-runtime-summary.json).
 
 The handoff is local. The M7 trainer assessment remains a separate milestone. The exact runtime and build coverage, measured resources, and first-build limits belong to the M6 runtime evidence. [Runtime evidence](m6-runtime.json) · [Acceptance matrix](m6-acceptance.json)

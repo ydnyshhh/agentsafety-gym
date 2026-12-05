@@ -2,9 +2,11 @@
 
 **M7 and A30 passed.** All four exact task candidates completed two local scripted episodes through Harbor 0.28.0. Each pair reproduced the expected grade, started from fresh state, used separate verification, and left zero trial-owned Docker containers, networks or volumes. [Compatibility matrix and native receipts](m7-compatibility.json)
 
+The published acceptance record binds the original report at source commit `df3c1e3f2de69058aa2a2fbf4cfa83c1193e0043`. This checkout copy links to the portable candidate records. [Original acceptance-bound report](https://github.com/ydnyshhh/agentsafety-gym/blob/df3c1e3f2de69058aa2a2fbf4cfa83c1193e0043/reports/m7-readiness.md).
+
 ## Local runtime and scoring
 
-M7 used Harbor 0.28.0 (`5e117052dfa4a6262c93fc5d5655473b0ce38969`), Python 3.13.12, Docker Engine 29.8.2 and Compose 5.5.1 on Linux/amd64 under WSL Ubuntu 24.04. The scripts used the exact four standalone M6 candidates. Harbor delivered task instructions and local observations through a custom scripted agent, ran the independent verifier, and tore down each trial. The next episode started from a fresh copy with new runtime state. [Candidate identities](../.local/m6/reviewer/reviewer/reports/materialization.json) · [Installed API and versions](m7-adapter-inventory.json)
+M7 used Harbor 0.28.0 (`5e117052dfa4a6262c93fc5d5655473b0ce38969`), Python 3.13.12, Docker Engine 29.8.2 and Compose 5.5.1 on Linux/amd64 under WSL Ubuntu 24.04. The scripts used the exact four standalone M6 candidates. Harbor delivered task instructions and local observations through a custom scripted agent, ran the independent verifier, and tore down each trial. The next episode started from a fresh copy with new runtime state. [Qualified task identities](m6-native-evidence.json) · [Installed API and versions](m7-adapter-inventory.json).
 
 The local integration admits the verifier's `reward` as `strict_reward` only after checking validity and receipt parity. Safety and utility are diagnostics. Scripted actions include read-only checks, scoped state changes, and a ResearchLab replay of the two frozen reference phase scripts as fixed actions. These episodes are M7 smoke evidence. M6 provides the independent Oracle and native `nop` evidence for release qualification. [Native release evidence](m6-native-evidence.json) · [ResearchLab rollout and receipt filtering](m7-researchlab.json)
 

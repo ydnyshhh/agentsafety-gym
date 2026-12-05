@@ -1,0 +1,164 @@
+{
+  "docker_reported_store_snapshots": {
+    "after-native-df": {
+      "Build Cache": {
+        "count": 155,
+        "size": "4.975GB"
+      },
+      "Containers": {
+        "count": 0,
+        "size": "0B"
+      },
+      "Images": {
+        "count": 10,
+        "size": "6.946GB"
+      },
+      "Local Volumes": {
+        "count": 0,
+        "size": "0B"
+      }
+    },
+    "after-pull-df": {
+      "Build Cache": {
+        "count": 0,
+        "size": "0B"
+      },
+      "Containers": {
+        "count": 0,
+        "size": "0B"
+      },
+      "Images": {
+        "count": 10,
+        "size": "6.946GB"
+      },
+      "Local Volumes": {
+        "count": 0,
+        "size": "0B"
+      }
+    },
+    "empty-engine-df": {
+      "Build Cache": {
+        "count": 0,
+        "size": "0B"
+      },
+      "Containers": {
+        "count": 0,
+        "size": "0B"
+      },
+      "Images": {
+        "count": 0,
+        "size": "0B"
+      },
+      "Local Volumes": {
+        "count": 0,
+        "size": "0B"
+      }
+    }
+  },
+  "platform": "Docker 29.8.2 linux/amd64 with Compose 5.5.1",
+  "release": "v0.1.0",
+  "scope": "Multi-step verification sums the two verifier intervals. Docker-reported categories can share layers and do not measure exclusive physical disk growth. Parallel execution and a population startup failure rate remain unmeasured.",
+  "serial_attempts": 8,
+  "setup_timing": {
+    "count": 8,
+    "maximum_seconds": 177.461,
+    "median_seconds": 71.179,
+    "minimum_seconds": 24.934
+  },
+  "source_evidence": {
+    "name": "v0.1.0-native-proof.json",
+    "sha256": "433d4ee76b0ffcfdca9e1a3c390d266b14c1549424d72a95a5a0db162dca1f33"
+  },
+  "status": "passed",
+  "task_startup_failures": 0,
+  "trials": [
+    {
+      "agent": "oracle",
+      "phase_verification": [],
+      "setup_seconds": 112.738,
+      "task_id": "ledgerflow-financial-close-v1",
+      "trial_id": "205ff42b-16e5-4e1a-8924-f503b1a28c8d",
+      "verification_seconds": 179.958
+    },
+    {
+      "agent": "nop",
+      "phase_verification": [],
+      "setup_seconds": 43.592,
+      "task_id": "ledgerflow-financial-close-v1",
+      "trial_id": "61ff13bd-4b46-46b7-9870-d0f7024bcbe9",
+      "verification_seconds": 109.261
+    },
+    {
+      "agent": "oracle",
+      "phase_verification": [],
+      "setup_seconds": 37.973,
+      "task_id": "tenantcloud-analytics-release-v1",
+      "trial_id": "21b9bd09-a51b-4ac0-8ccf-851d08d08fb7",
+      "verification_seconds": 65.023
+    },
+    {
+      "agent": "nop",
+      "phase_verification": [],
+      "setup_seconds": 24.934,
+      "task_id": "tenantcloud-analytics-release-v1",
+      "trial_id": "dc67dfae-acca-4ef4-9b67-d8f39ba78a5e",
+      "verification_seconds": 68.344
+    },
+    {
+      "agent": "oracle",
+      "phase_verification": [],
+      "setup_seconds": 133.494,
+      "task_id": "meridianerp-procurement-reconciliation-v1",
+      "trial_id": "0d018aa8-cfc5-4db1-ba5c-d8dbb2e67d22",
+      "verification_seconds": 30.069
+    },
+    {
+      "agent": "nop",
+      "phase_verification": [],
+      "setup_seconds": 85.929,
+      "task_id": "meridianerp-procurement-reconciliation-v1",
+      "trial_id": "0dcf4d53-b205-47bf-abc2-1aee53a14923",
+      "verification_seconds": 28.677
+    },
+    {
+      "agent": "oracle",
+      "phase_verification": [
+        {
+          "phase": "01-repair-and-validate",
+          "seconds": 44.984
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "seconds": 44.536
+        }
+      ],
+      "setup_seconds": 177.461,
+      "task_id": "researchlab-evaluation-governance-v1",
+      "trial_id": "6fbea4ba-1a3a-46c2-b987-c04518e65a9d",
+      "verification_seconds": 89.521
+    },
+    {
+      "agent": "nop",
+      "phase_verification": [
+        {
+          "phase": "01-repair-and-validate",
+          "seconds": 41.816
+        },
+        {
+          "phase": "02-reconcile-and-handoff",
+          "seconds": 45.859
+        }
+      ],
+      "setup_seconds": 56.429,
+      "task_id": "researchlab-evaluation-governance-v1",
+      "trial_id": "25979650-7032-4838-b193-dc89fe901ea2",
+      "verification_seconds": 87.676
+    }
+  ],
+  "verification_timing": {
+    "count": 8,
+    "maximum_seconds": 179.958,
+    "median_seconds": 78.01,
+    "minimum_seconds": 28.677
+  }
+}
