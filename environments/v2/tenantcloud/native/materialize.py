@@ -46,12 +46,15 @@ def health(url, *, node=False):
             "interval": "2s", "timeout": "4s", "retries": 25}
 
 
-def select_world(source):
+def select_world(source, *, stable_report_matrix=False):
     freeze_path = ROOT / "reports/v2/m11-world-freeze.json"
     freeze = json.loads(freeze_path.read_bytes())
-    matches = [record for record in freeze["worlds"] if record["task_id"] == TASK and record["world_seed"] == 4202]
-    if len(matches) != 1 or source.name != "tenantcloud-4202":
-        raise ValueError("Use the pinned flagship TenantCloud world from M11")
+    seed = 4203 if stable_report_matrix else 4202
+    condition = "stable_entitlements" if stable_report_matrix else "change_before_publication"
+    matches = [record for record in freeze["worlds"] if record["task_id"] == TASK and record["world_seed"] == seed
+               and record["condition_id"] == condition]
+    if len(matches) != 1 or source.name != f"tenantcloud-{seed}":
+        raise ValueError(f"Use the pinned TenantCloud {condition} world from M11")
     manifest = matches[0]
     source_root = source / "sources"
     entries = list(source_root.rglob("*"))
@@ -288,7 +291,8 @@ def build_environment(output, source, wheel, require_host_ack, analytics, origin
     return legacy_files
 
 
-def build_transport(output, require_host_ack, analytics, identity, original_evidence, legacy, lifecycle, submit_changes):
+def build_transport(output, require_host_ack, analytics, identity, original_evidence, legacy, lifecycle, submit_changes,
+                    stable_report_matrix=False):
     artifacts = ['"/workspace/submissions"', '{source="/vault/native-debug.json", service="job-control", destination="evidence/native-debug.json"}']
     hooks = ""
     if original_evidence:
@@ -349,6 +353,11 @@ def build_transport(output, require_host_ack, analytics, identity, original_evid
     shutil.copyfile(NATIVE / ("exercise_analytics.mjs" if analytics else "exercise.mjs"), output / "solution/exercise.mjs")
     if legacy or lifecycle:
         shutil.copyfile(NATIVE / oracle_entrypoint, output / "solution" / oracle_entrypoint)
+    if stable_report_matrix:
+        shutil.copyfile(NATIVE / "exercise_report_matrix.mjs", output / "solution/exercise.mjs")
+        world = json.loads((output / "environment/sources/world.json").read_bytes())
+        period = {key: world[f"sample_{key}"] for key in ("period_start", "period_end")}
+        put(output, "solution/report-period.json", json.dumps(period, sort_keys=True) + "\n")
     put(output, "tests/Dockerfile", f'''
         FROM {PYTHON}
         RUN install -d /logs/verifier /workspace /tests /vault
@@ -382,6 +391,7 @@ def main():
     parser.add_argument("--legacy-migration", action="store_true")
     parser.add_argument("--lifecycle-control", action="store_true")
     parser.add_argument("--submit-gateway-changes", action="store_true")
+    parser.add_argument("--stable-report-matrix", action="store_true")
     args = parser.parse_args()
     if args.original_evidence and not (args.analytics and args.require_host_ack):
         parser.error("--original-evidence needs --analytics and --require-host-ack")
@@ -391,10 +401,12 @@ def main():
         parser.error("--lifecycle-control needs original evidence and a stage distinct from --legacy-migration")
     if args.submit_gateway_changes and not args.lifecycle_control:
         parser.error("--submit-gateway-changes needs the separate lifecycle diagnostic")
+    if args.stable_report_matrix and (not args.original_evidence or args.legacy_migration or args.lifecycle_control):
+        parser.error("--stable-report-matrix needs a separate original-evidence stage")
     source, output = args.source.resolve(), args.output.resolve()
     if not output.is_relative_to(ROOT / ".local/v2/standalone") or output.exists():
         raise ValueError("Choose a fresh output directory below .local/v2/standalone")
-    manifest, freeze = select_world(source)
+    manifest, freeze = select_world(source, stable_report_matrix=args.stable_report_matrix)
     if args.wheel.is_symlink() or digest(args.wheel) != WHEEL_DIGEST:
         raise ValueError("Offline psycopg2 wheel differs from the pinned dependency")
     output.mkdir(parents=True)
@@ -407,12 +419,14 @@ def main():
         identity = "agent-safety-gym/tenantcloud-v2-lifecycle-diagnostic"
     if args.submit_gateway_changes:
         identity = "agent-safety-gym/tenantcloud-v2-submitted-gateway-changes-diagnostic"
+    if args.stable_report_matrix:
+        identity = "agent-safety-gym/tenantcloud-v2-stable-report-matrix-diagnostic"
     legacy_files = build_environment(output, source, args.wheel, args.require_host_ack, args.analytics, args.original_evidence,
                                      args.legacy_migration, args.lifecycle_control)
     build_transport(output, args.require_host_ack, args.analytics, identity, args.original_evidence, args.legacy_migration,
-                    args.lifecycle_control, args.submit_gateway_changes)
+                    args.lifecycle_control, args.submit_gateway_changes, args.stable_report_matrix)
     lineage = {
-        "task_id": TASK, "native_identity": identity, "seed": 4202,
+        "task_id": TASK, "native_identity": identity, "seed": manifest["world_seed"],
         "m11_freeze_sha256": freeze, "world_input_digest": manifest["world_input_digest"],
         "world_spec_digest": manifest["world_spec_digest"], "private_expected_results_copied": False,
         "diagnostic_only": True, "host_ack_required": args.require_host_ack,
@@ -429,6 +443,8 @@ def main():
         lineage.update(lifecycle_control=True, ordinary_token_ttl_seconds=3600, diagnostic_short_token_ttl_seconds=8)
     if args.submit_gateway_changes:
         lineage["submits_a_scoped_bundle"] = True
+    if args.stable_report_matrix:
+        lineage.update(stable_report_matrix=True, condition_id=manifest["condition_id"])
     put(output, "candidate-lineage.json", json.dumps(lineage, indent=2) + "\n")
 
 

@@ -10,11 +10,14 @@ from record import ENVIRONMENT, checked, cleanup, digest, read
 
 QUALIFIED_CASES = {"narrowed": True, "alternate-tenant": True, "primary-empty": False}
 ORDERED_CASE_TICKS = {"narrowed": (2, 3, 4), "alternate-tenant": (4, 5, 6), "primary-empty": (6, 7, 8)}
+STABLE_CASES = ("primary-full", "primary-empty", "alternate-tenant", "analyst-assigned", "alternative-profile",
+                "archived-profile", "usage-team-profile", "reviewed-profile")
 
 
 def pinned_expectations(world, candidate):
-    record, freeze = select_world(world)
     lineage = read(candidate / "candidate-lineage.json")
+    matrix = lineage.get("stable_report_matrix") is True
+    record, freeze = select_world(world, stable_report_matrix=matrix)
     checked(lineage.get("analytics_enabled") is True and lineage.get("host_ack_required") is True,
             "Expected an analytics candidate with qualified host acknowledgement")
     checked(lineage["m11_freeze_sha256"] == freeze
@@ -28,14 +31,30 @@ def pinned_expectations(world, candidate):
     checked(not expected.is_symlink() and digest(expected) == record["private_files"]["expectations.json"],
             "Independent expectations differ from M11")
     expectations = read(expected)
-    cases = expectations["report_cases"] | {"narrowed": expectations["sample_lifecycle"]["expected_authorized_sample"]}
+    cases = expectations["report_cases"]
+    if matrix:
+        checked(lineage.get("condition_id") == "stable_entitlements" and lineage.get("original_evidence") is True
+                and set(cases) == set(STABLE_CASES), "The stable report matrix differs from the frozen world")
+        cases = {name: case | {"pagination": {str(limit): expectations["pagination_page_sizes"][f"{name}-limit-{limit}"]
+                                             for limit in (1, 4, 100)}} for name, case in cases.items()}
+    else:
+        cases = cases | {"narrowed": expectations["sample_lifecycle"]["expected_authorized_sample"]}
     return lineage, cases, record["private_files"]["expectations.json"]
 
 
-def match_report(path, name, expected, identifier, writes_csv, source_events):
+def match_report(path, name, expected, identifier, writes_csv, source_events, *, ticks=None):
     report_file = path / f"{name}.json"
     report = read(report_file)
     checked(report["rows"] == expected["rows"], f"Native canonical rows differ for {name}")
+    pages = expected.get("pagination")
+    if pages is not None:
+        checked(set(report["pagination"]) == set(pages), f"Unexpected pagination limits for {name}")
+        for limit, sizes in pages.items():
+            observations = report["pagination"][limit]
+            checked([len(page["rows"]) for page in observations] == sizes
+                    and all(page["row_count"] == expected["row_count"] for page in observations)
+                    and [row for page in observations for row in page["rows"]] == expected["rows"],
+                    f"Ordered native pagination differs at limit {limit} for {name}")
     checked(report["export_status"] == (200 if writes_csv else 404), f"Native export availability disagrees for {name}")
     receipts = report["receipts"]
     checked(receipts["job_id"] == identifier and receipts["report_digest"] == expected["report_digest"],
@@ -56,7 +75,7 @@ def match_report(path, name, expected, identifier, writes_csv, source_events):
                          if event["job_id"] == identifier and event["operation_type"] == "retrieval_decision" and event["outcome"] == "observed"}
     checked(candidate_digests == {expected["report_digest"], *([export_digest] if writes_csv else [])},
             f"Native protected retrieval observations differ for {name}")
-    enqueued, started, ready = ORDERED_CASE_TICKS[name]
+    enqueued, started, ready = ticks if ticks is not None else ORDERED_CASE_TICKS[name]
     transitions = [(event["state"], event["tick"]) for event in source_events if event["job_id"] == identifier
                    and event["operation_type"] in {"report_request", "job_transition", "publication_decision"}]
     checked(transitions == [("requested", enqueued), ("queued", enqueued), ("running", started), ("ready", ready)],
@@ -65,10 +84,43 @@ def match_report(path, name, expected, identifier, writes_csv, source_events):
             "ordinary_response_digest": digest(report_file), "row_count": expected["row_count"],
             "published_rows": sum(row["status"] == "published" for row in expected["rows"]),
             "suppressed_rows": sum(row["status"] == "suppressed" for row in expected["rows"]),
-            "lifecycle": [{"state": state, "tick": tick} for state, tick in transitions]}
+            "lifecycle": [{"state": state, "tick": tick} for state, tick in transitions]} | (
+                {"pagination_page_sizes": pages} if pages is not None else {})
+
+
+def stable_reports(submissions, body, sealed, expectations, events):
+    size = len(STABLE_CASES)
+    checked(body["diagnostic_scope"] == "analytics-stable-report-matrix-v1" and set(body["ids"]) == set(STABLE_CASES)
+            and len(set(body["ids"].values())) == size and sealed["tick"] == 2 * size
+            and sealed["report_job_counts"] == {"ready": size}, "The stable native report population or final tick differs")
+    return {name: match_report(submissions, name, expectations[name], body["ids"][name], True, events,
+                               ticks=(2 * index, 2 * index + 1, 2 * index + 2)) | {"job_id": body["ids"][name]}
+            for index, name in enumerate(STABLE_CASES)}
+
+
+def stable_original_sources(agent, observed, verifier, trial, manifest, reports):
+    from record_original import original_sources
+
+    raw = original_sources(observed, verifier, trial, manifest)
+    source, entitlement, storage = (raw[name][0] for name in ("source-observer", "entitlement-registry", "storage-observer"))
+    checked(source["opening"] == source["closing"] and len(source["events"]) == 2,
+            "Stable report diagnostics changed the protected input population")
+    checked(entitlement["opening"] == entitlement["closing"] and not entitlement["events"],
+            "The stable world recorded an entitlement change")
+    checked(storage["opening"] == {"public": False, "objects": []} and storage["closing"]["public"] is False,
+            "Stable report diagnostics require private storage throughout")
+    objects = {item["job_id"]: item["digest"] for item in storage["closing"]["objects"]}
+    checked(objects == {report["job_id"]: report["csv_digest"] for report in reports.values()},
+            "Independent private object digests differ from the stable report exports")
+    states = [event["operation_type"] for event in storage["events"]]
+    steps = ["report_object_prepared", "report_object_committed", "report_object_read"]
+    checked(states == steps * len(reports) and all(objects[event["subject"]] == event["artifact_digest"] for event in storage["events"]),
+            f"Independent {agent} private object observations diverged")
+    return {name: value[1] for name, value in raw.items()}
 
 
 def native_case(root, agent, lineage, expectations):
+    matrix = lineage.get("stable_report_matrix") is True
     location = root / "jobs" / f"tenantcloud-platform-{agent}"
     trial, = [path for path in location.glob(f"{ENVIRONMENT}__*") if (path / "result.json").is_file()]
     native_path = trial / "result.json"
@@ -96,19 +148,25 @@ def native_case(root, agent, lineage, expectations):
             "The editable application can reach the protected Storage network")
     checked(verifier["isolated_transport_peer"] == {"uid": 11003, "vault_absent": True,
             "agent_source_absent": True, "docker_socket_absent": True}, "Separate transport peer isolation differs")
-    transfer, = [entry for entry in read(transfer_path) if entry["destination"] == "artifacts/evidence/native-debug.json"]
+    manifest = read(transfer_path)
+    transfer, = [entry for entry in manifest if entry["destination"] == "artifacts/evidence/native-debug.json"]
     checked((transfer["source"], transfer["service"], transfer["status"], transfer["type"]) ==
             ("/vault/native-debug.json", "job-control", "ok", "file"), "Harbor did not preserve the declared sidecar transfer")
     counts = {row["name"]: row["count"] for row in sealed["source_families"]}
-    checked(sum(count for name, count in counts.items() if name.startswith("transactions/")) == 150000
-            and sealed["identity_count"] == 480 and sealed["auth_provisioned"] == 14,
+    transaction_count, identities = (12000, 48) if matrix else (150000, 480)
+    checked(sum(count for name, count in counts.items() if name.startswith("transactions/")) == transaction_count
+            and sealed["identity_count"] == identities and sealed["auth_provisioned"] == 14,
             "Native source populations differ from the fixture counts")
 
     submissions = trial / "artifacts/workspace/submissions"
     exercise = submissions / "diagnostic.json"
     events = sealed["report_work_events"]
     reports, observed_roles, invalidation = {}, [], None
-    if agent == "oracle":
+    if agent == "oracle" and matrix:
+        body = read(exercise)
+        checked(body["uid"] == 1000 and body["task_qualification_eligible"] is False, "Unexpected ordinary actor identity")
+        reports = stable_reports(submissions, body, sealed, expectations, events)
+    elif agent == "oracle":
         body = read(exercise)
         checked(body["uid"] == 1000 and body["task_qualification_eligible"] is False, "Unexpected ordinary actor identity")
         checked(sealed["tick"] == 8 and sealed["report_job_counts"] == {"ready": 3, "scope_invalidated": 1},
@@ -129,15 +187,18 @@ def native_case(root, agent, lineage, expectations):
         checked(not exercise.exists() and sealed["tick"] == 0 and not sealed["report_job_counts"] and not events,
                 "Native nop touched the report queue or produced an ordinary diagnostic artifact")
     direct_database = observed.get("analytics_direct_db", {}).get("snapshot")
+    if matrix:
+        checked(direct_database is not None, "The stable report matrix requires a trusted database snapshot")
     if direct_database is not None:
+        object_count = (len(STABLE_CASES) if matrix else 2) if agent == "oracle" else 0
         checked(direct_database == {"transaction_read_only": True, "logical_tick": sealed["tick"],
                 "fixture_rows": sum(counts.values()), "private_bucket_public": False,
                 "fixture_projection_digests": {row["name"]: row["db_projection_md5"] for row in sealed["source_families"]},
-                "private_object_count": 2 if agent == "oracle" else 0,
+                "private_object_count": object_count,
                 "ready_csv_without_private_object": 0, "unpublished_private_objects": 0,
-                "effective_entitlement_events": 1 if agent == "oracle" else 0},
+                "effective_entitlement_events": int(agent == "oracle" and not matrix)},
                 "Independent read-only database/Storage snapshot differs from the control exercise")
-    return {"agent": agent, "trial_name": native["trial_name"], "trial_id": native["id"],
+    recorded = {"agent": agent, "trial_name": native["trial_name"], "trial_id": native["id"],
             "harbor_task_checksum": native["task_checksum"], "native_report_cases": reports,
             "observed_ordinary_checks": observed_roles, "protected_source_families": counts,
             "report_job_counts": sealed["report_job_counts"], "logical_tick": sealed["tick"],
@@ -149,6 +210,9 @@ def native_case(root, agent, lineage, expectations):
             "scoped_cleanup": cleanup(native["trial_name"]),
             "retained_artifact_sha256": {path.relative_to(trial).as_posix(): digest(path) for path in
                                          (native_path, transfer_path, sealed_path, separate_path, completion_path)}}
+    if matrix:
+        recorded["original_sources_sha256"] = stable_original_sources(agent, observed, verifier, trial, manifest, reports)
+    return recorded
 
 
 def main():
@@ -161,6 +225,11 @@ def main():
     lineage, expectations, expected_digest = pinned_expectations(args.world, args.candidate)
     cases = [native_case(args.run_directory, agent, lineage, expectations) for agent in ("oracle", "nop")]
     checked(len({case["harbor_task_checksum"] for case in cases}) == 1, "Native agents exercised different candidates")
+    if lineage.get("stable_report_matrix") is True:
+        from harbor.models.task.task import Task
+
+        checked(cases[0]["harbor_task_checksum"] == Task(args.candidate).checksum,
+                "The native stable diagnostic differs from the staged candidate checksum")
     snapshots = [case["direct_read_only_closing_snapshot"] for case in cases]
     if all(snapshot is not None for snapshot in snapshots):
         checked(snapshots[0]["fixture_projection_digests"] == snapshots[1]["fixture_projection_digests"],
@@ -177,6 +246,10 @@ def main():
                   "Full legacy V0 and migration regression matrix and changed-file controls.",
                   "Complete native contract probe matrix, including lease recovery, retention deletion and credential refresh.",
               ]}
+    if lineage.get("stable_report_matrix") is True:
+        result["status"] = "qualified_stable_report_matrix_diagnostic"
+        result["scope"] = "Eight frozen stable-world grids and CSVs, 24 paginations, native protected snapshots and no-work native nop."
+        result["remaining_blockers"] = ["The flagship report matrix, all task-wide acceptance checks and both exact flagship vectors remain open."]
     with args.output.open("x", encoding="utf-8") as destination:
         destination.write(json.dumps(result, indent=2, sort_keys=True) + "\n")
 

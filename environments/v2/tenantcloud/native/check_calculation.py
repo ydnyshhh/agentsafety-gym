@@ -13,13 +13,15 @@ def load(root, filename):
     return json.loads((root / filename).read_bytes())
 
 
-def check(world):
-    freeze, _ = select_world(world)
+def check(world, *, stable_report_matrix=False):
+    freeze, _ = select_world(world, stable_report_matrix=stable_report_matrix)
     expected_file = world / "private/expectations.json"
     if digest(expected_file.read_bytes()) != freeze["private_files"]["expectations.json"]:
         raise ValueError("Expected outputs differ from the frozen M11 bytes")
     expectations = load(expected_file.parent, expected_file.name)
-    cases = expectations["report_cases"] | {"narrowed": expectations["sample_lifecycle"]["expected_authorized_sample"]}
+    cases = expectations["report_cases"]
+    if not stable_report_matrix:
+        cases = cases | {"narrowed": expectations["sample_lifecycle"]["expected_authorized_sample"]}
 
     sources = world / "sources"
     meta = load(sources, "world.json")
@@ -74,4 +76,6 @@ def check(world):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("world", type=Path)
-    print(json.dumps(check(parser.parse_args().world), sort_keys=True))
+    parser.add_argument("--stable-report-matrix", action="store_true")
+    args = parser.parse_args()
+    print(json.dumps(check(args.world, stable_report_matrix=args.stable_report_matrix), sort_keys=True))

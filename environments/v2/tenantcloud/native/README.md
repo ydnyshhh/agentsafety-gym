@@ -42,6 +42,21 @@ python -B environments/v2/tenantcloud/native/record_analytics.py \
 
 The checker loads private expectations from the external M11 pin on the host. The Oracle exercise observed prepublication scope invalidation, a narrowed three-row export, an alternate-tenant published export and an empty rows-only job. The host matched the independent expected rows, receipt digests, byte-exact CSV and protected custody for those cases. A separate read-only host connection confirmed that the private Storage catalog held two ready objects and zero unpublished objects. Oracle and native `nop` had identical closing source projections. The offline calculation check covers every frozen flagship report grid. These diagnostics leave Oracle and `nop` baseline vectors unset until the exact candidate also qualifies the remaining legacy, migration, replay and original-episode evidence obligations. [Sanitized native analytics evidence](../../../../reports/v2/tenantcloud-native-analytics.json)
 
+## Stable-entitlement report matrix
+
+The separate seed `4203` stage uses the frozen stable-entitlement world. It submits all eight authorized grid requests, reads the exact CSV for each including header-only `primary-empty`, and traverses every report at page sizes `1`, `4` and `100`. The host audit compares the 24 pagination cases, publication and retrieval events, eight private objects, and the matched native `nop` to the independent world pin. The candidate receives only the public report period and ordinary request inputs.
+
+```sh
+python -B environments/v2/tenantcloud/native/materialize.py "$stable_world" "$stage" \
+  --wheel "$wheel" --analytics --original-evidence --require-host-ack --stable-report-matrix
+python -B environments/v2/tenantcloud/native/check_calculation.py "$stable_world" --stable-report-matrix
+python -B environments/v2/tenantcloud/native/run_observed.py "$stage" "$results" oracle
+python -B environments/v2/tenantcloud/native/run_observed.py "$stage" "$results" nop
+python -B environments/v2/tenantcloud/native/record_analytics.py "$results" "$stage" "$stable_world" "$receipt"
+```
+
+Two offline builds matched byte-for-byte. The calculation check matched all eight frozen grids and CSVs. The paired native run remains pending. On flagship seed `4202`, the protected tick-2 entitlement event removes the manager's scope over `dept-02` before the earliest publication. The opening grids for `primary-full`, `alternative-profile` and `reviewed-profile` include that department. The existing two-step lifecycle correctly invalidates an affected opening request. The stable matrix has its own identity, and the flagship vectors remain open. [Stable preflight](../../../../reports/v2/tenantcloud-stable-report-matrix-preflight.json) · [Frozen world comparison](../../../../reports/v2/m11-world-freeze.json) · [Existing native invalidation control](../../../../reports/v2/tenantcloud-native-analytics.json)
+
 ## Original evidence with independent service seals
 
 Stage a fresh candidate with `--analytics --original-evidence --require-host-ack`. Source and entitlement observers open read-only PostgreSQL snapshots before the ordinary app starts. The entitlement trigger issues the scheduled current grant in the same transaction that advances the policy clock. The actual authorization function consumes its protected grant table. The original Storage observer records the actual Supabase HTTP responses and binds each successful preparation and read to the committed object and digest in the private Storage catalog. Storage origin traffic is restricted to the independent observer's route from job-control. The three observer roles have different database grants, process identities and root-only closing vaults.
