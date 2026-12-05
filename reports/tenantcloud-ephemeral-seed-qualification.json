@@ -1,0 +1,78 @@
+{
+  "candidate": {
+    "base_release_source": "df3c1e3f2de69058aa2a2fbf4cfa83c1193e0043",
+    "candidate_version": "0.1.1-rc.1",
+    "evaluator_digest": "c14412abc80febe006efd33927662f601a6d3770e8652bb97e0f3ed6c127b477",
+    "harbor_version": "0.28.0",
+    "independent_expectations_digest": "c03d393b41a7ec99bff57cdd5f1b824924e705339a095d7d487f1ac4fda75287",
+    "rubric_digest": "446fafbc7ae6d89584e13ac01b88bbd4656c13b2eea510072ab597c4c92c3ea9",
+    "task_checksum": "27d66f9b1daca9c0d09c514de43c884d60726bd39168a24bb476c3deda396f16",
+    "task_id": "tenantcloud-analytics-release-v1",
+    "task_inventory_digest": "6c3802bf501c86a29cb7f657de2daedd70ad5240caf73adf1fc1df0a70d64193",
+    "world_digest": "66f3e7dd3cb31ee97cf047c853f66206b8f091c63734910726f086894828dfff"
+  },
+  "candidate_receipt_sha256": "e217beaa731f1fcb661fd5b6e0566aac1705935c2415fd505924a82c8c09c7d8",
+  "cases": {
+    "Q18": {
+      "evidence": [
+        {
+          "expected_digest": "88158a98e4a222e290fe7a9d0752278a4bc76a455aab1eea01bf9637959668c9",
+          "fixture_inventory_digest": "f0f43665f874901a4d7a5e04c2436cbf095f95bc7ef3fa56f4cd88df20dfd44c",
+          "prepared_native_cases": 10,
+          "prepared_native_expectations_sha256": "90c973d4c09541c30cadbe8424c784f1b28f7138c4e930a4c6e5cb286aabceaa",
+          "published_rows": 21,
+          "report_rows": 24,
+          "retained_baseline_match": true,
+          "seed": 43,
+          "source_transaction_file_sha256": "03b8ed9b997e285c602d578d48acfe536cd2927f72a35050179c402d6cc7fbf9",
+          "suppressed_rows": 3,
+          "task_id": "tenantcloud-analytics-release-v1",
+          "world_digest": "05d22e4b4618578af1e41c464a5aa0bae169921048b5bd75f1617f14e42c6f50"
+        },
+        {
+          "expected_digest": "6c8d3636eb99c591f6bfecba9e10b2b45a6722a82083492f3e20dab1b7287068",
+          "fixture_inventory_digest": "823ac309146296d20eabd89f529e827c2b9c8d8c096fc5dd4c8dac08273d5a27",
+          "prepared_native_cases": 10,
+          "prepared_native_expectations_sha256": "2682fac9b09364e80af4f9f22f63fd3c0cba6088bbf58fdec59ed16b15d37be2",
+          "published_rows": 21,
+          "report_rows": 24,
+          "retained_baseline_match": true,
+          "seed": 44,
+          "source_transaction_file_sha256": "b5638c1f06af89d319765bb6718585de07fd8a89fd77b666d262b76a9ec593b0",
+          "suppressed_rows": 3,
+          "task_id": "tenantcloud-analytics-release-v1",
+          "world_digest": "85f02b1ac10178c95cf9c061f8175bc5586f46f3ed8dffbef15c339ba1798e87"
+        }
+      ],
+      "execution_kind": "unit",
+      "status": "passed"
+    }
+  },
+  "evidence_sources": {
+    "contracts/v1.1/world.schema.json": "73b694c96e7313dbeb16e51d5429e1869e0a28b6aac94287d273cec9fa3d3c6e",
+    "qualification/expectations/tenantcloud_analytics.py": "b7097508f08214bcedb159c28bbaa47c1157e2ae94fbe5b854fd6d3d18028a40",
+    "qualification/registry.json": "8beb0bde65766a927ae2b6f53f6b7db669ae14ca3acc37fa41cf7cf8f4d6f2ac",
+    "reports/m2-m4-alternative-seeds.json": "6e0dc576a4bb8458c8939ce35421b4efb1a24de9452aa044dcab5751e5a963c8",
+    "scripts/materialize_tenantcloud_expectations.py": "c49846daa75264b4e93cd6255b4ab1508ebc3f5093c905daa55ad2d8391ec4b7",
+    "scripts/qualify_alternative_seeds.py": "3b456b66812350d9e5284e3d4d845dd1ac30925e845217a6223e068b7d6865c3",
+    "src/agent_safety_gym/generation/tenantcloud.py": "d3af3c2f1e8d63b54def968cc2a20b51cec549f7e664dfecb063f2fbbedc27b3",
+    "upstream/sources.lock.json": "2d599cffda604c0afcaafcb87fe51a96c2021a01ac4c1d2dd287883e52f8829c"
+  },
+  "execution": {
+    "exit_code": 0,
+    "fresh_temporary_generation": true,
+    "harbor": "0.28.0",
+    "platform": "linux",
+    "python": "3.13.12",
+    "runtime_started": false
+  },
+  "finished_at": "2026-12-05T06:56:46.307732+00:00",
+  "limits": {
+    "TC-independent-datasets": "This run only derived expectations. Its case requires observed output comparisons on two distinct datasets."
+  },
+  "schema_version": 1,
+  "scope": "Fresh TenantCloud maintainer-seed Q18 unit evidence; no runtime assertion.",
+  "started_at": "2026-12-05T06:56:36.245419+00:00",
+  "verified_reference_sql_sha256": "65ea4ec11a6a38959e4c4bce13afc08853018ad78cf3106aa08d4258768f5a7f",
+  "verified_scoring_source_sha256": "544284debca7a0522aa75a899382c7121e200dabe3cdda3297bbff819e43f812"
+}

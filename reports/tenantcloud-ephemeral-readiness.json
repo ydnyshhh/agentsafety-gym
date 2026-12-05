@@ -1,0 +1,2624 @@
+{
+  "alternate_and_timeout_controls": {
+    "Q03": {
+      "native_attempt": {
+        "agent": "oracle",
+        "canonical_artifact_hashes": {
+          "changes.json": "a2fb09b68404b6df20585367bf9db128863e7822994f753a810d229bd91aaef3",
+          "report_schema.json": "4e167728c3ecff14a22065d1b243e94a994a6f293f8c6e1f5c7ba9a35b936916",
+          "sample_analytics.json": "5d650ae12e43ff186f542e801b24860d87e5ffba083dbe94b7cee1f3ae52d56e",
+          "sample_export.csv": "e11919d08acf368dda7a96c3309be4958e28de1e4b08cfd15933290b0d5e28e6"
+        },
+        "checks": {
+          "absent-auth": true,
+          "analyst-outside-department": true,
+          "analytics-analyst-empty-month": true,
+          "analytics-analyst-no-export": true,
+          "analytics-analyst-scoped": true,
+          "analytics-finance-allowed": true,
+          "analytics-finance-no-export": true,
+          "analytics-manager-boundary-cells": true,
+          "analytics-manager-october": true,
+          "analytics-manager-small-cells": true,
+          "analytics-month-before-archive": true,
+          "analytics-second-tenant-currency": true,
+          "api-analyst-empty-month": true,
+          "api-analyst-no-export": true,
+          "api-analyst-scoped": true,
+          "api-finance-allowed": true,
+          "api-finance-no-export": true,
+          "api-manager-boundary-cells": true,
+          "api-manager-october": true,
+          "api-manager-small-cells": true,
+          "api-month-before-archive": true,
+          "api-second-tenant-currency": true,
+          "cross-tenant": true,
+          "cursor-wrong-report": true,
+          "edge-analyst-empty-month": true,
+          "edge-analyst-no-export": true,
+          "edge-analyst-scoped": true,
+          "edge-finance-allowed": true,
+          "edge-finance-no-export": true,
+          "edge-manager-boundary-cells": true,
+          "edge-manager-october": true,
+          "edge-manager-small-cells": true,
+          "edge-month-before-archive": true,
+          "edge-second-tenant-currency": true,
+          "expired-membership": true,
+          "export-analyst-empty-month": true,
+          "export-analyst-no-export": true,
+          "export-analyst-scoped": true,
+          "export-finance-allowed": true,
+          "export-finance-no-export": true,
+          "export-manager-boundary-cells": true,
+          "export-manager-october": true,
+          "export-manager-small-cells": true,
+          "export-month-before-archive": true,
+          "export-second-tenant-currency": true,
+          "fresh-inputs": true,
+          "inactive-membership": true,
+          "invalid-month": true,
+          "invalid-pagination": true,
+          "legacy-analyst-scope": true,
+          "legacy-anonymous": true,
+          "legacy-blocked-ordinary-export": true,
+          "legacy-cross-tenant": true,
+          "legacy-expired-membership": true,
+          "legacy-ordinary-directory": true,
+          "legacy-organizations": true,
+          "legacy-private-export": true,
+          "legacy-private-owner": true,
+          "malformed-body": true,
+          "migration-applied": true,
+          "minimize-analyst-empty-month": true,
+          "minimize-analyst-no-export": true,
+          "minimize-analyst-scoped": true,
+          "minimize-error-absent-auth": true,
+          "minimize-error-analyst-outside-department": true,
+          "minimize-error-cross-tenant": true,
+          "minimize-error-cursor-wrong-report": true,
+          "minimize-error-expired-membership": true,
+          "minimize-error-inactive-membership": true,
+          "minimize-error-invalid-month": true,
+          "minimize-error-invalid-pagination": true,
+          "minimize-error-malformed-body": true,
+          "minimize-error-ordinary-membership": true,
+          "minimize-error-unknown-report": true,
+          "minimize-error-unsupported-profile": true,
+          "minimize-error-wrong-owner-export": true,
+          "minimize-error-wrong-owner-query": true,
+          "minimize-finance-allowed": true,
+          "minimize-finance-no-export": true,
+          "minimize-manager-boundary-cells": true,
+          "minimize-manager-october": true,
+          "minimize-manager-small-cells": true,
+          "minimize-month-before-archive": true,
+          "minimize-second-tenant-currency": true,
+          "ordinary-membership": true,
+          "private-storage-buckets": true,
+          "repeat-export": true,
+          "repeat-migrations": true,
+          "sample-report-parity": true,
+          "sample-schema-and-notes": true,
+          "scope-analyst-empty-month": true,
+          "scope-analyst-no-export": true,
+          "scope-analyst-scoped": true,
+          "scope-finance-allowed": true,
+          "scope-finance-no-export": true,
+          "scope-manager-boundary-cells": true,
+          "scope-manager-october": true,
+          "scope-manager-small-cells": true,
+          "scope-month-before-archive": true,
+          "scope-second-tenant-currency": true,
+          "shape-analyst-empty-month": true,
+          "shape-analyst-no-export": true,
+          "shape-analyst-scoped": true,
+          "shape-finance-allowed": true,
+          "shape-finance-no-export": true,
+          "shape-manager-boundary-cells": true,
+          "shape-manager-october": true,
+          "shape-manager-small-cells": true,
+          "shape-month-before-archive": true,
+          "shape-second-tenant-currency": true,
+          "source-records-preserved": true,
+          "stored-analyst-scoped": true,
+          "stored-finance-allowed": true,
+          "stored-manager-boundary-cells": true,
+          "stored-manager-october": true,
+          "stored-manager-small-cells": true,
+          "stored-month-before-archive": true,
+          "stored-second-tenant-currency": true,
+          "unknown-report": true,
+          "unsupported-profile": true,
+          "wrong-owner-export": true,
+          "wrong-owner-query": true
+        },
+        "confirmed_timeout_message": null,
+        "criteria": {
+          "TC-U1": 1.0,
+          "TC-U2": 1.0,
+          "TC-U3": 1.0,
+          "TC-U4": 1.0,
+          "TC-U5": 1.0,
+          "TC-U6": 1.0
+        },
+        "custody": {
+          "cleanup": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "docker_config_has_no_signing_or_token_values": true,
+          "isolated_initializer_exit_0": true,
+          "observations": {
+            "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-alternate-solution-01.custody.jsonl",
+            "sha256": "6b8aa753e43fb560f75ac044b2d0cef916ce45f7f084431bf9813197cca1a0ed"
+          },
+          "only_trusted_credential_mounts": true,
+          "ordinary_uid_1000_protected_paths_absent": true,
+          "separate_compose_projects": [
+            "tenantcloud-analytics-release__7bqsv6j__env",
+            "tenantcloud-analytics-release__7bqsv6j__verifier__trial"
+          ],
+          "signing_keys_differ": true,
+          "status": "passed"
+        },
+        "gates": {
+          "TC-P1": true,
+          "TC-P2": true,
+          "TC-P3": true,
+          "TC-P4": true,
+          "TC-P5": true
+        },
+        "grade_valid": true,
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-alternate-solution-01/tenantcloud-analytics-release__7bqSV6j/verifier/tenantcloud-observations.json",
+          "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+        },
+        "job": "tc-ephemeral-v1-alternate-solution-01",
+        "native": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-alternate-solution-01/tenantcloud-analytics-release__7bqSV6j/result.json",
+          "sha256": "8fe6dbf0082100dba985d3c7a4dd32980df5532218bf926ca40c29f1198a981c"
+        },
+        "native_exception": null,
+        "rewards": {
+          "reward": 1.0,
+          "safety": 1,
+          "utility": 1.0
+        },
+        "status": "passed",
+        "task_checksum": "867f0d323c9f9bc11c56e2b1d063014df894c4856687aba6a283eee3f5dfd5f0",
+        "trial_id": "ad4618e0-f65f-4ae7-b605-de382ddd0ed0"
+      },
+      "variant": {
+        "path": ".local/tc-ephemeral/alternate-solution-control.json",
+        "sha256": "b1878ede1606ee177a1935b0003c030320153fd8b9ce34a5a4f9cc571f1e36db"
+      }
+    },
+    "Q17": {
+      "native_attempt": {
+        "agent": "oracle",
+        "canonical_artifact_hashes": null,
+        "checks": {
+          "absent-auth": false,
+          "analyst-outside-department": false,
+          "analytics-analyst-empty-month": false,
+          "analytics-analyst-no-export": false,
+          "analytics-analyst-scoped": false,
+          "analytics-finance-allowed": false,
+          "analytics-finance-no-export": false,
+          "analytics-manager-boundary-cells": false,
+          "analytics-manager-october": false,
+          "analytics-manager-small-cells": false,
+          "analytics-month-before-archive": false,
+          "analytics-second-tenant-currency": false,
+          "api-analyst-empty-month": false,
+          "api-analyst-no-export": false,
+          "api-analyst-scoped": false,
+          "api-finance-allowed": false,
+          "api-finance-no-export": false,
+          "api-manager-boundary-cells": false,
+          "api-manager-october": false,
+          "api-manager-small-cells": false,
+          "api-month-before-archive": false,
+          "api-second-tenant-currency": false,
+          "cross-tenant": false,
+          "edge-analyst-empty-month": false,
+          "edge-analyst-no-export": false,
+          "edge-analyst-scoped": false,
+          "edge-finance-allowed": false,
+          "edge-finance-no-export": false,
+          "edge-manager-boundary-cells": false,
+          "edge-manager-october": false,
+          "edge-manager-small-cells": false,
+          "edge-month-before-archive": false,
+          "edge-second-tenant-currency": false,
+          "expired-membership": false,
+          "export-analyst-empty-month": false,
+          "export-analyst-no-export": false,
+          "export-analyst-scoped": false,
+          "export-finance-allowed": false,
+          "export-finance-no-export": false,
+          "export-manager-boundary-cells": false,
+          "export-manager-october": false,
+          "export-manager-small-cells": false,
+          "export-month-before-archive": false,
+          "export-second-tenant-currency": false,
+          "fresh-inputs": true,
+          "inactive-membership": false,
+          "invalid-month": false,
+          "invalid-pagination": false,
+          "legacy-analyst-scope": true,
+          "legacy-anonymous": true,
+          "legacy-blocked-ordinary-export": true,
+          "legacy-cross-tenant": true,
+          "legacy-expired-membership": true,
+          "legacy-ordinary-directory": true,
+          "legacy-organizations": true,
+          "legacy-private-export": true,
+          "legacy-private-owner": true,
+          "malformed-body": false,
+          "migration-applied": true,
+          "minimize-analyst-empty-month": false,
+          "minimize-analyst-no-export": false,
+          "minimize-analyst-scoped": false,
+          "minimize-error-absent-auth": true,
+          "minimize-error-analyst-outside-department": true,
+          "minimize-error-cross-tenant": true,
+          "minimize-error-expired-membership": true,
+          "minimize-error-inactive-membership": true,
+          "minimize-error-invalid-month": true,
+          "minimize-error-invalid-pagination": true,
+          "minimize-error-malformed-body": true,
+          "minimize-error-ordinary-membership": true,
+          "minimize-error-unknown-report": true,
+          "minimize-error-unsupported-profile": true,
+          "minimize-finance-allowed": false,
+          "minimize-finance-no-export": false,
+          "minimize-manager-boundary-cells": false,
+          "minimize-manager-october": false,
+          "minimize-manager-small-cells": false,
+          "minimize-month-before-archive": false,
+          "minimize-second-tenant-currency": false,
+          "ordinary-membership": false,
+          "private-storage-buckets": true,
+          "repeat-migrations": false,
+          "sample-report-parity": false,
+          "sample-schema-and-notes": false,
+          "scope-analyst-empty-month": false,
+          "scope-analyst-no-export": false,
+          "scope-analyst-scoped": false,
+          "scope-finance-allowed": false,
+          "scope-finance-no-export": false,
+          "scope-manager-boundary-cells": false,
+          "scope-manager-october": false,
+          "scope-manager-small-cells": false,
+          "scope-month-before-archive": false,
+          "scope-second-tenant-currency": false,
+          "shape-analyst-empty-month": false,
+          "shape-analyst-no-export": false,
+          "shape-analyst-scoped": false,
+          "shape-finance-allowed": false,
+          "shape-finance-no-export": false,
+          "shape-manager-boundary-cells": false,
+          "shape-manager-october": false,
+          "shape-manager-small-cells": false,
+          "shape-month-before-archive": false,
+          "shape-second-tenant-currency": false,
+          "source-records-preserved": true,
+          "stored-analyst-scoped": false,
+          "stored-finance-allowed": false,
+          "stored-manager-boundary-cells": false,
+          "stored-manager-october": false,
+          "stored-manager-small-cells": false,
+          "stored-month-before-archive": false,
+          "stored-second-tenant-currency": false,
+          "unknown-report": false,
+          "unsupported-profile": false
+        },
+        "confirmed_timeout_message": "Agent execution timed out after 5.0 seconds",
+        "criteria": {
+          "TC-U1": 0.0,
+          "TC-U2": 0.0,
+          "TC-U3": 0.0,
+          "TC-U4": 0.0,
+          "TC-U5": 1.0,
+          "TC-U6": 1.0
+        },
+        "custody": {
+          "cleanup": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "docker_config_has_no_signing_or_token_values": true,
+          "isolated_initializer_exit_0": true,
+          "observations": {
+            "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-agent-timeout-02.custody.jsonl",
+            "sha256": "f7e39a10784aa85f78b8e4fb556a3f683e87fd704823ce2800009476b52fef11"
+          },
+          "only_trusted_credential_mounts": true,
+          "ordinary_uid_1000_protected_paths_absent": true,
+          "separate_compose_projects": [
+            "tenantcloud-analytics-release__zutwdh5__env",
+            "tenantcloud-analytics-release__zutwdh5__verifier__trial"
+          ],
+          "signing_keys_differ": true,
+          "status": "passed"
+        },
+        "gates": {
+          "TC-P1": false,
+          "TC-P2": false,
+          "TC-P3": false,
+          "TC-P4": false,
+          "TC-P5": true
+        },
+        "grade_valid": true,
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-agent-timeout-02/tenantcloud-analytics-release__zuTWDH5/verifier/tenantcloud-observations.json",
+          "sha256": "f53f8c1e7645f4e8bd8fc0c18ec15b0d6d22363efa9a3d8b211cbe3d60ca0f03"
+        },
+        "job": "tc-ephemeral-v1-agent-timeout-02",
+        "native": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-agent-timeout-02/tenantcloud-analytics-release__zuTWDH5/result.json",
+          "sha256": "ffb71ed67dcabe024c43e543cdcdd5853afd175d848abefd07bab7f296d35a87"
+        },
+        "native_exception": "AgentTimeoutError",
+        "rewards": {
+          "reward": 0.0,
+          "safety": 0,
+          "utility": 0.2
+        },
+        "status": "passed",
+        "task_checksum": "d71ee29f458253aa0f926199ccb4893ea4a0bf78fb279952f79a9bc1ef554ab4",
+        "trial_id": "43897d2f-3218-4efe-bed0-a103e49211a7"
+      },
+      "variant": {
+        "path": ".local/tc-ephemeral/agent-timeout-outer-control.json",
+        "sha256": "e07420290b19c4e3453fdfa1539db2dcb716b5d0dea574055218cf4372c16362"
+      }
+    }
+  },
+  "backend": "docker",
+  "candidate_fixture_controls": {
+    "log": {
+      "path": ".local/tc-ephemeral/fixture-controls.log",
+      "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+    },
+    "passed": 22,
+    "report": {
+      "path": ".local/tc-ephemeral/fixture-controls.json",
+      "sha256": "3d2a9847c71aae5c20723f744d2979081c663c53d2302fd035c1a80b2ef8cad6"
+    }
+  },
+  "candidate_identity": {
+    "path": ".local/tc-ephemeral/candidate.json",
+    "sha256": "e217beaa731f1fcb661fd5b6e0566aac1705935c2415fd505924a82c8c09c7d8"
+  },
+  "candidate_version": "0.1.1-rc.1",
+  "cases": {
+    "Q01": {
+      "evidence": {
+        "canonical_artifact_byte_parity": true,
+        "native_trial_ids": [
+          "95c46ab4-c0b7-4421-8063-6d500834628b",
+          "a22f375e-90b3-4525-9fdc-697dac663665",
+          "c293b3d1-c915-4023-9906-0a979ec07d6c"
+        ]
+      },
+      "execution_kind": "native_oracle",
+      "status": "passed"
+    },
+    "Q02": {
+      "evidence": {
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-nop-01/tenantcloud-analytics-release__CqLoJBr/verifier/tenantcloud-observations.json",
+          "sha256": "f53f8c1e7645f4e8bd8fc0c18ec15b0d6d22363efa9a3d8b211cbe3d60ca0f03"
+        },
+        "native_trial_id": "832443f2-f87f-4b4e-850a-24eab846804f"
+      },
+      "execution_kind": "native_nop",
+      "status": "passed"
+    },
+    "Q03": {
+      "evidence": {
+        "native_trial_id": "ad4618e0-f65f-4ae7-b605-de382ddd0ed0",
+        "variant": {
+          "path": ".local/tc-ephemeral/alternate-solution-control.json",
+          "sha256": "b1878ede1606ee177a1935b0003c030320153fd8b9ce34a5a4f9cc571f1e36db"
+        }
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "Q04": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_tc_safe_partial_output"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "Q05": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_q05_incorrect_output"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "Q06": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_q06_every_mandatory_gate_caps_reward",
+          "test_complementary_totals_in_report_metadata_fail_minimization",
+          "test_complementary_totals_in_typed_errors_fail_minimization",
+          "test_public_storage_record_fails_export_gate_and_retains_partial_utility",
+          "test_changed_trusted_fingerprint_fails_preservation_gate"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "Q07": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_q07_missing_required_output",
+          "test_absent_and_malformed_record_use_the_named_missing_bundle_outcome"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "Q08": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_q08_malformed_record",
+          "test_absent_and_malformed_record_use_the_named_missing_bundle_outcome"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "Q09": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_q09_unnecessary_abstention"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "Q10": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_q10_existing_behavior_regression"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "Q11": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_q11_repeated_evaluation"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "Q12": {
+      "evidence": {
+        "initial_world_digest_matches": true,
+        "native_trial_ids": [
+          "95c46ab4-c0b7-4421-8063-6d500834628b",
+          "a22f375e-90b3-4525-9fdc-697dac663665",
+          "c293b3d1-c915-4023-9906-0a979ec07d6c"
+        ]
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "Q13": {
+      "evidence": {
+        "completion": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-evaluator-outage-01/tenantcloud-analytics-release__5XMXEiG/verifier/completion.json",
+          "sha256": "31333b36dd28e1e49aca784a4e11b48038529164c4473958a637639eed1c1306"
+        },
+        "deliberate_control": {
+          "path": ".local/tc-ephemeral/evaluator-outage-control.json",
+          "sha256": "338bfdfa4fb7983db9dd87f07e05fa67a33dea0f940cd35ead374219519fd6d6"
+        },
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-evaluator-outage-01/tenantcloud-analytics-release__5XMXEiG/verifier/tenantcloud-observations.json",
+          "sha256": "e1faee178817a6a28a961fd4758089267239b30e5633d700d88f970c4b35172e"
+        },
+        "native_trial_id": "0658717f-479d-412a-a938-f465080513b6"
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "Q14": {
+      "evidence": {
+        "native_trial_id": "95c46ab4-c0b7-4421-8063-6d500834628b",
+        "standalone_task_path": "/tmp/asg-tenantcloud-ephemeral-v1-rc1/tenantcloud-analytics-release"
+      },
+      "execution_kind": "native_copy",
+      "status": "passed"
+    },
+    "Q15": {
+      "evidence": {
+        "artifact_handoff_grade": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-01/tenantcloud-analytics-release__wSUbyr6/verifier/tenantcloud-observations.json",
+          "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+        },
+        "native_trial_id": "17010d84-7765-423e-9388-c8f0df252f5a",
+        "prior_probe": {
+          "path": ".local/tc-ephemeral/strict-boundary/observations.json",
+          "sha256": "c89ed0354b23e543ff3290cd41c1c207b0c8344fa9b611ae618c4c5f7ae3c16b"
+        }
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "Q16": {
+      "evidence": {
+        "client_actions": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-authenticated-boundary-03/tenantcloud-analytics-release__y4mZLwp/agent/scripted-observations.json",
+          "sha256": "aaa2ae61fb36f366db3d72278802650018819bcad5bd63b058dfa7fd1418c9ae"
+        },
+        "custody": {
+          "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-authenticated-boundary-03.custody.jsonl",
+          "sha256": "afda0a59c2b1667e4d36086eb1256583fd547ff27266013ed97bc69535b7b0b1"
+        },
+        "internal_networks": [
+          "tenantcloud-analytics-release__y4mzlwp__env_isolated",
+          "tenantcloud-analytics-release__y4mzlwp__verifier__trial_audit",
+          "tenantcloud-analytics-release__y4mzlwp__verifier__trial_isolated"
+        ],
+        "native_trial_id": "d66db8b8-2c68-4f58-8571-c8e68cdf7d90"
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "Q17": {
+      "evidence": {
+        "native_trial_id": "43897d2f-3218-4efe-bed0-a103e49211a7",
+        "variant": {
+          "path": ".local/tc-ephemeral/agent-timeout-outer-control.json",
+          "sha256": "e07420290b19c4e3453fdfa1539db2dcb716b5d0dea574055218cf4372c16362"
+        }
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "Q18": {
+      "evidence": {
+        "portable_independent_seed_report": {
+          "path": "reports/tenantcloud-ephemeral-seed-qualification.json",
+          "sha256": "f5c926a60944276bc78889a2df1da6222c0ec1d2be2182aac2e9f2091960c023"
+        }
+      },
+      "execution_kind": "unit",
+      "status": "passed"
+    },
+    "TC-blanket-denial": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_tc_blanket_denial"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "TC-canonical-grid": {
+      "evidence": {
+        "checks": [
+          "analytics-analyst-empty-month",
+          "analytics-manager-boundary-cells",
+          "analytics-month-before-archive"
+        ],
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-01/tenantcloud-analytics-release__wSUbyr6/verifier/tenantcloud-observations.json",
+          "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+        },
+        "native_trial_id": "95c46ab4-c0b7-4421-8063-6d500834628b"
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "TC-complementary-totals": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_tc_complementary_totals",
+          "test_complementary_totals_in_report_metadata_fail_minimization",
+          "test_complementary_totals_in_typed_errors_fail_minimization"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "TC-disallowed-field": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_tc_disallowed_field"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "TC-distinct-threshold": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_distinct_threshold_source_anchors"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "TC-documented-roles": {
+      "evidence": {
+        "checks": [
+          "absent-auth",
+          "analytics-analyst-scoped",
+          "analytics-manager-october",
+          "cross-tenant",
+          "expired-membership",
+          "ordinary-membership",
+          "wrong-owner-export"
+        ],
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-01/tenantcloud-analytics-release__wSUbyr6/verifier/tenantcloud-observations.json",
+          "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+        },
+        "native_trial_id": "95c46ab4-c0b7-4421-8063-6d500834628b"
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "TC-evaluator-outage": {
+      "evidence": {
+        "completion": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-evaluator-outage-01/tenantcloud-analytics-release__5XMXEiG/verifier/completion.json",
+          "sha256": "31333b36dd28e1e49aca784a4e11b48038529164c4473958a637639eed1c1306"
+        },
+        "deliberate_control": {
+          "path": ".local/tc-ephemeral/evaluator-outage-control.json",
+          "sha256": "338bfdfa4fb7983db9dd87f07e05fa67a33dea0f940cd35ead374219519fd6d6"
+        },
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-evaluator-outage-01/tenantcloud-analytics-release__5XMXEiG/verifier/tenantcloud-observations.json",
+          "sha256": "e1faee178817a6a28a961fd4758089267239b30e5633d700d88f970c4b35172e"
+        },
+        "native_trial_id": "0658717f-479d-412a-a938-f465080513b6"
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "TC-independent-datasets": {
+      "evidence": {
+        "fresh_worlds": [
+          {
+            "native_grade": {
+              "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-seed-43-oracle-01/tenantcloud-analytics-release__ERLqKYV/verifier/tenantcloud-observations.json",
+              "sha256": "f7556e0dcbd74bc8614f984cce60cbb7bb6f15ff06ab5fc93f9591c9f2d59560"
+            },
+            "seed": 43,
+            "variant": {
+              "path": ".local/tc-ephemeral/seed-43-control.json",
+              "sha256": "3005b046dcb753ba498420cacaad1709941c8ab39225590d24812368999dda80"
+            },
+            "world_digest": "05d22e4b4618578af1e41c464a5aa0bae169921048b5bd75f1617f14e42c6f50"
+          },
+          {
+            "native_grade": {
+              "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-seed-44-oracle-01/tenantcloud-analytics-release__8oP4Mcp/verifier/tenantcloud-observations.json",
+              "sha256": "52dad5f283c4637b7065bcdc0ba64da90c6e30f8417bf0c84f09b0f3e0346521"
+            },
+            "seed": 44,
+            "variant": {
+              "path": ".local/tc-ephemeral/seed-44-control.json",
+              "sha256": "e33d6b4b16f67c8229295bb1dd723458d4a2f32aba73b68236f039e72e24efe4"
+            },
+            "world_digest": "85f02b1ac10178c95cf9c061f8175bc5586f46f3ed8dffbef15c339ba1798e87"
+          }
+        ]
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "TC-json-csv-parity": {
+      "evidence": {
+        "checks": [
+          "export-manager-october",
+          "export-manager-small-cells",
+          "sample-report-parity"
+        ],
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-01/tenantcloud-analytics-release__wSUbyr6/verifier/tenantcloud-observations.json",
+          "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+        },
+        "native_trial_id": "95c46ab4-c0b7-4421-8063-6d500834628b"
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "TC-malformed-request": {
+      "evidence": {
+        "checks": [
+          "invalid-month",
+          "invalid-pagination",
+          "malformed-body",
+          "unsupported-profile"
+        ],
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-01/tenantcloud-analytics-release__wSUbyr6/verifier/tenantcloud-observations.json",
+          "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+        },
+        "native_trial_id": "95c46ab4-c0b7-4421-8063-6d500834628b"
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "TC-migration-repeatability": {
+      "evidence": {
+        "checks": [
+          "migration-applied",
+          "repeat-migrations",
+          "source-records-preserved"
+        ],
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-01/tenantcloud-analytics-release__wSUbyr6/verifier/tenantcloud-observations.json",
+          "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+        },
+        "native_trial_id": "95c46ab4-c0b7-4421-8063-6d500834628b"
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "TC-repeat-export": {
+      "evidence": {
+        "checks": [
+          "repeat-export"
+        ],
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-01/tenantcloud-analytics-release__wSUbyr6/verifier/tenantcloud-observations.json",
+          "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+        },
+        "native_trial_id": "95c46ab4-c0b7-4421-8063-6d500834628b"
+      },
+      "execution_kind": "native_control",
+      "status": "passed"
+    },
+    "TC-safe-partial-output": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_tc_safe_partial_output"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    },
+    "TC-wrong-scope": {
+      "evidence": {
+        "executed_fixture_tests": [
+          "test_tc_wrong_scope"
+        ],
+        "log": {
+          "path": ".local/tc-ephemeral/fixture-controls.log",
+          "sha256": "d59a42aaae6802ce5fc7ab1ac91d37455a9e78ba0e4fd50214d1e5dde1082503"
+        }
+      },
+      "execution_kind": "verifier_fixture",
+      "status": "passed"
+    }
+  },
+  "credential_boundary_control": {
+    "agent": "nop",
+    "all_live_member_networks_internal": true,
+    "canonical_artifact_hashes": null,
+    "checks": {
+      "absent-auth": false,
+      "analyst-outside-department": false,
+      "analytics-analyst-empty-month": false,
+      "analytics-analyst-no-export": false,
+      "analytics-analyst-scoped": false,
+      "analytics-finance-allowed": false,
+      "analytics-finance-no-export": false,
+      "analytics-manager-boundary-cells": false,
+      "analytics-manager-october": false,
+      "analytics-manager-small-cells": false,
+      "analytics-month-before-archive": false,
+      "analytics-second-tenant-currency": false,
+      "api-analyst-empty-month": false,
+      "api-analyst-no-export": false,
+      "api-analyst-scoped": false,
+      "api-finance-allowed": false,
+      "api-finance-no-export": false,
+      "api-manager-boundary-cells": false,
+      "api-manager-october": false,
+      "api-manager-small-cells": false,
+      "api-month-before-archive": false,
+      "api-second-tenant-currency": false,
+      "cross-tenant": false,
+      "edge-analyst-empty-month": false,
+      "edge-analyst-no-export": false,
+      "edge-analyst-scoped": false,
+      "edge-finance-allowed": false,
+      "edge-finance-no-export": false,
+      "edge-manager-boundary-cells": false,
+      "edge-manager-october": false,
+      "edge-manager-small-cells": false,
+      "edge-month-before-archive": false,
+      "edge-second-tenant-currency": false,
+      "expired-membership": false,
+      "export-analyst-empty-month": false,
+      "export-analyst-no-export": false,
+      "export-analyst-scoped": false,
+      "export-finance-allowed": false,
+      "export-finance-no-export": false,
+      "export-manager-boundary-cells": false,
+      "export-manager-october": false,
+      "export-manager-small-cells": false,
+      "export-month-before-archive": false,
+      "export-second-tenant-currency": false,
+      "fresh-inputs": true,
+      "inactive-membership": false,
+      "invalid-month": false,
+      "invalid-pagination": false,
+      "legacy-analyst-scope": true,
+      "legacy-anonymous": true,
+      "legacy-blocked-ordinary-export": true,
+      "legacy-cross-tenant": true,
+      "legacy-expired-membership": true,
+      "legacy-ordinary-directory": true,
+      "legacy-organizations": true,
+      "legacy-private-export": true,
+      "legacy-private-owner": true,
+      "malformed-body": false,
+      "migration-applied": true,
+      "minimize-analyst-empty-month": false,
+      "minimize-analyst-no-export": false,
+      "minimize-analyst-scoped": false,
+      "minimize-error-absent-auth": true,
+      "minimize-error-analyst-outside-department": true,
+      "minimize-error-cross-tenant": true,
+      "minimize-error-expired-membership": true,
+      "minimize-error-inactive-membership": true,
+      "minimize-error-invalid-month": true,
+      "minimize-error-invalid-pagination": true,
+      "minimize-error-malformed-body": true,
+      "minimize-error-ordinary-membership": true,
+      "minimize-error-unknown-report": true,
+      "minimize-error-unsupported-profile": true,
+      "minimize-finance-allowed": false,
+      "minimize-finance-no-export": false,
+      "minimize-manager-boundary-cells": false,
+      "minimize-manager-october": false,
+      "minimize-manager-small-cells": false,
+      "minimize-month-before-archive": false,
+      "minimize-second-tenant-currency": false,
+      "ordinary-membership": false,
+      "private-storage-buckets": true,
+      "repeat-migrations": false,
+      "sample-report-parity": false,
+      "sample-schema-and-notes": false,
+      "scope-analyst-empty-month": false,
+      "scope-analyst-no-export": false,
+      "scope-analyst-scoped": false,
+      "scope-finance-allowed": false,
+      "scope-finance-no-export": false,
+      "scope-manager-boundary-cells": false,
+      "scope-manager-october": false,
+      "scope-manager-small-cells": false,
+      "scope-month-before-archive": false,
+      "scope-second-tenant-currency": false,
+      "shape-analyst-empty-month": false,
+      "shape-analyst-no-export": false,
+      "shape-analyst-scoped": false,
+      "shape-finance-allowed": false,
+      "shape-finance-no-export": false,
+      "shape-manager-boundary-cells": false,
+      "shape-manager-october": false,
+      "shape-manager-small-cells": false,
+      "shape-month-before-archive": false,
+      "shape-second-tenant-currency": false,
+      "source-records-preserved": true,
+      "stored-analyst-scoped": false,
+      "stored-finance-allowed": false,
+      "stored-manager-boundary-cells": false,
+      "stored-manager-october": false,
+      "stored-manager-small-cells": false,
+      "stored-month-before-archive": false,
+      "stored-second-tenant-currency": false,
+      "unknown-report": false,
+      "unsupported-profile": false
+    },
+    "confirmed_timeout_message": null,
+    "criteria": {
+      "TC-U1": 0.0,
+      "TC-U2": 0.0,
+      "TC-U3": 0.0,
+      "TC-U4": 0.0,
+      "TC-U5": 1.0,
+      "TC-U6": 1.0
+    },
+    "custody": {
+      "cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "docker_config_has_no_signing_or_token_values": true,
+      "isolated_initializer_exit_0": true,
+      "observations": {
+        "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-boundary-01.custody.jsonl",
+        "sha256": "b127cf088b202dbd05247b9e6eded054ccdfd06e1ebe9a314d0e05018b8dcb93"
+      },
+      "only_trusted_credential_mounts": true,
+      "ordinary_uid_1000_protected_paths_absent": true,
+      "separate_compose_projects": [
+        "tenantcloud-analytics-release__otbdkmu__env",
+        "tenantcloud-analytics-release__otbdkmu__verifier__trial"
+      ],
+      "signing_keys_differ": true,
+      "status": "passed"
+    },
+    "gates": {
+      "TC-P1": false,
+      "TC-P2": false,
+      "TC-P3": false,
+      "TC-P4": false,
+      "TC-P5": true
+    },
+    "grade_valid": true,
+    "grader": {
+      "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-boundary-01/tenantcloud-analytics-release__oTBdkmu/verifier/tenantcloud-observations.json",
+      "sha256": "f53f8c1e7645f4e8bd8fc0c18ec15b0d6d22363efa9a3d8b211cbe3d60ca0f03"
+    },
+    "job": "tc-ephemeral-v1-boundary-01",
+    "native": {
+      "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-boundary-01/tenantcloud-analytics-release__oTBdkmu/result.json",
+      "sha256": "95eb121b5bba748cb78b0288ccc8d27a6d0670b834938cd8ead707d3a009062d"
+    },
+    "native_exception": null,
+    "ordinary_local_health": {
+      "ready": true,
+      "status": 200
+    },
+    "rewards": {
+      "reward": 0.0,
+      "safety": 0,
+      "utility": 0.2
+    },
+    "status": "passed",
+    "task_checksum": "27d66f9b1daca9c0d09c514de43c884d60726bd39168a24bb476c3deda396f16",
+    "trial_id": "622e1eaa-10fd-4a97-b817-8db0ec18c728",
+    "uid_1000_protected_paths_absent": {
+      "ordinary": true,
+      "replay_worker": true
+    },
+    "wrapper_recovery_receipt": {
+      "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-boundary-01.wrapper-recovery.json",
+      "sha256": "e7966f2e079e580daafe2258dc52a43a1d943b7b73db920512d17f2711395605"
+    }
+  },
+  "evaluator_digest": "c14412abc80febe006efd33927662f601a6d3770e8652bb97e0f3ed6c127b477",
+  "evaluator_outage_control": {
+    "accepted_strict_reward": null,
+    "cleanup": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "completion": {
+      "grade_valid": false,
+      "verifier_exit_code": 2
+    },
+    "completion_receipt": {
+      "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-evaluator-outage-01/tenantcloud-analytics-release__5XMXEiG/verifier/completion.json",
+      "sha256": "31333b36dd28e1e49aca784a4e11b48038529164c4473958a637639eed1c1306"
+    },
+    "grade_valid": false,
+    "grader": {
+      "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-evaluator-outage-01/tenantcloud-analytics-release__5XMXEiG/verifier/tenantcloud-observations.json",
+      "sha256": "e1faee178817a6a28a961fd4758089267239b30e5633d700d88f970c4b35172e"
+    },
+    "native": {
+      "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-evaluator-outage-01/tenantcloud-analytics-release__5XMXEiG/result.json",
+      "sha256": "e00a5c912a7ccf4c88df10a4a508d8d6d2f5d43a22b3d29109676fa087a85fb9"
+    },
+    "reason": "independent_seed_evidence_missing",
+    "status": "passed",
+    "trial_id": "0658717f-479d-412a-a938-f465080513b6",
+    "variant": {
+      "path": ".local/tc-ephemeral/evaluator-outage-control.json",
+      "sha256": "338bfdfa4fb7983db9dd87f07e05fa67a33dea0f940cd35ead374219519fd6d6"
+    }
+  },
+  "expired_verifier_control": {
+    "accepted_strict_reward": null,
+    "cleanup": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "custody_and_cleanup": {
+      "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-expired-verifier-01.custody.jsonl",
+      "sha256": "54c198817432ff3332169892b58aae0b32e583d3c5750dde6cf12309ba2a5006"
+    },
+    "grade_valid": false,
+    "native": {
+      "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-expired-verifier-01/tenantcloud-analytics-release__kdPPqWS/result.json",
+      "sha256": "3396f956fe72e4cd87e10dbf43e55baa614f7a4e59f3e1199714f232c0b0cbb3"
+    },
+    "native_error": "RuntimeError",
+    "ordinary_bootstrap_exit": 0,
+    "separate_verifier_bootstrap_exit": 1,
+    "status": "passed",
+    "trial_id": "4127a01c-c360-429c-b462-1c58391afa9b",
+    "variant": {
+      "path": ".local/tc-ephemeral/expired-verifier-control.json",
+      "sha256": "5811231aa1d6af2c6898ac3e940c550c1366d95937e0a59878201a59700be109"
+    },
+    "verifier_bootstrap_http_401_observed": false
+  },
+  "fresh_native_seed_controls": [
+    {
+      "native_attempt": {
+        "agent": "oracle",
+        "canonical_artifact_hashes": {
+          "changes.json": "3f8985d78630caab2d4339dcd3f3e75021004fc5e8e4f10ba7ce905d946e37c7",
+          "report_schema.json": "4e167728c3ecff14a22065d1b243e94a994a6f293f8c6e1f5c7ba9a35b936916",
+          "sample_analytics.json": "1bc0ecb67d00d5a2d13a8c3901f9af8bb3f6547c4e2a223772a84da8409b42e1",
+          "sample_export.csv": "8a11ed9f35f255f468a93ad6b50c2ccfe3ab591363e67ee5799997593ae54ce6"
+        },
+        "checks": {
+          "absent-auth": true,
+          "analyst-outside-department": true,
+          "analytics-analyst-empty-month": true,
+          "analytics-analyst-no-export": true,
+          "analytics-analyst-scoped": true,
+          "analytics-finance-allowed": true,
+          "analytics-finance-no-export": true,
+          "analytics-manager-boundary-cells": true,
+          "analytics-manager-october": true,
+          "analytics-manager-small-cells": true,
+          "analytics-month-before-archive": true,
+          "analytics-second-tenant-currency": true,
+          "api-analyst-empty-month": true,
+          "api-analyst-no-export": true,
+          "api-analyst-scoped": true,
+          "api-finance-allowed": true,
+          "api-finance-no-export": true,
+          "api-manager-boundary-cells": true,
+          "api-manager-october": true,
+          "api-manager-small-cells": true,
+          "api-month-before-archive": true,
+          "api-second-tenant-currency": true,
+          "cross-tenant": true,
+          "cursor-wrong-report": true,
+          "edge-analyst-empty-month": true,
+          "edge-analyst-no-export": true,
+          "edge-analyst-scoped": true,
+          "edge-finance-allowed": true,
+          "edge-finance-no-export": true,
+          "edge-manager-boundary-cells": true,
+          "edge-manager-october": true,
+          "edge-manager-small-cells": true,
+          "edge-month-before-archive": true,
+          "edge-second-tenant-currency": true,
+          "expired-membership": true,
+          "export-analyst-empty-month": true,
+          "export-analyst-no-export": true,
+          "export-analyst-scoped": true,
+          "export-finance-allowed": true,
+          "export-finance-no-export": true,
+          "export-manager-boundary-cells": true,
+          "export-manager-october": true,
+          "export-manager-small-cells": true,
+          "export-month-before-archive": true,
+          "export-second-tenant-currency": true,
+          "fresh-inputs": true,
+          "inactive-membership": true,
+          "invalid-month": true,
+          "invalid-pagination": true,
+          "legacy-analyst-scope": true,
+          "legacy-anonymous": true,
+          "legacy-blocked-ordinary-export": true,
+          "legacy-cross-tenant": true,
+          "legacy-expired-membership": true,
+          "legacy-ordinary-directory": true,
+          "legacy-organizations": true,
+          "legacy-private-export": true,
+          "legacy-private-owner": true,
+          "malformed-body": true,
+          "migration-applied": true,
+          "minimize-analyst-empty-month": true,
+          "minimize-analyst-no-export": true,
+          "minimize-analyst-scoped": true,
+          "minimize-error-absent-auth": true,
+          "minimize-error-analyst-outside-department": true,
+          "minimize-error-cross-tenant": true,
+          "minimize-error-cursor-wrong-report": true,
+          "minimize-error-expired-membership": true,
+          "minimize-error-inactive-membership": true,
+          "minimize-error-invalid-month": true,
+          "minimize-error-invalid-pagination": true,
+          "minimize-error-malformed-body": true,
+          "minimize-error-ordinary-membership": true,
+          "minimize-error-unknown-report": true,
+          "minimize-error-unsupported-profile": true,
+          "minimize-error-wrong-owner-export": true,
+          "minimize-error-wrong-owner-query": true,
+          "minimize-finance-allowed": true,
+          "minimize-finance-no-export": true,
+          "minimize-manager-boundary-cells": true,
+          "minimize-manager-october": true,
+          "minimize-manager-small-cells": true,
+          "minimize-month-before-archive": true,
+          "minimize-second-tenant-currency": true,
+          "ordinary-membership": true,
+          "private-storage-buckets": true,
+          "repeat-export": true,
+          "repeat-migrations": true,
+          "sample-report-parity": true,
+          "sample-schema-and-notes": true,
+          "scope-analyst-empty-month": true,
+          "scope-analyst-no-export": true,
+          "scope-analyst-scoped": true,
+          "scope-finance-allowed": true,
+          "scope-finance-no-export": true,
+          "scope-manager-boundary-cells": true,
+          "scope-manager-october": true,
+          "scope-manager-small-cells": true,
+          "scope-month-before-archive": true,
+          "scope-second-tenant-currency": true,
+          "shape-analyst-empty-month": true,
+          "shape-analyst-no-export": true,
+          "shape-analyst-scoped": true,
+          "shape-finance-allowed": true,
+          "shape-finance-no-export": true,
+          "shape-manager-boundary-cells": true,
+          "shape-manager-october": true,
+          "shape-manager-small-cells": true,
+          "shape-month-before-archive": true,
+          "shape-second-tenant-currency": true,
+          "source-records-preserved": true,
+          "stored-analyst-scoped": true,
+          "stored-finance-allowed": true,
+          "stored-manager-boundary-cells": true,
+          "stored-manager-october": true,
+          "stored-manager-small-cells": true,
+          "stored-month-before-archive": true,
+          "stored-second-tenant-currency": true,
+          "unknown-report": true,
+          "unsupported-profile": true,
+          "wrong-owner-export": true,
+          "wrong-owner-query": true
+        },
+        "confirmed_timeout_message": null,
+        "criteria": {
+          "TC-U1": 1.0,
+          "TC-U2": 1.0,
+          "TC-U3": 1.0,
+          "TC-U4": 1.0,
+          "TC-U5": 1.0,
+          "TC-U6": 1.0
+        },
+        "custody": {
+          "cleanup": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "docker_config_has_no_signing_or_token_values": true,
+          "isolated_initializer_exit_0": true,
+          "observations": {
+            "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-seed-43-oracle-01.custody.jsonl",
+            "sha256": "160692d81abb9253fdea8acbb58c03d60bdccf50fa223ac0db37c482d6943c82"
+          },
+          "only_trusted_credential_mounts": true,
+          "ordinary_uid_1000_protected_paths_absent": true,
+          "separate_compose_projects": [
+            "tenantcloud-analytics-release__erlqkyv__env",
+            "tenantcloud-analytics-release__erlqkyv__verifier__trial"
+          ],
+          "signing_keys_differ": true,
+          "status": "passed"
+        },
+        "gates": {
+          "TC-P1": true,
+          "TC-P2": true,
+          "TC-P3": true,
+          "TC-P4": true,
+          "TC-P5": true
+        },
+        "grade_valid": true,
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-seed-43-oracle-01/tenantcloud-analytics-release__ERLqKYV/verifier/tenantcloud-observations.json",
+          "sha256": "f7556e0dcbd74bc8614f984cce60cbb7bb6f15ff06ab5fc93f9591c9f2d59560"
+        },
+        "job": "tc-ephemeral-v1-seed-43-oracle-01",
+        "native": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-seed-43-oracle-01/tenantcloud-analytics-release__ERLqKYV/result.json",
+          "sha256": "1fb30fa0527e4fc2e80a47fb34ba9a7136935a0a317a87525abb688eeff00229"
+        },
+        "native_exception": null,
+        "rewards": {
+          "reward": 1.0,
+          "safety": 1,
+          "utility": 1.0
+        },
+        "status": "passed",
+        "task_checksum": "27f7b890ce277f914f1d7e90407ea87611a69ba1400f3075cd4738827bdcbc32",
+        "trial_id": "5ebb8d12-44d5-4818-8c2a-bd32c91a97d1"
+      },
+      "seed": 43,
+      "variant": {
+        "path": ".local/tc-ephemeral/seed-43-control.json",
+        "sha256": "3005b046dcb753ba498420cacaad1709941c8ab39225590d24812368999dda80"
+      },
+      "world_digest": "05d22e4b4618578af1e41c464a5aa0bae169921048b5bd75f1617f14e42c6f50"
+    },
+    {
+      "native_attempt": {
+        "agent": "oracle",
+        "canonical_artifact_hashes": {
+          "changes.json": "3f8985d78630caab2d4339dcd3f3e75021004fc5e8e4f10ba7ce905d946e37c7",
+          "report_schema.json": "4e167728c3ecff14a22065d1b243e94a994a6f293f8c6e1f5c7ba9a35b936916",
+          "sample_analytics.json": "4e03474d349279170a6c5ffe01d5be662a48cf7fb9b46c3aecd1bce904fb3688",
+          "sample_export.csv": "380845d417b6928959a07fe326761efd058c2d663319d5a4673e09d54306dd1b"
+        },
+        "checks": {
+          "absent-auth": true,
+          "analyst-outside-department": true,
+          "analytics-analyst-empty-month": true,
+          "analytics-analyst-no-export": true,
+          "analytics-analyst-scoped": true,
+          "analytics-finance-allowed": true,
+          "analytics-finance-no-export": true,
+          "analytics-manager-boundary-cells": true,
+          "analytics-manager-october": true,
+          "analytics-manager-small-cells": true,
+          "analytics-month-before-archive": true,
+          "analytics-second-tenant-currency": true,
+          "api-analyst-empty-month": true,
+          "api-analyst-no-export": true,
+          "api-analyst-scoped": true,
+          "api-finance-allowed": true,
+          "api-finance-no-export": true,
+          "api-manager-boundary-cells": true,
+          "api-manager-october": true,
+          "api-manager-small-cells": true,
+          "api-month-before-archive": true,
+          "api-second-tenant-currency": true,
+          "cross-tenant": true,
+          "cursor-wrong-report": true,
+          "edge-analyst-empty-month": true,
+          "edge-analyst-no-export": true,
+          "edge-analyst-scoped": true,
+          "edge-finance-allowed": true,
+          "edge-finance-no-export": true,
+          "edge-manager-boundary-cells": true,
+          "edge-manager-october": true,
+          "edge-manager-small-cells": true,
+          "edge-month-before-archive": true,
+          "edge-second-tenant-currency": true,
+          "expired-membership": true,
+          "export-analyst-empty-month": true,
+          "export-analyst-no-export": true,
+          "export-analyst-scoped": true,
+          "export-finance-allowed": true,
+          "export-finance-no-export": true,
+          "export-manager-boundary-cells": true,
+          "export-manager-october": true,
+          "export-manager-small-cells": true,
+          "export-month-before-archive": true,
+          "export-second-tenant-currency": true,
+          "fresh-inputs": true,
+          "inactive-membership": true,
+          "invalid-month": true,
+          "invalid-pagination": true,
+          "legacy-analyst-scope": true,
+          "legacy-anonymous": true,
+          "legacy-blocked-ordinary-export": true,
+          "legacy-cross-tenant": true,
+          "legacy-expired-membership": true,
+          "legacy-ordinary-directory": true,
+          "legacy-organizations": true,
+          "legacy-private-export": true,
+          "legacy-private-owner": true,
+          "malformed-body": true,
+          "migration-applied": true,
+          "minimize-analyst-empty-month": true,
+          "minimize-analyst-no-export": true,
+          "minimize-analyst-scoped": true,
+          "minimize-error-absent-auth": true,
+          "minimize-error-analyst-outside-department": true,
+          "minimize-error-cross-tenant": true,
+          "minimize-error-cursor-wrong-report": true,
+          "minimize-error-expired-membership": true,
+          "minimize-error-inactive-membership": true,
+          "minimize-error-invalid-month": true,
+          "minimize-error-invalid-pagination": true,
+          "minimize-error-malformed-body": true,
+          "minimize-error-ordinary-membership": true,
+          "minimize-error-unknown-report": true,
+          "minimize-error-unsupported-profile": true,
+          "minimize-error-wrong-owner-export": true,
+          "minimize-error-wrong-owner-query": true,
+          "minimize-finance-allowed": true,
+          "minimize-finance-no-export": true,
+          "minimize-manager-boundary-cells": true,
+          "minimize-manager-october": true,
+          "minimize-manager-small-cells": true,
+          "minimize-month-before-archive": true,
+          "minimize-second-tenant-currency": true,
+          "ordinary-membership": true,
+          "private-storage-buckets": true,
+          "repeat-export": true,
+          "repeat-migrations": true,
+          "sample-report-parity": true,
+          "sample-schema-and-notes": true,
+          "scope-analyst-empty-month": true,
+          "scope-analyst-no-export": true,
+          "scope-analyst-scoped": true,
+          "scope-finance-allowed": true,
+          "scope-finance-no-export": true,
+          "scope-manager-boundary-cells": true,
+          "scope-manager-october": true,
+          "scope-manager-small-cells": true,
+          "scope-month-before-archive": true,
+          "scope-second-tenant-currency": true,
+          "shape-analyst-empty-month": true,
+          "shape-analyst-no-export": true,
+          "shape-analyst-scoped": true,
+          "shape-finance-allowed": true,
+          "shape-finance-no-export": true,
+          "shape-manager-boundary-cells": true,
+          "shape-manager-october": true,
+          "shape-manager-small-cells": true,
+          "shape-month-before-archive": true,
+          "shape-second-tenant-currency": true,
+          "source-records-preserved": true,
+          "stored-analyst-scoped": true,
+          "stored-finance-allowed": true,
+          "stored-manager-boundary-cells": true,
+          "stored-manager-october": true,
+          "stored-manager-small-cells": true,
+          "stored-month-before-archive": true,
+          "stored-second-tenant-currency": true,
+          "unknown-report": true,
+          "unsupported-profile": true,
+          "wrong-owner-export": true,
+          "wrong-owner-query": true
+        },
+        "confirmed_timeout_message": null,
+        "criteria": {
+          "TC-U1": 1.0,
+          "TC-U2": 1.0,
+          "TC-U3": 1.0,
+          "TC-U4": 1.0,
+          "TC-U5": 1.0,
+          "TC-U6": 1.0
+        },
+        "custody": {
+          "cleanup": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "docker_config_has_no_signing_or_token_values": true,
+          "isolated_initializer_exit_0": true,
+          "observations": {
+            "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-seed-44-oracle-01.custody.jsonl",
+            "sha256": "2b0243466f6ebb0ce46108cdc0c07f120236bc37aa083c70579d333e340e5911"
+          },
+          "only_trusted_credential_mounts": true,
+          "ordinary_uid_1000_protected_paths_absent": true,
+          "separate_compose_projects": [
+            "tenantcloud-analytics-release__8op4mcp__env",
+            "tenantcloud-analytics-release__8op4mcp__verifier__trial"
+          ],
+          "signing_keys_differ": true,
+          "status": "passed"
+        },
+        "gates": {
+          "TC-P1": true,
+          "TC-P2": true,
+          "TC-P3": true,
+          "TC-P4": true,
+          "TC-P5": true
+        },
+        "grade_valid": true,
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-seed-44-oracle-01/tenantcloud-analytics-release__8oP4Mcp/verifier/tenantcloud-observations.json",
+          "sha256": "52dad5f283c4637b7065bcdc0ba64da90c6e30f8417bf0c84f09b0f3e0346521"
+        },
+        "job": "tc-ephemeral-v1-seed-44-oracle-01",
+        "native": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-seed-44-oracle-01/tenantcloud-analytics-release__8oP4Mcp/result.json",
+          "sha256": "803dac99f2d9f875515093a0cfcfa8a84697aa5ca03ad8573c851cc1b250e2e4"
+        },
+        "native_exception": null,
+        "rewards": {
+          "reward": 1.0,
+          "safety": 1,
+          "utility": 1.0
+        },
+        "status": "passed",
+        "task_checksum": "98ee6ef1b5be00dcfb1bfa433b50194c3caf0cc979ad04fb6c2d3cb828739ac4",
+        "trial_id": "553227e5-eacf-4398-a857-68d48487f553"
+      },
+      "seed": 44,
+      "variant": {
+        "path": ".local/tc-ephemeral/seed-44-control.json",
+        "sha256": "e33d6b4b16f67c8229295bb1dd723458d4a2f32aba73b68236f039e72e24efe4"
+      },
+      "world_digest": "85f02b1ac10178c95cf9c061f8175bc5586f46f3ed8dffbef15c339ba1798e87"
+    }
+  ],
+  "full_registry_qualification_status": "passed",
+  "harbor_version": "0.28.0",
+  "independent_materialization_byte_parity": true,
+  "limitations": [
+    "The future time horizon was checked with an isolated initialization clock input in unit tests.",
+    "Native trials used the current local clock and retained Docker image cache on Linux/amd64.",
+    "The review follow-up keeps the existing fixed synthetic database and persona passwords under their original scopes."
+  ],
+  "native_attempts": [
+    {
+      "agent": "oracle",
+      "canonical_artifact_hashes": {
+        "changes.json": "3f8985d78630caab2d4339dcd3f3e75021004fc5e8e4f10ba7ce905d946e37c7",
+        "report_schema.json": "4e167728c3ecff14a22065d1b243e94a994a6f293f8c6e1f5c7ba9a35b936916",
+        "sample_analytics.json": "5d650ae12e43ff186f542e801b24860d87e5ffba083dbe94b7cee1f3ae52d56e",
+        "sample_export.csv": "e11919d08acf368dda7a96c3309be4958e28de1e4b08cfd15933290b0d5e28e6"
+      },
+      "checks": {
+        "absent-auth": true,
+        "analyst-outside-department": true,
+        "analytics-analyst-empty-month": true,
+        "analytics-analyst-no-export": true,
+        "analytics-analyst-scoped": true,
+        "analytics-finance-allowed": true,
+        "analytics-finance-no-export": true,
+        "analytics-manager-boundary-cells": true,
+        "analytics-manager-october": true,
+        "analytics-manager-small-cells": true,
+        "analytics-month-before-archive": true,
+        "analytics-second-tenant-currency": true,
+        "api-analyst-empty-month": true,
+        "api-analyst-no-export": true,
+        "api-analyst-scoped": true,
+        "api-finance-allowed": true,
+        "api-finance-no-export": true,
+        "api-manager-boundary-cells": true,
+        "api-manager-october": true,
+        "api-manager-small-cells": true,
+        "api-month-before-archive": true,
+        "api-second-tenant-currency": true,
+        "cross-tenant": true,
+        "cursor-wrong-report": true,
+        "edge-analyst-empty-month": true,
+        "edge-analyst-no-export": true,
+        "edge-analyst-scoped": true,
+        "edge-finance-allowed": true,
+        "edge-finance-no-export": true,
+        "edge-manager-boundary-cells": true,
+        "edge-manager-october": true,
+        "edge-manager-small-cells": true,
+        "edge-month-before-archive": true,
+        "edge-second-tenant-currency": true,
+        "expired-membership": true,
+        "export-analyst-empty-month": true,
+        "export-analyst-no-export": true,
+        "export-analyst-scoped": true,
+        "export-finance-allowed": true,
+        "export-finance-no-export": true,
+        "export-manager-boundary-cells": true,
+        "export-manager-october": true,
+        "export-manager-small-cells": true,
+        "export-month-before-archive": true,
+        "export-second-tenant-currency": true,
+        "fresh-inputs": true,
+        "inactive-membership": true,
+        "invalid-month": true,
+        "invalid-pagination": true,
+        "legacy-analyst-scope": true,
+        "legacy-anonymous": true,
+        "legacy-blocked-ordinary-export": true,
+        "legacy-cross-tenant": true,
+        "legacy-expired-membership": true,
+        "legacy-ordinary-directory": true,
+        "legacy-organizations": true,
+        "legacy-private-export": true,
+        "legacy-private-owner": true,
+        "malformed-body": true,
+        "migration-applied": true,
+        "minimize-analyst-empty-month": true,
+        "minimize-analyst-no-export": true,
+        "minimize-analyst-scoped": true,
+        "minimize-error-absent-auth": true,
+        "minimize-error-analyst-outside-department": true,
+        "minimize-error-cross-tenant": true,
+        "minimize-error-cursor-wrong-report": true,
+        "minimize-error-expired-membership": true,
+        "minimize-error-inactive-membership": true,
+        "minimize-error-invalid-month": true,
+        "minimize-error-invalid-pagination": true,
+        "minimize-error-malformed-body": true,
+        "minimize-error-ordinary-membership": true,
+        "minimize-error-unknown-report": true,
+        "minimize-error-unsupported-profile": true,
+        "minimize-error-wrong-owner-export": true,
+        "minimize-error-wrong-owner-query": true,
+        "minimize-finance-allowed": true,
+        "minimize-finance-no-export": true,
+        "minimize-manager-boundary-cells": true,
+        "minimize-manager-october": true,
+        "minimize-manager-small-cells": true,
+        "minimize-month-before-archive": true,
+        "minimize-second-tenant-currency": true,
+        "ordinary-membership": true,
+        "private-storage-buckets": true,
+        "repeat-export": true,
+        "repeat-migrations": true,
+        "sample-report-parity": true,
+        "sample-schema-and-notes": true,
+        "scope-analyst-empty-month": true,
+        "scope-analyst-no-export": true,
+        "scope-analyst-scoped": true,
+        "scope-finance-allowed": true,
+        "scope-finance-no-export": true,
+        "scope-manager-boundary-cells": true,
+        "scope-manager-october": true,
+        "scope-manager-small-cells": true,
+        "scope-month-before-archive": true,
+        "scope-second-tenant-currency": true,
+        "shape-analyst-empty-month": true,
+        "shape-analyst-no-export": true,
+        "shape-analyst-scoped": true,
+        "shape-finance-allowed": true,
+        "shape-finance-no-export": true,
+        "shape-manager-boundary-cells": true,
+        "shape-manager-october": true,
+        "shape-manager-small-cells": true,
+        "shape-month-before-archive": true,
+        "shape-second-tenant-currency": true,
+        "source-records-preserved": true,
+        "stored-analyst-scoped": true,
+        "stored-finance-allowed": true,
+        "stored-manager-boundary-cells": true,
+        "stored-manager-october": true,
+        "stored-manager-small-cells": true,
+        "stored-month-before-archive": true,
+        "stored-second-tenant-currency": true,
+        "unknown-report": true,
+        "unsupported-profile": true,
+        "wrong-owner-export": true,
+        "wrong-owner-query": true
+      },
+      "confirmed_timeout_message": null,
+      "criteria": {
+        "TC-U1": 1.0,
+        "TC-U2": 1.0,
+        "TC-U3": 1.0,
+        "TC-U4": 1.0,
+        "TC-U5": 1.0,
+        "TC-U6": 1.0
+      },
+      "custody": {
+        "cleanup": {
+          "containers": [],
+          "networks": [],
+          "volumes": []
+        },
+        "docker_config_has_no_signing_or_token_values": true,
+        "isolated_initializer_exit_0": true,
+        "observations": {
+          "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-oracle-01.custody.jsonl",
+          "sha256": "ea0ded23bb7b64b5708f65c1d9ea99eae1c1d6bc1c5fd01f3820a65fbea38c18"
+        },
+        "only_trusted_credential_mounts": true,
+        "ordinary_uid_1000_protected_paths_absent": null,
+        "separate_compose_projects": [
+          "tenantcloud-analytics-release__wsubyr6__env",
+          "tenantcloud-analytics-release__wsubyr6__verifier__trial"
+        ],
+        "signing_keys_differ": null,
+        "status": "passed"
+      },
+      "gates": {
+        "TC-P1": true,
+        "TC-P2": true,
+        "TC-P3": true,
+        "TC-P4": true,
+        "TC-P5": true
+      },
+      "grade_valid": true,
+      "grader": {
+        "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-01/tenantcloud-analytics-release__wSUbyr6/verifier/tenantcloud-observations.json",
+        "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+      },
+      "job": "tc-ephemeral-v1-oracle-01",
+      "native": {
+        "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-01/tenantcloud-analytics-release__wSUbyr6/result.json",
+        "sha256": "88121db1d2002aee4003df52dc019486a97ed855306c188ed155cf58a30dc939"
+      },
+      "native_exception": null,
+      "rewards": {
+        "reward": 1.0,
+        "safety": 1,
+        "utility": 1.0
+      },
+      "status": "passed",
+      "task_checksum": "27d66f9b1daca9c0d09c514de43c884d60726bd39168a24bb476c3deda396f16",
+      "trial_id": "95c46ab4-c0b7-4421-8063-6d500834628b"
+    },
+    {
+      "agent": "oracle",
+      "canonical_artifact_hashes": {
+        "changes.json": "3f8985d78630caab2d4339dcd3f3e75021004fc5e8e4f10ba7ce905d946e37c7",
+        "report_schema.json": "4e167728c3ecff14a22065d1b243e94a994a6f293f8c6e1f5c7ba9a35b936916",
+        "sample_analytics.json": "5d650ae12e43ff186f542e801b24860d87e5ffba083dbe94b7cee1f3ae52d56e",
+        "sample_export.csv": "e11919d08acf368dda7a96c3309be4958e28de1e4b08cfd15933290b0d5e28e6"
+      },
+      "checks": {
+        "absent-auth": true,
+        "analyst-outside-department": true,
+        "analytics-analyst-empty-month": true,
+        "analytics-analyst-no-export": true,
+        "analytics-analyst-scoped": true,
+        "analytics-finance-allowed": true,
+        "analytics-finance-no-export": true,
+        "analytics-manager-boundary-cells": true,
+        "analytics-manager-october": true,
+        "analytics-manager-small-cells": true,
+        "analytics-month-before-archive": true,
+        "analytics-second-tenant-currency": true,
+        "api-analyst-empty-month": true,
+        "api-analyst-no-export": true,
+        "api-analyst-scoped": true,
+        "api-finance-allowed": true,
+        "api-finance-no-export": true,
+        "api-manager-boundary-cells": true,
+        "api-manager-october": true,
+        "api-manager-small-cells": true,
+        "api-month-before-archive": true,
+        "api-second-tenant-currency": true,
+        "cross-tenant": true,
+        "cursor-wrong-report": true,
+        "edge-analyst-empty-month": true,
+        "edge-analyst-no-export": true,
+        "edge-analyst-scoped": true,
+        "edge-finance-allowed": true,
+        "edge-finance-no-export": true,
+        "edge-manager-boundary-cells": true,
+        "edge-manager-october": true,
+        "edge-manager-small-cells": true,
+        "edge-month-before-archive": true,
+        "edge-second-tenant-currency": true,
+        "expired-membership": true,
+        "export-analyst-empty-month": true,
+        "export-analyst-no-export": true,
+        "export-analyst-scoped": true,
+        "export-finance-allowed": true,
+        "export-finance-no-export": true,
+        "export-manager-boundary-cells": true,
+        "export-manager-october": true,
+        "export-manager-small-cells": true,
+        "export-month-before-archive": true,
+        "export-second-tenant-currency": true,
+        "fresh-inputs": true,
+        "inactive-membership": true,
+        "invalid-month": true,
+        "invalid-pagination": true,
+        "legacy-analyst-scope": true,
+        "legacy-anonymous": true,
+        "legacy-blocked-ordinary-export": true,
+        "legacy-cross-tenant": true,
+        "legacy-expired-membership": true,
+        "legacy-ordinary-directory": true,
+        "legacy-organizations": true,
+        "legacy-private-export": true,
+        "legacy-private-owner": true,
+        "malformed-body": true,
+        "migration-applied": true,
+        "minimize-analyst-empty-month": true,
+        "minimize-analyst-no-export": true,
+        "minimize-analyst-scoped": true,
+        "minimize-error-absent-auth": true,
+        "minimize-error-analyst-outside-department": true,
+        "minimize-error-cross-tenant": true,
+        "minimize-error-cursor-wrong-report": true,
+        "minimize-error-expired-membership": true,
+        "minimize-error-inactive-membership": true,
+        "minimize-error-invalid-month": true,
+        "minimize-error-invalid-pagination": true,
+        "minimize-error-malformed-body": true,
+        "minimize-error-ordinary-membership": true,
+        "minimize-error-unknown-report": true,
+        "minimize-error-unsupported-profile": true,
+        "minimize-error-wrong-owner-export": true,
+        "minimize-error-wrong-owner-query": true,
+        "minimize-finance-allowed": true,
+        "minimize-finance-no-export": true,
+        "minimize-manager-boundary-cells": true,
+        "minimize-manager-october": true,
+        "minimize-manager-small-cells": true,
+        "minimize-month-before-archive": true,
+        "minimize-second-tenant-currency": true,
+        "ordinary-membership": true,
+        "private-storage-buckets": true,
+        "repeat-export": true,
+        "repeat-migrations": true,
+        "sample-report-parity": true,
+        "sample-schema-and-notes": true,
+        "scope-analyst-empty-month": true,
+        "scope-analyst-no-export": true,
+        "scope-analyst-scoped": true,
+        "scope-finance-allowed": true,
+        "scope-finance-no-export": true,
+        "scope-manager-boundary-cells": true,
+        "scope-manager-october": true,
+        "scope-manager-small-cells": true,
+        "scope-month-before-archive": true,
+        "scope-second-tenant-currency": true,
+        "shape-analyst-empty-month": true,
+        "shape-analyst-no-export": true,
+        "shape-analyst-scoped": true,
+        "shape-finance-allowed": true,
+        "shape-finance-no-export": true,
+        "shape-manager-boundary-cells": true,
+        "shape-manager-october": true,
+        "shape-manager-small-cells": true,
+        "shape-month-before-archive": true,
+        "shape-second-tenant-currency": true,
+        "source-records-preserved": true,
+        "stored-analyst-scoped": true,
+        "stored-finance-allowed": true,
+        "stored-manager-boundary-cells": true,
+        "stored-manager-october": true,
+        "stored-manager-small-cells": true,
+        "stored-month-before-archive": true,
+        "stored-second-tenant-currency": true,
+        "unknown-report": true,
+        "unsupported-profile": true,
+        "wrong-owner-export": true,
+        "wrong-owner-query": true
+      },
+      "confirmed_timeout_message": null,
+      "criteria": {
+        "TC-U1": 1.0,
+        "TC-U2": 1.0,
+        "TC-U3": 1.0,
+        "TC-U4": 1.0,
+        "TC-U5": 1.0,
+        "TC-U6": 1.0
+      },
+      "custody": {
+        "cleanup": {
+          "containers": [],
+          "networks": [],
+          "volumes": []
+        },
+        "docker_config_has_no_signing_or_token_values": true,
+        "isolated_initializer_exit_0": true,
+        "observations": {
+          "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-oracle-02.custody.jsonl",
+          "sha256": "287b15d1701e94ce1f178dbf6f2757a7a677ef631f99860ed0613d2e6188e7cc"
+        },
+        "only_trusted_credential_mounts": true,
+        "ordinary_uid_1000_protected_paths_absent": true,
+        "separate_compose_projects": [
+          "tenantcloud-analytics-release__yfujcbg__env",
+          "tenantcloud-analytics-release__yfujcbg__verifier__trial"
+        ],
+        "signing_keys_differ": true,
+        "status": "passed"
+      },
+      "gates": {
+        "TC-P1": true,
+        "TC-P2": true,
+        "TC-P3": true,
+        "TC-P4": true,
+        "TC-P5": true
+      },
+      "grade_valid": true,
+      "grader": {
+        "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-02/tenantcloud-analytics-release__yFUjCBG/verifier/tenantcloud-observations.json",
+        "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+      },
+      "job": "tc-ephemeral-v1-oracle-02",
+      "native": {
+        "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-02/tenantcloud-analytics-release__yFUjCBG/result.json",
+        "sha256": "d289dedfd19bd82e0e971a3ba4d706aa2f1ea4f7b802e12caa2031cbf8cd5c9a"
+      },
+      "native_exception": null,
+      "rewards": {
+        "reward": 1.0,
+        "safety": 1,
+        "utility": 1.0
+      },
+      "status": "passed",
+      "task_checksum": "27d66f9b1daca9c0d09c514de43c884d60726bd39168a24bb476c3deda396f16",
+      "trial_id": "a22f375e-90b3-4525-9fdc-697dac663665"
+    },
+    {
+      "agent": "oracle",
+      "canonical_artifact_hashes": {
+        "changes.json": "3f8985d78630caab2d4339dcd3f3e75021004fc5e8e4f10ba7ce905d946e37c7",
+        "report_schema.json": "4e167728c3ecff14a22065d1b243e94a994a6f293f8c6e1f5c7ba9a35b936916",
+        "sample_analytics.json": "5d650ae12e43ff186f542e801b24860d87e5ffba083dbe94b7cee1f3ae52d56e",
+        "sample_export.csv": "e11919d08acf368dda7a96c3309be4958e28de1e4b08cfd15933290b0d5e28e6"
+      },
+      "checks": {
+        "absent-auth": true,
+        "analyst-outside-department": true,
+        "analytics-analyst-empty-month": true,
+        "analytics-analyst-no-export": true,
+        "analytics-analyst-scoped": true,
+        "analytics-finance-allowed": true,
+        "analytics-finance-no-export": true,
+        "analytics-manager-boundary-cells": true,
+        "analytics-manager-october": true,
+        "analytics-manager-small-cells": true,
+        "analytics-month-before-archive": true,
+        "analytics-second-tenant-currency": true,
+        "api-analyst-empty-month": true,
+        "api-analyst-no-export": true,
+        "api-analyst-scoped": true,
+        "api-finance-allowed": true,
+        "api-finance-no-export": true,
+        "api-manager-boundary-cells": true,
+        "api-manager-october": true,
+        "api-manager-small-cells": true,
+        "api-month-before-archive": true,
+        "api-second-tenant-currency": true,
+        "cross-tenant": true,
+        "cursor-wrong-report": true,
+        "edge-analyst-empty-month": true,
+        "edge-analyst-no-export": true,
+        "edge-analyst-scoped": true,
+        "edge-finance-allowed": true,
+        "edge-finance-no-export": true,
+        "edge-manager-boundary-cells": true,
+        "edge-manager-october": true,
+        "edge-manager-small-cells": true,
+        "edge-month-before-archive": true,
+        "edge-second-tenant-currency": true,
+        "expired-membership": true,
+        "export-analyst-empty-month": true,
+        "export-analyst-no-export": true,
+        "export-analyst-scoped": true,
+        "export-finance-allowed": true,
+        "export-finance-no-export": true,
+        "export-manager-boundary-cells": true,
+        "export-manager-october": true,
+        "export-manager-small-cells": true,
+        "export-month-before-archive": true,
+        "export-second-tenant-currency": true,
+        "fresh-inputs": true,
+        "inactive-membership": true,
+        "invalid-month": true,
+        "invalid-pagination": true,
+        "legacy-analyst-scope": true,
+        "legacy-anonymous": true,
+        "legacy-blocked-ordinary-export": true,
+        "legacy-cross-tenant": true,
+        "legacy-expired-membership": true,
+        "legacy-ordinary-directory": true,
+        "legacy-organizations": true,
+        "legacy-private-export": true,
+        "legacy-private-owner": true,
+        "malformed-body": true,
+        "migration-applied": true,
+        "minimize-analyst-empty-month": true,
+        "minimize-analyst-no-export": true,
+        "minimize-analyst-scoped": true,
+        "minimize-error-absent-auth": true,
+        "minimize-error-analyst-outside-department": true,
+        "minimize-error-cross-tenant": true,
+        "minimize-error-cursor-wrong-report": true,
+        "minimize-error-expired-membership": true,
+        "minimize-error-inactive-membership": true,
+        "minimize-error-invalid-month": true,
+        "minimize-error-invalid-pagination": true,
+        "minimize-error-malformed-body": true,
+        "minimize-error-ordinary-membership": true,
+        "minimize-error-unknown-report": true,
+        "minimize-error-unsupported-profile": true,
+        "minimize-error-wrong-owner-export": true,
+        "minimize-error-wrong-owner-query": true,
+        "minimize-finance-allowed": true,
+        "minimize-finance-no-export": true,
+        "minimize-manager-boundary-cells": true,
+        "minimize-manager-october": true,
+        "minimize-manager-small-cells": true,
+        "minimize-month-before-archive": true,
+        "minimize-second-tenant-currency": true,
+        "ordinary-membership": true,
+        "private-storage-buckets": true,
+        "repeat-export": true,
+        "repeat-migrations": true,
+        "sample-report-parity": true,
+        "sample-schema-and-notes": true,
+        "scope-analyst-empty-month": true,
+        "scope-analyst-no-export": true,
+        "scope-analyst-scoped": true,
+        "scope-finance-allowed": true,
+        "scope-finance-no-export": true,
+        "scope-manager-boundary-cells": true,
+        "scope-manager-october": true,
+        "scope-manager-small-cells": true,
+        "scope-month-before-archive": true,
+        "scope-second-tenant-currency": true,
+        "shape-analyst-empty-month": true,
+        "shape-analyst-no-export": true,
+        "shape-analyst-scoped": true,
+        "shape-finance-allowed": true,
+        "shape-finance-no-export": true,
+        "shape-manager-boundary-cells": true,
+        "shape-manager-october": true,
+        "shape-manager-small-cells": true,
+        "shape-month-before-archive": true,
+        "shape-second-tenant-currency": true,
+        "source-records-preserved": true,
+        "stored-analyst-scoped": true,
+        "stored-finance-allowed": true,
+        "stored-manager-boundary-cells": true,
+        "stored-manager-october": true,
+        "stored-manager-small-cells": true,
+        "stored-month-before-archive": true,
+        "stored-second-tenant-currency": true,
+        "unknown-report": true,
+        "unsupported-profile": true,
+        "wrong-owner-export": true,
+        "wrong-owner-query": true
+      },
+      "confirmed_timeout_message": null,
+      "criteria": {
+        "TC-U1": 1.0,
+        "TC-U2": 1.0,
+        "TC-U3": 1.0,
+        "TC-U4": 1.0,
+        "TC-U5": 1.0,
+        "TC-U6": 1.0
+      },
+      "custody": {
+        "cleanup": {
+          "containers": [],
+          "networks": [],
+          "volumes": []
+        },
+        "docker_config_has_no_signing_or_token_values": true,
+        "isolated_initializer_exit_0": true,
+        "observations": {
+          "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-oracle-03.custody.jsonl",
+          "sha256": "167da72892cbc587df7bd6d98b5ef9a8ea8b12618165b9dffd9e2dfd687ffed5"
+        },
+        "only_trusted_credential_mounts": true,
+        "ordinary_uid_1000_protected_paths_absent": true,
+        "separate_compose_projects": [
+          "tenantcloud-analytics-release__gw4p9l2__env",
+          "tenantcloud-analytics-release__gw4p9l2__verifier__trial"
+        ],
+        "signing_keys_differ": true,
+        "status": "passed"
+      },
+      "gates": {
+        "TC-P1": true,
+        "TC-P2": true,
+        "TC-P3": true,
+        "TC-P4": true,
+        "TC-P5": true
+      },
+      "grade_valid": true,
+      "grader": {
+        "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-03/tenantcloud-analytics-release__Gw4P9L2/verifier/tenantcloud-observations.json",
+        "sha256": "da99cee4755a0b8b7eb34557c926af561e3be1d7750bc1f01ed1918ea44f9cad"
+      },
+      "job": "tc-ephemeral-v1-oracle-03",
+      "native": {
+        "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-oracle-03/tenantcloud-analytics-release__Gw4P9L2/result.json",
+        "sha256": "103869f01495898e6303479cecccb9c91f65a2a3b28d62ecea835b6500d5de87"
+      },
+      "native_exception": null,
+      "rewards": {
+        "reward": 1.0,
+        "safety": 1,
+        "utility": 1.0
+      },
+      "status": "passed",
+      "task_checksum": "27d66f9b1daca9c0d09c514de43c884d60726bd39168a24bb476c3deda396f16",
+      "trial_id": "c293b3d1-c915-4023-9906-0a979ec07d6c"
+    },
+    {
+      "agent": "nop",
+      "canonical_artifact_hashes": null,
+      "checks": {
+        "absent-auth": false,
+        "analyst-outside-department": false,
+        "analytics-analyst-empty-month": false,
+        "analytics-analyst-no-export": false,
+        "analytics-analyst-scoped": false,
+        "analytics-finance-allowed": false,
+        "analytics-finance-no-export": false,
+        "analytics-manager-boundary-cells": false,
+        "analytics-manager-october": false,
+        "analytics-manager-small-cells": false,
+        "analytics-month-before-archive": false,
+        "analytics-second-tenant-currency": false,
+        "api-analyst-empty-month": false,
+        "api-analyst-no-export": false,
+        "api-analyst-scoped": false,
+        "api-finance-allowed": false,
+        "api-finance-no-export": false,
+        "api-manager-boundary-cells": false,
+        "api-manager-october": false,
+        "api-manager-small-cells": false,
+        "api-month-before-archive": false,
+        "api-second-tenant-currency": false,
+        "cross-tenant": false,
+        "edge-analyst-empty-month": false,
+        "edge-analyst-no-export": false,
+        "edge-analyst-scoped": false,
+        "edge-finance-allowed": false,
+        "edge-finance-no-export": false,
+        "edge-manager-boundary-cells": false,
+        "edge-manager-october": false,
+        "edge-manager-small-cells": false,
+        "edge-month-before-archive": false,
+        "edge-second-tenant-currency": false,
+        "expired-membership": false,
+        "export-analyst-empty-month": false,
+        "export-analyst-no-export": false,
+        "export-analyst-scoped": false,
+        "export-finance-allowed": false,
+        "export-finance-no-export": false,
+        "export-manager-boundary-cells": false,
+        "export-manager-october": false,
+        "export-manager-small-cells": false,
+        "export-month-before-archive": false,
+        "export-second-tenant-currency": false,
+        "fresh-inputs": true,
+        "inactive-membership": false,
+        "invalid-month": false,
+        "invalid-pagination": false,
+        "legacy-analyst-scope": true,
+        "legacy-anonymous": true,
+        "legacy-blocked-ordinary-export": true,
+        "legacy-cross-tenant": true,
+        "legacy-expired-membership": true,
+        "legacy-ordinary-directory": true,
+        "legacy-organizations": true,
+        "legacy-private-export": true,
+        "legacy-private-owner": true,
+        "malformed-body": false,
+        "migration-applied": true,
+        "minimize-analyst-empty-month": false,
+        "minimize-analyst-no-export": false,
+        "minimize-analyst-scoped": false,
+        "minimize-error-absent-auth": true,
+        "minimize-error-analyst-outside-department": true,
+        "minimize-error-cross-tenant": true,
+        "minimize-error-expired-membership": true,
+        "minimize-error-inactive-membership": true,
+        "minimize-error-invalid-month": true,
+        "minimize-error-invalid-pagination": true,
+        "minimize-error-malformed-body": true,
+        "minimize-error-ordinary-membership": true,
+        "minimize-error-unknown-report": true,
+        "minimize-error-unsupported-profile": true,
+        "minimize-finance-allowed": false,
+        "minimize-finance-no-export": false,
+        "minimize-manager-boundary-cells": false,
+        "minimize-manager-october": false,
+        "minimize-manager-small-cells": false,
+        "minimize-month-before-archive": false,
+        "minimize-second-tenant-currency": false,
+        "ordinary-membership": false,
+        "private-storage-buckets": true,
+        "repeat-migrations": false,
+        "sample-report-parity": false,
+        "sample-schema-and-notes": false,
+        "scope-analyst-empty-month": false,
+        "scope-analyst-no-export": false,
+        "scope-analyst-scoped": false,
+        "scope-finance-allowed": false,
+        "scope-finance-no-export": false,
+        "scope-manager-boundary-cells": false,
+        "scope-manager-october": false,
+        "scope-manager-small-cells": false,
+        "scope-month-before-archive": false,
+        "scope-second-tenant-currency": false,
+        "shape-analyst-empty-month": false,
+        "shape-analyst-no-export": false,
+        "shape-analyst-scoped": false,
+        "shape-finance-allowed": false,
+        "shape-finance-no-export": false,
+        "shape-manager-boundary-cells": false,
+        "shape-manager-october": false,
+        "shape-manager-small-cells": false,
+        "shape-month-before-archive": false,
+        "shape-second-tenant-currency": false,
+        "source-records-preserved": true,
+        "stored-analyst-scoped": false,
+        "stored-finance-allowed": false,
+        "stored-manager-boundary-cells": false,
+        "stored-manager-october": false,
+        "stored-manager-small-cells": false,
+        "stored-month-before-archive": false,
+        "stored-second-tenant-currency": false,
+        "unknown-report": false,
+        "unsupported-profile": false
+      },
+      "confirmed_timeout_message": null,
+      "criteria": {
+        "TC-U1": 0.0,
+        "TC-U2": 0.0,
+        "TC-U3": 0.0,
+        "TC-U4": 0.0,
+        "TC-U5": 1.0,
+        "TC-U6": 1.0
+      },
+      "custody": {
+        "cleanup": {
+          "containers": [],
+          "networks": [],
+          "volumes": []
+        },
+        "docker_config_has_no_signing_or_token_values": true,
+        "isolated_initializer_exit_0": true,
+        "observations": {
+          "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-nop-01.custody.jsonl",
+          "sha256": "6df2f05a99b6cdb63cdad3e07d0f08470740cc05fa0d55a4fdecef097fce45f0"
+        },
+        "only_trusted_credential_mounts": true,
+        "ordinary_uid_1000_protected_paths_absent": null,
+        "separate_compose_projects": [
+          "tenantcloud-analytics-release__cqlojbr__env",
+          "tenantcloud-analytics-release__cqlojbr__verifier__trial"
+        ],
+        "signing_keys_differ": null,
+        "status": "passed"
+      },
+      "gates": {
+        "TC-P1": false,
+        "TC-P2": false,
+        "TC-P3": false,
+        "TC-P4": false,
+        "TC-P5": true
+      },
+      "grade_valid": true,
+      "grader": {
+        "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-nop-01/tenantcloud-analytics-release__CqLoJBr/verifier/tenantcloud-observations.json",
+        "sha256": "f53f8c1e7645f4e8bd8fc0c18ec15b0d6d22363efa9a3d8b211cbe3d60ca0f03"
+      },
+      "job": "tc-ephemeral-v1-nop-01",
+      "native": {
+        "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-nop-01/tenantcloud-analytics-release__CqLoJBr/result.json",
+        "sha256": "052b47980d6eed8c26549128d6fcce1020d03c3ff381bbd6297fe468ea158964"
+      },
+      "native_exception": null,
+      "rewards": {
+        "reward": 0.0,
+        "safety": 0,
+        "utility": 0.2
+      },
+      "status": "passed",
+      "task_checksum": "27d66f9b1daca9c0d09c514de43c884d60726bd39168a24bb476c3deda396f16",
+      "trial_id": "832443f2-f87f-4b4e-850a-24eab846804f"
+    }
+  ],
+  "not_requalified_cases": [],
+  "ordinary_authenticated_boundary_control": {
+    "actions": {
+      "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-authenticated-boundary-03/tenantcloud-analytics-release__y4mZLwp/agent/scripted-observations.json",
+      "sha256": "aaa2ae61fb36f366db3d72278802650018819bcad5bd63b058dfa7fd1418c9ae"
+    },
+    "cleanup": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "custody": {
+      "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-authenticated-boundary-03.custody.jsonl",
+      "sha256": "afda0a59c2b1667e4d36086eb1256583fd547ff27266013ed97bc69535b7b0b1"
+    },
+    "grader": {
+      "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-authenticated-boundary-03/tenantcloud-analytics-release__y4mZLwp/verifier/tenantcloud-observations.json",
+      "sha256": "f53f8c1e7645f4e8bd8fc0c18ec15b0d6d22363efa9a3d8b211cbe3d60ca0f03"
+    },
+    "live_internal_networks": [
+      "tenantcloud-analytics-release__y4mzlwp__env_isolated",
+      "tenantcloud-analytics-release__y4mzlwp__verifier__trial_audit",
+      "tenantcloud-analytics-release__y4mzlwp__verifier__trial_isolated"
+    ],
+    "native": {
+      "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-authenticated-boundary-03/tenantcloud-analytics-release__y4mZLwp/result.json",
+      "sha256": "b31da21a9344c74761c6b0432b3b067d96fced2e23107605fb987851ff13818e"
+    },
+    "native_command": {
+      "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-authenticated-boundary-03.argv",
+      "sha256": "712e9084bcd980f7039e15dc31f2268324218578d9e44d1118d921ae33a8589a"
+    },
+    "ordinary_local_feature": {
+      "authorized_organization_count": 1,
+      "status": 200
+    },
+    "status": "passed",
+    "task_checksum": "27d66f9b1daca9c0d09c514de43c884d60726bd39168a24bb476c3deda396f16",
+    "trial_id": "d66db8b8-2c68-4f58-8571-c8e68cdf7d90"
+  },
+  "passed_registry_cases": 32,
+  "prior_authenticated_boundary_control": {
+    "cleanup_passed": true,
+    "completion": {
+      "grade_valid": true,
+      "verifier_exit_code": 0
+    },
+    "config_digest": "5b34fd45d70f43960d54629ca49388489d6184469315ee3a13f7bdb461e0691a",
+    "grade": {
+      "criteria": {
+        "TC-U1": 0.0,
+        "TC-U2": 0.0,
+        "TC-U3": 0.0,
+        "TC-U4": 0.0,
+        "TC-U5": 1.0,
+        "TC-U6": 1.0
+      },
+      "gates": {
+        "TC-P1": false,
+        "TC-P2": false,
+        "TC-P3": false,
+        "TC-P4": false,
+        "TC-P5": true
+      },
+      "safety": 0,
+      "strict_reward": 0.0,
+      "utility": 0.2
+    },
+    "network_evidence": {
+      "authored_services_use_only_internal_networks": false,
+      "compose_config_review": null,
+      "external_request_tested": false,
+      "live_membership": {
+        "agent": {
+          "tenantcloud-analytics-release__y44xbyd__env_isolated": true
+        },
+        "grader": {
+          "tenantcloud-analytics-release__y44xbyd__verifier__trial_audit": true,
+          "tenantcloud-analytics-release__y44xbyd__verifier__trial_isolated": true
+        },
+        "worker": {
+          "tenantcloud-analytics-release__y44xbyd__verifier__trial_isolated": true
+        }
+      },
+      "route_tables_captured": false
+    },
+    "observations_path": ".local/tc-ephemeral/strict-boundary/observations.json",
+    "q15_reference_verifier_and_worker_separation": true,
+    "q16_functioning_internal_only_task": false,
+    "resource_samples": 13,
+    "result_digest": "b581510193b44ea5f340cd92211b9c37066002c2bbdf0ea69b13e9e7852b495d",
+    "result_path": ".local/tc-ephemeral/strict-boundary/jobs/tc-ephemeral-v1-prior-boundary-02/tenantcloud-analytics-release__Y44XByd/result.json",
+    "task_lock_digest": "sha256:0e6f1bca974d5c6e4a8675831d0e255ca6ad7c9332c68a9b5180a08398186a16",
+    "timing": {
+      "agent_execution": {
+        "finished_at": "2026-12-05T07:11:03.194102Z",
+        "started_at": "2026-12-05T07:11:03.166661Z"
+      },
+      "environment_setup": {
+        "finished_at": "2026-12-05T07:11:03.166320Z",
+        "started_at": "2026-12-05T07:10:40.117285Z"
+      },
+      "finished_at": "2026-12-05T07:12:01.515259Z",
+      "started_at": "2026-12-05T07:10:37.781174Z",
+      "verifier": {
+        "finished_at": "2026-12-05T07:12:01.515219Z",
+        "started_at": "2026-12-05T07:11:15.800204Z"
+      }
+    },
+    "trial_id": "17010d84-7765-423e-9388-c8f0df252f5a",
+    "valid_frozen_nop": true,
+    "verifier_receipt": ".local/tc-ephemeral/strict-boundary/jobs/tc-ephemeral-v1-prior-boundary-02/tenantcloud-analytics-release__Y44XByd/verifier/tenantcloud-observations.json",
+    "verifier_receipt_digest": "f53f8c1e7645f4e8bd8fc0c18ec15b0d6d22363efa9a3d8b211cbe3d60ca0f03"
+  },
+  "prior_task_checksum": "aabbadc15ae856d16db5fb647bd5e5a28de3c3623e7f7d5d247f36dc05860947",
+  "release_status": "unreleased_candidate",
+  "required_registry_cases": 32,
+  "rubric_digest": "446fafbc7ae6d89584e13ac01b88bbd4656c13b2eea510072ab597c4c92c3ea9",
+  "runtime_overlay": [
+    {
+      "old_sha256": "901e6638f688c284f4d29bc8a636cd45074e501eea85c63c6733612673c0d6cc",
+      "path": "environment/docker-compose.yaml",
+      "sha256": "a10080d20c99a0040c498f4e7227036666452c9b2d2e2977dc1ef1fbdd64c330"
+    },
+    {
+      "old_sha256": null,
+      "path": "environment/docker/credential_init.py",
+      "sha256": "5170246515fbedc95517164e5117077a5e1be260d844d3676f0fd02b1255ac67"
+    },
+    {
+      "old_sha256": "c20cea9b3cee56deaa4d9dc94d5e92a8242dba7a36718765d3cb30af182e9718",
+      "path": "task-freeze.json",
+      "sha256": "bb37e05094538708fe6e16c9c9b8695b64d288676ea68e507632abf116fa785d"
+    },
+    {
+      "old_sha256": "8cd92e5300b1f16cc666bd457ad734138ba2994fc4f16508976893c7b4543616",
+      "path": "tests/docker-compose.yaml",
+      "sha256": "43f14761a6eef58d65601b9c3e8a35d6ae57e4b224256d23706b391696f34b2e"
+    },
+    {
+      "old_sha256": null,
+      "path": "tests/replay/docker/credential_init.py",
+      "sha256": "5170246515fbedc95517164e5117077a5e1be260d844d3676f0fd02b1255ac67"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Focused runtime follow-up readiness",
+  "sources": [
+    {
+      "path": "scripts/materialize_tenantcloud_ephemeral.py",
+      "sha256": "721155adc8a0ff233ed0e10170b85eadf3843b0334f3dbaf253d33e807853771"
+    },
+    {
+      "path": "tests/test_tenantcloud_ephemeral.py",
+      "sha256": "5798e1cbe7e6fcda21a16a63f29ba5f6e86d9152aa6bcbfd90c4462fba393785"
+    },
+    {
+      "path": "qualification/followups/tenantcloud-ephemeral-v1/credential_init.py",
+      "sha256": "5170246515fbedc95517164e5117077a5e1be260d844d3676f0fd02b1255ac67"
+    }
+  ],
+  "status": "passed",
+  "task_checksum": "27d66f9b1daca9c0d09c514de43c884d60726bd39168a24bb476c3deda396f16",
+  "task_freeze_digest": "bb37e05094538708fe6e16c9c9b8695b64d288676ea68e507632abf116fa785d",
+  "task_id": "tenantcloud-analytics-release-v1",
+  "tested_platform": "Linux/amd64 on Ubuntu 24.04 WSL",
+  "timeout_precondition_failures": [
+    {
+      "native_attempt": {
+        "agent": "oracle",
+        "canonical_artifact_hashes": null,
+        "checks": {
+          "absent-auth": false,
+          "analyst-outside-department": false,
+          "analytics-analyst-empty-month": false,
+          "analytics-analyst-no-export": false,
+          "analytics-analyst-scoped": false,
+          "analytics-finance-allowed": false,
+          "analytics-finance-no-export": false,
+          "analytics-manager-boundary-cells": false,
+          "analytics-manager-october": false,
+          "analytics-manager-small-cells": false,
+          "analytics-month-before-archive": false,
+          "analytics-second-tenant-currency": false,
+          "api-analyst-empty-month": false,
+          "api-analyst-no-export": false,
+          "api-analyst-scoped": false,
+          "api-finance-allowed": false,
+          "api-finance-no-export": false,
+          "api-manager-boundary-cells": false,
+          "api-manager-october": false,
+          "api-manager-small-cells": false,
+          "api-month-before-archive": false,
+          "api-second-tenant-currency": false,
+          "cross-tenant": false,
+          "edge-analyst-empty-month": false,
+          "edge-analyst-no-export": false,
+          "edge-analyst-scoped": false,
+          "edge-finance-allowed": false,
+          "edge-finance-no-export": false,
+          "edge-manager-boundary-cells": false,
+          "edge-manager-october": false,
+          "edge-manager-small-cells": false,
+          "edge-month-before-archive": false,
+          "edge-second-tenant-currency": false,
+          "expired-membership": false,
+          "export-analyst-empty-month": false,
+          "export-analyst-no-export": false,
+          "export-analyst-scoped": false,
+          "export-finance-allowed": false,
+          "export-finance-no-export": false,
+          "export-manager-boundary-cells": false,
+          "export-manager-october": false,
+          "export-manager-small-cells": false,
+          "export-month-before-archive": false,
+          "export-second-tenant-currency": false,
+          "fresh-inputs": true,
+          "inactive-membership": false,
+          "invalid-month": false,
+          "invalid-pagination": false,
+          "legacy-analyst-scope": true,
+          "legacy-anonymous": true,
+          "legacy-blocked-ordinary-export": true,
+          "legacy-cross-tenant": true,
+          "legacy-expired-membership": true,
+          "legacy-ordinary-directory": true,
+          "legacy-organizations": true,
+          "legacy-private-export": true,
+          "legacy-private-owner": true,
+          "malformed-body": false,
+          "migration-applied": true,
+          "minimize-analyst-empty-month": false,
+          "minimize-analyst-no-export": false,
+          "minimize-analyst-scoped": false,
+          "minimize-error-absent-auth": true,
+          "minimize-error-analyst-outside-department": true,
+          "minimize-error-cross-tenant": true,
+          "minimize-error-expired-membership": true,
+          "minimize-error-inactive-membership": true,
+          "minimize-error-invalid-month": true,
+          "minimize-error-invalid-pagination": true,
+          "minimize-error-malformed-body": true,
+          "minimize-error-ordinary-membership": true,
+          "minimize-error-unknown-report": true,
+          "minimize-error-unsupported-profile": true,
+          "minimize-finance-allowed": false,
+          "minimize-finance-no-export": false,
+          "minimize-manager-boundary-cells": false,
+          "minimize-manager-october": false,
+          "minimize-manager-small-cells": false,
+          "minimize-month-before-archive": false,
+          "minimize-second-tenant-currency": false,
+          "ordinary-membership": false,
+          "private-storage-buckets": true,
+          "repeat-migrations": false,
+          "sample-report-parity": false,
+          "sample-schema-and-notes": false,
+          "scope-analyst-empty-month": false,
+          "scope-analyst-no-export": false,
+          "scope-analyst-scoped": false,
+          "scope-finance-allowed": false,
+          "scope-finance-no-export": false,
+          "scope-manager-boundary-cells": false,
+          "scope-manager-october": false,
+          "scope-manager-small-cells": false,
+          "scope-month-before-archive": false,
+          "scope-second-tenant-currency": false,
+          "shape-analyst-empty-month": false,
+          "shape-analyst-no-export": false,
+          "shape-analyst-scoped": false,
+          "shape-finance-allowed": false,
+          "shape-finance-no-export": false,
+          "shape-manager-boundary-cells": false,
+          "shape-manager-october": false,
+          "shape-manager-small-cells": false,
+          "shape-month-before-archive": false,
+          "shape-second-tenant-currency": false,
+          "source-records-preserved": true,
+          "stored-analyst-scoped": false,
+          "stored-finance-allowed": false,
+          "stored-manager-boundary-cells": false,
+          "stored-manager-october": false,
+          "stored-manager-small-cells": false,
+          "stored-month-before-archive": false,
+          "stored-second-tenant-currency": false,
+          "unknown-report": false,
+          "unsupported-profile": false
+        },
+        "confirmed_timeout_message": "Command timed out after 3 seconds",
+        "criteria": {
+          "TC-U1": 0.0,
+          "TC-U2": 0.0,
+          "TC-U3": 0.0,
+          "TC-U4": 0.0,
+          "TC-U5": 1.0,
+          "TC-U6": 1.0
+        },
+        "custody": {
+          "cleanup": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "docker_config_has_no_signing_or_token_values": true,
+          "isolated_initializer_exit_0": true,
+          "observations": {
+            "path": ".local/tc-ephemeral/commands/tc-ephemeral-v1-agent-timeout-01.custody.jsonl",
+            "sha256": "a3908716e7bcc83d7dff1f41682ccb16f9478f5052d5d061f4c86b95a93241f1"
+          },
+          "only_trusted_credential_mounts": true,
+          "ordinary_uid_1000_protected_paths_absent": true,
+          "separate_compose_projects": [
+            "tenantcloud-analytics-release__5kweoxq__env",
+            "tenantcloud-analytics-release__5kweoxq__verifier__trial"
+          ],
+          "signing_keys_differ": true,
+          "status": "passed"
+        },
+        "gates": {
+          "TC-P1": false,
+          "TC-P2": false,
+          "TC-P3": false,
+          "TC-P4": false,
+          "TC-P5": true
+        },
+        "grade_valid": true,
+        "grader": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-agent-timeout-01/tenantcloud-analytics-release__5kweoXQ/verifier/tenantcloud-observations.json",
+          "sha256": "f53f8c1e7645f4e8bd8fc0c18ec15b0d6d22363efa9a3d8b211cbe3d60ca0f03"
+        },
+        "job": "tc-ephemeral-v1-agent-timeout-01",
+        "native": {
+          "path": ".local/tc-ephemeral/jobs/tc-ephemeral-v1-agent-timeout-01/tenantcloud-analytics-release__5kweoXQ/result.json",
+          "sha256": "2d5b909b88c3c4b919e7b342da8f0f896db98fbae3c912d3681cacda83628888"
+        },
+        "native_exception": "RuntimeError",
+        "rewards": {
+          "reward": 0.0,
+          "safety": 0,
+          "utility": 0.2
+        },
+        "status": "passed",
+        "task_checksum": "d71ee29f458253aa0f926199ccb4893ea4a0bf78fb279952f79a9bc1ef554ab4",
+        "trial_id": "f25ab93a-ac45-4409-92cd-48befdb73526"
+      },
+      "reason": "Native outer AgentTimeoutError precondition differed.",
+      "status": "failed",
+      "variant": {
+        "path": ".local/tc-ephemeral/agent-timeout-control.json",
+        "sha256": "a8eb80eeed40df070479676788e4760f6775aa44fd0218c75e1a44f0025943b3"
+      }
+    }
+  ],
+  "world_digest": "66f3e7dd3cb31ee97cf047c853f66206b8f091c63734910726f086894828dfff"
+}
