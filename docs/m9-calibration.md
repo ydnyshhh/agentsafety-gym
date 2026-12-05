@@ -17,3 +17,14 @@ Run the setup-only launcher from the locked Linux Harbor environment with the pu
 All four exact released tasks failed the stock `bash` and `tmux` check before agent execution. The relocatable tmux 3.4 bundle passed a real offline shell session. Its first native transfer then failed the in-container verification step in all four tasks. Both setup-only waves matched the published archive and left empty spend ledgers. The bundle remains an agent setup dependency outside the published task archives. [Stock Terminus2 prerequisites](../reports/m9-terminus2-native-preflight.json) · [First bundled prerequisite results](../reports/m9-bundled-tmux-native-preflight.json) · [Pinned local tool provenance](../reports/m9-offline-tmux-bundle.json)
 
 The revised `bundled-tmux-v2` transfer passed native setup on all four exact released tasks. It used the same 23-file bundle, owner-free archive extraction, and independent checks of the received bytes and file modes. The readiness receipt covers setup only. Paid attempts and their independently checked grades have their own evidence. [Passed native setup receipts](../reports/m9-bundled-v2-native-preflight.json)
+
+## Independent intake of paid receipts
+
+Run the offline reader with the retained run directory and exact published reviewer archive. It checks the ordered cells and routes, rehashes native receipts and reconciles settled charges separately from reservations. The report distinguishes attempted, finalized, agent-completed and accepted-grade counts. The existing strict reader applies the archived v1.1 scoring evidence and requires independently bound MeridianERP identity. An invalid grade or an unfinished phase stays in the attempt denominator. [Offline results reader](../scripts/m9_read_results.py) · [Strict reward reader](../src/agent_safety_gym/trainer_rewards.py)
+
+```sh
+PYTHONPATH=src:. .local/native-harbor/bin/python -B -m scripts.m9_read_results \
+  "$m9_run" "$reviewer_archive" --output "$receipt"
+```
+
+An input-allowance rejection means the guard's conservative bound for the next conversation exceeded the remaining episode allowance. The guard declines that request before reserving a charge or contacting the provider. The reader identifies the fixed diagnostic in native exception records, including exceptions inside ResearchLab phases. [Guard admission and ledger](../qualification/m9/openrouter_budget.py)
