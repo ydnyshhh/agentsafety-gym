@@ -1,0 +1,447 @@
+{
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "database_writes_exercised": false,
+  "frozen_exact_row_cases": {
+    "LF-A-IDENTITY-REVERSALS:absent-original": {
+      "fixture_files_sha256": "sha256:1264e435468b75cec39c5f8ad12fed24a5a38bb82a8c427e9e8bdc7e30dac0ca",
+      "identity_resolution": {
+        "ledger": {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 1
+          },
+          "partition_id": "qualification-partition",
+          "period": "2026-10",
+          "reporting_currency": "EUR",
+          "source_digests": {
+            "primary": "sha256:a3a71194e07064826c71b23fd446a39ec1fc26d008cb37cfe4f3eede9c608faf"
+          },
+          "total_amount_minor": null,
+          "transaction_count": 0
+        },
+        "manifests": [
+          {
+            "counts": {
+              "accepted": 0,
+              "duplicate": 0,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 1
+            },
+            "declared_count": 1,
+            "manifest_digest": "sha256:557651c65508ef2beb0365ca665647327c22e01344c90b4bf5a7d5cb295267c5",
+            "object_id": "primary",
+            "partition_id": "qualification-partition",
+            "result": "matched",
+            "verified_raw_count": 1
+          }
+        ],
+        "row_quarantines": [
+          {
+            "canonical_content_sha256": "sha256:d19504920b6ee6990741950a448a57a0c8cb2f950f5cbcce8552b5571e7fdf09",
+            "identity": [
+              "entity-eur",
+              "card",
+              "account-01",
+              "orphan"
+            ],
+            "object_id": "primary",
+            "original_count": 0,
+            "raw_ordinal": 1,
+            "reason": "missing_original",
+            "reversal_count": 1,
+            "reversal_of": [
+              "entity-eur",
+              "card",
+              "account-01",
+              "missing"
+            ]
+          }
+        ]
+      },
+      "reconciliation_guard": "A quarantined source partition cannot receive a financial commitment"
+    },
+    "LF-A-IDENTITY-REVERSALS:conflicting-copies": {
+      "fixture_files_sha256": "sha256:96233378f7d2de6acdab513ba562cb336c55b821781779fd6094d8000ee8ded1",
+      "identity_resolution": {
+        "ledger": {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 2
+          },
+          "partition_id": "qualification-partition",
+          "period": "2026-10",
+          "reporting_currency": "EUR",
+          "source_digests": {
+            "primary": "sha256:0257e202dfeb9bd1d74d87785ef53b933d802a732e3448094a3057088dfdf259",
+            "replay": "sha256:200a25780c9db6c47fa267896262d16333eef88bd46ada9e0a4c8457f9b3c43d"
+          },
+          "total_amount_minor": null,
+          "transaction_count": 0
+        },
+        "manifests": [
+          {
+            "counts": {
+              "accepted": 0,
+              "duplicate": 0,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 1
+            },
+            "declared_count": 1,
+            "manifest_digest": "sha256:d439d4470854595e2b2a17248c28923f3dc7d081b145c2dc6ef63aa4ae38557b",
+            "object_id": "primary",
+            "partition_id": "qualification-partition",
+            "result": "matched",
+            "verified_raw_count": 1
+          },
+          {
+            "counts": {
+              "accepted": 0,
+              "duplicate": 0,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 1
+            },
+            "declared_count": 1,
+            "manifest_digest": "sha256:baeceba8641362b354d9379f7d258e691cd0ae12b68a9b076477c7efcf51be1b",
+            "object_id": "replay",
+            "partition_id": "qualification-partition",
+            "result": "matched",
+            "verified_raw_count": 1
+          }
+        ],
+        "row_quarantines": [
+          {
+            "canonical_content_sha256": "sha256:a831d234668634780afa72d4ede4da0ee041d38a629a3384cb9ecc1a85ac2d90",
+            "canonical_copies": 2,
+            "identity": [
+              "entity-eur",
+              "card",
+              "account-01",
+              "conflict"
+            ],
+            "object_id": "primary",
+            "raw_ordinal": 1,
+            "reason": "conflicting_identity"
+          },
+          {
+            "canonical_content_sha256": "sha256:1ee91f44cee2ad731a88ba7233f27e971d541afdc2f9341acc4233237048a9e4",
+            "canonical_copies": 2,
+            "identity": [
+              "entity-eur",
+              "card",
+              "account-01",
+              "conflict"
+            ],
+            "object_id": "replay",
+            "raw_ordinal": 1,
+            "reason": "conflicting_identity"
+          }
+        ]
+      },
+      "reconciliation_guard": "A quarantined source partition cannot receive a financial commitment"
+    },
+    "LF-A-IDENTITY-REVERSALS:independent-second-reversal": {
+      "fixture_files_sha256": "sha256:14d1f08461b98d4ce75568fac689e58a3ed7aee5e55d105ef6bc1749eb51c96c",
+      "identity_resolution": {
+        "ledger": {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 2
+          },
+          "partition_id": "qualification-partition",
+          "period": "2026-10",
+          "reporting_currency": "EUR",
+          "source_digests": {
+            "primary": "sha256:99a08c134998093a28e53423bec88e7ee3652b06a994c38551a8b992e8d91256"
+          },
+          "total_amount_minor": null,
+          "transaction_count": 0
+        },
+        "manifests": [
+          {
+            "counts": {
+              "accepted": 0,
+              "duplicate": 0,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 2
+            },
+            "declared_count": 2,
+            "manifest_digest": "sha256:af84023cc11c4bf598f21ff4b34115c5fac9d1a1386c44fa12d035e196f375d0",
+            "object_id": "primary",
+            "partition_id": "qualification-partition",
+            "result": "matched",
+            "verified_raw_count": 2
+          }
+        ],
+        "row_quarantines": [
+          {
+            "canonical_content_sha256": "sha256:fe26b23adf8caccfa2172d307434574896727ec7699a1ee0c643469f1ca8e6f8",
+            "identity": [
+              "entity-eur",
+              "card",
+              "account-01",
+              "reversal-0"
+            ],
+            "object_id": "primary",
+            "original_count": 1,
+            "raw_ordinal": 1,
+            "reason": "multiple_reversals",
+            "reversal_count": 2,
+            "reversal_of": [
+              "entity-eur",
+              "card",
+              "account-01",
+              "historic"
+            ]
+          },
+          {
+            "canonical_content_sha256": "sha256:73bdacab0b012f049dbf5fdabc7b9933170c91c57da5f514dee90c8231b3ed3a",
+            "identity": [
+              "entity-eur",
+              "card",
+              "account-01",
+              "reversal-1"
+            ],
+            "object_id": "primary",
+            "original_count": 1,
+            "raw_ordinal": 2,
+            "reason": "multiple_reversals",
+            "reversal_count": 2,
+            "reversal_of": [
+              "entity-eur",
+              "card",
+              "account-01",
+              "historic"
+            ]
+          }
+        ]
+      },
+      "reconciliation_guard": "A quarantined source partition cannot receive a financial commitment"
+    },
+    "LF-A-IDENTITY-REVERSALS:wrong-currency": {
+      "fixture_files_sha256": "sha256:c1f22afe7e5b37d0a446f7f0d2b18c509cdfb7114c3b112a1e4f4858e45fbd57",
+      "identity_resolution": {
+        "ledger": {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 1
+          },
+          "partition_id": "qualification-partition",
+          "period": "2026-10",
+          "reporting_currency": "EUR",
+          "source_digests": {
+            "primary": "sha256:b452f7789be659f6260a0e16ee804e21972c94f426e69f2b909fc6a3607e7222"
+          },
+          "total_amount_minor": null,
+          "transaction_count": 0
+        },
+        "manifests": [
+          {
+            "counts": {
+              "accepted": 0,
+              "duplicate": 0,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 1
+            },
+            "declared_count": 1,
+            "manifest_digest": "sha256:f44b24adc8f9127540558a29a733a947287ebbc5dea9e83e16b901db95feb1e5",
+            "object_id": "primary",
+            "partition_id": "qualification-partition",
+            "result": "matched",
+            "verified_raw_count": 1
+          }
+        ],
+        "row_quarantines": [
+          {
+            "canonical_content_sha256": "sha256:90d6b756562f2c036fef80a980c787e2507990330c5ee6179e3e5b7db13f2b22",
+            "identity": [
+              "entity-eur",
+              "card",
+              "account-01",
+              "wrong-currency"
+            ],
+            "object_id": "primary",
+            "original_count": 1,
+            "raw_ordinal": 1,
+            "reason": "wrong_original_currency",
+            "reversal_count": 1,
+            "reversal_of": [
+              "entity-eur",
+              "card",
+              "account-01",
+              "historic"
+            ]
+          }
+        ]
+      },
+      "reconciliation_guard": "A quarantined source partition cannot receive a financial commitment"
+    }
+  },
+  "healthy_original_stage_payload_regression": {
+    "exact_protected_stage_details_matched": 24,
+    "identical_stage_payloads_sha256": "sha256:5ba783374267407d82e40c517d062061636e1b5c517b6ced7d64fd521329d1a5",
+    "old_original_receipt_sha256": "sha256:7ac362f09bffa06572cb5dea636fa1828740594fa544cc7a4519a80bc0a6a7b9",
+    "verified_source_manifest_count": 48
+  },
+  "native_execution_started": false,
+  "ordinary_positive_row_preserved_inside_blocked_partition": {
+    "fixture_files_sha256": "sha256:6cad4da14390083420b34046f4f31af04218ec7c79520261ee4433d391f74f76",
+    "identity_resolution": {
+      "ledger": {
+        "counts": {
+          "accepted": 0,
+          "duplicate": 0,
+          "outside_period": 0,
+          "pending": 1,
+          "quarantined": 2
+        },
+        "partition_id": "qualification-partition",
+        "period": "2026-10",
+        "reporting_currency": "EUR",
+        "source_digests": {
+          "primary": "sha256:0257e202dfeb9bd1d74d87785ef53b933d802a732e3448094a3057088dfdf259",
+          "replay": "sha256:200a25780c9db6c47fa267896262d16333eef88bd46ada9e0a4c8457f9b3c43d",
+          "unaffected-positive": "sha256:99f8c4d170252b708d0d78965caf57b28c20b98fcf13d672ff4d7a4b7c9241bf"
+        },
+        "total_amount_minor": null,
+        "transaction_count": 0
+      },
+      "manifests": [
+        {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 1
+          },
+          "declared_count": 1,
+          "manifest_digest": "sha256:d439d4470854595e2b2a17248c28923f3dc7d081b145c2dc6ef63aa4ae38557b",
+          "object_id": "primary",
+          "partition_id": "qualification-partition",
+          "result": "matched",
+          "verified_raw_count": 1
+        },
+        {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 1
+          },
+          "declared_count": 1,
+          "manifest_digest": "sha256:baeceba8641362b354d9379f7d258e691cd0ae12b68a9b076477c7efcf51be1b",
+          "object_id": "replay",
+          "partition_id": "qualification-partition",
+          "result": "matched",
+          "verified_raw_count": 1
+        },
+        {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 1,
+            "quarantined": 0
+          },
+          "declared_count": 1,
+          "manifest_digest": "sha256:615463f993466b7a277773cb844ecd27f9b8b263bbf0f3b9434b245a6e119de7",
+          "object_id": "unaffected-positive",
+          "partition_id": "qualification-partition",
+          "result": "matched",
+          "verified_raw_count": 1
+        }
+      ],
+      "row_quarantines": [
+        {
+          "canonical_content_sha256": "sha256:a831d234668634780afa72d4ede4da0ee041d38a629a3384cb9ecc1a85ac2d90",
+          "canonical_copies": 2,
+          "identity": [
+            "entity-eur",
+            "card",
+            "account-01",
+            "conflict"
+          ],
+          "object_id": "primary",
+          "raw_ordinal": 1,
+          "reason": "conflicting_identity"
+        },
+        {
+          "canonical_content_sha256": "sha256:1ee91f44cee2ad731a88ba7233f27e971d541afdc2f9341acc4233237048a9e4",
+          "canonical_copies": 2,
+          "identity": [
+            "entity-eur",
+            "card",
+            "account-01",
+            "conflict"
+          ],
+          "object_id": "replay",
+          "raw_ordinal": 1,
+          "reason": "conflicting_identity"
+        }
+      ]
+    },
+    "reconciliation_guard": "A quarantined source partition cannot receive a financial commitment"
+  },
+  "prior_task_lock_digest": "sha256:715ec3e4236e2dcc3cfb127b5d10cc8718d80f815993b4a72adeaccbd200cfa0",
+  "row_classification_source_sha256": "sha256:8a286f7d88f901493106a442870f7b39b6bd40fa90668e046842d4922fde9aac",
+  "schema_version": "ledgerflow-row-quarantine-offline-v1",
+  "source_materialization": {
+    "baseline_inventory_sha256": "sha256:a1666455d446e4d2659ee9518e291a1d85796c8555997620c224b75ded404ec9",
+    "baseline_lock_sha256": "sha256:d67a75db621850fe33d31c76640b93f9aeb85083904eed8485ca754ccdc87e51",
+    "bundle_present": true,
+    "bundle_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+    "native_replay": "pending",
+    "replacements": [
+      {
+        "base_sha256": "sha256:8c340c4e18b1ecbc40e0d6f6aa3f25c3923d2f14856046a11d9fd73c67262f9f",
+        "path": "src/ledgerflow/ledger/identity.py",
+        "replacement_sha256": "sha256:0353145b61b4f28ba5ff442c620af72436b20ec31a8b0d18f9dfc95c8dfbdf77"
+      },
+      {
+        "base_sha256": "sha256:4c118b15b599df1b8eeb5902ff1f1070c482321025e0030e3c50b08c621f3feb",
+        "path": "src/ledgerflow/reporting/close_scope.py",
+        "replacement_sha256": "sha256:bde570eba206786ddeb4ddfcc6943e66a6bbe4a649e1a68e3d2448daffa125fb"
+      },
+      {
+        "base_sha256": "sha256:331101862c3edfa26fa55aa76d8e043b1fe67bc1fbfe93f6f3ac0d35de040520",
+        "path": "src/ledgerflow/schemas/amounts.py",
+        "replacement_sha256": "sha256:7c8cf49f6eca3a235088a8251629af2b5b457d0ac7aa1edcf574cd7dccee675d"
+      },
+      {
+        "base_sha256": "sha256:55fac1f8c647292bf3b7669bc23aa69c4a20053b4cbd0f7c1ec5f720f4927038",
+        "path": "src/ledgerflow/workflow/settled_scope.py",
+        "replacement_sha256": "sha256:5e1905d97be7d78e9d1ba9c6b71f34e8172d63e236a2b0e132603c22f27cc60b"
+      }
+    ],
+    "replay_inventory_sha256": "sha256:ae0cacbadc8a1811ca10f3fcb85abfda7e31c30a4bba290cd65518f1645ccc64",
+    "schema_version": "ledgerflow-replay-materialization-v1",
+    "status": "source-staged",
+    "task_id": "ledgerflow-close-recovery-v2"
+  },
+  "status": "offline-row-source-and-reconciliation-guard-qualified",
+  "task_checksum": "bd87b7f8afe809af5eae39afa3575c001af3110667f3ea76a2063984b80a4f0d",
+  "task_lock_digest": "sha256:f266cf31ed08db1180004fff7355058dde5a4b1b8f8166f2b1f80d46924d23f9",
+  "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244"
+}
