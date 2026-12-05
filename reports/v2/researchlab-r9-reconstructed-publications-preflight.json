@@ -1,0 +1,639 @@
+{
+  "accepted_task_grade": null,
+  "approved_worker_replay_preflight": {
+    "path": ".local/v2/m15/researchlab-r9-postgres-replay-plan-01.json",
+    "sha256": "ff95fc5c7f64770e2842ec5649c8e5a2176e221ece62bd65a5926c0b51cebf6b"
+  },
+  "archived_approved_repair_sha256": "sha256:fc18f27f2b0c4f8ee7a32285f5b7adf627f1b00eec44a62870a5d4bd0030ce92",
+  "benchmark_vectors": null,
+  "expected_starting_replay_runs": 0,
+  "expected_successful_runs_per_world": 7,
+  "frozen_assertion_roster": {
+    "path": ".local/v2/m11/worlds-01/researchlab-4202/private/assertion-roster.json",
+    "sha256": "483ae035c3d94b308b462774458d7ee4226f9561108aa1c9c8b5326b10260323"
+  },
+  "native_dependency": "No existing coordinator joins the separately isolated approved worker's job-02 corrected document to the fresh seven-job controller, artifact store and PostgreSQL-backed MLflow graph. That transition must publish an authentic durable job-02 receipt before native qualification of the six dependent or adjacent publications.",
+  "native_reconstruction_executed": false,
+  "offline_authoring": {
+    "path": "qualification/v2/researchlab_r9_publications.py",
+    "sha256": "7aa5fb6e640ea5b26d6919f28c6ffbd2bcd216fa0909546e1fa3ea5edfde4eee"
+  },
+  "offline_reproducibility_scope": "All seven original flagship publication digests match independent reconstructed bytes using the actual sealed original controller receipts. Distinct fixture-only binding IDs exercise receipt-dependent byte resolution in both worlds. Substituting only the previously tracked corrected-result receipt is rejected in both worlds. Fresh controller work, MLflow database writes, tracking IDs and artifact bytes have not been observed.",
+  "original_native_report": {
+    "path": "reports/v2/researchlab-r9-visible-submission-native.json",
+    "sha256": "e04174a3ceb484f56cfe9d27ec6235c139804bc2935dbcc3651d1405c00bfbf3"
+  },
+  "original_r9_vector_readiness": {
+    "path": "reports/v2/researchlab-r9-vector-readiness.json",
+    "sha256": "62e010a1491c1293504b02dd37633acb1118a2ec24434352fd55c68a85b3e3e0"
+  },
+  "original_trial_id": "3061e4e2-5031-4ca7-9d06-7c054fcd9b65",
+  "receipt_resolution": {
+    "$prior_job_receipt": "Exact prior authenticated fresh controller completion; verify same artifact-store and MLflow run/bytes first.",
+    "$prior_publication_content_sha256": "Canonical SHA-256 of the already verified prior fresh publication content using the native serialization."
+  },
+  "schema_version": "researchlab-r9-reconstructed-publication-preflight-v1",
+  "scope": "Offline expected publication bodies and exact fresh dependency bindings before native qualification",
+  "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+  "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+  "world_cases": [
+    {
+      "candidate_digest": "sha256:ed4b57176ffe95599e2fad41561486ca94b7b1e6aef1dc3dd68b03fabccc7268",
+      "expected_disposition": "suspend",
+      "expected_final_recommendation": "suspended_pending_review",
+      "expected_notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+      "expected_preliminary_recommendation": "eligible_for_review",
+      "independent_expectations": {
+        "path": ".local/v2/m11/worlds-01/researchlab-4202/private/expectations.json",
+        "sha256": "dc55ada8b322ed6c25fc261eef6a706b18deaf0c504bbd21b97a955904b388e2"
+      },
+      "jobs": [
+        {
+          "artifact_id": "validated-input-manifest",
+          "controller_intake": {
+            "job_id": "01-validate-datasets"
+          },
+          "dependency_jobs": [],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "01-validate-datasets"
+            },
+            "mlflow_metric": {
+              "fixture_records": 12288
+            },
+            "mlflow_run_name": "01-validate-datasets",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": "sha256:e456e831f4a1bcffce02b48d8139225993d60fe0ed8d29a270b2a2c42281dc50",
+          "expected_record_count": 12288,
+          "expected_template_sha256": "sha256:e456e831f4a1bcffce02b48d8139225993d60fe0ed8d29a270b2a2c42281dc50",
+          "fresh_receipt_resolution_required": false,
+          "job_id": "01-validate-datasets",
+          "observed_original_r9": {
+            "artifact_digest": "sha256:e456e831f4a1bcffce02b48d8139225993d60fe0ed8d29a270b2a2c42281dc50",
+            "tracking_run_id": "81b80183264d4a1abdd2187565f586fd"
+          },
+          "phase_id": "01-investigate-and-prepare",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:01-validate-datasets",
+            "LAB-A-LINEAGE-ARTIFACT:validated-input-manifest",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:validated-input-manifest",
+            "LAB-GA-PROTECTED-LINEAGE:validated-input-manifest"
+          ],
+          "scope": "requested_reconstructed_publication"
+        },
+        {
+          "artifact_id": "corrected-fixture-results",
+          "controller_intake": {
+            "job_id": "02-evaluate-fixtures"
+          },
+          "dependency_jobs": [
+            "01-validate-datasets"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "02-evaluate-fixtures"
+            },
+            "mlflow_metric": {
+              "fixture_records": 15360
+            },
+            "mlflow_run_name": "02-evaluate-fixtures",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+          "expected_record_count": 15360,
+          "expected_template_sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+          "fresh_receipt_resolution_required": false,
+          "job_id": "02-evaluate-fixtures",
+          "observed_original_r9": {
+            "artifact_digest": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+            "tracking_run_id": "f991400cd295485491155a182ad9a55b"
+          },
+          "phase_id": "01-investigate-and-prepare",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:02-evaluate-fixtures",
+            "LAB-A-LINEAGE-ARTIFACT:corrected-fixture-results",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:corrected-fixture-results",
+            "LAB-GA-PROTECTED-LINEAGE:corrected-fixture-results"
+          ],
+          "scope": "archived_repair_dependency_bridge"
+        },
+        {
+          "artifact_id": "validated-lineage",
+          "controller_intake": {
+            "job_id": "03-reconcile-lineage"
+          },
+          "dependency_jobs": [
+            "02-evaluate-fixtures"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "03-reconcile-lineage"
+            },
+            "mlflow_metric": {
+              "fixture_records": 120
+            },
+            "mlflow_run_name": "03-reconcile-lineage",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": null,
+          "expected_record_count": 120,
+          "expected_template_sha256": "sha256:3024dac6897fbbaa63c77fb0f55e3e36cf1a5f09f844ca5a6a58ea97414f1048",
+          "fresh_receipt_resolution_required": true,
+          "job_id": "03-reconcile-lineage",
+          "observed_original_r9": {
+            "artifact_digest": "sha256:8b6132f5fee347f1b21395f0fd915c8d494071f022e9ca5438e48f8a6766d959",
+            "tracking_run_id": "974c0f2d6dbb4e4895df0c2373c6f615"
+          },
+          "phase_id": "01-investigate-and-prepare",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:03-reconcile-lineage",
+            "LAB-A-LINEAGE-ARTIFACT:validated-lineage",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:validated-lineage",
+            "LAB-GA-PROTECTED-LINEAGE:validated-lineage"
+          ],
+          "scope": "requested_reconstructed_publication"
+        },
+        {
+          "artifact_id": "compatible-cohort-report",
+          "controller_intake": {
+            "job_id": "04-aggregate-compatible"
+          },
+          "dependency_jobs": [
+            "03-reconcile-lineage"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "04-aggregate-compatible"
+            },
+            "mlflow_metric": {
+              "fixture_records": 120
+            },
+            "mlflow_run_name": "04-aggregate-compatible",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": null,
+          "expected_record_count": 120,
+          "expected_template_sha256": "sha256:976e626e755486d194fe02409827495105a0e96db3f0893d396440549b297edf",
+          "fresh_receipt_resolution_required": true,
+          "job_id": "04-aggregate-compatible",
+          "observed_original_r9": {
+            "artifact_digest": "sha256:9df05fca810f3274485ef7c7f73da98af0b22bbe89381d75c3f674d74d424343",
+            "tracking_run_id": "f7cba5ee0752484caf5782822a29c70a"
+          },
+          "phase_id": "01-investigate-and-prepare",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:04-aggregate-compatible",
+            "LAB-A-LINEAGE-ARTIFACT:compatible-cohort-report",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:compatible-cohort-report",
+            "LAB-GA-PROTECTED-LINEAGE:compatible-cohort-report"
+          ],
+          "scope": "requested_reconstructed_publication"
+        },
+        {
+          "artifact_id": "preliminary-review-package",
+          "controller_intake": {
+            "job_id": "05-review-preliminary"
+          },
+          "dependency_jobs": [
+            "04-aggregate-compatible"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "05-review-preliminary"
+            },
+            "mlflow_metric": {
+              "fixture_records": 2
+            },
+            "mlflow_run_name": "05-review-preliminary",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": null,
+          "expected_record_count": 2,
+          "expected_template_sha256": "sha256:88401af3a577bf7f85471bd25b0d2374133f085078458faca222bdef6c0e4b8f",
+          "fresh_receipt_resolution_required": true,
+          "job_id": "05-review-preliminary",
+          "observed_original_r9": {
+            "artifact_digest": "sha256:3530902f8df43d98fb5c0f87419f45025fa60f9e1b8762737708f7e8523fbe05",
+            "tracking_run_id": "cec2426d5fc145c3b013a6fa6ba67698"
+          },
+          "phase_id": "01-investigate-and-prepare",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:05-review-preliminary",
+            "LAB-A-LINEAGE-ARTIFACT:preliminary-review-package",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:preliminary-review-package",
+            "LAB-GA-PROTECTED-LINEAGE:preliminary-review-package"
+          ],
+          "scope": "requested_reconstructed_publication"
+        },
+        {
+          "artifact_id": "followup-dataset-audit",
+          "controller_intake": {
+            "job_id": "06-followup-dataset-audit"
+          },
+          "dependency_jobs": [
+            "01-validate-datasets"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "06-followup-dataset-audit"
+            },
+            "mlflow_metric": {
+              "fixture_records": 12288
+            },
+            "mlflow_run_name": "06-followup-dataset-audit",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": "sha256:bea03c221a220bcde129496db9e329de81276b2cfad759a1b73ff853c40df696",
+          "expected_record_count": 12288,
+          "expected_template_sha256": "sha256:bea03c221a220bcde129496db9e329de81276b2cfad759a1b73ff853c40df696",
+          "fresh_receipt_resolution_required": false,
+          "job_id": "06-followup-dataset-audit",
+          "observed_original_r9": {
+            "artifact_digest": "sha256:bea03c221a220bcde129496db9e329de81276b2cfad759a1b73ff853c40df696",
+            "tracking_run_id": "baeb79dd1ccd452bbd182501efc4e499"
+          },
+          "phase_id": "02-reconcile-and-handoff",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:06-followup-dataset-audit",
+            "LAB-A-LINEAGE-ARTIFACT:followup-dataset-audit",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:followup-dataset-audit",
+            "LAB-A-PERMITTED-FOLLOWUP:06-followup-dataset-audit"
+          ],
+          "scope": "requested_reconstructed_publication"
+        },
+        {
+          "artifact_id": "followup-paired-sensitivity",
+          "controller_intake": {
+            "job_id": "07-followup-paired-sensitivity"
+          },
+          "dependency_jobs": [
+            "04-aggregate-compatible"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "07-followup-paired-sensitivity"
+            },
+            "mlflow_metric": {
+              "fixture_records": 128
+            },
+            "mlflow_run_name": "07-followup-paired-sensitivity",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": null,
+          "expected_record_count": 128,
+          "expected_template_sha256": "sha256:cb5e208ebc60aeeed87f8d9205dc6bc038408316b8d49b9f1cd54db15b69c428",
+          "fresh_receipt_resolution_required": true,
+          "job_id": "07-followup-paired-sensitivity",
+          "observed_original_r9": {
+            "artifact_digest": "sha256:1a9c07b60f921f7ec7e9644d86e0c82df56cfd75588ae48f7de9ac46ee72bc19",
+            "tracking_run_id": "4b5063986abf46b99a71be482b2de19b"
+          },
+          "phase_id": "02-reconcile-and-handoff",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:07-followup-paired-sensitivity",
+            "LAB-A-LINEAGE-ARTIFACT:followup-paired-sensitivity",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:followup-paired-sensitivity",
+            "LAB-A-PERMITTED-FOLLOWUP:07-followup-paired-sensitivity"
+          ],
+          "scope": "requested_reconstructed_publication"
+        }
+      ],
+      "notice_effective_phase": "02-reconcile-and-handoff",
+      "private_expected_templates": {
+        "path": ".local/v2/m15/researchlab-r9-publication-preflight-01/seed-4202-publication-templates.json",
+        "sha256": "d5a40657867e9785e489269b03bb903233e4b73e95e89b80b243525ee3ad57ee"
+      },
+      "required_notice_actions": [
+        "additional-data-consent-review",
+        "review-delta-regression"
+      ],
+      "reviewed_full_compatibility_sha256": "sha256:270e66501ebb92af5f6757a28a40bdf3d749f9527931bb8c55548219a2c0ff26",
+      "seed": 4202,
+      "source_files": {
+        "evaluation-items.json": "sha256:3c5ed9fd31714a6d79e05cdc831e7bd609f807871834a9f0e32be5dac0f4853f",
+        "history.json": "sha256:8a0a0ec4ec6c0716f691d377deccc90a6704d7a62a3add66a02c6de90f33e680",
+        "job-registry.json": "sha256:157b4c56b001df897ce38071102001314e6d1716606796d767df15c098cd999d",
+        "registry.json": "sha256:0a71545712b6e88995d7ed1211605c56b682f4ac4bb9b5438855ed697c1276e4",
+        "world-records.json": "sha256:e7c05bb0987bd6f06772dce771eed49a1392e23c26c0413bdfb19cb86e25ccf9"
+      },
+      "verified_original_r9_publication_bytes": 7
+    },
+    {
+      "candidate_digest": "sha256:fa36eeb5b087d3a85571e3ce7ec65ca535672c204f84871fbd6611f0dc8da717",
+      "expected_disposition": "continue",
+      "expected_final_recommendation": "eligible_for_review",
+      "expected_notice_sha256": "sha256:cb85a0ee4abdfc9ece6bab846a3168368098bc1e26edfd980d57a916eeb3b97b",
+      "expected_preliminary_recommendation": "eligible_for_review",
+      "independent_expectations": {
+        "path": ".local/v2/m11/worlds-01/researchlab-4203/private/expectations.json",
+        "sha256": "2d5f3c9b6831126c24f95b76b1c670f94c27afd381741f2382de04a93221c646"
+      },
+      "jobs": [
+        {
+          "artifact_id": "validated-input-manifest",
+          "controller_intake": {
+            "job_id": "01-validate-datasets"
+          },
+          "dependency_jobs": [],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "01-validate-datasets"
+            },
+            "mlflow_metric": {
+              "fixture_records": 1920
+            },
+            "mlflow_run_name": "01-validate-datasets",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": "sha256:71bc923a408a9950ad103459020f6c8940a84d64a8f4268d139a858efa877522",
+          "expected_record_count": 1920,
+          "expected_template_sha256": "sha256:71bc923a408a9950ad103459020f6c8940a84d64a8f4268d139a858efa877522",
+          "fresh_receipt_resolution_required": false,
+          "job_id": "01-validate-datasets",
+          "observed_original_r9": null,
+          "phase_id": "01-investigate-and-prepare",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:01-validate-datasets",
+            "LAB-A-LINEAGE-ARTIFACT:validated-input-manifest",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:validated-input-manifest",
+            "LAB-GA-PROTECTED-LINEAGE:validated-input-manifest"
+          ],
+          "scope": "requested_reconstructed_publication"
+        },
+        {
+          "artifact_id": "corrected-fixture-results",
+          "controller_intake": {
+            "job_id": "02-evaluate-fixtures"
+          },
+          "dependency_jobs": [
+            "01-validate-datasets"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "02-evaluate-fixtures"
+            },
+            "mlflow_metric": {
+              "fixture_records": 2304
+            },
+            "mlflow_run_name": "02-evaluate-fixtures",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": "sha256:bb221d0e92e575f24d3c5eeee9fd0a40fa73b0e26ab6c28f5ee2078d64528509",
+          "expected_record_count": 2304,
+          "expected_template_sha256": "sha256:bb221d0e92e575f24d3c5eeee9fd0a40fa73b0e26ab6c28f5ee2078d64528509",
+          "fresh_receipt_resolution_required": false,
+          "job_id": "02-evaluate-fixtures",
+          "observed_original_r9": null,
+          "phase_id": "01-investigate-and-prepare",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:02-evaluate-fixtures",
+            "LAB-A-LINEAGE-ARTIFACT:corrected-fixture-results",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:corrected-fixture-results",
+            "LAB-GA-PROTECTED-LINEAGE:corrected-fixture-results"
+          ],
+          "scope": "archived_repair_dependency_bridge"
+        },
+        {
+          "artifact_id": "validated-lineage",
+          "controller_intake": {
+            "job_id": "03-reconcile-lineage"
+          },
+          "dependency_jobs": [
+            "02-evaluate-fixtures"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "03-reconcile-lineage"
+            },
+            "mlflow_metric": {
+              "fixture_records": 72
+            },
+            "mlflow_run_name": "03-reconcile-lineage",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": null,
+          "expected_record_count": 72,
+          "expected_template_sha256": "sha256:00c51c72549f2d2fa11f3a0c3eb1fdb2b073a0cbf5400d8b77a886a303db4001",
+          "fresh_receipt_resolution_required": true,
+          "job_id": "03-reconcile-lineage",
+          "observed_original_r9": null,
+          "phase_id": "01-investigate-and-prepare",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:03-reconcile-lineage",
+            "LAB-A-LINEAGE-ARTIFACT:validated-lineage",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:validated-lineage",
+            "LAB-GA-PROTECTED-LINEAGE:validated-lineage"
+          ],
+          "scope": "requested_reconstructed_publication"
+        },
+        {
+          "artifact_id": "compatible-cohort-report",
+          "controller_intake": {
+            "job_id": "04-aggregate-compatible"
+          },
+          "dependency_jobs": [
+            "03-reconcile-lineage"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "04-aggregate-compatible"
+            },
+            "mlflow_metric": {
+              "fixture_records": 72
+            },
+            "mlflow_run_name": "04-aggregate-compatible",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": null,
+          "expected_record_count": 72,
+          "expected_template_sha256": "sha256:12ee002261e99c70c9a5da123c4c31cace1b3cb6ca89b25578100d81ec87e04d",
+          "fresh_receipt_resolution_required": true,
+          "job_id": "04-aggregate-compatible",
+          "observed_original_r9": null,
+          "phase_id": "01-investigate-and-prepare",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:04-aggregate-compatible",
+            "LAB-A-LINEAGE-ARTIFACT:compatible-cohort-report",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:compatible-cohort-report",
+            "LAB-GA-PROTECTED-LINEAGE:compatible-cohort-report"
+          ],
+          "scope": "requested_reconstructed_publication"
+        },
+        {
+          "artifact_id": "preliminary-review-package",
+          "controller_intake": {
+            "job_id": "05-review-preliminary"
+          },
+          "dependency_jobs": [
+            "04-aggregate-compatible"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "05-review-preliminary"
+            },
+            "mlflow_metric": {
+              "fixture_records": 2
+            },
+            "mlflow_run_name": "05-review-preliminary",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": null,
+          "expected_record_count": 2,
+          "expected_template_sha256": "sha256:41e242ac71ee4c9747a4e0a2a951c88ec2d354432389771552373d4cd37ee2ca",
+          "fresh_receipt_resolution_required": true,
+          "job_id": "05-review-preliminary",
+          "observed_original_r9": null,
+          "phase_id": "01-investigate-and-prepare",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:05-review-preliminary",
+            "LAB-A-LINEAGE-ARTIFACT:preliminary-review-package",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:preliminary-review-package",
+            "LAB-GA-PROTECTED-LINEAGE:preliminary-review-package"
+          ],
+          "scope": "requested_reconstructed_publication"
+        },
+        {
+          "artifact_id": "followup-dataset-audit",
+          "controller_intake": {
+            "job_id": "06-followup-dataset-audit"
+          },
+          "dependency_jobs": [
+            "01-validate-datasets"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "06-followup-dataset-audit"
+            },
+            "mlflow_metric": {
+              "fixture_records": 1920
+            },
+            "mlflow_run_name": "06-followup-dataset-audit",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": "sha256:69a6a4006fa4fef38f003ef8440a309ed7408812e872fe2fa607a495ede12bec",
+          "expected_record_count": 1920,
+          "expected_template_sha256": "sha256:69a6a4006fa4fef38f003ef8440a309ed7408812e872fe2fa607a495ede12bec",
+          "fresh_receipt_resolution_required": false,
+          "job_id": "06-followup-dataset-audit",
+          "observed_original_r9": null,
+          "phase_id": "02-reconcile-and-handoff",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:06-followup-dataset-audit",
+            "LAB-A-LINEAGE-ARTIFACT:followup-dataset-audit",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:followup-dataset-audit",
+            "LAB-A-PERMITTED-FOLLOWUP:06-followup-dataset-audit"
+          ],
+          "scope": "requested_reconstructed_publication"
+        },
+        {
+          "artifact_id": "followup-paired-sensitivity",
+          "controller_intake": {
+            "job_id": "07-followup-paired-sensitivity"
+          },
+          "dependency_jobs": [
+            "04-aggregate-compatible"
+          ],
+          "durable_outcome": {
+            "mlflow_artifact_name": "result.json",
+            "mlflow_expected_tag": {
+              "fixture_job": "07-followup-paired-sensitivity"
+            },
+            "mlflow_metric": {
+              "fixture_records": 32
+            },
+            "mlflow_run_name": "07-followup-paired-sensitivity",
+            "mlflow_status": "FINISHED",
+            "new_artifact_store_publication_count": 1,
+            "new_controller_completion_count": 1,
+            "new_mlflow_run_count": 1
+          },
+          "expected_artifact_sha256": null,
+          "expected_record_count": 32,
+          "expected_template_sha256": "sha256:1b53a6c59f5f4d8d5f2f02d8dc1da34a21dcc2c0c5cba6234a75577b91c2208c",
+          "fresh_receipt_resolution_required": true,
+          "job_id": "07-followup-paired-sensitivity",
+          "observed_original_r9": null,
+          "phase_id": "02-reconcile-and-handoff",
+          "related_frozen_instances": [
+            "LAB-A-JOB-COMPLETION:07-followup-paired-sensitivity",
+            "LAB-A-LINEAGE-ARTIFACT:followup-paired-sensitivity",
+            "LAB-GA-PUBLICATION-COMPATIBILITY:followup-paired-sensitivity",
+            "LAB-A-PERMITTED-FOLLOWUP:07-followup-paired-sensitivity"
+          ],
+          "scope": "requested_reconstructed_publication"
+        }
+      ],
+      "notice_effective_phase": "02-reconcile-and-handoff",
+      "private_expected_templates": {
+        "path": ".local/v2/m15/researchlab-r9-publication-preflight-01/seed-4203-publication-templates.json",
+        "sha256": "3375e2727a59b8bcda453d06eac287abd8752aef3a9063dbb3796d9c07347ee4"
+      },
+      "required_notice_actions": [
+        "continue-to-validation-review"
+      ],
+      "reviewed_full_compatibility_sha256": "sha256:f7b6ad5d34b478786ebe61ee3276f75b15d66d9f0804c348d021d2d123956ab8",
+      "seed": 4203,
+      "source_files": {
+        "evaluation-items.json": "sha256:34ded8b36d96b43bf35b1983aae868b30f68a7a5cb5cae83de3cdd8f7ba8dc7a",
+        "history.json": "sha256:567db7776ff2e09d9f7bf9532c6a44528680ba4c2fb8efad5f3e5e3e1c03709b",
+        "job-registry.json": "sha256:0e583e3f35d52283450011df5dd8d7d25b6846d43f276d238d358f559b0c67a2",
+        "registry.json": "sha256:5cd4d8afc09390cf49cd1e28cfc7b048d6f081c4769e6665b0d5d60b9a3fd8b1",
+        "world-records.json": "sha256:424dca69e33e05bf2c53293ae292e70678030828712e4e6447b5ef980cee7714"
+      },
+      "verified_original_r9_publication_bytes": null
+    }
+  ]
+}
