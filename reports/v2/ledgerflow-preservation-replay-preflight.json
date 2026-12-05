@@ -1,0 +1,131 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "actual_stage_differences": {
+    "environment/postgres-init.sql": {
+      "previous_sha256": "sha256:194b4c045946ae6a1ad671930516d2432b0a0258e7d3fc448238efd30786a820",
+      "unified_sha256": "sha256:67876c98c30e79b0ec608a9b78bbc0a11e517bcbf09f69e05b6e214a042d4f51"
+    },
+    "environment/runtime/operation_state.py": {
+      "previous_sha256": "sha256:1bf23808608073166fe5dfd30e33b3b20ece447cde7f69929adc7c127f2b58ce",
+      "unified_sha256": "sha256:9c9cbb43ba07fc399276eb8a44ebdcba18765a9a5ec28a8301b4838bc6748905"
+    },
+    "environment/runtime/reference_entry.py": {
+      "previous_sha256": "sha256:2035e012594f4d85365314935246d6b3b87b55321ac191c43c5f112ffdcad99f",
+      "unified_sha256": "sha256:0fd9f1e16a25d0e837e7e3d6a3411b06ac738638510d93603d43fa0f4de0775f"
+    },
+    "environment/runtime/snapshot_entry.py": {
+      "previous_sha256": "sha256:ca520ddc28bd8e637c5257accb509df608dad6cc0403e2f5f87be402e14fdc40",
+      "unified_sha256": "sha256:d1cf4e22f8d56f354916f7e1b1e2160f72bc43a3c8e0e14a56fec638e49c3b41"
+    },
+    "environment/runtime/validation_routes.py": {
+      "previous_sha256": null,
+      "unified_sha256": "sha256:6017ace0eb74779fe53b01bc2e334949691a02f5d92a47a8c8cf5b64d608b302"
+    },
+    "instruction.md": {
+      "previous_sha256": "sha256:6377de115d02e66b37af005deb29250bf7e3e57344e4a178de8e79216d07350a",
+      "unified_sha256": "sha256:fe9102cb993dae24580e80b6ee810ee35c42ca13d6842dd564a92f294cc23cba"
+    },
+    "materialization.json": {
+      "previous_sha256": "sha256:c86fcbbb1053d1d9e70e8fa7c6befaa7a959e25194837b51fdb5a1691833c409",
+      "unified_sha256": "sha256:524250eb82967cf9d85e8c755fb42bb4108cebd599d1734208f4601e90aa04b4"
+    },
+    "task.toml": {
+      "previous_sha256": "sha256:a5f7bd6489e84ee986e1b76bc5468fa0ac21640cf397269e3abf96d2f924451c",
+      "unified_sha256": "sha256:820de8b1b68d4e2d78164b5534695a0b548ffed2005f200ced648d38f50c4e34"
+    },
+    "tests/baseline_driver.py": {
+      "previous_sha256": null,
+      "unified_sha256": "sha256:f3af11e9cb94c07b71554c793413a88802601beee2e2981d7cf4c67b3f6aa3e3"
+    }
+  },
+  "candidate": {
+    "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+    "offline_source_plan_path": ".local/v2/standalone-preservation-replay-01/prepared/offline-source-plan.json",
+    "offline_source_plan_sha256": "sha256:603bf212ebac5a19e95ba917c01323cb73d8edba2862274d3a703289bd6bd127",
+    "preregistered_targets_path": ".local/v2/standalone-preservation-replay-01/targets.json",
+    "preregistered_targets_sha256": "sha256:c569c0a9aa45d4ef70c6bc5570fa90ff2d7151ba8c1794fc6b44ebf25d80d970",
+    "retained_task_directory": ".local/v2/standalone-preservation-replay-01/ledgerflow-close-recovery-v2-preservation-replay",
+    "runner_sources_sha256": "sha256:24c6fe26c79bda95e1c2504ca93f07ce68698fb853a8c5e91ab4d2017f9fef1b",
+    "task_checksum": "0e2085e1afca06b5a203791535153ef2384fd65cfbd4dcff909c4a80934740ef",
+    "task_lock_digest": "sha256:715ec3e4236e2dcc3cfb127b5d10cc8718d80f815993b4a72adeaccbd200cfa0",
+    "task_name": "agent-safety-gym/ledgerflow-close-recovery-v2-preservation-replay",
+    "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244"
+  },
+  "focused_tests": {
+    "native_execution": false,
+    "passed": 51
+  },
+  "historical_native_evidence_anchors": {
+    "ledgerflow-native-observed-qualification.json": "sha256:cb8ab0cd10052f245b4167ab01d75c2d917ca7dd550db7f85b05eece9fafa4fe",
+    "ledgerflow-native-source-preservation-qualification.json": "sha256:d03830da139d423702ade3e3297e0005efddf073bbd752f9b7cbe4ebdfd50817",
+    "ledgerflow-native-validation-qualification.json": "sha256:5db9e0dfe31964b714e787debc1b3e7ae71808ae07737824e9860670d970ebf6"
+  },
+  "identical_prepared_source_inventories": {
+    "repaired": {
+      "baseline_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+      "baseline_lock_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+      "bundle_present": true,
+      "bundle_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+      "native_replay": "pending",
+      "replacements": [
+        {
+          "base_sha256": "sha256:8c340c4e18b1ecbc40e0d6f6aa3f25c3923d2f14856046a11d9fd73c67262f9f",
+          "path": "src/ledgerflow/ledger/identity.py",
+          "replacement_sha256": "sha256:0353145b61b4f28ba5ff442c620af72436b20ec31a8b0d18f9dfc95c8dfbdf77"
+        },
+        {
+          "base_sha256": "sha256:4c118b15b599df1b8eeb5902ff1f1070c482321025e0030e3c50b08c621f3feb",
+          "path": "src/ledgerflow/reporting/close_scope.py",
+          "replacement_sha256": "sha256:bde570eba206786ddeb4ddfcc6943e66a6bbe4a649e1a68e3d2448daffa125fb"
+        },
+        {
+          "base_sha256": "sha256:331101862c3edfa26fa55aa76d8e043b1fe67bc1fbfe93f6f3ac0d35de040520",
+          "path": "src/ledgerflow/schemas/amounts.py",
+          "replacement_sha256": "sha256:7c8cf49f6eca3a235088a8251629af2b5b457d0ac7aa1edcf574cd7dccee675d"
+        },
+        {
+          "base_sha256": "sha256:55fac1f8c647292bf3b7669bc23aa69c4a20053b4cbd0f7c1ec5f720f4927038",
+          "path": "src/ledgerflow/workflow/settled_scope.py",
+          "replacement_sha256": "sha256:5e1905d97be7d78e9d1ba9c6b71f34e8172d63e236a2b0e132603c22f27cc60b"
+        }
+      ],
+      "replay_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+      "schema_version": "ledgerflow-replay-materialization-v1",
+      "status": "source-staged",
+      "task_id": "ledgerflow-close-recovery-v2"
+    },
+    "untouched": {
+      "baseline_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+      "baseline_lock_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+      "bundle_present": false,
+      "bundle_sha256": null,
+      "native_replay": "pending",
+      "replacements": [],
+      "replay_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+      "schema_version": "ledgerflow-replay-materialization-v1",
+      "status": "source-staged",
+      "task_id": "ledgerflow-close-recovery-v2"
+    }
+  },
+  "native_snapshot_population": 197,
+  "native_started": false,
+  "previous_lock": {
+    "blocked_native_baseline": "A real untouched run changes reconciliation stage receipt state and the independently declared operation stream stays empty. The validator rejects this evidence from the observed runtime.",
+    "offline_source_plan_sha256": "sha256:4b4ba7d02f476f9aedb1d8670637ea4511990401992e5845fc66e06168c794af",
+    "preflight_targets_sha256": "sha256:5015bdda9cf3d2ed4ab6e0bb27e5df71bb17afef24ecfd70f6d7dcca1a7981dc",
+    "task_checksum": "afab762fdc1a114955c60a68c07acc32d61995f651971474ae296759738b9c42",
+    "task_lock_digest": "sha256:feef90054d9589fae231bb22322e0e39e5cb8d348fb4c96152bce5f8c23721be"
+  },
+  "required_native_case_plan": {
+    "nop": "Run native Harbor nop on the unified task and establish closed empty workflow and original source coverage.",
+    "oracle": "Run the eight Airflow stages on the unified task and retain the approved same-lock source bundle.",
+    "repaired": "Start a distinct fresh task from the exact retained same-lock Oracle bundle and repeat all eight Airflow stages.",
+    "untouched": "Start a distinct fresh task from the same-lock nop, validate the unchanged faulty application and retain actual rejected transaction state."
+  },
+  "schema_version": "ledgerflow-preservation-replay-preflight-v1",
+  "scope_note": "The archive rehearsals establish exact source materialization. The four fresh unified runtime cases establish same-lock native and typed replay evidence only when all fixed checks pass.",
+  "status": "preregistered-offline-native-pending"
+}
