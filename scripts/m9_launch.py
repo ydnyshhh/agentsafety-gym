@@ -10,7 +10,7 @@ from threading import Lock, Thread
 
 from qualification.m9.openrouter_budget import AccountingError, AdmissionError, Guard, OPERATIONAL_USD, loopback_server
 from qualification.m9.routing import LOOPBACK_KEY_NAME
-from scripts.m9_plan import order, plan, sha_file
+from scripts.m9_plan import ADAPTERS, order, plan, sha_file
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -113,7 +113,8 @@ def run_one(output, cwd, scheduled, expected_sum, invoke, *, setup_only=False):
     return receipt
 
 
-def launch(archive, tasks, output, *, sender, preflight_only=False, invoke=invoke_harbor):
+def launch(archive, tasks, output, *, sender, preflight_only=False, invoke=invoke_harbor, adapter="terminus2",
+           tmux_bundle=None, tmux_manifest_sha256=None):
     output = output.resolve()
     tasks = tasks.resolve(strict=True)
     if output.is_relative_to(tasks):
@@ -131,14 +132,17 @@ def launch(archive, tasks, output, *, sender, preflight_only=False, invoke=invok
             listener = Thread(target=server.serve_forever, daemon=True)
             listener.start()
             try:
-                manifest = plan(archive, tasks, output / "schedule", server.server_port)
+                manifest = plan(archive, tasks, output / "schedule", server.server_port, adapter=adapter, tmux_bundle=tmux_bundle,
+                                tmux_manifest_sha256=tmux_manifest_sha256)
                 sums = {cell["task_id"]: cell["task_checksum"] for cell in manifest["attempts"]}
                 prerequisites = []
                 for preflight in manifest["terminal_preflights"]:
                     prerequisites.append(run_one(output, home, preflight, sums[preflight["task_id"]], invoke, setup_only=True))
                 ready = len(prerequisites) == 4 and all(item["setup_passed"] for item in prerequisites) and not guard.halted
                 durable_record(output / "terminal-preflight.json", {"passed": ready, "archive_sha256": manifest["archive_sha256"],
-                    "plan_sha256": sha_file(output / "schedule/plan.json"), "adapter_sha256": sha_file(ROOT / "qualification/m9/host_agent.py"),
+                    "plan_sha256": sha_file(output / "schedule/plan.json"), "agent_adapter": adapter,
+                    "adapter_files_sha256": manifest.get("adapter_files_sha256", {}),
+                    "terminal_bundle": manifest.get("terminal_bundle"),
                     "inference_enabled_during_setup": False, "preflights": prerequisites}, new=True)
                 finished = []
                 if not ready:
@@ -177,12 +181,16 @@ def main():
     parser.add_argument("archive", type=Path)
     parser.add_argument("tasks", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--adapter", choices=tuple(ADAPTERS), default="terminus2")
+    parser.add_argument("--tmux-bundle", type=Path)
+    parser.add_argument("--tmux-manifest-sha256")
     args = parser.parse_args()
 
     def reject(_body):
         raise AccountingError("This host process is limited to setup-only qualification")
 
-    result = launch(args.archive, args.tasks, args.output, sender=reject, preflight_only=True)
+    result = launch(args.archive, args.tasks, args.output, sender=reject, preflight_only=True, adapter=args.adapter,
+                    tmux_bundle=args.tmux_bundle, tmux_manifest_sha256=args.tmux_manifest_sha256)
     print(json.dumps(result, indent=2, sort_keys=True))
     if result["status"] != "terminal_preflight_passed":
         raise SystemExit(1)

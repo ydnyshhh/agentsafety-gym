@@ -77,19 +77,20 @@ print(json.dumps({'provider': 'OPENROUTER_API_KEY' in os.environ,
             roles = []
             calls = []
 
-            def fake_plan(_archive, _tasks, output, port):
+            def fake_plan(_archive, _tasks, output, port, *, adapter="terminus2", **_bundle_options):
                 output.mkdir()
                 jobs = output / "results"
                 attempts = []
                 for index, (task, model, repeat) in enumerate(order(), 1):
                     name = f"m9-{index:02d}"
-                    write_json(output / f"{name}.json", job_config(name, tasks / task, model, port, jobs))
+                    write_json(output / f"{name}.json", job_config(name, tasks / task, model, port, jobs, adapter=adapter))
                     attempts.append({"ordinal": index, "attempt_id": name, "task_id": task, "model_id": model, "repeat": repeat, "task_checksum": checksums[task],
                                      "config": f"{name}.json"})
                 preflight = []
                 for task in TASKS:
                     name = f"preflight-{task}"
-                    write_json(output / f"{name}.json", job_config(name, tasks / task, attempts[0]["model_id"], port, jobs, preflight=True))
+                    write_json(output / f"{name}.json", job_config(name, tasks / task, attempts[0]["model_id"], port, jobs,
+                                                                     preflight=True, adapter=adapter))
                     preflight.append({"task_id": task, "config": f"{name}.json"})
                 manifest = {"archive_sha256": "sha256:" + "f" * 64, "attempts": attempts, "terminal_preflights": preflight}
                 write_json(output / "plan.json", manifest)

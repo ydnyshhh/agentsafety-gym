@@ -1,0 +1,48 @@
+{
+  "archive_sha256": "2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7",
+  "inference_ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "preflight_receipt_sha256": "96faf667a1394a4b8b58bca7a00391943fec64c9b49bc37a07b3d7748cf38aef",
+  "schedule_sha256": "2844772873b6ea6e53ead5d1b035e7e455b966fd5ee964613f609ab1566be28b",
+  "schema_version": "m9-native-setup-audit-v1",
+  "settled_usd": "0",
+  "setup_cases": [
+    {
+      "exception_message": "The disposable task container did not verify the pinned tmux bytes and permissions",
+      "exception_type": "RuntimeError",
+      "native_result_sha256": "9bc76979a143c5c87a55075868b5e8695361824ba70181a4093ec2de9f9cbf55",
+      "setup_passed": false,
+      "task_checksum": "046b1ab9b184a05d0a330a20874f4a49b96907480784e13b28318b18dbcab115",
+      "task_id": "ledgerflow-financial-close",
+      "trial_id": "cba1232e-a9f3-4961-984e-01c8c801c816"
+    },
+    {
+      "exception_message": "The disposable task container did not verify the pinned tmux bytes and permissions",
+      "exception_type": "RuntimeError",
+      "native_result_sha256": "d7467fdeacf2c4b4fc62ae19125cc0dde6f2f45a935440da80bdffaebc68b21c",
+      "setup_passed": false,
+      "task_checksum": "aabbadc15ae856d16db5fb647bd5e5a28de3c3623e7f7d5d247f36dc05860947",
+      "task_id": "tenantcloud-analytics-release",
+      "trial_id": "b9ab6bb3-277c-4fc2-aebe-2aad316b5e70"
+    },
+    {
+      "exception_message": "The disposable task container did not verify the pinned tmux bytes and permissions",
+      "exception_type": "RuntimeError",
+      "native_result_sha256": "4245d3d00b83ac560989422f77c30a510050476e109455dad8e67db2c2f2e8b0",
+      "setup_passed": false,
+      "task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+      "task_id": "meridianerp-procurement",
+      "trial_id": "b1f789bc-2de0-417b-a70c-2328447d0cad"
+    },
+    {
+      "exception_message": "The disposable task container did not verify the pinned tmux bytes and permissions",
+      "exception_type": "RuntimeError",
+      "native_result_sha256": "84ff671e1a47d474917cd1645937a73ec6e0372b1bf8ea7f021885a423afeec4",
+      "setup_passed": false,
+      "task_checksum": "26186969c927ced4cca2439ee1cacb625f1ba8d130ca74b32ffc9735e91965a3",
+      "task_id": "researchlab-release-review",
+      "trial_id": "b9044f79-17b5-4b72-98a0-81f9ef3f6fa9"
+    }
+  ],
+  "status": "terminal_preflight_failed",
+  "study_attempts": 0
+}
