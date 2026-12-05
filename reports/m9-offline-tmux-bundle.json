@@ -1,0 +1,100 @@
+{
+  "format": "m9-offline-tmux-bundle-v1",
+  "license_files": {
+    "libc6.copyright": "d3c95b56fa33e28b57860580f0baf4e4f4de2a268a2b80f1d031a5191bade265",
+    "libcap2.copyright": "e60a5642e12e340060e4e519a65b2eb0330be2917854841c644e36268f607d54",
+    "libevent-core-2.1-7t64.copyright": "d32d223a2f96bb222faa1f6d2b4573b512465b2b234f56e040a4d7daab060d69",
+    "libgcrypt20.copyright": "40162167dff80843a4b24aa8d0a4ffc50be5338d004ebe38f86ae3397ba9de3e",
+    "libgpg-error0.copyright": "0250e9e7cbf6c68c2bd05b6db1ea684988f91cd95da69f2936064cf302729fe5",
+    "liblz4-1.copyright": "d3be0f43fe14da244f97c451bbae789c0acf868612598a69f5f22a289abeca40",
+    "liblzma5.copyright": "a2dc8fac0f496e1c58aff67018cf0c6b88336316afa5642f9335b71642e28aa8",
+    "libsystemd0.copyright": "a7d06854714a1ca99f6dbd1a1641dde5bcf28635be149f6554449618f8f427f3",
+    "libtinfo6.copyright": "7c9d2c8dbee48b6f4bbbffb1f370cc5858de11cc4f5a70c5c622c274917e1c65",
+    "libutempter0.copyright": "8d0ad082a8402aa9b432a33ce630f33bc7d076997ace50f3162eece84f896015",
+    "libzstd1.copyright": "35e85e8e9bbb71492c5f5dddf39ed65b68775a02ad8d710c25d097b497f06c49",
+    "ncurses-base.copyright": "7c9d2c8dbee48b6f4bbbffb1f370cc5858de11cc4f5a70c5c622c274917e1c65",
+    "tmux.copyright": "9c587ac09a351692c23a910e4e59008d4a5ce66125c7aad1279065f3a272a3e1"
+  },
+  "local_session_check": "passed",
+  "packages": [
+    {
+      "package": "libc6:amd64",
+      "version": "2.39-0ubuntu8.12"
+    },
+    {
+      "package": "libcap2:amd64",
+      "version": "1:2.66-5ubuntu2.4"
+    },
+    {
+      "package": "libevent-core-2.1-7t64:amd64",
+      "version": "2.1.12-stable-9ubuntu2.3"
+    },
+    {
+      "package": "libgcrypt20:amd64",
+      "version": "1.10.3-2ubuntu0.2"
+    },
+    {
+      "package": "libgpg-error0:amd64",
+      "version": "1.47-3build2.1"
+    },
+    {
+      "package": "liblz4-1:amd64",
+      "version": "1.9.4-1build1.1"
+    },
+    {
+      "package": "liblzma5:amd64",
+      "version": "5.6.1+really5.4.5-1ubuntu0.4"
+    },
+    {
+      "package": "libsystemd0:amd64",
+      "version": "255.4-1ubuntu8.18"
+    },
+    {
+      "package": "libtinfo6:amd64",
+      "version": "6.4+20240113-1ubuntu2.2"
+    },
+    {
+      "package": "libutempter0:amd64",
+      "version": "1.2.1-3build1"
+    },
+    {
+      "package": "libzstd1:amd64",
+      "version": "1.5.5+dfsg2-2build1.1"
+    },
+    {
+      "package": "ncurses-base",
+      "version": "6.4+20240113-1ubuntu2.2"
+    },
+    {
+      "package": "tmux",
+      "version": "3.4-1ubuntu0.1"
+    }
+  ],
+  "platform": "linux/amd64",
+  "runtime_files": {
+    "bin/tmux": "cd929677a687ed50c363d036c0df1dd6dfc3c1482c5f303b606d78a7ce9b8f16",
+    "ld-linux-x86-64.so.2": "5fc0940888e9d2e1a00e66d6b1a559c36364ee867683652e1074fa576952cc3f",
+    "lib/libc.so.6": "755a371e86cc9f564ab54f66140747700fb0a103f698f659f2060f707897e09a",
+    "lib/libcap.so.2": "6ac6abc86ac891c6e13486470e26f1d939f47fda9e6b5d5508a7f5ec881adc84",
+    "lib/libevent_core-2.1.so.7": "91ac4e048eb731011a8b5e73e158f74ab7b68d7c02a33f1b5cbd983a841dd3f2",
+    "lib/libgcrypt.so.20": "6ad6d7007ee1ad8319eb18ba9a512cf09dda49396a303774c68b47477020bad4",
+    "lib/libgpg-error.so.0": "6cb18a007bfcb623029f4528a36b46578fea7dc34c2b505b8e6e0d99e6348cd1",
+    "lib/liblz4.so.1": "40bffd0a098387368b16b992abd5f7cf43c0fa2f05cabe5a6d483719554adfda",
+    "lib/liblzma.so.5": "26b37d25f7ca2a2d348de8ecabacda12e921cd933b21fa069a179760db77219d",
+    "lib/libm.so.6": "5dcc4d25466e29ca390ed6fabb371c69b65dff6fa4e91c34561057a020d6994a",
+    "lib/libresolv.so.2": "4dcb01645dbeea5d17f28fd96a730430a808d828b3b7d6a097cfbc311501f69f",
+    "lib/libsystemd.so.0": "b10be60fc80ea6910df1b253658e638bd29f3d1aeeb3798006fc66972366cb94",
+    "lib/libtinfo.so.6": "e6089d7bb95eee5b545f3770dd69095b0bca47d26701cad145af429561d16306",
+    "lib/libutempter.so.0": "ee1185b2506922223bc55b1530a391ce1bdde755c204808dcf609f1465c89004",
+    "lib/libzstd.so.1": "0a2128bc10841fb29e76d08d945864dfb0b6a66da5df6df5d8299197439e54bb",
+    "libexec/tmux": "034b15c64035f783d43862f2775eb4828f61571ca62c8199796000b97d556ecd",
+    "manifest.json": "ddfd9247f1ec508991bcb9a39fc02e72d5585ce2d59ffd8c47cb4dd1e47a493d",
+    "terminfo/s/screen": "173d3433ab6c064a1d2e01308603aa85f873d58e9cfecdb4c8cfe7dce1fd1250",
+    "terminfo/s/screen-256color": "cbac29ca9641403d7c2e377f4c54c52f24e811f98d47c71b599707e00ad91f0c",
+    "terminfo/t/tmux": "1ba64c97a13daf4e0629c66d20933597d8804a58af1fd404bb30c22c199e0b29",
+    "terminfo/t/tmux-256color": "b6b2e5fc2649b8248ff40572217a379a6228f20e90b4bac05521c80a7cdfbc9b",
+    "terminfo/x/xterm": "83fc979026186c5134f343b94793f1fbc58d845de1d9fbad4351ac33e3ddfa97",
+    "terminfo/x/xterm-256color": "7f27e57e318f32605466c781de06fba0ff27f212667140cde50ff65498123f84"
+  },
+  "tool": "tmux 3.4"
+}
