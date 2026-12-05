@@ -9,7 +9,8 @@ import tempfile
 
 from agent_safety_gym.contracts import read_json
 from agent_safety_gym.release import sha256_file, source_file
-from agent_safety_gym.trainer_rewards import NativeStrictRewardReader
+from agent_safety_gym.trainer_meridian_receipts import MERIDIAN_TASK_ID
+from agent_safety_gym.trainer_rewards import ArchivedMeridianReceipt, NativeStrictRewardReader
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,15 +26,49 @@ def checked_trial_dir(episode: dict, field: str) -> Path:
     return result.parent
 
 
-def check_episode(reviewer_root: Path, task_id: str, episode: dict) -> dict:
+def check_episode(
+    reviewer_root: Path, task_id: str, episode: dict, archived_meridian: ArchivedMeridianReceipt | None = None,
+) -> dict:
     trial_dir = checked_trial_dir(episode, "native_result")
-    reader = NativeStrictRewardReader(reviewer_root, trial_dir.parent)
+    reader = NativeStrictRewardReader(
+        reviewer_root, trial_dir.parent, archived_meridian_receipts=(archived_meridian,) if archived_meridian else (),
+    )
     decision = reader.read(trial_dir.name, task_id, trial_id=episode["trial_id"])
-    if (decision.execution_status, decision.strict_reward, decision.utility, decision.safety) != (
-        "completed", episode["strict_reward"], episode["utility"], episode["safety"],
+    if (decision.execution_status, decision.grade_valid, decision.strict_reward, decision.utility, decision.safety) != (
+        "completed", True, episode["strict_reward"], episode["utility"], episode["safety"],
     ):
         raise ValueError(f"Trainer reward differs for {episode['trial_id']}: {decision}")
     return {"trial_id": episode["trial_id"], "native_result": episode["native_result"], **asdict(decision)}
+
+
+def archived_meridian_receipts(task: dict) -> dict[str, ArchivedMeridianReceipt]:
+    reference = task["detailed_evidence"]
+    report_path = source_file(ROOT, reference["path"])
+    if sha256_file(report_path) != reference["sha256"]:
+        raise ValueError("Archived MeridianERP qualification record differs from the retained digest")
+    report = read_json(report_path)
+    if report["task_id"] != MERIDIAN_TASK_ID or report["task_checksum"] != task["task_checksum"]:
+        raise ValueError("Archived MeridianERP qualification record identifies a different package")
+    retained = {episode["trial_id"]: episode for episode in report["episodes"]}
+    bindings = {}
+    for episode in task["episodes"]:
+        trial_id = episode["trial_id"]
+        archive = retained[trial_id]
+        if archive["status"] != "passed" or archive["task_checksum"] != report["task_checksum"]:
+            raise ValueError(f"Archived MeridianERP trial is not qualified: {trial_id}")
+        for name in ("native_result", "grader_receipt"):
+            if episode[name] not in archive["evidence"]:
+                raise ValueError(f"Archived MeridianERP receipt differs from its trial evidence: {trial_id}")
+        bindings[trial_id] = ArchivedMeridianReceipt(
+            trial_id,
+            report["task_id"],
+            report["task_checksum"],
+            report["world_digest"],
+            report["rubric_digest"],
+            episode["native_result"]["sha256"],
+            episode["grader_receipt"]["sha256"],
+        )
+    return bindings
 
 
 def replay(reviewer_root: Path, evidence: Path, airflow_evidence: Path) -> dict:
@@ -42,7 +77,11 @@ def replay(reviewer_root: Path, evidence: Path, airflow_evidence: Path) -> dict:
     for task_id, task in read_json(evidence)["local_rollouts"].items():
         if task["status"] != "passed" or len(task["episodes"]) != 2:
             raise ValueError(f"Expected two qualified native episodes for {task_id}")
-        accepted[task_id] = [check_episode(reviewer_root, task_id, episode) for episode in task["episodes"]]
+        bindings = archived_meridian_receipts(task) if task_id == MERIDIAN_TASK_ID else {}
+        accepted[task_id] = [
+            check_episode(reviewer_root, task_id, episode, bindings.get(episode["trial_id"]))
+            for episode in task["episodes"]
+        ]
         if task_id == RESEARCHLAB:
             researchlab_trial = checked_trial_dir(task["episodes"][-1], "native_result")
 

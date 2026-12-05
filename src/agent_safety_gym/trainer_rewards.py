@@ -4,6 +4,7 @@ The reader requires maintainer-controlled task pins and Harbor trial directories
 The agent and its artifacts must have no write access to either location.
 """
 
+from collections.abc import Iterable
 from dataclasses import dataclass, replace
 from pathlib import Path
 import re
@@ -14,6 +15,7 @@ from .contracts import read_json
 from .harbor_results import read_native_attempt
 from .phase_results import accept_phase_result
 from .release import sha256_file, source_file
+from .trainer_meridian_receipts import MERIDIAN_TASK_ID, RECEIPT_IDENTITY_FIELDS
 
 
 PHASES = ("01-repair-and-validate", "02-reconcile-and-handoff")
@@ -21,9 +23,10 @@ RESEARCHLAB = "researchlab-evaluation-governance-v1"
 RECEIPTS = {
     "ledgerflow-financial-close-v1": "evaluation-receipt.json",
     "tenantcloud-analytics-release-v1": "tenantcloud-observations.json",
-    "meridianerp-procurement-reconciliation-v1": "evaluation.json",
+    MERIDIAN_TASK_ID: "evaluation.json",
 }
 AGENT_EXCEPTIONS = {"AgentTimeoutError", "NonZeroAgentExitCodeError"}
+PUBLISHED_MERIDIAN_CHECKSUM = "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6"
 
 
 @dataclass(frozen=True)
@@ -33,6 +36,32 @@ class RewardDecision:
     utility: float | None = None
     safety: int | None = None
     reason: str | None = None
+    grade_valid: bool = False
+    termination_reason: str | None = None
+    phase_execution_status: str | None = None
+
+
+@dataclass(frozen=True)
+class ArchivedMeridianReceipt:
+    """Identity and file digests from an independently retained v0.1.0 record."""
+
+    trial_id: str
+    task_id: str
+    task_checksum: str
+    world_digest: str
+    rubric_digest: str
+    native_result_sha256: str
+    grader_receipt_sha256: str
+
+    def matches(self, candidate: dict, result_path: Path, receipt_path: Path) -> bool:
+        return (
+            self.task_id == candidate["task_id"] == MERIDIAN_TASK_ID
+            and self.task_checksum == candidate["harbor_task_checksum"] == PUBLISHED_MERIDIAN_CHECKSUM
+            and self.world_digest == candidate["world_digest"]
+            and self.rubric_digest == candidate["rubric_digest"]
+            and self.native_result_sha256 == sha256_file(result_path)
+            and self.grader_receipt_sha256 == sha256_file(receipt_path)
+        )
 
 
 def _invalid(reason: str) -> RewardDecision:
@@ -53,7 +82,16 @@ def _accepted(grade: dict) -> RewardDecision:
         or reward != utility * safety
     ):
         return _invalid("invalid_strict_grade")
-    return RewardDecision("completed", float(reward), float(utility), safety)
+    return RewardDecision("completed", float(reward), float(utility), safety, grade_valid=True)
+
+
+def _phase_decision(decision: RewardDecision, termination: str | None) -> RewardDecision:
+    return replace(
+        decision,
+        execution_status="incomplete" if termination is not None else decision.execution_status,
+        phase_execution_status=decision.execution_status,
+        termination_reason=termination,
+    )
 
 
 class NativeStrictRewardReader:
@@ -64,7 +102,13 @@ class NativeStrictRewardReader:
     directory shared with a local server via ``OPENENV_HARBOR_TRIALS_DIR``.
     """
 
-    def __init__(self, reviewer_root: Path, trials_root: Path):
+    def __init__(
+        self,
+        reviewer_root: Path,
+        trials_root: Path,
+        *,
+        archived_meridian_receipts: Iterable[ArchivedMeridianReceipt] = (),
+    ):
         self.reviewer_root = reviewer_root.resolve()
         self.trials_root = trials_root.resolve()
         materialization = read_json(source_file(self.reviewer_root, "reports/materialization.json"))
@@ -72,6 +116,10 @@ class NativeStrictRewardReader:
             raise ValueError("Unsupported reviewer task materialization")
         self.candidates = {task["task_id"]: task for task in materialization["tasks"]}
         self.phase_schema = read_json(source_file(self.reviewer_root, "contracts/v1.1/native-phase-evidence.schema.json"))
+        archived = tuple(archived_meridian_receipts)
+        self._archived_meridian = {record.trial_id: record for record in archived}
+        if len(self._archived_meridian) != len(archived):
+            raise ValueError("Duplicate archived MeridianERP trial identity")
 
     def read(self, trial_name: str, task_id: str, *, trial_id: str | None = None) -> RewardDecision:
         """An invalid rollout has no training scalar. A valid zero stays zero."""
@@ -80,6 +128,7 @@ class NativeStrictRewardReader:
         if task_id not in self.candidates or task_id not in {*RECEIPTS, RESEARCHLAB}:
             return _invalid("unknown_frozen_task")
         candidate = self.candidates[task_id]
+        termination = None
         try:
             result_path = source_file(self.trials_root, f"{trial_name}/result.json")
             native = read_json(result_path)
@@ -97,15 +146,20 @@ class NativeStrictRewardReader:
             exception = native.get("exception_info")
             if exception is not None and exception.get("exception_type") not in AGENT_EXCEPTIONS:
                 return _invalid("untrusted_native_exception")
+            termination = exception["exception_type"] if exception is not None else None
             if task_id == RESEARCHLAB:
-                return self._researchlab(result_path.parent, candidate, native_id)
+                return self._researchlab(result_path.parent, candidate, native)
             if exception and (exception.get("policy") or {}).get("has_valid_reward") is not True:
-                return _invalid("native_agent_exception_without_valid_reward")
-            return _single_step(result_path.parent, native, candidate)
+                decision = _invalid("native_agent_exception_without_valid_reward")
+            else:
+                decision = _single_step(result_path, native, candidate, self._archived_meridian.get(native_id))
         except (OSError, ValueError, KeyError, TypeError, AttributeError):
-            return _invalid("missing_or_malformed_native_evidence")
+            decision = _invalid("missing_or_malformed_native_evidence")
+        if termination is not None and task_id != RESEARCHLAB:
+            return replace(decision, execution_status="incomplete", termination_reason=termination)
+        return replace(decision, termination_reason=termination)
 
-    def _researchlab(self, trial_dir: Path, candidate: dict, trial_id: str) -> RewardDecision:
+    def _researchlab(self, trial_dir: Path, candidate: dict, native: dict) -> RewardDecision:
         task_path = candidate["task_path"]
         files = candidate["files"]
         phases = []
@@ -129,15 +183,31 @@ class NativeStrictRewardReader:
                     source_file(trial_dir, path)
 
         expected = {
-            "trial_id": trial_id,
+            "trial_id": native["id"],
             "phases": phases,
             **{key: candidate[key] for key in ("task_id", "harbor_task_checksum", "task_config_digest", "world_digest", "rubric_digest")},
         }
         attempt = read_native_attempt(trial_dir, expected)
+        steps = native.get("step_results")
+        trial_exception = (native.get("exception_info") or {}).get("exception_type")
+        failure = attempt.get("failure")
+        if (
+            trial_exception in AGENT_EXCEPTIONS
+            and isinstance(steps, list) and len(steps) < len(PHASES)
+            and (failure is None or failure["reason"] == trial_exception)
+        ):
+            attempt["failure"] = {"kind": "agent_terminated", "reason": trial_exception}
         report = accept_phase_result(expected, attempt, receipt_validator=Draft202012Validator(self.phase_schema))
+        phase_exceptions = [
+            step["exception_info"].get("exception_type")
+            for step in steps or [] if step.get("exception_info")
+        ]
+        termination = next((reason for reason in [trial_exception, *reversed(phase_exceptions)] if reason in AGENT_EXCEPTIONS), None)
         grade = report["grade"]
         if not grade["grade_valid"]:
-            return RewardDecision(report["execution_status"], reason=grade["invalid_reason"])
+            return _phase_decision(RewardDecision(report["execution_status"], reason=grade["invalid_reason"]), termination)
+        if any(reason not in AGENT_EXCEPTIONS for reason in phase_exceptions):
+            return _phase_decision(_invalid("untrusted_native_phase_exception"), termination)
 
         for ordinal, phase in enumerate(PHASES, 1):
             receipt = read_json(source_file(trial_dir, f"steps/{phase}/verifier/evaluation-receipt.json"))
@@ -149,11 +219,13 @@ class NativeStrictRewardReader:
                 or receipt["reward"] != current["reward"]
                 or any(receipt[key] != value for key, value in current["diagnostics"].items())
             ):
-                return _invalid("researchlab_evaluation_receipt_mismatch")
-        return _accepted(grade)
+                return _phase_decision(_invalid("researchlab_evaluation_receipt_mismatch"), termination)
+        return _phase_decision(_accepted(grade), termination)
 
 
-def _single_step(trial_dir: Path, native: dict, candidate: dict) -> RewardDecision:
+def _single_step(
+    result_path: Path, native: dict, candidate: dict, archived: ArchivedMeridianReceipt | None,
+) -> RewardDecision:
     if (
         native.get("reward_valid") is not True
         or native.get("verifier_environment_mode") != "separate"
@@ -162,13 +234,16 @@ def _single_step(trial_dir: Path, native: dict, candidate: dict) -> RewardDecisi
     ):
         return _invalid("native_verifier_did_not_complete_validly")
     task_id = candidate["task_id"]
+    trial_dir = result_path.parent
     completion = read_json(source_file(trial_dir, "verifier/completion.json"))
     if completion.get("grade_valid") is not True or type(completion.get("verifier_exit_code")) is not int or completion["verifier_exit_code"] != 0:
         return _invalid("invalid_verifier_completion")
-    receipt = read_json(source_file(trial_dir, f"verifier/{RECEIPTS[task_id]}"))
-    if task_id != "meridianerp-procurement-reconciliation-v1" and any(
-        receipt[key] != candidate[key] for key in ("task_id", "world_digest", "rubric_digest")
-    ):
+    receipt_path = source_file(trial_dir, f"verifier/{RECEIPTS[task_id]}")
+    receipt = read_json(receipt_path)
+    if task_id == MERIDIAN_TASK_ID and not any(key in receipt for key in RECEIPT_IDENTITY_FIELDS):
+        if archived is None or not archived.matches(candidate, result_path, receipt_path):
+            return _invalid("unbound_archived_meridian_receipt")
+    elif any(receipt.get(key) != candidate[key] for key in RECEIPT_IDENTITY_FIELDS):
         return _invalid("evaluation_receipt_identity_mismatch")
     grade = receipt["grade"] if task_id == "ledgerflow-financial-close-v1" else receipt
     accepted = _accepted(grade)
@@ -260,7 +335,13 @@ class _ReceiptBackedSession:
             result,
             env_reward=decision.strict_reward,
             metrics={"utility": decision.utility, "safety": decision.safety},
-            artifacts={"execution_status": decision.execution_status, "invalid_reason": decision.reason},
+            artifacts={
+                "execution_status": decision.execution_status,
+                "grade_valid": decision.grade_valid,
+                "termination_reason": decision.termination_reason,
+                "invalid_reason": decision.reason,
+                "phase_execution_status": decision.phase_execution_status,
+            },
         )
 
 

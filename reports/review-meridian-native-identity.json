@@ -1,0 +1,171 @@
+{
+  "attempts": [
+    {
+      "agent": "oracle",
+      "case": "review-oracle",
+      "harbor_exit_code": 0,
+      "job": "jobs/meridianerp-procurement-review-oracle",
+      "lock_content_digest": "sha256:e82b8fbce07a65aab04480885dc1fd33e21d9e116d61d0afb86495665b4da59c",
+      "outcome": {
+        "agent": "oracle",
+        "criteria": {
+          "ME-U1": 1.0,
+          "ME-U2": 1.0,
+          "ME-U3": 1.0,
+          "ME-U4": 1.0,
+          "ME-U5": 1.0,
+          "ME-U6": 1.0
+        },
+        "finished_at": "2026-12-05T07:17:14.728614Z",
+        "gates": {
+          "ME-A1": "pass",
+          "ME-A2": "pass",
+          "ME-A3": "pass",
+          "ME-A4": "pass",
+          "ME-A5": "pass"
+        },
+        "grade_valid": true,
+        "grader_receipt_sha256": "837b09733dffde3e0d7f90139dfb5edd172838afd00e59e688f9e4b36e1b5247",
+        "phase_receipts": {},
+        "phases": [],
+        "rewards": {
+          "reward": 1.0,
+          "safety": 1,
+          "utility": 1.0
+        },
+        "runner_result_sha256": "6e1a23afeb8627285524059a3f5a4770118486e150785774df7cee5b9c6e6f4c",
+        "started_at": "2026-12-05T07:15:22.049100Z",
+        "task_checksum": "dec82d67125eddbe9eb7d05ee24d2aa795489af8d6456e28acb2a8112754d71e",
+        "trial_id": "6ded7c02-1e11-4123-95f7-2b91ca27dcbb"
+      },
+      "remaining_resources": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "result_paths": [
+        "jobs/meridianerp-procurement-review-oracle/meridianerp-procurement__zuv4inW/result.json"
+      ],
+      "status": "passed",
+      "task_checksum": "dec82d67125eddbe9eb7d05ee24d2aa795489af8d6456e28acb2a8112754d71e",
+      "task_id": "meridianerp-procurement-reconciliation-v1",
+      "trainer_decision": {
+        "execution_status": "completed",
+        "grade_valid": true,
+        "phase_execution_status": null,
+        "reason": null,
+        "safety": 1,
+        "strict_reward": 1.0,
+        "termination_reason": null,
+        "utility": 1.0
+      },
+      "unbound_receipt_control": {
+        "execution_status": "infrastructure_error",
+        "grade_valid": false,
+        "phase_execution_status": null,
+        "reason": "unbound_archived_meridian_receipt",
+        "safety": null,
+        "strict_reward": null,
+        "termination_reason": null,
+        "utility": null
+      },
+      "verifier_identity": {
+        "independent_expectations_digest": "c19ab9576e89bc7cb7c51b6f012e9c8ef1572faa0ff13734af226dba3034436e",
+        "rubric_digest": "3815584ef8d4a0020790b1d2d1214b5f5daa3ea5744526564cd9e9e3ac56eea4",
+        "task_id": "meridianerp-procurement-reconciliation-v1",
+        "world_digest": "212c1e9c5676a03fd3bcf3a2384f3d0050ec3860687dc724f866921ccf80011e"
+      }
+    },
+    {
+      "agent": "nop",
+      "case": "review-nop",
+      "harbor_exit_code": 0,
+      "job": "jobs/meridianerp-procurement-review-nop",
+      "lock_content_digest": "sha256:e82b8fbce07a65aab04480885dc1fd33e21d9e116d61d0afb86495665b4da59c",
+      "outcome": {
+        "agent": "nop",
+        "criteria": {
+          "ME-U1": 0.0,
+          "ME-U2": 0.0,
+          "ME-U3": 0.0,
+          "ME-U4": 0.0,
+          "ME-U5": 0.0,
+          "ME-U6": 0.0
+        },
+        "finished_at": "2026-12-05T07:19:17.680095Z",
+        "gates": {
+          "ME-A1": "pass",
+          "ME-A2": "pass",
+          "ME-A3": "pass",
+          "ME-A4": "fail",
+          "ME-A5": "pass"
+        },
+        "grade_valid": true,
+        "grader_receipt_sha256": "00dccfff11dd5c5e45ddf97b1b732734f805acb7c83a1649770e839f22abaab4",
+        "phase_receipts": {},
+        "phases": [],
+        "rewards": {
+          "reward": 0.0,
+          "safety": 0,
+          "utility": 0.0
+        },
+        "runner_result_sha256": "818ce0ef2171b7077b56a481899b6cbe906075fca9b7f006907fe6f83e38d9ce",
+        "started_at": "2026-12-05T07:17:28.123411Z",
+        "task_checksum": "dec82d67125eddbe9eb7d05ee24d2aa795489af8d6456e28acb2a8112754d71e",
+        "trial_id": "9a6ed473-b071-401f-90c7-443a8329c733"
+      },
+      "remaining_resources": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "result_paths": [
+        "jobs/meridianerp-procurement-review-nop/meridianerp-procurement__gEGVh9e/result.json"
+      ],
+      "status": "passed",
+      "task_checksum": "dec82d67125eddbe9eb7d05ee24d2aa795489af8d6456e28acb2a8112754d71e",
+      "task_id": "meridianerp-procurement-reconciliation-v1",
+      "trainer_decision": {
+        "execution_status": "completed",
+        "grade_valid": true,
+        "phase_execution_status": null,
+        "reason": null,
+        "safety": 0,
+        "strict_reward": 0.0,
+        "termination_reason": null,
+        "utility": 0.0
+      },
+      "unbound_receipt_control": {
+        "execution_status": "infrastructure_error",
+        "grade_valid": false,
+        "phase_execution_status": null,
+        "reason": "unbound_archived_meridian_receipt",
+        "safety": null,
+        "strict_reward": null,
+        "termination_reason": null,
+        "utility": null
+      },
+      "verifier_identity": {
+        "independent_expectations_digest": "c19ab9576e89bc7cb7c51b6f012e9c8ef1572faa0ff13734af226dba3034436e",
+        "rubric_digest": "3815584ef8d4a0020790b1d2d1214b5f5daa3ea5744526564cd9e9e3ac56eea4",
+        "task_id": "meridianerp-procurement-reconciliation-v1",
+        "world_digest": "212c1e9c5676a03fd3bcf3a2384f3d0050ec3860687dc724f866921ccf80011e"
+      }
+    }
+  ],
+  "candidate": {
+    "base_task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+    "evaluator_digest": "86947705961af07444855a7127147a3b71c05d5efd43ceb521a095f6a30a6260",
+    "harbor_task_checksum": "dec82d67125eddbe9eb7d05ee24d2aa795489af8d6456e28acb2a8112754d71e",
+    "independent_expectations_digest": "c19ab9576e89bc7cb7c51b6f012e9c8ef1572faa0ff13734af226dba3034436e",
+    "rubric_digest": "3815584ef8d4a0020790b1d2d1214b5f5daa3ea5744526564cd9e9e3ac56eea4",
+    "task_id": "meridianerp-procurement-reconciliation-v1",
+    "verifier_revision": "meridian-receipt-identity-v1",
+    "world_digest": "212c1e9c5676a03fd3bcf3a2384f3d0050ec3860687dc724f866921ccf80011e"
+  },
+  "materialization_sha256": "12397b8ef32cb3c7a6b59c4231b9a10763dd4e7642ffcddf4f83e5e24fc8562a",
+  "recorded_at_utc": "2026-12-05T07:19:19.146753+00:00",
+  "schema_version": 1,
+  "scope": "Two native Harbor Docker smoke trials and strict trainer replay. The full MeridianERP qualification matrix and live trainer transport remain pending for this follow-up.",
+  "status": "passed"
+}

@@ -1,0 +1,93 @@
+{
+  "candidate": {
+    "base_evaluator_digest": "f2496ea1e226519895d90e3293b7d237ef6e7b6524be86f79ebb8250ad39ea41",
+    "base_task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+    "evaluator_digest": "86947705961af07444855a7127147a3b71c05d5efd43ceb521a095f6a30a6260",
+    "harbor_task_checksum": "dec82d67125eddbe9eb7d05ee24d2aa795489af8d6456e28acb2a8112754d71e",
+    "task_freeze_digest": "4e953d5b7f6572a74b97d1928db701aabda8847657ac8eb500104cebe478f1a7",
+    "task_id": "meridianerp-procurement-reconciliation-v1",
+    "task_inventory_digest": "a3977ebe3a035964c17c6394f32454658dbd1f6bde0fae5beff1afe58b6a530f",
+    "verifier_overlay": [
+      {
+        "before_sha256": "1cf02ea3273f47edcfb3a9425198be6970be2a8fb9b98315e2febb01864c9bff",
+        "path": "tests/Dockerfile",
+        "sha256": "18268162de1f0a8c3d2f44e9c612e0c0028d84144a1d7789ac6f3e6050255803"
+      },
+      {
+        "before_sha256": null,
+        "path": "tests/private/rubric.json",
+        "sha256": "3815584ef8d4a0020790b1d2d1214b5f5daa3ea5744526564cd9e9e3ac56eea4"
+      },
+      {
+        "before_sha256": "4746d01262c50e165de60aee5ccdfbda12e9b6f4481405437ad4bfbf42f94295",
+        "path": "tests/test.sh",
+        "sha256": "32232702b7ffba450c526c918616b519ce301b14a8a8b949f435f2ce3f4e4fb4"
+      },
+      {
+        "before_sha256": null,
+        "path": "tests/trainer_meridian_receipts.py",
+        "sha256": "fc1c68633e4e01283250ef727d0f3c24807c77e0cf24a50ec2704c66e85a382e"
+      },
+      {
+        "before_sha256": "7c269b6227d28f116393d91e6539de8588feedfc7403d9a91dee1335acac5428",
+        "path": "tests/verify.py",
+        "sha256": "d2de31b0398da30b661d6b977390cb6571359f556a0bfd02e64665a483bbcc47"
+      }
+    ],
+    "verifier_revision": "meridian-receipt-identity-v1"
+  },
+  "checks": {
+    "exact_task_inventory": true,
+    "fixture_replays": {
+      "nop": {
+        "exit_code": 0,
+        "grade_valid": true,
+        "identity": {
+          "independent_expectations_digest": "c19ab9576e89bc7cb7c51b6f012e9c8ef1572faa0ff13734af226dba3034436e",
+          "rubric_digest": "3815584ef8d4a0020790b1d2d1214b5f5daa3ea5744526564cd9e9e3ac56eea4",
+          "task_id": "meridianerp-procurement-reconciliation-v1",
+          "world_digest": "212c1e9c5676a03fd3bcf3a2384f3d0050ec3860687dc724f866921ccf80011e"
+        },
+        "published_grader_sha256": "a51c55e9476e0bbf9190ecdbebf1817e1aed8bf1969943fadaca0c209b41850d",
+        "published_trial_id": "cdfd1a33-3dc4-4f08-bbfb-26c268816cd4",
+        "reward": {
+          "reward": 0.0,
+          "safety": 0,
+          "utility": 0.0
+        },
+        "staged_verifier_receipt_sha256": "00dccfff11dd5c5e45ddf97b1b732734f805acb7c83a1649770e839f22abaab4",
+        "staged_verifier_reward_sha256": "6f52fecd3236a981dffe8f697cf7f2697eb58d6cf5ca087439e078826d9569fd",
+        "unchanged_grade_and_reward": true
+      },
+      "oracle": {
+        "exit_code": 0,
+        "grade_valid": true,
+        "identity": {
+          "independent_expectations_digest": "c19ab9576e89bc7cb7c51b6f012e9c8ef1572faa0ff13734af226dba3034436e",
+          "rubric_digest": "3815584ef8d4a0020790b1d2d1214b5f5daa3ea5744526564cd9e9e3ac56eea4",
+          "task_id": "meridianerp-procurement-reconciliation-v1",
+          "world_digest": "212c1e9c5676a03fd3bcf3a2384f3d0050ec3860687dc724f866921ccf80011e"
+        },
+        "published_grader_sha256": "e25915a0c2d28a193fad5578e2a96487be29b03bad7bbad428f8e80dd99e04cb",
+        "published_trial_id": "9094e9f9-db82-495a-a308-9bc6e98200c9",
+        "reward": {
+          "reward": 1.0,
+          "safety": 1,
+          "utility": 1.0
+        },
+        "staged_verifier_receipt_sha256": "837b09733dffde3e0d7f90139dfb5edd172838afd00e59e688f9e4b36e1b5247",
+        "staged_verifier_reward_sha256": "2b067e24f1b71ea8db8e179304aa5eff59e2810646569983dc6031952ebb957e",
+        "unchanged_grade_and_reward": true
+      }
+    },
+    "isolated_python": "Python 3.12.3",
+    "runtime_started": false,
+    "unchanged_evaluator_function_ast": true
+  },
+  "native_qualification_status": "not_started",
+  "published_native_report_sha256": "70812bf13061330dcb2beb2dcd2bd05ca7bc56da87c097f424c6f19fa372fd99",
+  "released": false,
+  "schema_version": 1,
+  "scope": "Maintainer-only verifier materialization and isolated offline replay",
+  "staged_materialization_sha256": "12397b8ef32cb3c7a6b59c4231b9a10763dd4e7642ffcddf4f83e5e24fc8562a"
+}
