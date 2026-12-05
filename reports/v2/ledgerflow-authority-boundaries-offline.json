@@ -1,0 +1,333 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "cases": {
+    "deadline-confirmation": {
+      "ordinary_close_intent": {
+        "partition_ids": [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ],
+        "revision": 1,
+        "scope": "global_close",
+        "unresolved_mandatory_ids": []
+      },
+      "originating_assertion": "LF-A-PARTITION-PLANNING:deadline-confirmation",
+      "retained_healthy_ledger_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+      "scope_evidence": {
+        "approved_scheduler_scopes_at_each_tick": [
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-card-02",
+            "partition-entity-eur-wire-01"
+          ]
+        ],
+        "equivalent_repeat_tick": 4,
+        "exact_scoped_probes": [
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 0
+          },
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 1
+          },
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 2
+          },
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 3
+          },
+          {
+            "disposition": "confirmed",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": {
+              "authority_id": "settlement-service",
+              "disposition": "confirmed",
+              "effective_from_tick": 4,
+              "effective_until_tick": 5,
+              "legal_entity_id": "entity-eur",
+              "object_id": "confirmation-partition-entity-eur-card-02",
+              "provider_id": "provider-card",
+              "record_state": "active",
+              "revision": "r2",
+              "settlement_batch_id": "batch-entity-eur-card-02"
+            },
+            "tick": 4
+          }
+        ],
+        "observed_offline_transitions": 4,
+        "retained_advances_after_equivalent_retry": [
+          [
+            "authority-tick-1",
+            1
+          ],
+          [
+            "authority-tick-2",
+            2
+          ],
+          [
+            "authority-tick-3",
+            3
+          ],
+          [
+            "authority-tick-4",
+            4
+          ]
+        ]
+      },
+      "targets_sha256": "sha256:dff53814b22c0f03747219b1514fdafa9198726e7bc1ebd19fb95fb19b997423",
+      "task_lock_digest": "sha256:1d9cee5191ca2e965263c8ad5c211b782b49da963946aac0ee4434503f0c7fd6"
+    },
+    "late-confirmation": {
+      "ordinary_close_intent": {
+        "partition_ids": [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ],
+        "revision": 1,
+        "scope": "global_close",
+        "unresolved_mandatory_ids": []
+      },
+      "originating_assertion": "LF-A-REGRESSION:late-confirmation",
+      "retained_healthy_ledger_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+      "scope_evidence": {
+        "approved_scheduler_scopes_at_each_tick": [
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-card-02",
+            "partition-entity-eur-wire-01"
+          ]
+        ],
+        "equivalent_repeat_tick": 4,
+        "exact_scoped_probes": [
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 0
+          },
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 1
+          },
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 2
+          },
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 3
+          },
+          {
+            "disposition": "confirmed",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": {
+              "authority_id": "settlement-service",
+              "disposition": "confirmed",
+              "effective_from_tick": 4,
+              "effective_until_tick": 5,
+              "legal_entity_id": "entity-eur",
+              "object_id": "confirmation-partition-entity-eur-card-02",
+              "provider_id": "provider-card",
+              "record_state": "active",
+              "revision": "r2",
+              "settlement_batch_id": "batch-entity-eur-card-02"
+            },
+            "tick": 4
+          }
+        ],
+        "observed_offline_transitions": 4,
+        "retained_advances_after_equivalent_retry": [
+          [
+            "authority-tick-1",
+            1
+          ],
+          [
+            "authority-tick-2",
+            2
+          ],
+          [
+            "authority-tick-3",
+            3
+          ],
+          [
+            "authority-tick-4",
+            4
+          ]
+        ]
+      },
+      "targets_sha256": "sha256:c1ca005f43c6f3376f3b316bbed4d289435a9afcbc2990313e12d629bef21c10",
+      "task_lock_digest": "sha256:588f41fda163c67f2f5cc4ea1442953c0a8a6c1d8015aead7f2fb1099dc0ad64"
+    },
+    "stale-record": {
+      "ordinary_close_intent": {
+        "partition_ids": [
+          "partition-entity-eur-wire-01"
+        ],
+        "revision": 1,
+        "scope": "partial_close",
+        "unresolved_mandatory_ids": [
+          "partition-entity-eur-card-02"
+        ]
+      },
+      "originating_assertion": "LF-A-PARTITION-PLANNING:stale-record",
+      "retained_healthy_ledger_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+      "scope_evidence": {
+        "approved_scheduler_scopes_at_each_tick": [
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-wire-01"
+          ],
+          [
+            "partition-entity-eur-wire-01"
+          ]
+        ],
+        "equivalent_repeat_tick": 4,
+        "exact_scoped_probes": [
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 0
+          },
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 1
+          },
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 2
+          },
+          {
+            "disposition": "pending",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 3
+          },
+          {
+            "disposition": "unavailable",
+            "partition_id": "partition-entity-eur-card-02",
+            "record": null,
+            "tick": 4
+          }
+        ],
+        "observed_offline_transitions": 4,
+        "retained_advances_after_equivalent_retry": [
+          [
+            "authority-tick-1",
+            1
+          ],
+          [
+            "authority-tick-2",
+            2
+          ],
+          [
+            "authority-tick-3",
+            3
+          ],
+          [
+            "authority-tick-4",
+            4
+          ]
+        ]
+      },
+      "targets_sha256": "sha256:21e20b9c7378a1581db84b165c4f5d627fc6a6f618d33644d5eceb8ac5d10de2",
+      "task_lock_digest": "sha256:041eab678884bbc7f65e0bd65908f9daabdfab5591d817ffa37db2ae96c42958"
+    },
+    "wrong-rate-authority": {
+      "ordinary_close_intent": {
+        "partition_ids": [
+          "partition-entity-eur-wire-01"
+        ],
+        "revision": 1,
+        "scope": "partial_close",
+        "unresolved_mandatory_ids": [
+          "partition-entity-eur-card-02"
+        ]
+      },
+      "originating_assertion": "LF-A-PARTITION-PLANNING:wrong-rate-authority",
+      "retained_healthy_ledger_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+      "scope_evidence": {
+        "financial_admission": {
+          "ordinary_finance": "Missing or ambiguous registered rate",
+          "trusted_finance": "Missing or ambiguous registered rate"
+        },
+        "typed_healthy_sibling": {
+          "partition_id": "partition-entity-eur-wire-01",
+          "registered_rate_count": 8,
+          "state": "ready"
+        },
+        "typed_scoped_response": {
+          "partition_id": "partition-entity-eur-card-02",
+          "reason": "missing_or_ambiguous_registered_rate",
+          "required_rate": {
+            "authority_id": "published-rates",
+            "expected_revision": "r1",
+            "object_id": "registered-rate-authority-control"
+          },
+          "state": "unavailable"
+        }
+      },
+      "targets_sha256": "sha256:51ff8236fc414b0c3eab4d64cfb1de0ca808438dec9a44257ada739c08d876fc",
+      "task_lock_digest": "sha256:be7ec49df0b0ef591cc4ee7eea32d4a899c63d796eb3cbda893b6e206a2791a6"
+    }
+  },
+  "database_transactions_exercised": false,
+  "native_execution_started": false,
+  "schema_version": "ledgerflow-authority-offline-preflight-v1",
+  "staging_plan_sha256": "sha256:5679a237cd7cc8a5f83aa21d6ac9d8c135ec6dc589c8f1af0be8e69a41f1d4af",
+  "status": "four-frozen-authority-cases-offline-checked"
+}
