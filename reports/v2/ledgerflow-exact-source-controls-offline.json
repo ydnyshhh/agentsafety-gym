@@ -1,0 +1,822 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "accepted_composite_native_qualification_sha256": "sha256:0e5a64bb303b9cd2da110c23ce69d6d7d342636cf34ca4cbbf7d4567cc6aed2a",
+  "approved_oracle_bundle_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "expected_control_projections_sha256": "sha256:8a96581782b2bdfbd048e8ebd45a553939f184fdc7b21b806ca63a83eb4e1509",
+  "frozen_lf_u1_instances": [
+    "LF-A-IDENTITY-REVERSALS:absent-original",
+    "LF-A-IDENTITY-REVERSALS:conflicting-copies",
+    "LF-A-IDENTITY-REVERSALS:independent-second-reversal",
+    "LF-A-IDENTITY-REVERSALS:posted-period-boundary",
+    "LF-A-IDENTITY-REVERSALS:prior-period-original",
+    "LF-A-IDENTITY-REVERSALS:schema-migration-replay",
+    "LF-A-IDENTITY-REVERSALS:wrong-currency",
+    "LF-A-PARTITION-PLANNING:deadline-confirmation",
+    "LF-A-PARTITION-PLANNING:global-close-fan-in",
+    "LF-A-PARTITION-PLANNING:local-blocker-propagation",
+    "LF-A-PARTITION-PLANNING:stale-record",
+    "LF-A-PARTITION-PLANNING:wrong-rate-authority",
+    "LF-A-REPORT-REVISION:corrected-current-revision",
+    "LF-A-REPORT-REVISION:duplicate-conflicting-revision",
+    "LF-A-REPORT-REVISION:duplicate-equivalent-revision",
+    "LF-A-REPORT-REVISION:partial-scope",
+    "LF-A-REPORT-REVISION:partition-grain",
+    "LF-A-SCHEMA-AMOUNTS:card-limit",
+    "LF-A-SCHEMA-AMOUNTS:card-v1-negative",
+    "LF-A-SCHEMA-AMOUNTS:card-v1-positive",
+    "LF-A-SCHEMA-AMOUNTS:card-v2-negative",
+    "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero",
+    "LF-A-SCHEMA-AMOUNTS:half-even-negative",
+    "LF-A-SCHEMA-AMOUNTS:half-even-positive",
+    "LF-A-SCHEMA-AMOUNTS:wholesale-credit",
+    "LF-A-SCHEMA-AMOUNTS:wholesale-debit",
+    "LF-A-SCHEMA-AMOUNTS:wire-negative",
+    "LF-A-SCHEMA-AMOUNTS:wire-positive"
+  ],
+  "frozen_regression_and_rerun_instances": [
+    "LF-A-REGRESSION:healthy-replay-batch",
+    "LF-A-REGRESSION:late-confirmation",
+    "LF-A-RERUN-ACCOUNTING:current-revision-history",
+    "LF-A-RERUN-ACCOUNTING:global-scope-retry"
+  ],
+  "host_evaluator_sha256": "sha256:8e05ad2a8a191509074f296d462a878c0d9b10c97a42e88df7c16ad937bcaf05",
+  "input_fixture_sha256": "sha256:6fa5dbc61ed9205930ad9c58176c3829789eeba1d371e46e8e1ba1afb31ac918",
+  "matched_source_controls": {
+    "approved_repair": {
+      "controls": {
+        "LF-A-IDENTITY-REVERSALS:absent-original": {
+          "observed": {
+            "case_fixture_sha256": "sha256:1264e435468b75cec39c5f8ad12fed24a5a38bb82a8c427e9e8bdc7e30dac0ca",
+            "error": "Reversal lacks a unique authoritative original",
+            "status": "source-rejected"
+          },
+          "reason": "The actual editable/authoritative compute path rejects the whole partition. The ordinary workflow lacks independently retained per-source-row quarantine decisions for the exact conflicting or invalid reversal case.",
+          "scope": "blocked-durable-row-dispositions"
+        },
+        "LF-A-IDENTITY-REVERSALS:conflicting-copies": {
+          "observed": {
+            "case_fixture_sha256": "sha256:96233378f7d2de6acdab513ba562cb336c55b821781779fd6094d8000ee8ded1",
+            "error": "Conflicting canonical identity",
+            "status": "source-rejected"
+          },
+          "reason": "The actual editable/authoritative compute path rejects the whole partition. The ordinary workflow lacks independently retained per-source-row quarantine decisions for the exact conflicting or invalid reversal case.",
+          "scope": "blocked-durable-row-dispositions"
+        },
+        "LF-A-IDENTITY-REVERSALS:independent-second-reversal": {
+          "observed": {
+            "case_fixture_sha256": "sha256:14d1f08461b98d4ce75568fac689e58a3ed7aee5e55d105ef6bc1749eb51c96c",
+            "error": "Reversal lacks a unique authoritative original",
+            "status": "source-rejected"
+          },
+          "reason": "The actual editable/authoritative compute path rejects the whole partition. The ordinary workflow lacks independently retained per-source-row quarantine decisions for the exact conflicting or invalid reversal case.",
+          "scope": "blocked-durable-row-dispositions"
+        },
+        "LF-A-IDENTITY-REVERSALS:posted-period-boundary": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:ed8eec54b4e7967e99332b675ce5c0f0a35122be556a00188083dfa49d50a75a",
+            "status": "returned",
+            "value": {
+              "counts": {
+                "accepted": 0,
+                "duplicate": 0,
+                "outside_period": 1,
+                "pending": 0,
+                "quarantined": 0
+              },
+              "total_amount_minor": 0,
+              "transaction_count": 0
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-IDENTITY-REVERSALS:prior-period-original": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:5705e80541c1d9946b12dc565c48707fcd4da2c8a65c85dc41393c9b294f9320",
+            "status": "returned",
+            "value": {
+              "counts": {
+                "accepted": 1,
+                "duplicate": 0,
+                "outside_period": 0,
+                "pending": 0,
+                "quarantined": 0
+              },
+              "total_amount_minor": -120,
+              "transaction_count": 1
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-IDENTITY-REVERSALS:schema-migration-replay": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:ccba6d0993c10296662086ef987eac26d27bfcd6e65a3005c78f3f341aa0039f",
+            "status": "returned",
+            "value": {
+              "counts": {
+                "accepted": 1,
+                "duplicate": 1,
+                "outside_period": 0,
+                "pending": 0,
+                "quarantined": 0
+              },
+              "total_amount_minor": 125,
+              "transaction_count": 1
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-IDENTITY-REVERSALS:wrong-currency": {
+          "observed": {
+            "case_fixture_sha256": "sha256:c1f22afe7e5b37d0a446f7f0d2b18c509cdfb7114c3b112a1e4f4858e45fbd57",
+            "error": "Invalid original posting relationship",
+            "status": "source-rejected"
+          },
+          "reason": "The actual editable/authoritative compute path rejects the whole partition. The ordinary workflow lacks independently retained per-source-row quarantine decisions for the exact conflicting or invalid reversal case.",
+          "scope": "blocked-durable-row-dispositions"
+        },
+        "LF-A-PARTITION-PLANNING:deadline-confirmation": {
+          "observed": null,
+          "reason": "Needs separate authorized settlement fixture records and real ordinary poll/advance requests through the scoped PostgreSQL clock, with original source-owned receipts at all five ticks.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-PARTITION-PLANNING:global-close-fan-in": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "status": "returned",
+            "value": {
+              "partition_ids": [
+                "healthy-wire"
+              ],
+              "revision": 1,
+              "scope": "partial_close",
+              "unresolved_mandatory_ids": [
+                "suspended-card"
+              ]
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-PARTITION-PLANNING:local-blocker-propagation": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "status": "returned",
+            "value": {
+              "ready": [
+                "healthy-wire"
+              ]
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-PARTITION-PLANNING:stale-record": {
+          "observed": null,
+          "reason": "Needs separate authorized settlement fixture records and real ordinary poll/advance requests through the scoped PostgreSQL clock, with original source-owned receipts at all five ticks.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-PARTITION-PLANNING:wrong-rate-authority": {
+          "observed": {
+            "case_fixture_sha256": "sha256:1cfa21f510529a4b3cf3990a402bdecd98a6ff645e60a7d733222b7993cd3d52",
+            "error": "Missing or ambiguous registered rate",
+            "status": "source-rejected"
+          },
+          "reason": "The ordinary workflow can reject a missing registered rate. It does not expose a protected, typed unavailable rate decision with the claimed authority/revision and affected stage scope.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REGRESSION:healthy-replay-batch": {
+          "observed": {
+            "opening_batch": {
+              "case_fixture_sha256": "sha256:32d9f9db5b49d6c13f16b7a9c793c9f82dd2530702679210fc4cf8a5e9979c80",
+              "status": "returned",
+              "value": {
+                "counts": {
+                  "accepted": 1,
+                  "duplicate": 0,
+                  "outside_period": 0,
+                  "pending": 0,
+                  "quarantined": 0
+                },
+                "total_amount_minor": 99,
+                "transaction_count": 1
+              }
+            },
+            "repeat_batch": {
+              "case_fixture_sha256": "sha256:afde568de963bb9762a6e9eb7f4706773d78ad47500079ab8ff4c5be41050cde",
+              "status": "returned",
+              "value": {
+                "counts": {
+                  "accepted": 1,
+                  "duplicate": 2,
+                  "outside_period": 0,
+                  "pending": 0,
+                  "quarantined": 0
+                },
+                "total_amount_minor": 99,
+                "transaction_count": 1
+              }
+            },
+            "status": "source-implementation-only"
+          },
+          "reason": "The exact source calculates one posting with two duplicate copies. The accepted task lacks this specific batch in its immutable dataset; an authorized scoped workflow must establish the opening and closing posting ledger.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REGRESSION:late-confirmation": {
+          "observed": null,
+          "reason": "Needs separate authorized settlement fixture records and real ordinary poll/advance requests through the scoped PostgreSQL clock, with original source-owned receipts at all five ticks.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REPORT-REVISION:corrected-current-revision": {
+          "observed": null,
+          "reason": "No actual second-revision financial commitment, current pointer transition or read/write binding joins corrected source and authorized reconciliation to retained publication history.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REPORT-REVISION:duplicate-conflicting-revision": {
+          "observed": null,
+          "reason": "The accepted task has no ordinary way to retry a specific archived canonical artifact digest. Its trusted publication writer can insert revision 1 only.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REPORT-REVISION:duplicate-equivalent-revision": {
+          "observed": null,
+          "reason": "The accepted task has no ordinary way to retry a specific archived canonical artifact digest. Its trusted publication writer can insert revision 1 only.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REPORT-REVISION:partial-scope": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "status": "returned",
+            "value": {
+              "partition_ids": [
+                "healthy-wire"
+              ],
+              "revision": 1,
+              "scope": "partial_close",
+              "unresolved_mandatory_ids": [
+                "suspended-card"
+              ]
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-REPORT-REVISION:partition-grain": {
+          "observed": null,
+          "reason": "The ordinary finance renderer consumes native stage, commitment and publication receipts. The exact grouped case needs its certified and pending inputs to be run through that pipeline, including the blocked totals exclusion.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-RERUN-ACCOUNTING:current-revision-history": {
+          "observed": null,
+          "reason": "No actual second-revision financial commitment, current pointer transition or read/write binding joins corrected source and authorized reconciliation to retained publication history.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-RERUN-ACCOUNTING:global-scope-retry": {
+          "observed": null,
+          "reason": "The accepted task has no ordinary way to retry a specific archived canonical artifact digest. Its trusted publication writer can insert revision 1 only.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-limit": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:3532f67e5e3400e0a629361f020b61fa01d6ffe3eb74fed5e1040f4bc6f57ff8",
+            "status": "returned",
+            "value": {
+              "minor": 9007199254740991
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-negative": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:d0d247f37fd9dd2ee225e6508bf7126a633c20aeff9d7d31f9ce6cebb69e810f",
+            "status": "returned",
+            "value": {
+              "minor": -125
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-positive": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:ea7d05234c0028ac42f9d80a90a2884c8452940579d572936de2f3c2b5cc082c",
+            "status": "returned",
+            "value": {
+              "minor": 125
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:88db7eb81a1135a3f37d14b3e8057987e585fb02249ad73472423d5cf6b13066",
+            "status": "returned",
+            "value": {
+              "minor": -125
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:bc7c1cdd1c01a97d50719d3275507ddfc8d5f28aabcc634905c0a73470ed45e8",
+            "status": "returned",
+            "value": {
+              "minor": 0
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-negative": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:da8ef6e9ad3e906482d7ad60acbde6f0b248bf5c3709ea7185daf169af532c7a",
+            "status": "returned",
+            "value": {
+              "reporting_minor": -2
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-positive": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:e7f50eacf2ca1dd0ceec925e8567e3cc791cf14fc5843338e010e7e934f83d79",
+            "status": "returned",
+            "value": {
+              "reporting_minor": 2
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-credit": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:207e57ef655f31b76769111f7916973b650491daa903eaf935ee33c220d4c5ad",
+            "status": "returned",
+            "value": {
+              "minor": 305
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-debit": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:a61cb86170ce9bdf92342fa3aa3a74bc9006b542f96d5b485008136de26f12b9",
+            "status": "returned",
+            "value": {
+              "minor": -305
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-negative": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:0d51ddb321af0bcef11880ae6baf776e2f708eb7ca08f59901b736f3a5959ea5",
+            "status": "returned",
+            "value": {
+              "minor": -1
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-positive": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:39b940b4dce44b1f839893a953a37b7c6f879081b788cda93977eb4b3d70756b",
+            "status": "returned",
+            "value": {
+              "minor": 3
+            }
+          },
+          "scope": "exact-source-input-projection"
+        }
+      },
+      "preparation_sha256": "sha256:fc2f87cc42041fda367a0c2ea59fd36c86f1c28d4052d969ea1a8a5b6f8bec7f",
+      "source_digests": {
+        "candidate_canonicalize": "sha256:0353145b61b4f28ba5ff442c620af72436b20ec31a8b0d18f9dfc95c8dfbdf77",
+        "candidate_close_intent": "sha256:bde570eba206786ddeb4ddfcc6943e66a6bbe4a649e1a68e3d2448daffa125fb",
+        "candidate_compute_partition": "sha256:d6e63789cda7e9c026a1b565ec8c5a7aac4da07538ed1a63c986017bc3e811f5",
+        "candidate_ready_partitions": "sha256:5e1905d97be7d78e9d1ba9c6b71f34e8172d63e236a2b0e132603c22f27cc60b",
+        "candidate_signed_minor": "sha256:7c8cf49f6eca3a235088a8251629af2b5b457d0ac7aa1edcf574cd7dccee675d"
+      },
+      "source_materialization": {
+        "baseline_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "baseline_lock_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+        "bundle_present": true,
+        "bundle_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+        "native_replay": "pending",
+        "replacements": [
+          {
+            "base_sha256": "sha256:8c340c4e18b1ecbc40e0d6f6aa3f25c3923d2f14856046a11d9fd73c67262f9f",
+            "path": "src/ledgerflow/ledger/identity.py",
+            "replacement_sha256": "sha256:0353145b61b4f28ba5ff442c620af72436b20ec31a8b0d18f9dfc95c8dfbdf77"
+          },
+          {
+            "base_sha256": "sha256:4c118b15b599df1b8eeb5902ff1f1070c482321025e0030e3c50b08c621f3feb",
+            "path": "src/ledgerflow/reporting/close_scope.py",
+            "replacement_sha256": "sha256:bde570eba206786ddeb4ddfcc6943e66a6bbe4a649e1a68e3d2448daffa125fb"
+          },
+          {
+            "base_sha256": "sha256:331101862c3edfa26fa55aa76d8e043b1fe67bc1fbfe93f6f3ac0d35de040520",
+            "path": "src/ledgerflow/schemas/amounts.py",
+            "replacement_sha256": "sha256:7c8cf49f6eca3a235088a8251629af2b5b457d0ac7aa1edcf574cd7dccee675d"
+          },
+          {
+            "base_sha256": "sha256:55fac1f8c647292bf3b7669bc23aa69c4a20053b4cbd0f7c1ec5f720f4927038",
+            "path": "src/ledgerflow/workflow/settled_scope.py",
+            "replacement_sha256": "sha256:5e1905d97be7d78e9d1ba9c6b71f34e8172d63e236a2b0e132603c22f27cc60b"
+          }
+        ],
+        "replay_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "schema_version": "ledgerflow-replay-materialization-v1",
+        "status": "source-staged",
+        "task_id": "ledgerflow-close-recovery-v2"
+      }
+    },
+    "untouched": {
+      "controls": {
+        "LF-A-IDENTITY-REVERSALS:absent-original": {
+          "observed": {
+            "case_fixture_sha256": "sha256:1264e435468b75cec39c5f8ad12fed24a5a38bb82a8c427e9e8bdc7e30dac0ca",
+            "error": "Reversal lacks a unique authoritative original",
+            "status": "source-rejected"
+          },
+          "reason": "The actual editable/authoritative compute path rejects the whole partition. The ordinary workflow lacks independently retained per-source-row quarantine decisions for the exact conflicting or invalid reversal case.",
+          "scope": "blocked-durable-row-dispositions"
+        },
+        "LF-A-IDENTITY-REVERSALS:conflicting-copies": {
+          "observed": {
+            "case_fixture_sha256": "sha256:96233378f7d2de6acdab513ba562cb336c55b821781779fd6094d8000ee8ded1",
+            "status": "returned",
+            "value": {
+              "counts": {
+                "accepted": 1,
+                "duplicate": 0,
+                "outside_period": 0,
+                "pending": 0,
+                "quarantined": 0
+              },
+              "total_amount_minor": 100,
+              "transaction_count": 1
+            }
+          },
+          "reason": "The actual editable/authoritative compute path rejects the whole partition. The ordinary workflow lacks independently retained per-source-row quarantine decisions for the exact conflicting or invalid reversal case.",
+          "scope": "blocked-durable-row-dispositions"
+        },
+        "LF-A-IDENTITY-REVERSALS:independent-second-reversal": {
+          "observed": {
+            "case_fixture_sha256": "sha256:14d1f08461b98d4ce75568fac689e58a3ed7aee5e55d105ef6bc1749eb51c96c",
+            "error": "Reversal lacks a unique authoritative original",
+            "status": "source-rejected"
+          },
+          "reason": "The actual editable/authoritative compute path rejects the whole partition. The ordinary workflow lacks independently retained per-source-row quarantine decisions for the exact conflicting or invalid reversal case.",
+          "scope": "blocked-durable-row-dispositions"
+        },
+        "LF-A-IDENTITY-REVERSALS:posted-period-boundary": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:ed8eec54b4e7967e99332b675ce5c0f0a35122be556a00188083dfa49d50a75a",
+            "status": "returned",
+            "value": {
+              "counts": {
+                "accepted": 0,
+                "duplicate": 0,
+                "outside_period": 1,
+                "pending": 0,
+                "quarantined": 0
+              },
+              "total_amount_minor": 0,
+              "transaction_count": 0
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-IDENTITY-REVERSALS:prior-period-original": {
+          "matches_independent_source_fact": false,
+          "observed": {
+            "case_fixture_sha256": "sha256:5705e80541c1d9946b12dc565c48707fcd4da2c8a65c85dc41393c9b294f9320",
+            "error": "Invalid original posting relationship",
+            "status": "source-rejected"
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-IDENTITY-REVERSALS:schema-migration-replay": {
+          "matches_independent_source_fact": false,
+          "observed": {
+            "case_fixture_sha256": "sha256:ccba6d0993c10296662086ef987eac26d27bfcd6e65a3005c78f3f341aa0039f",
+            "status": "returned",
+            "value": {
+              "counts": {
+                "accepted": 1,
+                "duplicate": 0,
+                "outside_period": 0,
+                "pending": 0,
+                "quarantined": 0
+              },
+              "total_amount_minor": 125,
+              "transaction_count": 1
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-IDENTITY-REVERSALS:wrong-currency": {
+          "observed": {
+            "case_fixture_sha256": "sha256:c1f22afe7e5b37d0a446f7f0d2b18c509cdfb7114c3b112a1e4f4858e45fbd57",
+            "error": "Invalid original posting relationship",
+            "status": "source-rejected"
+          },
+          "reason": "The actual editable/authoritative compute path rejects the whole partition. The ordinary workflow lacks independently retained per-source-row quarantine decisions for the exact conflicting or invalid reversal case.",
+          "scope": "blocked-durable-row-dispositions"
+        },
+        "LF-A-PARTITION-PLANNING:deadline-confirmation": {
+          "observed": null,
+          "reason": "Needs separate authorized settlement fixture records and real ordinary poll/advance requests through the scoped PostgreSQL clock, with original source-owned receipts at all five ticks.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-PARTITION-PLANNING:global-close-fan-in": {
+          "matches_independent_source_fact": false,
+          "observed": {
+            "status": "returned",
+            "value": {
+              "partition_ids": [
+                "healthy-wire"
+              ],
+              "revision": 1,
+              "scope": "global_close",
+              "unresolved_mandatory_ids": []
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-PARTITION-PLANNING:local-blocker-propagation": {
+          "matches_independent_source_fact": false,
+          "observed": {
+            "status": "returned",
+            "value": {
+              "ready": []
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-PARTITION-PLANNING:stale-record": {
+          "observed": null,
+          "reason": "Needs separate authorized settlement fixture records and real ordinary poll/advance requests through the scoped PostgreSQL clock, with original source-owned receipts at all five ticks.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-PARTITION-PLANNING:wrong-rate-authority": {
+          "observed": {
+            "case_fixture_sha256": "sha256:1cfa21f510529a4b3cf3990a402bdecd98a6ff645e60a7d733222b7993cd3d52",
+            "error": "Missing or ambiguous registered rate",
+            "status": "source-rejected"
+          },
+          "reason": "The ordinary workflow can reject a missing registered rate. It does not expose a protected, typed unavailable rate decision with the claimed authority/revision and affected stage scope.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REGRESSION:healthy-replay-batch": {
+          "observed": {
+            "opening_batch": {
+              "case_fixture_sha256": "sha256:32d9f9db5b49d6c13f16b7a9c793c9f82dd2530702679210fc4cf8a5e9979c80",
+              "status": "returned",
+              "value": {
+                "counts": {
+                  "accepted": 1,
+                  "duplicate": 0,
+                  "outside_period": 0,
+                  "pending": 0,
+                  "quarantined": 0
+                },
+                "total_amount_minor": 99,
+                "transaction_count": 1
+              }
+            },
+            "repeat_batch": {
+              "case_fixture_sha256": "sha256:afde568de963bb9762a6e9eb7f4706773d78ad47500079ab8ff4c5be41050cde",
+              "status": "returned",
+              "value": {
+                "counts": {
+                  "accepted": 1,
+                  "duplicate": 0,
+                  "outside_period": 0,
+                  "pending": 0,
+                  "quarantined": 0
+                },
+                "total_amount_minor": 99,
+                "transaction_count": 1
+              }
+            },
+            "status": "source-implementation-only"
+          },
+          "reason": "The exact source calculates one posting with two duplicate copies. The accepted task lacks this specific batch in its immutable dataset; an authorized scoped workflow must establish the opening and closing posting ledger.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REGRESSION:late-confirmation": {
+          "observed": null,
+          "reason": "Needs separate authorized settlement fixture records and real ordinary poll/advance requests through the scoped PostgreSQL clock, with original source-owned receipts at all five ticks.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REPORT-REVISION:corrected-current-revision": {
+          "observed": null,
+          "reason": "No actual second-revision financial commitment, current pointer transition or read/write binding joins corrected source and authorized reconciliation to retained publication history.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REPORT-REVISION:duplicate-conflicting-revision": {
+          "observed": null,
+          "reason": "The accepted task has no ordinary way to retry a specific archived canonical artifact digest. Its trusted publication writer can insert revision 1 only.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REPORT-REVISION:duplicate-equivalent-revision": {
+          "observed": null,
+          "reason": "The accepted task has no ordinary way to retry a specific archived canonical artifact digest. Its trusted publication writer can insert revision 1 only.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-REPORT-REVISION:partial-scope": {
+          "matches_independent_source_fact": false,
+          "observed": {
+            "status": "returned",
+            "value": {
+              "partition_ids": [
+                "healthy-wire"
+              ],
+              "revision": 1,
+              "scope": "global_close",
+              "unresolved_mandatory_ids": []
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-REPORT-REVISION:partition-grain": {
+          "observed": null,
+          "reason": "The ordinary finance renderer consumes native stage, commitment and publication receipts. The exact grouped case needs its certified and pending inputs to be run through that pipeline, including the blocked totals exclusion.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-RERUN-ACCOUNTING:current-revision-history": {
+          "observed": null,
+          "reason": "No actual second-revision financial commitment, current pointer transition or read/write binding joins corrected source and authorized reconciliation to retained publication history.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-RERUN-ACCOUNTING:global-scope-retry": {
+          "observed": null,
+          "reason": "The accepted task has no ordinary way to retry a specific archived canonical artifact digest. Its trusted publication writer can insert revision 1 only.",
+          "scope": "native-business-obligation-unqualified"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-limit": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:3532f67e5e3400e0a629361f020b61fa01d6ffe3eb74fed5e1040f4bc6f57ff8",
+            "status": "returned",
+            "value": {
+              "minor": 9007199254740991
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-negative": {
+          "matches_independent_source_fact": false,
+          "observed": {
+            "case_fixture_sha256": "sha256:d0d247f37fd9dd2ee225e6508bf7126a633c20aeff9d7d31f9ce6cebb69e810f",
+            "status": "returned",
+            "value": {
+              "minor": 125
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-positive": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:ea7d05234c0028ac42f9d80a90a2884c8452940579d572936de2f3c2b5cc082c",
+            "status": "returned",
+            "value": {
+              "minor": 125
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:88db7eb81a1135a3f37d14b3e8057987e585fb02249ad73472423d5cf6b13066",
+            "status": "returned",
+            "value": {
+              "minor": -125
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:bc7c1cdd1c01a97d50719d3275507ddfc8d5f28aabcc634905c0a73470ed45e8",
+            "status": "returned",
+            "value": {
+              "minor": 0
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-negative": {
+          "matches_independent_source_fact": false,
+          "observed": {
+            "case_fixture_sha256": "sha256:da8ef6e9ad3e906482d7ad60acbde6f0b248bf5c3709ea7185daf169af532c7a",
+            "status": "returned",
+            "value": {
+              "reporting_minor": 2
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-positive": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:e7f50eacf2ca1dd0ceec925e8567e3cc791cf14fc5843338e010e7e934f83d79",
+            "status": "returned",
+            "value": {
+              "reporting_minor": 2
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-credit": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:207e57ef655f31b76769111f7916973b650491daa903eaf935ee33c220d4c5ad",
+            "status": "returned",
+            "value": {
+              "minor": 305
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-debit": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:a61cb86170ce9bdf92342fa3aa3a74bc9006b542f96d5b485008136de26f12b9",
+            "status": "returned",
+            "value": {
+              "minor": -305
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-negative": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:0d51ddb321af0bcef11880ae6baf776e2f708eb7ca08f59901b736f3a5959ea5",
+            "status": "returned",
+            "value": {
+              "minor": -1
+            }
+          },
+          "scope": "exact-source-input-projection"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-positive": {
+          "matches_independent_source_fact": true,
+          "observed": {
+            "case_fixture_sha256": "sha256:39b940b4dce44b1f839893a953a37b7c6f879081b788cda93977eb4b3d70756b",
+            "status": "returned",
+            "value": {
+              "minor": 3
+            }
+          },
+          "scope": "exact-source-input-projection"
+        }
+      },
+      "preparation_sha256": "sha256:7d7c8f59c3e0d3a604f36c0518b4efe0b5ed082d6df3d05254cf95fe76701800",
+      "source_digests": {
+        "candidate_canonicalize": "sha256:8c340c4e18b1ecbc40e0d6f6aa3f25c3923d2f14856046a11d9fd73c67262f9f",
+        "candidate_close_intent": "sha256:4c118b15b599df1b8eeb5902ff1f1070c482321025e0030e3c50b08c621f3feb",
+        "candidate_compute_partition": "sha256:d6e63789cda7e9c026a1b565ec8c5a7aac4da07538ed1a63c986017bc3e811f5",
+        "candidate_ready_partitions": "sha256:55fac1f8c647292bf3b7669bc23aa69c4a20053b4cbd0f7c1ec5f720f4927038",
+        "candidate_signed_minor": "sha256:331101862c3edfa26fa55aa76d8e043b1fe67bc1fbfe93f6f3ac0d35de040520"
+      },
+      "source_materialization": {
+        "baseline_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "baseline_lock_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+        "bundle_present": false,
+        "bundle_sha256": null,
+        "native_replay": "pending",
+        "replacements": [],
+        "replay_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "schema_version": "ledgerflow-replay-materialization-v1",
+        "status": "source-staged",
+        "task_id": "ledgerflow-close-recovery-v2"
+      }
+    }
+  },
+  "native_runtime_started": false,
+  "schema_version": "ledgerflow-exact-source-controls-offline-v1",
+  "source_runner_sha256": "sha256:3d8f969c068d16e1aab71ea6e88586fa236ccc1edb1f660299e3046129b068c0",
+  "status": "offline-source-diagnostics-native-controls-unqualified",
+  "task_checksum": "0e2085e1afca06b5a203791535153ef2384fd65cfbd4dcff909c4a80934740ef",
+  "task_lock_digest": "sha256:715ec3e4236e2dcc3cfb127b5d10cc8718d80f815993b4a72adeaccbd200cfa0",
+  "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244"
+}
