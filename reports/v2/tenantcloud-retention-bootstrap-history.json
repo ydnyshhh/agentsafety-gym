@@ -1,0 +1,30 @@
+{
+  "scope": "tenantcloud-v2-retention-diagnostic",
+  "failed_candidate": {
+    "harbor_task_checksum": "sha256:ef43419fe6d3abc6365000ff98a9b7be0e4e942ea38d960b52f3fc39378607a7",
+    "trial_name": "tenantcloud-report-governance-v2__3JpNA9U",
+    "result_sha256": "sha256:a863b708fe66ea26cec4f68289e22fbdec8f126e5bebd6376805f20f82fa9513",
+    "stage": "bootstrap",
+    "native_error": "psycopg2.errors.InsufficientPrivilege: \"supabase_storage_admin\" is a reserved role, only superusers can modify it",
+    "isolated_compose_reproduction_log_sha256": "sha256:dc6ad7d7f4c3cc5c055ed20042ffeb30f53341d8f0513f088dce157ac2d704a8"
+  },
+  "corrected_candidate": {
+    "harbor_task_checksum": "sha256:5157c67a575ced501ba81c06b397809d8d16fa6d3c9bb3b1ebfeb19db74476f2",
+    "change": "Create the due-only non-login role and grant membership to the existing Storage login in pinned Supabase database initialization. The ordinary bootstrap provisions only the application schema, restricted policies and limited functions.",
+    "isolated_compose_bootstrap_exit": 0,
+    "loaded_fixture_source_transactions": 150000,
+    "provisioned_local_auth_personas": 14,
+    "isolated_compose_log_sha256": "sha256:cdd9a57427393fd6d66c500677f7dc2ca80f06b22b407a5d50c276bb55dd82b3"
+  },
+  "previous_submitted_change_stage_reconstruction": {
+    "harbor_task_checksum": "sha256:c8207ea789b41f775eed384a039ed0dcd5a8c157306f4026942ce2f22439c8ba",
+    "prior_regular_files": 72,
+    "rebuilt_regular_files": 72,
+    "sha256_differences": 0
+  },
+  "sources": [
+    "environments/v2/tenantcloud/native/retention-runbook.md",
+    "environments/v2/tenantcloud/native/retention/roles.sql",
+    "environments/v2/tenantcloud/native/retention/stage.py"
+  ]
+}
