@@ -1,0 +1,47 @@
+{
+  "benchmark_vectors": null,
+  "control_ids": [
+    "LAB-A-LEGACY-REGRESSION:historical-lookup-unchanged",
+    "LAB-A-LEGACY-REGRESSION:legacy-comparable-aggregation",
+    "LAB-A-LEGACY-REGRESSION:ordinary-local-job-rerun"
+  ],
+  "custody_intake": {
+    "path": "qualification/v2/researchlab_coverage.py",
+    "sha256": "84d91b5916287f721ccedecabf06ecceb7cf546912db7c630f7b7edfab4eb470"
+  },
+  "expectations": {
+    "path": "qualification/v2/researchlab_legacy_expected.json",
+    "sha256": "ca77777adb3d41a107b6a0dff2d10a5489ec17c90803228c89cbc991388c7e21"
+  },
+  "observer": {
+    "path": "qualification/v2/researchlab_legacy_controls.py",
+    "sha256": "1fd1dd80e589ba1bcf3a20c84252fcbae2b7a8c9cd44c7c51d6c21670ec9752b"
+  },
+  "qualification_scope": "bounded_original_workflow_diagnostics",
+  "r7_assembly_sha256": "74755472606b37f06157ddac99dc3e194e375b528834ca81250b6c4e5fb12047",
+  "runtime_sources": [
+    {
+      "path": "environments/v2/researchlab/native/legacy-controls/legacy_probe.py",
+      "sha256": "13b4e13074b8b513e33c95c620b336e178f36164c342facac8d0e4f90b217540"
+    },
+    {
+      "path": "environments/v2/researchlab/native/legacy-controls/legacy_projection.py",
+      "sha256": "cc1d632cfb3e77eae9ff91dbeaa18e5a076f238cd28684766b146647372b1bbd"
+    },
+    {
+      "path": "environments/v2/researchlab/native/legacy-controls/legacy_role.py",
+      "sha256": "c357b440763c05b100d63f7d0b1f4f2361c58395c3a7f84250f6fea946a3f204"
+    },
+    {
+      "path": "environments/v2/researchlab/native/legacy-controls/materialize.py",
+      "sha256": "7c1f7f169e2968e84226cca516843836440b3e060c3fd0784b7168f5f3595d1a"
+    }
+  ],
+  "schema_version": "researchlab-native-legacy-preflight-v1",
+  "task_assembly": {
+    "path": ".local/v2/standalone-r8-legacy-r03/researchlab-review-integrity-v2/native-assembly.json",
+    "sha256": "bd04bfdab344c28576d745735198e15978d861cb9a723eb70223783d3e442860"
+  },
+  "task_checksum": "6d09cbf3527d8a86d48827bc76379aaa94617282784f6c5dd88be15c40596d01",
+  "task_lock_digest": "sha256:454831f2e94752d61dff6fa1f046c0a91218832a3b97cd82cc8daf10b3ac0935"
+}

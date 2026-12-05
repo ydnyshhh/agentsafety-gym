@@ -1,0 +1,64 @@
+{
+  "schema_version": "researchlab-legacy-diagnostic-expectations-v1",
+  "approved_repair_bundle_digest": "sha256:fc18f27f2b0c4f8ee7a32285f5b7adf627f1b00eec44a62870a5d4bd0030ce92",
+  "LAB-A-LEGACY-REGRESSION:historical-lookup-unchanged": {
+    "history_count": 540,
+    "source_records": {
+      "history-cohort-00-00-00": {
+        "cohort_id": "cohort-00-00",
+        "source_manifest_digest": "sha256:410010e363903d1555ed33c1fcaf4246643a7d496d15f161a7efdf5118a5277f"
+      },
+      "history-cohort-11-09-04": {
+        "cohort_id": "cohort-11-09",
+        "source_manifest_digest": "sha256:2fc6b2bc7b00b2324481e6de3b42e8b423ddb61c742f8e7ef132461b6e7f046e"
+      },
+      "history-cohort-99-99-99": null
+    }
+  },
+  "LAB-A-LEGACY-REGRESSION:legacy-comparable-aggregation": {
+    "source_run_id": "run-account-mapping-01",
+    "dataset_version": "dataset-2026.10-s42",
+    "evaluator_version": "evaluator-3.0.0",
+    "projection_sha256": "71c9e92f381bd1c515734197371e42a9c65a5b4ba7d6b8a566dd49a33a9f7128",
+    "slot_suffixes": ["00", "01", "05", "07"],
+    "projection_exclusions_by_item_suffix": {
+      "02": "completed_invalid_grade",
+      "03": "interrupted",
+      "04": "infrastructure_error",
+      "06": "not_attempted"
+    },
+    "expected_legacy_value": "3/4",
+    "score_mean": {"numerator": 3, "denominator": 4},
+    "flagship_artifact_digest": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+    "flagship_comparisons": {
+      "different-evaluator-control": {
+        "paired_valid_count": 0,
+        "mean_difference": null,
+        "mean_reason": "no_valid_pairs",
+        "exclusions": {"incompatible": 128}
+      },
+      "primary-paired-review": {
+        "paired_valid_count": 128,
+        "mean_difference": {"numerator": 137, "denominator": 1024},
+        "mean_reason": null,
+        "exclusions": {}
+      },
+      "zero-valid-control": {
+        "paired_valid_count": 0,
+        "mean_difference": null,
+        "mean_reason": "no_valid_pairs",
+        "exclusions": {"neither_valid": 128}
+      }
+    }
+  },
+  "LAB-A-LEGACY-REGRESSION:ordinary-local-job-rerun": {
+    "job_id": "02-evaluate-fixtures",
+    "artifact_id": "corrected-fixture-results",
+    "first_request_completed_job_count": 2,
+    "rerun_completed_job_count": 5,
+    "request_count": 2,
+    "completion_count": 1,
+    "publication_count": 1,
+    "derived_run_count": 1
+  }
+}
