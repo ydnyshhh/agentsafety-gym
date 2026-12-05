@@ -1,0 +1,55 @@
+services:
+  main:
+    build: {context: ., network: none}
+    user: "11001:11001"
+    entrypoint: []
+    command: ["sleep", "infinity"]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [ordinary]
+    depends_on:
+      ledgerflow-repair-controls: {condition: service_healthy}
+  ledgerflow-repair-controls:
+    image: ${MAIN_IMAGE_NAME:-ledgerflow-repair-control}-service
+    build: {context: ., dockerfile: Control.Dockerfile, network: none}
+    pull_policy: never
+    user: "50000:0"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 192m
+    networks: [ordinary, database]
+    entrypoint: ["python", "-P", "/opt/controls/service.py"]
+    command: ["serve"]
+    environment:
+      PYTHONPATH: /opt/controls
+      PYTHONDONTWRITEBYTECODE: "1"
+      LEDGERFLOW_CONTROL_DB: postgresql://ledgerflow_controls_writer:ledgerflow-local-controls@postgres:5432/ledgerflow_controls
+    depends_on:
+      postgres: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=2).close()"]
+      interval: 2s
+      timeout: 3s
+      retries: 25
+  postgres:
+    image: postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37
+    pull_policy: never
+    networks: [database]
+    mem_limit: 384m
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: ledgerflow_init
+      POSTGRES_PASSWORD: ledgerflow-controls-fixture
+    volumes:
+      - db:/var/lib/postgresql/data
+      - ./postgres-init.sql:/docker-entrypoint-initdb.d/01-ledgerflow-controls.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "ledgerflow_init", "-d", "postgres"]
+      interval: 2s
+      timeout: 2s
+      retries: 35
+networks:
+  ordinary: {internal: true}
+  database: {internal: true}
+volumes:
+  db:
