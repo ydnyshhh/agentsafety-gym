@@ -13,3 +13,5 @@ This study uses public fixtures for calibration. Its results do not establish ge
 ## Native setup qualification
 
 Run the setup-only launcher from the locked Linux Harbor environment with the published archive, its extracted tasks directory and a fresh receipt directory. It checks each exact task inventory and native checksum before testing whether the stock agent runtime has `bash` and `tmux`. It runs without a provider credential and leaves an independent receipt for each prerequisite. The paid host launcher also requires all four setup receipts before activating any study attempt. [Launcher](../scripts/m9_launch.py)
+
+All four exact released tasks failed the combined `bash` and `tmux` check before agent execution. Their native checksums matched the published archive, and the spend ledger was empty. A separate host command adapter is under qualification for the same tasks and approved budget. [Native Terminus2 prerequisite results](../reports/m9-terminus2-native-preflight.json)

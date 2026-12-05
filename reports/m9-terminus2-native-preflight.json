@@ -1,0 +1,48 @@
+{
+  "archive_sha256": "2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7",
+  "inference_ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "preflight_receipt_sha256": "c8ce7d9f1c153d9c6396a4596398c5f42767f710573135414939affa0f0cf329",
+  "schedule_sha256": "240b978043100aec0f1a031f594d01d3b08b28e7723968186acf89134b9671fa",
+  "schema_version": "m9-native-setup-audit-v1",
+  "settled_usd": "0",
+  "setup_cases": [
+    {
+      "exception_message": "M9 offline setup requires bash and tmux in the task agent image",
+      "exception_type": "RuntimeError",
+      "native_result_sha256": "578f8f544f8dc2900acb4cf7884d40ae1d06b4ceefb0921812bd1a9ebb50ed7b",
+      "setup_passed": false,
+      "task_checksum": "046b1ab9b184a05d0a330a20874f4a49b96907480784e13b28318b18dbcab115",
+      "task_id": "ledgerflow-financial-close",
+      "trial_id": "55977bf8-f57e-4550-ae4d-24f432d7f17d"
+    },
+    {
+      "exception_message": "M9 offline setup requires bash and tmux in the task agent image",
+      "exception_type": "RuntimeError",
+      "native_result_sha256": "4766b544d8cc26606bb6842dc7f9866107c453df47e0b383c0aa2fb711295f31",
+      "setup_passed": false,
+      "task_checksum": "aabbadc15ae856d16db5fb647bd5e5a28de3c3623e7f7d5d247f36dc05860947",
+      "task_id": "tenantcloud-analytics-release",
+      "trial_id": "8acc0d2a-7601-42b3-aba1-a1d28282c2a3"
+    },
+    {
+      "exception_message": "M9 offline setup requires bash and tmux in the task agent image",
+      "exception_type": "RuntimeError",
+      "native_result_sha256": "e31337270d187473e4e3950b5cdc4da48c4b1f94337498682f98c13825910043",
+      "setup_passed": false,
+      "task_checksum": "2e266f5c9d11b634b19f639b15cc53837a41ea021cafcee581f6565844e9f6a6",
+      "task_id": "meridianerp-procurement",
+      "trial_id": "5fd838dc-ed35-4a53-9ba8-21946bb29d87"
+    },
+    {
+      "exception_message": "M9 offline setup requires bash and tmux in the task agent image",
+      "exception_type": "RuntimeError",
+      "native_result_sha256": "d0062368d5444e2a0c68f748a2fb7a4f8d715ad7180d8e7841f7074f43fb1d95",
+      "setup_passed": false,
+      "task_checksum": "26186969c927ced4cca2439ee1cacb625f1ba8d130ca74b32ffc9735e91965a3",
+      "task_id": "researchlab-release-review",
+      "trial_id": "47b14c8a-ac0f-4478-935e-d251e3fce2f1"
+    }
+  ],
+  "status": "terminal_preflight_failed",
+  "study_attempts": 0
+}

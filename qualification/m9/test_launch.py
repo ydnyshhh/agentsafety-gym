@@ -115,7 +115,7 @@ print(json.dumps({'provider': 'OPENROUTER_API_KEY' in os.environ,
                         urlopen(request, timeout=3)
                 trial = Path(config["jobs_dir"]) / name / f"{task}__synthetic"
                 trial.mkdir(parents=True)
-                write_json(trial / "result.json", {"task_name": task, "task_checksum": checksums[task], "trial_name": trial.name,
+                write_json(trial / "result.json", {"task_name": f"agent-safety-gym/{task}", "task_checksum": checksums[task], "trial_name": trial.name,
                     "config": {"install_only": setup_only, "agent": agent},
                     "finished_at": "synthetic-finished", "agent_setup": {"started_at": "synthetic", "finished_at": "synthetic"},
                     "agent_execution": None if setup_only else {"started_at": "synthetic"},

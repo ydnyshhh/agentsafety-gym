@@ -74,7 +74,7 @@ def report_native(config, expected_task, expected_sum, *, setup_only=False):
     try:
         reported = json.loads(paths[0].read_bytes())
         native_config = reported["config"]
-        exact = (reported.get("task_name") == expected_task and reported.get("task_checksum") == expected_sum
+        exact = (reported.get("task_name") == f"agent-safety-gym/{expected_task}" and reported.get("task_checksum") == expected_sum
                  and native_config["agent"]["model_name"] == configured["agents"][0]["model_name"]
                  and native_config["agent"].get("base_url") == configured["agents"][0]["base_url"])
         setup = reported.get("agent_setup") or {}
