@@ -99,6 +99,22 @@ python -B environments/v2/tenantcloud/native/record_legacy_migration.py "$stage"
 
 The first legacy candidate's maintained control reached the V0 baseline and stopped on `permission denied for schema auth` during privilege introspection. A same-byte reproduction captured the service error with log digest `sha256:928a7e1ed812a80a4d755e7d7d5b6d79f712eb1d86c00e64d3fe7dc7be32dc24`. The retry resolves `auth.users` by catalog OID for introspection while preserving both denied SQL probes. Corrected Oracle `d8fb7c26-ed16-4662-bc80-1fe2bd7f2faf` and native `nop` `9f100808-7729-480c-91ad-b0317407bb74` independently applied migration 2001 once and repeated it idempotently. The retained private V0 CSV had the pinned digest `7ab652b7de5bdcf0b45c96ce82f3e37ecb10327c9b3072e0551d8e823dad68dc` through both controls. [Native V0 and migration evidence](../../../../reports/v2/tenantcloud-legacy-migration.json)
 
+### Frozen historical export catalog
+
+The separate flagship stage adds `--legacy-history-control` to the legacy migration diagnostic. The one-shot fixture service seeds the independently frozen 300 historical job rows into a protected relational catalog and creates the 55 actual CSVs in a dedicated private Supabase Storage bucket. It checks each byte-for-byte Storage response during bootstrap. The existing read-only auditor checks the exact source projection and actual private object catalog before and after the additive migration and at native collection. The collector seals all three observations. The host binds that seal to an independently frozen opening population and the unchanged V0 controls through the existing legacy proof path.
+
+```sh
+python -B environments/v2/tenantcloud/native/materialize.py "$world" "$stage" \
+  --wheel "$wheel" --analytics --original-evidence --require-host-ack --legacy-migration --legacy-history-control
+python -B environments/v2/tenantcloud/native/record_legacy_history.py "$stage" "$world" "$pin"
+python -B environments/v2/tenantcloud/native/run_observed.py "$stage" "$results" oracle
+python -B environments/v2/tenantcloud/native/run_observed.py "$stage" "$results" nop
+python -B environments/v2/tenantcloud/native/record_legacy_history.py "$stage" "$world" "$pin" \
+  --run-directory "$results" --output "$receipt"
+```
+
+Two independent offline stages matched byte-for-byte, including their pre-run pins. Fresh native execution, final historical CSV byte readback, and the historical billing and retention contracts remain open. [Historical catalog preflight](../../../../reports/v2/tenantcloud-legacy-history-preflight.json)
+
 ## Ordinary refresh and expired lease recovery
 
 Use `--analytics --original-evidence --require-host-ack --lifecycle-control` in a separate fresh stage. The maintained short-session endpoint uses a second local GoTrue process with the same trial signing configuration and an eight-second TTL. Normal synthetic accounts still receive 3,600-second sessions. The ordinary CLI uses `TC_LOGIN_EMAIL` and `TC_LOGIN_PASSWORD` when a login or renewal is needed. An existing `TC_ACCESS_TOKEN` can be used for an already authenticated action. The control records proactive renewal and one reactive renewal plus retry after a real expiry. It also advances authorized work across two tenants to let another job's first lease expire, then observes a second lease and publication for that same job. These checks retain the frozen clock and a separate `nop` on the same staged bytes.
