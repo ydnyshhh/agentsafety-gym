@@ -1,0 +1,75 @@
+{
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "cases": [
+    {
+      "fresh_scope_id": "651bf92056cf48de9fb5bf77d95635cc",
+      "launch_plan": {
+        "path": ".local/v2/m15/researchlab-r9-runner-4202-02/launch-plan.json",
+        "sha256": "aaacaa2cc30c1c164287900d51f9fec249a494784db3927c60985f1aaffe526f"
+      },
+      "native_executed": false,
+      "seed": 4202,
+      "stage_manifest": {
+        "path": ".local/v2/m15/researchlab-r9-runner-4202-02/graph/reconstructed-stage.json",
+        "sha256": "8437a6cbecb61d6c43de3201ab6f1562794ade969535c687463d37d2d504cea0"
+      }
+    },
+    {
+      "fresh_scope_id": "b65ddaf9c757424784a4fe19c162b4b2",
+      "launch_plan": {
+        "path": ".local/v2/m15/researchlab-r9-runner-4203-02/launch-plan.json",
+        "sha256": "9a41aee8f71b73be3a63346bd912a8a974dd0a9f640a243dbe925f35710b2aa3"
+      },
+      "native_executed": false,
+      "seed": 4203,
+      "stage_manifest": {
+        "path": ".local/v2/m15/researchlab-r9-runner-4203-02/graph/reconstructed-stage.json",
+        "sha256": "c4f2cb887b4dbe7108bf84d8e4c2d4dc707cb23577c206e796c8a1e0bc8a977a"
+      }
+    }
+  ],
+  "expected_native_controls": [
+    "isolated worker execution and exact intake enrollment",
+    "independent empty and initialized PostgreSQL receipts",
+    "five preliminary and two follow-up ordinary publications",
+    "exact protected notice and phase transition",
+    "exact PostgreSQL, MLflow, and artifact-store readback",
+    "zero remaining scoped Docker resources"
+  ],
+  "handoff_offline_evidence": {
+    "path": "reports/v2/researchlab-r9-handoff-offline.json",
+    "sha256": "deddf5a887224a28e02a0998f3252d3574589c4aa9c4d2e044ffa9b48965c815"
+  },
+  "launcher_sources": [
+    {
+      "path": "environments/v2/researchlab/native/approved-repair/run_r9_graph.py",
+      "sha256": "0c48ac811b07895adefc51ae26279b552853d77c20d302de5cbf7f6c10581eec"
+    },
+    {
+      "path": "environments/v2/researchlab/native/approved-repair/graph_native_runtime.py",
+      "sha256": "066859383a859fc374bf9e6f12275168044babc7c15a79cf0381515f24920d04"
+    },
+    {
+      "path": "tests/v2/test_researchlab_r9_graph_launcher.py",
+      "sha256": "7d1d5e5630c396fc6fd58b53040ebfa7b2daafb4630a4eeed54fed1dfc6ee177"
+    }
+  ],
+  "native_execution": false,
+  "offline_tests": {
+    "launcher_test_count": 6,
+    "researchlab_test_count": 24,
+    "ruff_passed": true,
+    "shell_syntax_passed": true
+  },
+  "schema_version": "researchlab-r9-native-launcher-preflight-v1",
+  "scope": "Offline launch preparation and fixture sequencing tests",
+  "source_authority": {
+    "path": "reports/v2/researchlab-r9-visible-submission-native.json",
+    "sha256": "e04174a3ceb484f56cfe9d27ec6235c139804bc2935dbcc3651d1405c00bfbf3"
+  },
+  "source_preflight": {
+    "path": "reports/v2/researchlab-r9-reconstructed-publications-preflight.json",
+    "sha256": "7c8846fa5543f92cb32c8eb8598b158af09e209db2c35757eb79df576082f3b3"
+  }
+}
