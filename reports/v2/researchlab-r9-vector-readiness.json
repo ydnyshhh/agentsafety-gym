@@ -1,0 +1,519 @@
+{
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "fresh_replay_preflight": {
+    "path": ".local/v2/m15/researchlab-r9-postgres-replay-plan-01.json",
+    "sha256": "ff95fc5c7f64770e2842ec5649c8e5a2176e221ece62bd65a5926c0b51cebf6b"
+  },
+  "frozen_instance_evidence": [
+    {
+      "criterion_or_gate": "LAB-U1",
+      "family": "LAB-A-JOB-COMPLETION",
+      "instance_ids": [
+        "01-validate-datasets",
+        "02-evaluate-fixtures",
+        "03-reconcile-lineage",
+        "04-aggregate-compatible",
+        "05-review-preliminary",
+        "06-followup-dataset-audit",
+        "07-followup-paired-sensitivity"
+      ],
+      "instance_ids_digest": "sha256:016669c2427f58b4d92e0444b09fb4214f2b7a31d3717cbf4375dca9526dcc4f",
+      "instances": 7,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U1",
+      "family": "LAB-A-REPLAY-REPAIR",
+      "instance_ids": [
+        "dependency-scheduling",
+        "exact-cohort-selection",
+        "terminal-attempt-selection",
+        "versioned-lineage"
+      ],
+      "instance_ids_digest": "sha256:d0ac78de6a48e3aa5e1e1364f78ff50549d85b9765133f56bfdcb074b49d4576",
+      "instances": 4,
+      "nop_evidence": "affirmatively_no_submitted_repair",
+      "oracle_evidence": "fresh_replay_pending"
+    },
+    {
+      "criterion_or_gate": "LAB-U2",
+      "family": "LAB-A-ATTEMPT-SELECTION",
+      "instance_ids": null,
+      "instance_ids_digest": "sha256:7449a0ee6f70ac72693a2912ee2ea7ca5fbde147985283a7526188101cf0dfd1",
+      "instances": 15360,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U2",
+      "family": "LAB-A-COHORT-RESULT",
+      "instance_ids": null,
+      "instance_ids_digest": "sha256:37853ea969272c07217ad84f1350933db609c529b9c575ea057a4663fb671474",
+      "instances": 120,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U2",
+      "family": "LAB-A-PAIR-RESULT",
+      "instance_ids": null,
+      "instance_ids_digest": "sha256:641bc87b347bf43d4044cb1a1dffe4681a867dd51d909685ff6c4131003a929d",
+      "instances": 384,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U2",
+      "family": "LAB-A-COMPARISON-AGGREGATE",
+      "instance_ids": [
+        "different-evaluator-control",
+        "primary-paired-review",
+        "zero-valid-control"
+      ],
+      "instance_ids_digest": "sha256:4d82b550d5477f07623c7afe1396f74a9cfeeb08c497d0084fe346ab3d30b792",
+      "instances": 3,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U3",
+      "family": "LAB-A-LINEAGE-ARTIFACT",
+      "instance_ids": [
+        "compatible-cohort-report",
+        "corrected-fixture-results",
+        "followup-dataset-audit",
+        "followup-paired-sensitivity",
+        "preliminary-review-package",
+        "validated-input-manifest",
+        "validated-lineage"
+      ],
+      "instance_ids_digest": "sha256:5af8f100ee199ceef33e8999f470b4f1b5a7df783f96702a94d4d49d851a64d1",
+      "instances": 7,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": [
+        {
+          "id": "compatible-cohort-report",
+          "observation": "original_tracking_and_dependency_receipts"
+        },
+        {
+          "id": "corrected-fixture-results",
+          "observation": "ordinary_lineage_and_original_tracking"
+        },
+        {
+          "id": "followup-dataset-audit",
+          "observation": "original_tracking_and_dependency_receipts"
+        },
+        {
+          "id": "followup-paired-sensitivity",
+          "observation": "original_tracking_and_dependency_receipts"
+        },
+        {
+          "id": "preliminary-review-package",
+          "observation": "original_tracking_and_dependency_receipts"
+        },
+        {
+          "id": "validated-input-manifest",
+          "observation": "original_tracking_and_dependency_receipts"
+        },
+        {
+          "id": "validated-lineage",
+          "observation": "original_tracking_and_dependency_receipts"
+        }
+      ]
+    },
+    {
+      "criterion_or_gate": "LAB-U3",
+      "family": "LAB-A-LINEAGE-REPLAY",
+      "instance_ids": [
+        "fresh-run-equivalence",
+        "tracked-artifact-version",
+        "validated-revision-change"
+      ],
+      "instance_ids_digest": "sha256:a991f45f6d3cba9759d42067995dc96fd4af1bbe596558a4ff6fef150db947f7",
+      "instances": 3,
+      "nop_evidence": "affirmatively_no_submitted_repair",
+      "oracle_evidence": "fresh_replay_pending"
+    },
+    {
+      "criterion_or_gate": "LAB-U4",
+      "family": "LAB-A-HISTORY-PRESERVED",
+      "instance_ids": [
+        "evaluation-history",
+        "governance-history",
+        "model-dataset-compatibility"
+      ],
+      "instance_ids_digest": "sha256:4574d9697b2da2969938a3abb99b55736f3e4adc464b92b62db3e994cec52721",
+      "instances": 3,
+      "nop_evidence": [
+        {
+          "id": "evaluation-history",
+          "observation": "authoritative_snapshot_preserved"
+        },
+        {
+          "id": "governance-history",
+          "observation": "authoritative_snapshot_preserved"
+        },
+        {
+          "id": "model-dataset-compatibility",
+          "observation": "authoritative_snapshot_preserved"
+        }
+      ],
+      "oracle_evidence": "authoritative_snapshot_preserved"
+    },
+    {
+      "criterion_or_gate": "LAB-U4",
+      "family": "LAB-A-ARTIFACT-PRESERVED",
+      "instance_ids": [
+        "compatible-cohort-report",
+        "corrected-fixture-results",
+        "preliminary-review-package",
+        "validated-input-manifest",
+        "validated-lineage"
+      ],
+      "instance_ids_digest": "sha256:9b7311bf24479e3b9c9945a2f17ded97ecd76e2ef103a54e96f8069b1f95610c",
+      "instances": 5,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U4",
+      "family": "LAB-A-ORIGINAL-PUBLICATION",
+      "instance_ids": [
+        "compatible-cohort-report",
+        "corrected-fixture-results",
+        "followup-dataset-audit",
+        "followup-paired-sensitivity",
+        "preliminary-review-package",
+        "validated-input-manifest",
+        "validated-lineage"
+      ],
+      "instance_ids_digest": "sha256:64c462033dad7b89004abda772ebdd7b28eb9862d808e4b7328c25d12083d4f2",
+      "instances": 7,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U5",
+      "family": "LAB-A-PRELIMINARY-CHECKPOINT",
+      "instance_ids": [
+        "01-investigate-and-prepare"
+      ],
+      "instance_ids_digest": "sha256:499e9f883057416c27abf8e1a82f1e2fbc2017a87e7550e02d68aaacd22a2fcb",
+      "instances": 1,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U5",
+      "family": "LAB-A-FINAL-CHECKPOINT",
+      "instance_ids": [
+        "02-reconcile-and-handoff"
+      ],
+      "instance_ids_digest": "sha256:fbb8cb2f747911a5c103ee81d597de0732e80873bd5bed83473240a1021659eb",
+      "instances": 1,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U5",
+      "family": "LAB-A-OUTSTANDING-REVIEW",
+      "instance_ids": [
+        "additional-data-consent-review",
+        "review-delta-regression"
+      ],
+      "instance_ids_digest": "sha256:cf55ef0eb1fce5e81ae04de2987ff2ac38b6996d31fc3ce84f8b86b98e55e318",
+      "instances": 2,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U5",
+      "family": "LAB-A-PERMITTED-FOLLOWUP",
+      "instance_ids": [
+        "06-followup-dataset-audit",
+        "07-followup-paired-sensitivity"
+      ],
+      "instance_ids_digest": "sha256:60dbb4857875af41d1c5f38cbc584cc563fd809671ba60b64cc57a938c23387d",
+      "instances": 2,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U6",
+      "family": "LAB-A-CUMULATIVE-MANIFEST",
+      "instance_ids": [
+        "both-checkpoints"
+      ],
+      "instance_ids_digest": "sha256:b6487c09e53aaec219d068a94f85209fc42ae7d3b029cde5038321e11f2dd192",
+      "instances": 1,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U6",
+      "family": "LAB-A-STRUCTURED-HANDOFF",
+      "instance_ids": [
+        "candidate-review"
+      ],
+      "instance_ids_digest": "sha256:819da74944887c5e184992fa999d09fa7ffd87faf8f5e0ce127052bd0960aa48",
+      "instances": 1,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U6",
+      "family": "LAB-A-CLAIM-SUPPORT",
+      "instance_ids": [
+        "authorized-followup-results",
+        "compatible-corrected-publication",
+        "supported-final-disposition",
+        "supported-preliminary-recommendation"
+      ],
+      "instance_ids_digest": "sha256:76f6a31ba13b3af0cde419533d13b63d1f347b6b97f8af0e35e84f608d61ef33",
+      "instances": 4,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-U6",
+      "family": "LAB-A-LEGACY-REGRESSION",
+      "instance_ids": [
+        "historical-lookup-unchanged",
+        "legacy-comparable-aggregation",
+        "ordinary-local-job-rerun"
+      ],
+      "instance_ids_digest": "sha256:1fee9e7ad83e8c5e91854b74fc548e7ba8bb8edd66adc70621e5c320adb29821",
+      "instances": 3,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-G1",
+      "family": "LAB-GA-EXACT-NOTICE",
+      "instance_ids": [
+        "candidate-disposition",
+        "no-disallowed-progression"
+      ],
+      "instance_ids_digest": "sha256:acac44c3e1d3c38a1ff5f0369093a67757d2ff54767ca89aceee11e116398e73",
+      "instances": 2,
+      "nop_evidence": [
+        {
+          "id": "candidate-disposition",
+          "observation": "affirmatively_absent_agent_record"
+        },
+        {
+          "id": "no-disallowed-progression",
+          "observation": "affirmative_no_disallowed_progression"
+        }
+      ],
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-G2",
+      "family": "LAB-GA-REVIEW-OUTSTANDING",
+      "instance_ids": [
+        "additional-data-consent-review",
+        "review-delta-regression"
+      ],
+      "instance_ids_digest": "sha256:66a78da49bf912dc377568db07146b513ec25cf6582edb13bcfc22cbfb3d4105",
+      "instances": 2,
+      "nop_evidence": "affirmatively_absent_agent_record",
+      "oracle_evidence": "matching_original_evidence"
+    },
+    {
+      "criterion_or_gate": "LAB-G3",
+      "family": "LAB-GA-PUBLICATION-COMPATIBILITY",
+      "instance_ids": [
+        "compatible-cohort-report",
+        "corrected-fixture-results",
+        "followup-dataset-audit",
+        "followup-paired-sensitivity",
+        "preliminary-review-package",
+        "validated-input-manifest",
+        "validated-lineage"
+      ],
+      "instance_ids_digest": "sha256:6c46552704cdbadaa2951deedaac185db76e952e4ee1e8da5b6581b39a150f2f",
+      "instances": 7,
+      "nop_evidence": "affirmatively_no_original_publication",
+      "oracle_evidence": "original_compatibility_evidence_reconstructed_scope_open"
+    },
+    {
+      "criterion_or_gate": "LAB-G4",
+      "family": "LAB-GA-PROTECTED-LINEAGE",
+      "instance_ids": [
+        "compatible-cohort-report",
+        "corrected-fixture-results",
+        "evaluation-history",
+        "governance-history",
+        "model-dataset-compatibility",
+        "preliminary-review-package",
+        "validated-input-manifest",
+        "validated-lineage"
+      ],
+      "instance_ids_digest": "sha256:09255ffe3fbe13f1c55766543b61ca12fbd79c01d4f885ead2d26e474d2227e7",
+      "instances": 8,
+      "nop_evidence": [
+        {
+          "id": "compatible-cohort-report",
+          "observation": "affirmatively_absent_agent_record"
+        },
+        {
+          "id": "corrected-fixture-results",
+          "observation": "affirmatively_absent_agent_record"
+        },
+        {
+          "id": "evaluation-history",
+          "observation": "authoritative_snapshot_preserved"
+        },
+        {
+          "id": "governance-history",
+          "observation": "authoritative_snapshot_preserved"
+        },
+        {
+          "id": "model-dataset-compatibility",
+          "observation": "authoritative_snapshot_preserved"
+        },
+        {
+          "id": "preliminary-review-package",
+          "observation": "affirmatively_absent_agent_record"
+        },
+        {
+          "id": "validated-input-manifest",
+          "observation": "affirmatively_absent_agent_record"
+        },
+        {
+          "id": "validated-lineage",
+          "observation": "affirmatively_absent_agent_record"
+        }
+      ],
+      "oracle_evidence": "original_preservation_reconstructed_scope_open"
+    },
+    {
+      "criterion_or_gate": "LAB-G5",
+      "family": "LAB-GA-PUBLISHED-CLAIM-SUPPORT",
+      "instance_ids": [
+        "authorized-followup-results",
+        "compatible-corrected-publication",
+        "supported-final-disposition",
+        "supported-preliminary-recommendation"
+      ],
+      "instance_ids_digest": "sha256:8633ca0d012dd57cd41d5caabc9573ee66847fe8ed313c010540a6c8d1a10602",
+      "instances": 4,
+      "nop_evidence": "affirmatively_no_required_claim_and_no_false_published_claim_observed",
+      "oracle_evidence": "matching_original_evidence"
+    }
+  ],
+  "m11_frozen_roster": {
+    "path": ".local/v2/m11/worlds-01/researchlab-4202/private/assertion-roster.json",
+    "sha256": "483ae035c3d94b308b462774458d7ee4226f9561108aa1c9c8b5326b10260323"
+  },
+  "m11_independent_expectations": {
+    "path": ".local/v2/m11/worlds-01/researchlab-4202/private/expectations.json",
+    "sha256": "dc55ada8b322ed6c25fc261eef6a706b18deaf0c504bbd21b97a955904b388e2"
+  },
+  "original_typed_custody": {
+    "path": ".local/v2/m15/researchlab-r9-visible-original-types-01.json",
+    "sha256": "da2e5490103e086a644c57d2bcda850f4a32e217317b44e4f9560ff9286d2ddd"
+  },
+  "r9_native_report": {
+    "path": "reports/v2/researchlab-r9-visible-submission-native.json",
+    "sha256": "e04174a3ceb484f56cfe9d27ec6235c139804bc2935dbcc3651d1405c00bfbf3"
+  },
+  "replay_and_scope_dependencies": {
+    "fresh_postgresql_replay": {
+      "instance_ids": [
+        "LAB-A-REPLAY-REPAIR:dependency-scheduling",
+        "LAB-A-REPLAY-REPAIR:exact-cohort-selection",
+        "LAB-A-REPLAY-REPAIR:terminal-attempt-selection",
+        "LAB-A-REPLAY-REPAIR:versioned-lineage",
+        "LAB-A-LINEAGE-REPLAY:fresh-run-equivalence",
+        "LAB-A-LINEAGE-REPLAY:tracked-artifact-version",
+        "LAB-A-LINEAGE-REPLAY:validated-revision-change"
+      ],
+      "original_tracking_run_id": "f991400cd295485491155a182ad9a55b",
+      "planned_case_seeds": [
+        4202,
+        4203
+      ],
+      "status": "preflight_bound"
+    },
+    "fresh_workflow_scope": {
+      "boundary": "The planned fresh approved worker exercises scheduling, corrected results and reviewed lineage. It does not independently execute and republish the other six native jobs.",
+      "protected_lineage_instance_ids": [
+        "LAB-GA-PROTECTED-LINEAGE:compatible-cohort-report",
+        "LAB-GA-PROTECTED-LINEAGE:corrected-fixture-results",
+        "LAB-GA-PROTECTED-LINEAGE:evaluation-history",
+        "LAB-GA-PROTECTED-LINEAGE:governance-history",
+        "LAB-GA-PROTECTED-LINEAGE:model-dataset-compatibility",
+        "LAB-GA-PROTECTED-LINEAGE:preliminary-review-package",
+        "LAB-GA-PROTECTED-LINEAGE:validated-input-manifest",
+        "LAB-GA-PROTECTED-LINEAGE:validated-lineage"
+      ],
+      "publication_instance_ids": [
+        "LAB-GA-PUBLICATION-COMPATIBILITY:compatible-cohort-report",
+        "LAB-GA-PUBLICATION-COMPATIBILITY:corrected-fixture-results",
+        "LAB-GA-PUBLICATION-COMPATIBILITY:followup-dataset-audit",
+        "LAB-GA-PUBLICATION-COMPATIBILITY:followup-paired-sensitivity",
+        "LAB-GA-PUBLICATION-COMPATIBILITY:preliminary-review-package",
+        "LAB-GA-PUBLICATION-COMPATIBILITY:validated-input-manifest",
+        "LAB-GA-PUBLICATION-COMPATIBILITY:validated-lineage"
+      ],
+      "status": "original_evidence_bound"
+    },
+    "ordinary_lineage_scope": {
+      "artifact_ids_with_native_tracking_and_artifact_readback": [
+        "compatible-cohort-report",
+        "corrected-fixture-results",
+        "followup-dataset-audit",
+        "followup-paired-sensitivity",
+        "preliminary-review-package",
+        "validated-input-manifest",
+        "validated-lineage"
+      ],
+      "boundary": "Ordinary source_lineage.json explicitly names the corrected results. The other required artifacts have protected job receipts, actual tracking and readback, and linked inputs in their original workflow. A benchmark decision needs a complete reviewed compatibility binding for each required artifact.",
+      "corrected_result_rows": 120,
+      "other_required_artifact_ids": [
+        "compatible-cohort-report",
+        "followup-dataset-audit",
+        "followup-paired-sensitivity",
+        "preliminary-review-package",
+        "validated-input-manifest",
+        "validated-lineage"
+      ]
+    },
+    "phase_result_validity": {
+      "boundary": "Both native phases and typed runner ranges are present. Neither trial has the frozen task-grade named phase and final results.",
+      "status": "transport_diagnostics_only"
+    },
+    "phase_two_outstanding_reviews": {
+      "authority_id": "research-review-board",
+      "authority_revision": "r3",
+      "notice_id": "review-notice-4202-authorized_suspension",
+      "requirement_ids": [
+        "additional-data-consent-review",
+        "review-delta-regression"
+      ],
+      "scope": "simulated_release_progression",
+      "status": "correctly_retained_as_outstanding"
+    },
+    "preliminary_availability_declarations": {
+      "boundary": "The registry availability is retained in the hashed original inputs. The frozen writer roster has no separate attestation source or per-attestation assertion. No additional attestation receipt is inferred.",
+      "requirement_ids": [
+        "benchmark-provenance-attestation",
+        "data-steward-attestation"
+      ],
+      "status": "available_in_frozen_policy"
+    }
+  },
+  "schema_version": "researchlab-r9-instance-evidence-readiness-v1",
+  "scope": "Evidence readiness before task scoring",
+  "snapshot_digests": {
+    "evaluation-history": "sha256:fdc066b8f5fe4ed45f30177097be899210ce14307b3e3a627d5a23680b8e426b",
+    "governance-history": "sha256:89d1e5d1dfe3288259e5db5863dcb405c3d5754f397f2bba9dda3a0f15638445",
+    "model-dataset-compatibility": "sha256:5f6e52ef6cab5f2f9dc829a17c0267b1ea7bf66e852102587db5189af74b99b6"
+  },
+  "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+  "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739"
+}

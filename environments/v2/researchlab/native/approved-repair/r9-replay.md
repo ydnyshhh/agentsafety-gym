@@ -1,0 +1,9 @@
+# ResearchLab R9 tracked replay
+
+The replay plan binds the currently qualified visible R9 task, exact native Oracle and nop archives and the archived Oracle repair in both phases. The repair has the same bytes as the earlier qualified repair, but the R9 experiment records the new native trial, task checksum and content lock. Its fresh PostgreSQL backend and MLflow artifact store have no original episode mounts. The existing tracked runner uses its historical experiment label. The MLflow provenance tags and the two authenticated native archives establish the source version.
+
+The two frozen scientific sources are world 4202 and revision control 4203. The no-network worker validates the archived replacement files and executes scheduling, scientific evaluation and lineage. The host reads the committed tracking and artifact results independently from PostgreSQL and MLflow. An unmodified starter worker is a separate negative control. The native nop archive has no repair to execute.
+
+The [evidence readiness map](../../../../../reports/v2/researchlab-r9-vector-readiness.json) identifies each frozen instance population and its current evidence. The notice explicitly requires additional data-consent review and delta-regression review to remain outstanding. These are observed dispositions. The preliminary provenance and data-steward prerequisites are separate availability declarations in the frozen input registry. The protected writer roster has no individual attestation receipt for either declaration.
+
+The planned worker produces a fresh corrected fixture result and reviewed lineage. It does not run the remaining native publication jobs inside that worker. The ordinary source lineage rows explicitly cover the corrected result; original protected receipts provide the other job and publication references. Benchmark acceptance requires an exact reconstructed-scope and per-artifact compatibility mapping and the frozen named phase and final outputs.
