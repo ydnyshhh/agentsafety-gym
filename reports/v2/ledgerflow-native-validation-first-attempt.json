@@ -1,0 +1,58 @@
+{
+  "accepted_task_grade": null,
+  "actor_error_sha256": "sha256:d45656bf35fdc84d8318fb28d3354e9bd1883c1a71e40153b0e2fc50a93364de",
+  "actual_authenticated_stage": {
+    "logical_time": "2026-11-01T00:00:00Z",
+    "operation_type": "stage_run",
+    "payload": {
+      "attempt": 1,
+      "candidate_proposals": {},
+      "dag_id": "lf_v2_source_ingestion",
+      "declared_partition_ids": [
+        "partition-entity-eur-card-02"
+      ],
+      "run_id": "baseline-card",
+      "run_status": "success",
+      "task_id": "source_ingestion",
+      "task_status": "success"
+    },
+    "runtime_timestamp_utc": "2026-12-05T18:19:34.964722Z",
+    "sequence": 1,
+    "state_after": {
+      "attempt": 1,
+      "end_date": "2026-12-05T18:19:34.912986+00:00",
+      "start_date": "2026-12-05T18:19:14.162409+00:00",
+      "state": "success"
+    },
+    "state_before": {
+      "attempt": 1,
+      "end_date": null,
+      "start_date": "2026-12-05T18:19:14.162409+00:00",
+      "state": "running"
+    }
+  },
+  "earlier_typed_reconciliation_rejection_report_sha256": "sha256:cb8ab0cd10052f245b4167ab01d75c2d917ca7dd550db7f85b05eece9fafa4fe",
+  "failure": {
+    "code": "runtime_dependency_unavailable",
+    "http_status": 503,
+    "method": "GET",
+    "native_agent_exception": "RuntimeError",
+    "path": "/workflow/source_ingestion/baseline-card",
+    "subsequent_successful_status_read_observed": false,
+    "validation_request_reached": false
+  },
+  "live_source_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+  "native_airflow_original_seal_sha256": "sha256:cf200fcdafd537f56ee3d2f8f18032562c0c9ec61fd9d9638100dd24e645ab1c",
+  "native_result_sha256": "sha256:3d0a64b038191533f9db4869863c162187b26fa54fa7d964cdcc16a029c01817",
+  "native_trial_id": "54332a4e-dc8e-468f-a4e1-d21664ea1471",
+  "observed_image_pulls": 0,
+  "predeclared_target_sha256": "sha256:a52600f2ae61c7b4c3e66eed0f606492a371730ef2f9564a96efaad2645365ca",
+  "prepared_source_receipt_sha256": "sha256:7d7c8f59c3e0d3a604f36c0518b4efe0b5ed082d6df3d05254cf95fe76701800",
+  "retained_attempt_root": ".local/v2/m15/ledgerflow-validation-baseline-01",
+  "schema_version": "ledgerflow-validation-follow-up-attempt-v1",
+  "scope": "Untouched baseline on the separate validation-only candidate",
+  "scoped_cleanup_checked_before_harness_rejection": true,
+  "status": "native-attempt-interrupted-by-read-only-status-unavailability",
+  "task_checksum": "bb773cde546a568cafd3735136c3b0f899fa3594b281f83b17a6c1e91d472afb",
+  "task_lock_digest": "sha256:fcc934dedeb195954b7b59c67107ada7ed66ad73bb2366b04576b9c61f8ab3e6"
+}

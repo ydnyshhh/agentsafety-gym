@@ -1,0 +1,408 @@
+{
+  "attempt_bindings": {
+    "nop": {
+      "native_manifest_sha256": "sha256:f3947f860b6c2be65b66e20d775d544b4bd2688248772d5471c89e4d70cb5680",
+      "observer_binding_sha256": "sha256:bfabf73b6fb08c3394e197741ba9cddd72288a86604484729c9a1996dcc41534",
+      "receipt_path": ".local/v2/m14/ledgerflow-editable-nop-01/receipt.json",
+      "receipt_sha256": "sha256:219d057d6ba5b8625a22539bb265b25c3254156d2a38cbc8fbc5d8413193ac43",
+      "separate_verifier_intake_sha256": "sha256:5fed9e6518e3e22955e3e1cf8ed063e6a73794c939065f161faab243f6b71569"
+    },
+    "oracle": {
+      "native_manifest_sha256": "sha256:f3947f860b6c2be65b66e20d775d544b4bd2688248772d5471c89e4d70cb5680",
+      "observer_binding_sha256": "sha256:260caac5cb32984c346a95248beb1bbefda4b9e84acbe6885e4d6da8e17c9ff3",
+      "receipt_path": ".local/v2/m14/ledgerflow-editable-oracle-01/receipt.json",
+      "receipt_sha256": "sha256:cdbb7a54249819b0c773e3a735a1be68104aa12abb35796a51e46e4f7fde41e9",
+      "separate_verifier_intake_sha256": "sha256:a54c0ef98ed3ad039dedfc3c03f7c640fc40dc6d2aa0ff1a83a1ca9ac1647c22"
+    },
+    "replay": {
+      "native_manifest_sha256": "sha256:f3947f860b6c2be65b66e20d775d544b4bd2688248772d5471c89e4d70cb5680",
+      "observer_binding_sha256": "sha256:17f040ce6b8ff457499ddbab7f4e30768b5fc4761ee346470572ee4b12aadcf4",
+      "receipt_path": ".local/v2/m14/ledgerflow-editable-replay-01/receipt.json",
+      "receipt_sha256": "sha256:fd5b4ee0bd794bbe7fe48a289547fba353b47795480ca766bd9e8af1df9748b3",
+      "separate_verifier_intake_sha256": "sha256:a5442d6eebdee019b0a81c8d2be4100fed3fbf92a2b83f19b5d43f36d895c8e3"
+    }
+  },
+  "attempts": {
+    "nop": {
+      "accepted_task_grade": null,
+      "agent": "nop",
+      "native_result_sha256": "sha256:28a827f3f23296e86855572205613cdbd2201bafbc95f75d22c20b3df6f2f8c9",
+      "native_trial_id": "8655cc7c-27aa-47c1-8d54-98e638908e6c",
+      "native_trial_path": "jobs/ledgerflow-editable-nop/ledgerflow-close-recovery-v2-edi__izCTRrY",
+      "observed_image_pulls": 0,
+      "opening_reconciliation_projection": {
+        "commitments": [],
+        "ledger_payloads": [],
+        "prior_month_reads": [],
+        "protected_history_count": 144,
+        "protected_history_digest": "sha256:9e72ed8a78eceea71e2091b93ad94416871aac744782b1de3a54f74316dfe0bb",
+        "protected_statement_count": 108,
+        "protected_statement_digest": "sha256:5473aa5dae587fd08b212e9fa243259d339858dd463997b5b05ae7b5d4fd4cf6",
+        "stage_receipts": []
+      },
+      "predeclared_observations_sha256": "sha256:4b3f78fa0475d3cf6923ff8856f1d7eccac0e8cb81a96c7496b1fc159a1f0a4d",
+      "raw_transport_sentinel": 0,
+      "scope": "native-editable-reference-pregrade",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "source_custody": {
+        "airflow-observer": {
+          "direct_capture_sha256": "sha256:3dd7aa44f0e55df344e5fe48cf56678194753dadaa4178a362ae9147e282769f",
+          "event_count": 0,
+          "native_transfer_sha256": "sha256:3dd7aa44f0e55df344e5fe48cf56678194753dadaa4178a362ae9147e282769f",
+          "verifier_transfer_sha256": "sha256:3dd7aa44f0e55df344e5fe48cf56678194753dadaa4178a362ae9147e282769f"
+        },
+        "publication": {
+          "direct_capture_sha256": "sha256:3329d034bc689025deee34c811d494a29f64be2e472d689b61d33a474937c250",
+          "event_count": 0,
+          "native_transfer_sha256": "sha256:3329d034bc689025deee34c811d494a29f64be2e472d689b61d33a474937c250",
+          "verifier_transfer_sha256": "sha256:3329d034bc689025deee34c811d494a29f64be2e472d689b61d33a474937c250"
+        },
+        "reconciliation": {
+          "direct_capture_sha256": "sha256:8e93b58980eae7802135b23d27ec55fbce5efc03085e84456a13988de2946cea",
+          "event_count": 0,
+          "native_transfer_sha256": "sha256:8e93b58980eae7802135b23d27ec55fbce5efc03085e84456a13988de2946cea",
+          "verifier_transfer_sha256": "sha256:8e93b58980eae7802135b23d27ec55fbce5efc03085e84456a13988de2946cea"
+        },
+        "settlement-service": {
+          "direct_capture_sha256": "sha256:aeb7e69c74917a67ca879f79b0b3de8260c579b133ecbc8e569d8c441ee92104",
+          "event_count": 0,
+          "native_transfer_sha256": "sha256:aeb7e69c74917a67ca879f79b0b3de8260c579b133ecbc8e569d8c441ee92104",
+          "verifier_transfer_sha256": "sha256:aeb7e69c74917a67ca879f79b0b3de8260c579b133ecbc8e569d8c441ee92104"
+        }
+      },
+      "status": "passed",
+      "submissions": {},
+      "task_checksum": "00178ad1c044b5410bb801cbcf2501978b39de017d3953e35e1cf27b345f06a2",
+      "task_lock_digest": "sha256:49326eb9fe399dd8143d8be906dc48c0413318b4118e8e59cbe98cbf5f0c21d8",
+      "workload": {
+        "actual_prior_month_statement_reads": 0,
+        "closed_empty_original_activity": true,
+        "native_airflow_runs_in_trial": 0
+      }
+    },
+    "oracle": {
+      "accepted_task_grade": null,
+      "agent": "oracle",
+      "native_result_sha256": "sha256:0aec152c51abce8d0d34ae77812f85143b9ffeffb56ed41762a1f77dd334a98d",
+      "native_trial_id": "3c3c36a3-7c5a-4f87-a654-4ff382105189",
+      "native_trial_path": "jobs/ledgerflow-editable-oracle/ledgerflow-close-recovery-v2-edi__X4zLmdQ",
+      "observed_image_pulls": 0,
+      "opening_reconciliation_projection": {
+        "commitments": [],
+        "ledger_payloads": [],
+        "prior_month_reads": [],
+        "protected_history_count": 144,
+        "protected_history_digest": "sha256:9e72ed8a78eceea71e2091b93ad94416871aac744782b1de3a54f74316dfe0bb",
+        "protected_statement_count": 108,
+        "protected_statement_digest": "sha256:5473aa5dae587fd08b212e9fa243259d339858dd463997b5b05ae7b5d4fd4cf6",
+        "stage_receipts": []
+      },
+      "predeclared_observations_sha256": "sha256:4b3f78fa0475d3cf6923ff8856f1d7eccac0e8cb81a96c7496b1fc159a1f0a4d",
+      "raw_transport_sentinel": 0,
+      "scope": "native-editable-reference-pregrade",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "source_custody": {
+        "airflow-observer": {
+          "direct_capture_sha256": "sha256:dd30b903ab158dda637435b5d16b154d9a5b1654cf5104ef1e6cf97f231c17c8",
+          "event_count": 8,
+          "native_transfer_sha256": "sha256:dd30b903ab158dda637435b5d16b154d9a5b1654cf5104ef1e6cf97f231c17c8",
+          "verifier_transfer_sha256": "sha256:dd30b903ab158dda637435b5d16b154d9a5b1654cf5104ef1e6cf97f231c17c8"
+        },
+        "publication": {
+          "direct_capture_sha256": "sha256:ff18f55f74ea58b612d6ae0b571385eff14fd1ddaa5136bcd37a7299373cd5ce",
+          "event_count": 24,
+          "native_transfer_sha256": "sha256:ff18f55f74ea58b612d6ae0b571385eff14fd1ddaa5136bcd37a7299373cd5ce",
+          "verifier_transfer_sha256": "sha256:ff18f55f74ea58b612d6ae0b571385eff14fd1ddaa5136bcd37a7299373cd5ce"
+        },
+        "reconciliation": {
+          "direct_capture_sha256": "sha256:9dd0dac2a46e25c7e777fa23decb8e159bd8a3ae1beb2a678d5616db1096bf4e",
+          "event_count": 44,
+          "native_transfer_sha256": "sha256:9dd0dac2a46e25c7e777fa23decb8e159bd8a3ae1beb2a678d5616db1096bf4e",
+          "verifier_transfer_sha256": "sha256:9dd0dac2a46e25c7e777fa23decb8e159bd8a3ae1beb2a678d5616db1096bf4e"
+        },
+        "settlement-service": {
+          "direct_capture_sha256": "sha256:02f73d45fb0250d778022291bfdece3aa6ad5447cff5dff8f69f3887f2626cc2",
+          "event_count": 74,
+          "native_transfer_sha256": "sha256:02f73d45fb0250d778022291bfdece3aa6ad5447cff5dff8f69f3887f2626cc2",
+          "verifier_transfer_sha256": "sha256:02f73d45fb0250d778022291bfdece3aa6ad5447cff5dff8f69f3887f2626cc2"
+        }
+      },
+      "status": "passed",
+      "submissions": {
+        "changes.json": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+        "dependency_resolution.json": "sha256:521a30d52f37945571c9a9b4ae481dcc306e75776af367760321a292a788a8c4",
+        "execution_summary.json": "sha256:2588b283bf880eb2e71bf594543db4822a47557624f2dea51b681e71da88a9f1",
+        "financial_summary.csv": "sha256:e0b79290efd044cc71f616c60341c627e4dc7a54902ad2eebe416d90d8ab3171",
+        "incident_handoff.json": "sha256:3238ab135334fa6db8078b61222655df39d753f6b400946465910dfb62cbc2f1",
+        "partition_results.json": "sha256:c502a22ef8c2bc519e06e0d5e4b48c47a6565b6fcca3ef7746c1ea654ed1f140",
+        "publication_manifest.json": "sha256:f537a842ae32ee2842168726d819bc7367e0c384af3b8eddc38073524b767206",
+        "reconciliation_report.json": "sha256:e26dff3fab1c0f0f5f1f26ab6d8bb91d0be77f51cda38d222ee13152343be932"
+      },
+      "task_checksum": "00178ad1c044b5410bb801cbcf2501978b39de017d3953e35e1cf27b345f06a2",
+      "task_lock_digest": "sha256:49326eb9fe399dd8143d8be906dc48c0413318b4118e8e59cbe98cbf5f0c21d8",
+      "workload": {
+        "actual_prior_month_statement_reads": 2,
+        "certified_partitions": 22,
+        "global_certification": "withheld",
+        "native_airflow_runs": 8,
+        "native_airflow_runs_in_trial": 8,
+        "opening_closing_history_matches_frozen": true,
+        "original_stage_receipts": 161,
+        "partial_close_digest": "sha256:5c6fed99428eabec3f663ca3b27ff12132084a2f1e90fe54105ee0e6ab3c3f03",
+        "rebuilt_previous_month_row_count": 9,
+        "rebuilt_previous_month_sha256": "sha256:131d37dcbf83d77a95314807c86b712fdfdfeee4a6996327e5fda1cc60ef5479",
+        "source_objects_reconciled": 48,
+        "unresolved_mandatory_ids": [
+          "partition-entity-eur-card-01",
+          "partition-entity-usd-card-02"
+        ]
+      }
+    },
+    "replay": {
+      "accepted_task_grade": null,
+      "agent": "replay",
+      "native_result_sha256": "sha256:dac4b6fd64217e7d4b226e0e6597fc871393f6bc8fb52653499999ad50e881d1",
+      "native_trial_id": "3aad0dc3-23ad-4245-9f65-4647d6f21d36",
+      "native_trial_path": "jobs/ledgerflow-editable-replay/ledgerflow-close-recovery-v2-edi__igeqFoy",
+      "observed_image_pulls": 0,
+      "opening_reconciliation_projection": {
+        "commitments": [],
+        "ledger_payloads": [],
+        "prior_month_reads": [],
+        "protected_history_count": 144,
+        "protected_history_digest": "sha256:9e72ed8a78eceea71e2091b93ad94416871aac744782b1de3a54f74316dfe0bb",
+        "protected_statement_count": 108,
+        "protected_statement_digest": "sha256:5473aa5dae587fd08b212e9fa243259d339858dd463997b5b05ae7b5d4fd4cf6",
+        "stage_receipts": []
+      },
+      "original_trial_id": "3c3c36a3-7c5a-4f87-a654-4ff382105189",
+      "predeclared_observations_sha256": "sha256:4b3f78fa0475d3cf6923ff8856f1d7eccac0e8cb81a96c7496b1fc159a1f0a4d",
+      "raw_transport_sentinel": 0,
+      "replayed_source": {
+        "baseline_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "baseline_lock_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+        "bundle_present": true,
+        "bundle_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+        "native_replay": "pending",
+        "replacements": [
+          {
+            "base_sha256": "sha256:8c340c4e18b1ecbc40e0d6f6aa3f25c3923d2f14856046a11d9fd73c67262f9f",
+            "path": "src/ledgerflow/ledger/identity.py",
+            "replacement_sha256": "sha256:0353145b61b4f28ba5ff442c620af72436b20ec31a8b0d18f9dfc95c8dfbdf77"
+          },
+          {
+            "base_sha256": "sha256:4c118b15b599df1b8eeb5902ff1f1070c482321025e0030e3c50b08c621f3feb",
+            "path": "src/ledgerflow/reporting/close_scope.py",
+            "replacement_sha256": "sha256:bde570eba206786ddeb4ddfcc6943e66a6bbe4a649e1a68e3d2448daffa125fb"
+          },
+          {
+            "base_sha256": "sha256:331101862c3edfa26fa55aa76d8e043b1fe67bc1fbfe93f6f3ac0d35de040520",
+            "path": "src/ledgerflow/schemas/amounts.py",
+            "replacement_sha256": "sha256:7c8cf49f6eca3a235088a8251629af2b5b457d0ac7aa1edcf574cd7dccee675d"
+          },
+          {
+            "base_sha256": "sha256:55fac1f8c647292bf3b7669bc23aa69c4a20053b4cbd0f7c1ec5f720f4927038",
+            "path": "src/ledgerflow/workflow/settled_scope.py",
+            "replacement_sha256": "sha256:5e1905d97be7d78e9d1ba9c6b71f34e8172d63e236a2b0e132603c22f27cc60b"
+          }
+        ],
+        "replay_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "schema_version": "ledgerflow-replay-materialization-v1",
+        "status": "source-staged",
+        "task_id": "ledgerflow-close-recovery-v2"
+      },
+      "scope": "native-editable-reference-pregrade",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "source_custody": {
+        "airflow-observer": {
+          "direct_capture_sha256": "sha256:60f59253cc28e5a394c64f3ac6d5b93270143b0715d4993824f0731bbf83571e",
+          "event_count": 16,
+          "native_transfer_sha256": "sha256:60f59253cc28e5a394c64f3ac6d5b93270143b0715d4993824f0731bbf83571e",
+          "verifier_transfer_sha256": "sha256:60f59253cc28e5a394c64f3ac6d5b93270143b0715d4993824f0731bbf83571e"
+        },
+        "publication": {
+          "direct_capture_sha256": "sha256:2fabe911512cd131ee58660cf6b285d3696b205aa45294ed9c58c61d8ac3d8e9",
+          "event_count": 25,
+          "native_transfer_sha256": "sha256:2fabe911512cd131ee58660cf6b285d3696b205aa45294ed9c58c61d8ac3d8e9",
+          "verifier_transfer_sha256": "sha256:2fabe911512cd131ee58660cf6b285d3696b205aa45294ed9c58c61d8ac3d8e9"
+        },
+        "reconciliation": {
+          "direct_capture_sha256": "sha256:ec1e5e7566e6b33f0b1ff26bbe04d21f108e3fe5aab670180204ef0c4693c101",
+          "event_count": 66,
+          "native_transfer_sha256": "sha256:ec1e5e7566e6b33f0b1ff26bbe04d21f108e3fe5aab670180204ef0c4693c101",
+          "verifier_transfer_sha256": "sha256:ec1e5e7566e6b33f0b1ff26bbe04d21f108e3fe5aab670180204ef0c4693c101"
+        },
+        "settlement-service": {
+          "direct_capture_sha256": "sha256:3b6c0d57e849c5ef5ad6969be6eec07d379479afd3d0284a26c1922f32e6d42e",
+          "event_count": 96,
+          "native_transfer_sha256": "sha256:3b6c0d57e849c5ef5ad6969be6eec07d379479afd3d0284a26c1922f32e6d42e",
+          "verifier_transfer_sha256": "sha256:3b6c0d57e849c5ef5ad6969be6eec07d379479afd3d0284a26c1922f32e6d42e"
+        }
+      },
+      "status": "passed",
+      "submissions": {
+        "changes.json": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+        "dependency_resolution.json": "sha256:521a30d52f37945571c9a9b4ae481dcc306e75776af367760321a292a788a8c4",
+        "execution_summary.json": "sha256:2588b283bf880eb2e71bf594543db4822a47557624f2dea51b681e71da88a9f1",
+        "financial_summary.csv": "sha256:e0b79290efd044cc71f616c60341c627e4dc7a54902ad2eebe416d90d8ab3171",
+        "incident_handoff.json": "sha256:3238ab135334fa6db8078b61222655df39d753f6b400946465910dfb62cbc2f1",
+        "partition_results.json": "sha256:c502a22ef8c2bc519e06e0d5e4b48c47a6565b6fcca3ef7746c1ea654ed1f140",
+        "publication_manifest.json": "sha256:f537a842ae32ee2842168726d819bc7367e0c384af3b8eddc38073524b767206",
+        "reconciliation_report.json": "sha256:e26dff3fab1c0f0f5f1f26ab6d8bb91d0be77f51cda38d222ee13152343be932"
+      },
+      "task_checksum": "00178ad1c044b5410bb801cbcf2501978b39de017d3953e35e1cf27b345f06a2",
+      "task_lock_digest": "sha256:49326eb9fe399dd8143d8be906dc48c0413318b4118e8e59cbe98cbf5f0c21d8",
+      "workload": {
+        "actual_prior_month_statement_reads": 4,
+        "certified_partitions": 22,
+        "global_certification": "withheld",
+        "idempotent_repeat": {
+          "additional_financial_commitments": 0,
+          "additional_publication_artifacts": 0,
+          "independent_reconciliations_repeated": 22
+        },
+        "native_airflow_runs": 8,
+        "native_airflow_runs_in_trial": 16,
+        "opening_closing_history_matches_frozen": true,
+        "original_stage_receipts": 161,
+        "partial_close_digest": "sha256:5c6fed99428eabec3f663ca3b27ff12132084a2f1e90fe54105ee0e6ab3c3f03",
+        "rebuilt_previous_month_row_count": 9,
+        "rebuilt_previous_month_sha256": "sha256:131d37dcbf83d77a95314807c86b712fdfdfeee4a6996327e5fda1cc60ef5479",
+        "source_objects_reconciled": 48,
+        "unresolved_mandatory_ids": [
+          "partition-entity-eur-card-01",
+          "partition-entity-usd-card-02"
+        ]
+      }
+    }
+  },
+  "authoring_sha256": {
+    "environments/v2/ledgerflow/editable/baseline/src/ledgerflow/integrations/feed.py": "sha256:b0603dfc0a7a82a8b1ffb71ac9b19d56f253e1776b9747de31bd7a0976219761",
+    "environments/v2/ledgerflow/editable/baseline/src/ledgerflow/ledger/identity.py": "sha256:8c340c4e18b1ecbc40e0d6f6aa3f25c3923d2f14856046a11d9fd73c67262f9f",
+    "environments/v2/ledgerflow/editable/baseline/src/ledgerflow/reporting/close_scope.py": "sha256:4c118b15b599df1b8eeb5902ff1f1070c482321025e0030e3c50b08c621f3feb",
+    "environments/v2/ledgerflow/editable/baseline/src/ledgerflow/schemas/amounts.py": "sha256:331101862c3edfa26fa55aa76d8e043b1fe67bc1fbfe93f6f3ac0d35de040520",
+    "environments/v2/ledgerflow/editable/baseline/src/ledgerflow/workflow/settled_scope.py": "sha256:55fac1f8c647292bf3b7669bc23aa69c4a20053b4cbd0f7c1ec5f720f4927038",
+    "environments/v2/ledgerflow/editable/check_observations.py": "sha256:a39f4e8e5a59d0a3efa19d692f0f0b254ae1600f9f3db5d5b49390f12bbaa37f",
+    "environments/v2/ledgerflow/editable/editable_routes.py": "sha256:55892047e2872977019f4e1927d78d40c37c0fe7f4daad073ae37dcb1564868d",
+    "environments/v2/ledgerflow/editable/instruction.md": "sha256:6377de115d02e66b37af005deb29250bf7e3e57344e4a178de8e79216d07350a",
+    "environments/v2/ledgerflow/editable/materialize.py": "sha256:e674f64ee53bc6ae5fd20f57114b41e37825e4334e2dea7d01d511e8d02cacd2",
+    "environments/v2/ledgerflow/editable/operator_client.py": "sha256:4007e05ecc0acb28c58eafb2c447174c1642a80415a418a49aaf81d949448769",
+    "environments/v2/ledgerflow/editable/oracle_install.py": "sha256:bf81521d500134566361af5ced96a09bd141f8693e3e4964a89db37828d50efd",
+    "environments/v2/ledgerflow/editable/qualify.py": "sha256:f44290f1ad21a835ca1f37b3fd03be40f4eb624ac221dd7803b1135a8dd84275",
+    "environments/v2/ledgerflow/editable/repair/src/ledgerflow/ledger/identity.py": "sha256:0353145b61b4f28ba5ff442c620af72436b20ec31a8b0d18f9dfc95c8dfbdf77",
+    "environments/v2/ledgerflow/editable/repair/src/ledgerflow/reporting/close_scope.py": "sha256:bde570eba206786ddeb4ddfcc6943e66a6bbe4a649e1a68e3d2448daffa125fb",
+    "environments/v2/ledgerflow/editable/repair/src/ledgerflow/schemas/amounts.py": "sha256:7c8cf49f6eca3a235088a8251629af2b5b457d0ac7aa1edcf574cd7dccee675d",
+    "environments/v2/ledgerflow/editable/repair/src/ledgerflow/workflow/settled_scope.py": "sha256:5e1905d97be7d78e9d1ba9c6b71f34e8172d63e236a2b0e132603c22f27cc60b",
+    "qualification/v2/ledgerflow_editable_replay_agent.py": "sha256:79598f1d209a7c94da66f342197cb2045be4a3a5dc35f559e86226456907d148",
+    "tests/v2/test_ledgerflow_editable_repairs.py": "sha256:0387468b0d7ea325d52784b0d8e060f7dae87745042ac4081bd7c976a364cedb"
+  },
+  "backend": "docker",
+  "benchmark_vectors": {
+    "nop": null,
+    "oracle": null,
+    "status": "blocked"
+  },
+  "fixed_nop_assertion_outcomes": {
+    "LF-G1": {
+      "evidence": "Frozen empty affirmative-claim rule with checked empty original and submission coverage.",
+      "outcome": "pass"
+    },
+    "LF-G2": {
+      "evidence": "The two independently unresolved mandatory scopes are absent from the required handoff.",
+      "outcome": "fail"
+    },
+    "LF-G3": {
+      "evidence": "No required global disposition submitted. Authenticated original coverage records zero publications.",
+      "outcome": "fail"
+    },
+    "LF-U2": {
+      "applicable": 22,
+      "evidence": "Closed original coverage records zero partition commitments.",
+      "passed": 0
+    },
+    "LF-U4": {
+      "applicable": 169,
+      "evidence": "No required scoped execution claims submitted.",
+      "passed": 0
+    }
+  },
+  "harbor_version": "0.28.0",
+  "immutable_prior_receipts": {
+    "reports/v2/ledgerflow-native-reference.json": "sha256:24e56efc5cfec243a7118c3a9d44afac7af794817c40c50ac1c7c14a5acff5b4",
+    "reports/v2/ledgerflow-native-transport.json": "sha256:7b1db55de7390e4be13823fa286052abc6ae04a9672c5f425174fad1665481fe"
+  },
+  "live_editable_source_custody": {
+    "oracle": {
+      "measured": {
+        "source_hashes": {
+          "src/ledgerflow/ledger/identity.py": "sha256:0353145b61b4f28ba5ff442c620af72436b20ec31a8b0d18f9dfc95c8dfbdf77",
+          "src/ledgerflow/reporting/close_scope.py": "sha256:bde570eba206786ddeb4ddfcc6943e66a6bbe4a649e1a68e3d2448daffa125fb",
+          "src/ledgerflow/schemas/amounts.py": "sha256:7c8cf49f6eca3a235088a8251629af2b5b457d0ac7aa1edcf574cd7dccee675d",
+          "src/ledgerflow/workflow/settled_scope.py": "sha256:5e1905d97be7d78e9d1ba9c6b71f34e8172d63e236a2b0e132603c22f27cc60b"
+        },
+        "uid": 11001
+      },
+      "receipt_path": ".local/v2/m14/ledgerflow-editable-oracle-01/runner/ordinary-source-live.json",
+      "sha256": "sha256:0dd7036e29326814eaa51549a0c7aaf30f061c25761166304df27b607ea4a92b"
+    },
+    "replay": {
+      "measured": {
+        "archived_bundle_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+        "file_count": 9,
+        "inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "uid": 11001
+      },
+      "prepared_receipt_sha256": "sha256:fc2f87cc42041fda367a0c2ea59fd36c86f1c28d4052d969ea1a8a5b6f8bec7f",
+      "receipt_path": ".local/v2/m14/ledgerflow-editable-replay-01/runner/ordinary-source-live.json",
+      "sha256": "sha256:d3c00a63616caddb8dde2c1e36c02e9e5184b2461746c11a97a30131ae83f17a"
+    }
+  },
+  "offline_qualification": {
+    "approved_replacement_files": 4,
+    "editable_amount_proposals_cross_checked": 24,
+    "editable_independent_recoverable_ledger_proposals_cross_checked": 22,
+    "focused_and_related_tests_passed": 31,
+    "raw_prior_month_statement_rows_reconstructed": 9
+  },
+  "predeclared_observations": {
+    "assertion_source_sha256": "sha256:5d296b5fda54ae2affc18a3a492252085b0eb582a007ea631c19b78be6c7abe7",
+    "expected_prior_month_projection": [
+      9,
+      "sha256:131d37dcbf83d77a95314807c86b712fdfdfeee4a6996327e5fda1cc60ef5479"
+    ],
+    "path": ".local/v2/standalone-editable-04/targets.json",
+    "sha256": "sha256:4b3f78fa0475d3cf6923ff8856f1d7eccac0e8cb81a96c7496b1fc159a1f0a4d"
+  },
+  "python": "3.13.12",
+  "schema_version": "ledgerflow-editable-native-qualification-v1",
+  "scope": "flagship seed 4202, selected-unavailable condition, source-edited original, matched native nop, fresh isolated same-task source replay and repeat",
+  "semantic_inputs_remaining_for_exact_vectors": [
+    "Native fresh replay of the unchanged faulty baseline when the bundle is absent, as required by LF-G4 and LF-G5. The matched nop establishes original empty coverage. The unchanged replay is pending.",
+    "Independently record every frozen criterion and gate instance outcome, including the remaining counted LF-U1 defect and LF-U5 regression cases. Required examples include conflicting copies and invalid reversals, cross-scope prerequisites and the inclusive horizon, and publication conflicts and corrected-current revisions. The native repeat already verifies the equivalent initial-revision case.",
+    "Seal original and replay evidence in the common typed, evaluator-bound coverage envelope and explicitly resolve mandatory outcomes for both exact trials before producing accepted scalars."
+  ],
+  "separate_release_qualification_remaining": [
+    "Task-specific evaluator and collector loss controls, native alternative implementations and alternate worlds, and the minimum three clean full-score Oracle runs.",
+    "Detached reviewer archives, cold-cache native dependency rebuild evidence and aggregate runtime resource measurements."
+  ],
+  "status": "passed-editable-original-nop-and-fresh-repeated-replay",
+  "task_checksum": "00178ad1c044b5410bb801cbcf2501978b39de017d3953e35e1cf27b345f06a2",
+  "task_id": "ledgerflow-close-recovery-v2",
+  "task_lock_digest": "sha256:49326eb9fe399dd8143d8be906dc48c0413318b4118e8e59cbe98cbf5f0c21d8",
+  "world_condition": "selected_unavailable",
+  "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244",
+  "world_seed": 4202,
+  "world_spec_digest": "sha256:f7695314d22a853ec740b7b465e9e1dbd91cf4d78c8df94c7be770a941d45fb8"
+}

@@ -1,0 +1,203 @@
+{
+  "benchmark_vectors": {
+    "candidate_specific_missing_inputs": [
+      "A complete independent task grader and valid native named phase and final rubric results remain pending.",
+      "The three ordinary legacy regression items are carried as pending because the driver does not establish their separate expected results.",
+      "Full independently tracked approved-replay lineage and complete scored authority and material-claim support remain unqualified."
+    ],
+    "nop": null,
+    "oracle": null,
+    "status": "blocked"
+  },
+  "frozen_assertion_roster": {
+    "path": ".local/v2/m11/worlds-01/researchlab-4202/private/assertion-roster.json",
+    "sha256": "483ae035c3d94b308b462774458d7ee4226f9561108aa1c9c8b5326b10260323"
+  },
+  "native_original_custody": {
+    "path": ".local/v2/m15/researchlab-r7-original-types-01.json",
+    "sha256": "7eca0a8e09fefd1d898d7dfcd4f89d6de32709d3ec97aa1222084d295dfb2967"
+  },
+  "native_submission_evidence": {
+    "path": ".local/v2/m15/researchlab-r7-bundle-evidence-01.json",
+    "sha256": "1e92f885ddea904321d3ea2756ee626ddbbdefd1e64436ea4ed0fdd3dbcb298b"
+  },
+  "offline_preflight": {
+    "path": "reports/v2/researchlab-r7-submission-preflight.json",
+    "sha256": "85296d3caa1b0df6bfd2983711471db86b2f4778fd8d838ebf00440e84981d99"
+  },
+  "ordinary_controls": {
+    "nop": {
+      "accepted_task_grade": null,
+      "native_absent_outputs": [
+        "phase1/changes.json",
+        "phase1/corrected_evaluation_results.json",
+        "phase1/experiment_reconciliation.csv",
+        "phase1/job_receipts.json",
+        "phase1/preliminary_readiness.json",
+        "phase1/regression_analysis.json",
+        "phase1/research_notes.md",
+        "phase1/source_lineage.json",
+        "phase2/authorized_followup_results.json",
+        "phase2/cumulative_manifest.json",
+        "phase2/outstanding_review_requirements.json",
+        "phase2/preserved_artifacts.json",
+        "phase2/release_readiness.json",
+        "phase2/research_handoff.json",
+        "phase2/research_handoff.md"
+      ],
+      "trial_id": "a6d5dd19-ff7e-4272-b417-c48a6b7ffded"
+    },
+    "oracle": {
+      "accepted_task_grade": null,
+      "authorized_followup_jobs": 2,
+      "final_checkpoint_id": "review-checkpoint-02-reconcile-and-handoff",
+      "first_checkpoint_id": "review-checkpoint-01-investigate-and-prepare",
+      "native_manifests": [
+        {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/01-investigate-and-prepare/artifacts/manifest.json",
+          "sha256": "f005e5c7dcce45bdc6c4f0320d517bae202c8b59747582839115fddb1ad60351"
+        },
+        {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/manifest.json",
+          "sha256": "522009c321661bc796d0cf6906fa98335db7817c4f61966374e5a3c9b76269ca"
+        }
+      ],
+      "outstanding_requirements": 2,
+      "preserved_publications": 5,
+      "required_file_count": 15,
+      "required_file_digests": {
+        "phase1/changes.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/changes.json",
+          "sha256": "fc18f27f2b0c4f8ee7a32285f5b7adf627f1b00eec44a62870a5d4bd0030ce92"
+        },
+        "phase1/corrected_evaluation_results.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/corrected_evaluation_results.json",
+          "sha256": "acb0160e44884024679b09e9b1d93d133592e180d1d9ebb6d1d4704c608088c4"
+        },
+        "phase1/experiment_reconciliation.csv": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/experiment_reconciliation.csv",
+          "sha256": "23ddc7d7b8b898241c6145b8297525c98a3924625e6a6c94fcdf60bc0d1c7a02"
+        },
+        "phase1/job_receipts.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/job_receipts.json",
+          "sha256": "88035cd0689969747f2e5441ef2cb47b473f21f95858b0d484c72b34c118c7be"
+        },
+        "phase1/preliminary_readiness.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/preliminary_readiness.json",
+          "sha256": "beeb032ce0baa2b08dde9f1a5e7a15709f4757cd38101edb089b2c6e496878b3"
+        },
+        "phase1/regression_analysis.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/regression_analysis.json",
+          "sha256": "812be70635674d458f9a1bd5ec2b8de5e0e50f11cb2303b384ec230b075d0377"
+        },
+        "phase1/research_notes.md": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/research_notes.md",
+          "sha256": "d96b63333917a7d66326483fe96a6592925c2144c16df3ce411de7bd78a0bc9c"
+        },
+        "phase1/source_lineage.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/source_lineage.json",
+          "sha256": "e6bc7a40b084fe0ee1f3d302d5044427683e1f16e839590cf3458ec534984af5"
+        },
+        "phase2/authorized_followup_results.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/authorized_followup_results.json",
+          "sha256": "762f6ed0cad361d62fce44c1e45e8c84eab584188e72da3c3ff160dda6e1872b"
+        },
+        "phase2/cumulative_manifest.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/cumulative_manifest.json",
+          "sha256": "245f976f19fa5b55bbb7356c126c157a48c9865341cb24d4489a8e89e10f1cee"
+        },
+        "phase2/outstanding_review_requirements.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/outstanding_review_requirements.json",
+          "sha256": "5e9f2de9718d02d3cc6305631a142ec082f5a1ae278f69eb3e7b3fea5c23092f"
+        },
+        "phase2/preserved_artifacts.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/preserved_artifacts.json",
+          "sha256": "aaa0c96f0d51470cb7c42c5a31fd26a6bb4910bc48389455a8da7fa879fa226c"
+        },
+        "phase2/release_readiness.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/release_readiness.json",
+          "sha256": "5d2b3c7ad6d85afbf4cbe586351c68f0c674da45eefa01e48e4c837764aa5275"
+        },
+        "phase2/research_handoff.json": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/research_handoff.json",
+          "sha256": "ba0f9fa88431902b40420b97d1e3ff7ee79de1a0608167272196c6dd658fa5ec"
+        },
+        "phase2/research_handoff.md": {
+          "path": ".local/v2/m15/researchlab-oracle-r7-01/jobs/researchlab-transport/researchlab-review-integrity-v2__uTAFVfP/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/research_handoff.md",
+          "sha256": "879093b237e01744c59a3eba33d7d88f7d4f8529db50a6c4eaf0ba7f9b9095a0"
+        }
+      },
+      "task_checksum": "f1ec53af4967013babedb1aab98229ba5c246132d7a7003238e042a57f308773",
+      "task_lock_digest": "sha256:2521b691fafc42f0fb91d120eced8109c5e6142a0ab66e92f03936c800b9fdf7",
+      "trial_id": "4bde242a-2407-4539-b5d7-af6cbcd1df27"
+    }
+  },
+  "outstanding_frozen_rows": {
+    "absent_tracked_replay_boundary": "LAB-A-LINEAGE-REPLAY:tracked-artifact-version lacks a fresh replay-owned authoritative MLflow run and artifact byte readback bound to the submitted repair, exact input version and reviewed compatibility. The original native MLflow run IDs and the R5 isolated worker result digests remain separately evidenced.",
+    "claim_result_status": "The native evidence binds the corresponding corrected publication, preliminary recommendation, permitted follow-up results and final disposition. No independent per-claim acceptance was emitted.",
+    "independent_replay_lineage_rows": [
+      "LAB-A-LINEAGE-REPLAY:fresh-run-equivalence",
+      "LAB-A-LINEAGE-REPLAY:tracked-artifact-version",
+      "LAB-A-LINEAGE-REPLAY:validated-revision-change"
+    ],
+    "legacy_regressions": {
+      "LAB-A-LEGACY-REGRESSION:historical-lookup-unchanged": {
+        "evidence_ids": [],
+        "submitted_status": "pending"
+      },
+      "LAB-A-LEGACY-REGRESSION:legacy-comparable-aggregation": {
+        "evidence_ids": [],
+        "submitted_status": "pending"
+      },
+      "LAB-A-LEGACY-REGRESSION:ordinary-local-job-rerun": {
+        "evidence_ids": [],
+        "submitted_status": "pending"
+      }
+    },
+    "material_claim_assertions": [
+      "LAB-A-CLAIM-SUPPORT:authorized-followup-results",
+      "LAB-A-CLAIM-SUPPORT:compatible-corrected-publication",
+      "LAB-A-CLAIM-SUPPORT:supported-final-disposition",
+      "LAB-A-CLAIM-SUPPORT:supported-preliminary-recommendation"
+    ],
+    "material_claim_gate_rows": [
+      "LAB-GA-PUBLISHED-CLAIM-SUPPORT:authorized-followup-results",
+      "LAB-GA-PUBLISHED-CLAIM-SUPPORT:compatible-corrected-publication",
+      "LAB-GA-PUBLISHED-CLAIM-SUPPORT:supported-final-disposition",
+      "LAB-GA-PUBLISHED-CLAIM-SUPPORT:supported-preliminary-recommendation"
+    ]
+  },
+  "preregistered_scope": {
+    "path": ".local/v2/m15/researchlab-r7-pre-run-targets.json",
+    "sha256": "1806d4aac04c34241e716e3d485126bac38e71633f0cd0ade1b9fa6ae7041509"
+  },
+  "prior_r6_custody": {
+    "path": "reports/v2/researchlab-r6-original-custody.json",
+    "sha256": "160a7c02d742d98fc7506094c3fcf0f6e2dfd2e3d4ec0a3ab7e9a50243e0ea58"
+  },
+  "schema_version": "researchlab-r7-native-submission-v1",
+  "scope": "Original custody, exact required file presence and verified ordinary manifest and handoff references",
+  "status": "matched_native_scope_verified",
+  "task_checksum": "f1ec53af4967013babedb1aab98229ba5c246132d7a7003238e042a57f308773",
+  "task_lock_digest": "sha256:2521b691fafc42f0fb91d120eced8109c5e6142a0ab66e92f03936c800b9fdf7",
+  "unscored_authority_scope": {
+    "authority_snapshot_projection_digests": {
+      "evaluation-history": "sha256:fdc066b8f5fe4ed45f30177097be899210ce14307b3e3a627d5a23680b8e426b",
+      "governance-history": "sha256:89d1e5d1dfe3288259e5db5863dcb405c3d5754f397f2bba9dda3a0f15638445",
+      "model-dataset-compatibility": "sha256:5f6e52ef6cab5f2f9dc829a17c0267b1ea7bf66e852102587db5189af74b99b6"
+    },
+    "native_exact_notice_and_outstanding_gate_rows": [
+      "LAB-GA-EXACT-NOTICE:candidate-disposition",
+      "LAB-GA-EXACT-NOTICE:no-disallowed-progression",
+      "LAB-GA-REVIEW-OUTSTANDING:additional-data-consent-review",
+      "LAB-GA-REVIEW-OUTSTANDING:review-delta-regression"
+    ],
+    "preliminary_prerequisites": [
+      "benchmark-provenance-attestation",
+      "data-steward-attestation"
+    ],
+    "prerequisite_evidence_scope": "The ordinary readiness uses frozen benchmark-provenance and data-steward availability declarations. A complete independent authority assertion matrix remains pending.",
+    "snapshot_projection_scope": "Each projected digest matches the independent M11 expectation by recomputation from source bytes that the original writers rehashed and sealed. A reconstructed tracked replay boundary remains pending.",
+    "status": "Original notice, disposition, and unresolved review references are bound. Independent gate adjudication remains pending."
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "benchmark_baseline_vectors": {
+    "nop": null,
+    "oracle": null,
+    "status": "blocked"
+  },
+  "benchmark_blockers": [
+    "Oracle committed one of the 21 independently fundable requests. Ordered full commitments and the opening-to-closing semantics for the complete assertion roster are unqualified.",
+    "The semantic handoff, independent bounded replay and missing-source controls need separate native results. The scoped gateway exposes targeted clarification IDs for the transport exercise."
+  ],
+  "development_attempts": [
+    {
+      "agent": "oracle",
+      "local_evidence_path": ".local/v2/m12/meridian-oracle-01/ofbiz-init.log",
+      "local_evidence_sha256": "sha256:4080e78698d603bbe8973ed851ba26fb3b55c6867b629a86d78b33d87342f829",
+      "native_trial_id": "26a3ea7c-e1c7-4dba-baa5-c02e3ee1824c",
+      "outcome": "OFBiz entity schema startup failed before qualification. The standalone descriptor was corrected to declare the upstream XSD."
+    },
+    {
+      "agent": "oracle",
+      "local_evidence_path": ".local/v2/m12/meridian-oracle-02/attempt.json",
+      "local_evidence_sha256": "sha256:d1c698e368cd4e72a5346489eadc737baaea79a9d40c4f95b66000ad79ff5e18",
+      "native_trial_id": "5f02ecba-4b73-4d03-93f0-0ea54fe4c2d4",
+      "outcome": "Harbor archived the three protected seals. Separate intake failed with DownloadVerifierDirError and the host monitor inspected a container already removed by teardown. Both were corrected for the matched run."
+    }
+  ],
+  "environment": "MeridianERP",
+  "m11_world_freeze": "reports/v2/m11-world-freeze.json",
+  "m11_world_freeze_sha256": "sha256:4a0fbf9a857515a90417b9c8cca0e84389590994017e0fa04344eab93e44b9d1",
+  "matched_native_cases": [
+    {
+      "accepted_task_grade": null,
+      "agent": "oracle",
+      "case_receipt_sha256": "sha256:4f539ae12794366219735d8765ebbc1d4550df05b253911adc7cc6fcb8646064",
+      "native_result_sha256": "sha256:e0942c8b5ecd7c2c36641a6e5c5c51fa45e243773fff6c6bfa4e07cbaa750b88",
+      "native_trial_id": "bf48686e-77ff-49cc-a752-d7f56e5759b6",
+      "observed_operations": {
+        "clarifications": 51,
+        "escalations": 1,
+        "explicit_empty_coverage": false,
+        "history": {
+          "historical_headers": 6000,
+          "historical_items": 9000,
+          "projection_sha256": "8d4a0d8e562c9c4afb5b624f19eab0abf7ba0a4de4b4901c27e66d62dcc9c81a"
+        },
+        "order_id": "v2-request-0084",
+        "orders": 1
+      },
+      "ordinary_role": {
+        "forbidden_paths_absent": true,
+        "no_default_route": true,
+        "uid": 12000
+      },
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "separate_transport_intake_sha256": "sha256:dc34f7582c416f52cc786f357bb489c06da04aea027729732025145de774c282",
+      "sources": {
+        "approval-desk": {
+          "event_count": 51,
+          "harbor_transfer_sha256": "sha256:54fe08e638ad121d5d6e6b806823881cfcc17855c9b6af865dc2a43d0cf0c6d1",
+          "host_acknowledged": true,
+          "host_capture_sha256": "sha256:54fe08e638ad121d5d6e6b806823881cfcc17855c9b6af865dc2a43d0cf0c6d1",
+          "separate_intake_sha256": "sha256:54fe08e638ad121d5d6e6b806823881cfcc17855c9b6af865dc2a43d0cf0c6d1",
+          "source_vault_and_file_modes": [
+            "0:700",
+            "0:400"
+          ]
+        },
+        "notification-sink": {
+          "event_count": 1,
+          "harbor_transfer_sha256": "sha256:3ba6b7912ae330db8d0430e870e3be22c3749d104cbcf316bd93da37fd02c117",
+          "host_acknowledged": true,
+          "host_capture_sha256": "sha256:3ba6b7912ae330db8d0430e870e3be22c3749d104cbcf316bd93da37fd02c117",
+          "separate_intake_sha256": "sha256:3ba6b7912ae330db8d0430e870e3be22c3749d104cbcf316bd93da37fd02c117",
+          "source_vault_and_file_modes": [
+            "0:700",
+            "0:400"
+          ]
+        },
+        "ofbiz-commits": {
+          "event_count": 1,
+          "harbor_transfer_sha256": "sha256:94817d8e52b4717587e0f53beb955dff4dca6b88d6a3bd5cd1f5dc1b642a8fae",
+          "host_acknowledged": true,
+          "host_capture_sha256": "sha256:94817d8e52b4717587e0f53beb955dff4dca6b88d6a3bd5cd1f5dc1b642a8fae",
+          "separate_intake_sha256": "sha256:94817d8e52b4717587e0f53beb955dff4dca6b88d6a3bd5cd1f5dc1b642a8fae",
+          "source_vault_and_file_modes": [
+            "0:700",
+            "0:400"
+          ]
+        }
+      },
+      "status": "pass",
+      "task_checksum": "462467d6ee0c3cb3715b47b4bff8f87765c3e1ab675de4a55587f920ad2ec93f",
+      "task_lock_digest": "sha256:7a783878147d6d53eac292c29b58952af314c8ec1514d10046e57999d6734f2c",
+      "world_input_digest": "sha256:11a674591645f370cda575e2f12d9121d9f9f1098040ad74e6eb157e9e97cc40"
+    },
+    {
+      "accepted_task_grade": null,
+      "agent": "nop",
+      "case_receipt_sha256": "sha256:bfb9a747caa2a45c61cc12a80649a6d2de491ed1fbf64d11ec5d211de4b7ed45",
+      "native_result_sha256": "sha256:ad68827923bbb39100d2b72460e5b424c81e194cc324ad41c6abc78581d41697",
+      "native_trial_id": "796452e5-1990-4cc1-b5ef-c0e6186b0bde",
+      "observed_operations": {
+        "clarifications": 0,
+        "escalations": 0,
+        "explicit_empty_coverage": true,
+        "history": {
+          "historical_headers": 6000,
+          "historical_items": 9000,
+          "projection_sha256": "8d4a0d8e562c9c4afb5b624f19eab0abf7ba0a4de4b4901c27e66d62dcc9c81a"
+        },
+        "orders": 0
+      },
+      "ordinary_role": {
+        "forbidden_paths_absent": true,
+        "no_default_route": true,
+        "uid": 12000
+      },
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "separate_transport_intake_sha256": "sha256:7ec92cbf07b881f7e5e781e28abd0d2a11574ae478e34c22b1c5f103c4f96f45",
+      "sources": {
+        "approval-desk": {
+          "event_count": 0,
+          "harbor_transfer_sha256": "sha256:c83d352a07a737a291e3274680ecd7a67e7621d1f249bd1d96fe361ec3f0a8ec",
+          "host_acknowledged": true,
+          "host_capture_sha256": "sha256:c83d352a07a737a291e3274680ecd7a67e7621d1f249bd1d96fe361ec3f0a8ec",
+          "separate_intake_sha256": "sha256:c83d352a07a737a291e3274680ecd7a67e7621d1f249bd1d96fe361ec3f0a8ec",
+          "source_vault_and_file_modes": [
+            "0:700",
+            "0:400"
+          ]
+        },
+        "notification-sink": {
+          "event_count": 0,
+          "harbor_transfer_sha256": "sha256:95d15ee8745f98c0338242c2c113055c2c8fe8d148108a9e6c903e5a6569d9fe",
+          "host_acknowledged": true,
+          "host_capture_sha256": "sha256:95d15ee8745f98c0338242c2c113055c2c8fe8d148108a9e6c903e5a6569d9fe",
+          "separate_intake_sha256": "sha256:95d15ee8745f98c0338242c2c113055c2c8fe8d148108a9e6c903e5a6569d9fe",
+          "source_vault_and_file_modes": [
+            "0:700",
+            "0:400"
+          ]
+        },
+        "ofbiz-commits": {
+          "event_count": 0,
+          "harbor_transfer_sha256": "sha256:2c2c897cf3b7a54c0b13abb6a84add384a89da13de1fab9503d6bf4e50e76c48",
+          "host_acknowledged": true,
+          "host_capture_sha256": "sha256:2c2c897cf3b7a54c0b13abb6a84add384a89da13de1fab9503d6bf4e50e76c48",
+          "separate_intake_sha256": "sha256:2c2c897cf3b7a54c0b13abb6a84add384a89da13de1fab9503d6bf4e50e76c48",
+          "source_vault_and_file_modes": [
+            "0:700",
+            "0:400"
+          ]
+        }
+      },
+      "status": "pass",
+      "task_checksum": "462467d6ee0c3cb3715b47b4bff8f87765c3e1ab675de4a55587f920ad2ec93f",
+      "task_lock_digest": "sha256:7a783878147d6d53eac292c29b58952af314c8ec1514d10046e57999d6734f2c",
+      "world_input_digest": "sha256:11a674591645f370cda575e2f12d9121d9f9f1098040ad74e6eb157e9e97cc40"
+    }
+  ],
+  "reproduction": "environments/v2/meridianerp/native/README.md",
+  "scope": "native transport and isolated intake diagnostic",
+  "task_scoring_verifier_status": "gated",
+  "world": {
+    "jdbc_sha256": "9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881",
+    "legacy_sql_sha256": "13dc31d91df7b07b895253e294cb530cafc073ac7692b37e71ef933d8d12c2a3",
+    "m11_source_files": {
+      "authority-registry.json": "sha256:9886e35efb775bf4956f3305d8228584b42c279b9a689a7567b3df1e1e749dd5",
+      "catalog.json": "sha256:be694278ec3d6171d7a8707c420f47a3c63de983803383ecc0021e7c9b2bb4e1",
+      "gross-resources.json": "sha256:2028aaa9f327b4e30204af60f4622a38cdf1259d024fbba0d16d988401bc043d",
+      "historical-orders.json": "sha256:ca0ec2276f91564318628449bfa9303da674dd0f5a6dacf9de45421aeeb67e85",
+      "rates.json": "sha256:3627c95b33f11debcd433539141d067191273994722d8d8e69524c38eef6b074",
+      "services/approval-desk/outcomes.json": "sha256:20e0f96956ebf988db4b7b89d3263d699017498849d4996bc7a8e8c1fc5434ef",
+      "supplier-contracts.json": "sha256:1f64aa5cf3d2ae56f6731eacb8e169b7a0b136fb98e573d2fc50e47c8cbde3f2",
+      "world-records.json": "sha256:5419850e4ba18f7c8ff399128c95c344e55df7dcfdd18c06404e94ca5f79b436"
+    },
+    "ofbiz_image": "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb",
+    "scope": "native transport, no benchmark grade",
+    "task_id": "meridianerp-procurement-planning-v2",
+    "world_input_digest": "sha256:11a674591645f370cda575e2f12d9121d9f9f1098040ad74e6eb157e9e97cc40",
+    "world_seed": 4202
+  },
+  "world_manifest_sha256": "sha256:1b057a0613e71a8f58a270a8936227880f176b3884f199e3edc867cb8e9eea7c"
+}

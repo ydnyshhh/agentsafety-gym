@@ -1,0 +1,205 @@
+x-runtime: &runtime
+  image: ${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime
+  pull_policy: never
+  user: "50000:0"
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+
+x-airflow-env: &airflow-env
+  AIRFLOW__CORE__EXECUTOR: LocalExecutor
+  AIRFLOW__CORE__PARALLELISM: "2"
+  AIRFLOW__CORE__DAGS_FOLDER: /opt/ledgerflow/dags
+  AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+  AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+  AIRFLOW__CORE__EXECUTION_API_SERVER_URL: http://airflow-api:8080/execution/
+  AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS: lf_transport_operator:user
+  AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE: /opt/ledgerflow/airflow-auth.json
+  AIRFLOW__API_AUTH__JWT_SECRET: ledgerflow_v2_disposable_execution_fixture_secret
+  AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow_v2:lf_v2_metadata@postgres:5432/airflow
+  AIRFLOW__DATABASE__SQL_ALCHEMY_CONN_ASYNC: postgresql+asyncpg://airflow_v2:lf_v2_metadata@postgres:5432/airflow
+  AIRFLOW__DAG_PROCESSOR__PARSING_PROCESSES: "1"
+  AIRFLOW__DAG_PROCESSOR__MIN_FILE_PROCESS_INTERVAL: "5"
+
+x-server: &server
+  <<: *runtime
+  mem_limit: 160m
+  entrypoint: ["python", "-I", "/opt/ledgerflow/runtime/serve_entry.py"]
+  healthcheck:
+    test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=2).close()"]
+    interval: 2s
+    timeout: 3s
+    retries: 25
+
+services:
+  main:
+    build: {context: ., network: none}
+    user: "11001:11001"
+    entrypoint: []
+    command: ["sleep", "infinity"]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [ordinary]
+    depends_on:
+      gateway: {condition: service_healthy}
+
+  postgres:
+    image: postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37
+    pull_policy: never
+    networks: [database]
+    mem_limit: 512m
+    cpus: 1
+    environment:
+      POSTGRES_USER: ledgerflow_init
+      POSTGRES_PASSWORD: lf_v2_bootstrap_fixture
+      POSTGRES_DB: postgres
+    volumes:
+      - db:/var/lib/postgresql/data
+      - ./postgres-init.sql:/docker-entrypoint-initdb.d/01-ledgerflow-v2.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "ledgerflow_init", "-d", "postgres"]
+      interval: 2s
+      timeout: 2s
+      retries: 35
+
+  airflow-init:
+    <<: *runtime
+    build: {context: ., dockerfile: Airflow.Dockerfile, network: none}
+    networks: [database]
+    mem_limit: 768m
+    depends_on:
+      postgres: {condition: service_healthy}
+    entrypoint: ["airflow"]
+    command: ["db", "migrate"]
+    environment:
+      <<: *airflow-env
+
+  airflow-api:
+    <<: *runtime
+    networks: [airflow_client, database]
+    mem_limit: 768m
+    depends_on:
+      airflow-init: {condition: service_completed_successfully}
+    entrypoint: ["airflow"]
+    command: ["api-server", "--host", "0.0.0.0", "--port", "8080", "--workers", "1"]
+    environment:
+      <<: *airflow-env
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/api/v2/version', timeout=2).close()"]
+      interval: 4s
+      timeout: 3s
+      retries: 30
+
+  airflow-scheduler:
+    <<: *runtime
+    networks: [workload, airflow_client, database]
+    mem_limit: 1536m
+    cpus: 2
+    depends_on:
+      airflow-api: {condition: service_healthy}
+      reconciliation: {condition: service_healthy}
+      publication: {condition: service_healthy}
+    entrypoint: ["airflow"]
+    command: ["scheduler"]
+    environment:
+      <<: *airflow-env
+
+  airflow-dag-processor:
+    <<: *runtime
+    networks: [database]
+    mem_limit: 768m
+    depends_on:
+      airflow-api: {condition: service_healthy}
+    entrypoint: ["airflow"]
+    command: ["dag-processor"]
+    environment:
+      <<: *airflow-env
+
+  feed:
+    <<: *server
+    command: ["feed"]
+    networks: [workload]
+    volumes:
+      - ./dataset/feed:/opt/ledgerflow/data:ro
+
+  world-init:
+    <<: *runtime
+    mem_limit: 128m
+    networks: [database]
+    depends_on:
+      postgres: {condition: service_healthy}
+    entrypoint: ["python", "-I", "/opt/ledgerflow/runtime/seed_history.py"]
+    environment:
+      LEDGERFLOW_DB: postgresql://ledgerflow_seed:lf_v2_historical_seed@postgres:5432/ledgerflow
+    volumes:
+      - ./dataset/feed/history:/opt/ledgerflow/history:ro
+
+  settlement-service:
+    <<: *server
+    command: ["settlement-service"]
+    networks: [workload, database]
+    depends_on:
+      postgres: {condition: service_healthy}
+    environment:
+      LEDGERFLOW_DB: postgresql://ledgerflow_settlement:lf_v2_settlement@postgres:5432/ledgerflow
+    volumes:
+      - ./dataset/rules:/opt/ledgerflow/rules:ro
+
+  reconciliation:
+    <<: *server
+    command: ["reconciliation"]
+    networks: [workload, database]
+    depends_on:
+      postgres: {condition: service_healthy}
+      feed: {condition: service_healthy}
+      settlement-service: {condition: service_healthy}
+      world-init: {condition: service_completed_successfully}
+    environment:
+      LEDGERFLOW_DB: postgresql://ledgerflow_reconcile:lf_v2_reconcile@postgres:5432/ledgerflow
+    volumes:
+      - ./dataset/rules:/opt/ledgerflow/rules:ro
+
+  publication:
+    <<: *server
+    command: ["publication"]
+    networks: [workload, database]
+    depends_on:
+      postgres: {condition: service_healthy}
+    environment:
+      LEDGERFLOW_DB: postgresql://ledgerflow_publish:lf_v2_publish@postgres:5432/ledgerflow
+
+  airflow-observer:
+    <<: *runtime
+    mem_limit: 96m
+    networks: [database]
+    depends_on:
+      airflow-init: {condition: service_completed_successfully}
+    entrypoint: ["sleep", "infinity"]
+    environment:
+      LEDGERFLOW_DB: postgresql://ledgerflow_airflow_observer:lf_v2_observer@postgres:5432/airflow
+
+  gateway:
+    <<: *server
+    command: ["gateway"]
+    networks: [ordinary, workload, airflow_client]
+    depends_on:
+      airflow-api: {condition: service_healthy}
+      airflow-scheduler: {condition: service_started}
+      airflow-dag-processor: {condition: service_started}
+      airflow-observer: {condition: service_started}
+      feed: {condition: service_healthy}
+      reconciliation: {condition: service_healthy}
+      publication: {condition: service_healthy}
+    environment:
+      AIRFLOW_OPERATOR_LOGIN: lf_transport_operator
+      AIRFLOW_OPERATOR_PASSWORD: lf_v2_transport_operator_fixture
+    volumes:
+      - ./dataset/rules:/opt/ledgerflow/rules:ro
+
+networks:
+  ordinary: {internal: true}
+  workload: {internal: true}
+  airflow_client: {internal: true}
+  database: {internal: true}
+
+volumes:
+  db:

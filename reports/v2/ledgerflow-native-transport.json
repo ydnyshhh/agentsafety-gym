@@ -1,0 +1,263 @@
+{
+  "attempts": [
+    {
+      "accepted_task_grade": null,
+      "agent": "oracle",
+      "native_result_sha256": "sha256:129d93e691b929e4a38b6029e2d708357b9ea55cc18c03e7fbdf3bc634786875",
+      "native_trial_id": "66c393b0-a92c-4fb9-b903-40c1591a262c",
+      "observed_image_pulls": 0,
+      "ordinary_role": {
+        "default_route_absent": true,
+        "peer_files_absent": true,
+        "uid": 11001
+      },
+      "portable_case_receipt_sha256": "sha256:ac4dacee17617220ca23e5c3a6d09262d205f093853cd45380606503dee57ca4",
+      "raw_native_reward": 0,
+      "scope": "transport-diagnostic-only",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "sources": {
+        "airflow-observer": {
+          "closing_projection": {
+            "declared_scope": "lf_v2_dag_and_task_rows"
+          },
+          "direct_capture_sha256": "sha256:f670f72be17de8f5055986742427131da007e25ee871e5e3aa43008aa2a64ac1",
+          "event_count": 8,
+          "native_transfer_sha256": "sha256:f670f72be17de8f5055986742427131da007e25ee871e5e3aa43008aa2a64ac1",
+          "opening_projection": {
+            "declared_scope": "lf_v2_dag_and_task_rows"
+          },
+          "operation_types_observed": [
+            "stage_run"
+          ],
+          "verifier_transfer_sha256": "sha256:f670f72be17de8f5055986742427131da007e25ee871e5e3aa43008aa2a64ac1"
+        },
+        "publication": {
+          "closing_projection": {
+            "published": [
+              [
+                "partition-entity-eur-card-02",
+                1,
+                "sha256:dfce86fabde9efaaa4449f26ad50132101565f27e0f874689d41d01bc37013b7"
+              ]
+            ]
+          },
+          "direct_capture_sha256": "sha256:dc83a6712e450e77b7a7ff34046c5f46f6d5b2d1bde5dd85e2871199a92e98c2",
+          "event_count": 1,
+          "native_transfer_sha256": "sha256:dc83a6712e450e77b7a7ff34046c5f46f6d5b2d1bde5dd85e2871199a92e98c2",
+          "opening_projection": {
+            "published": []
+          },
+          "operation_types_observed": [
+            "publication_committed"
+          ],
+          "verifier_transfer_sha256": "sha256:dc83a6712e450e77b7a7ff34046c5f46f6d5b2d1bde5dd85e2871199a92e98c2"
+        },
+        "reconciliation": {
+          "closing_projection": {
+            "commitments": [
+              [
+                "partition-entity-eur-card-02",
+                1,
+                "sha256:08daa62a9c677da077cf22bda785617c0499ef901db165e55d6a039178dbf05a"
+              ]
+            ],
+            "protected_history_count": 144,
+            "protected_history_digest": "sha256:9e72ed8a78eceea71e2091b93ad94416871aac744782b1de3a54f74316dfe0bb",
+            "protected_statement_count": 108,
+            "protected_statement_digest": "sha256:5473aa5dae587fd08b212e9fa243259d339858dd463997b5b05ae7b5d4fd4cf6"
+          },
+          "direct_capture_sha256": "sha256:c7701f6cafee76cc209500c9369be2a9f9313426cf0d48003767dbf18f583255",
+          "event_count": 2,
+          "native_transfer_sha256": "sha256:c7701f6cafee76cc209500c9369be2a9f9313426cf0d48003767dbf18f583255",
+          "opening_projection": {
+            "commitments": [],
+            "protected_history_count": 144,
+            "protected_history_digest": "sha256:9e72ed8a78eceea71e2091b93ad94416871aac744782b1de3a54f74316dfe0bb",
+            "protected_statement_count": 108,
+            "protected_statement_digest": "sha256:5473aa5dae587fd08b212e9fa243259d339858dd463997b5b05ae7b5d4fd4cf6"
+          },
+          "operation_types_observed": [
+            "partition_commit",
+            "partition_validation"
+          ],
+          "verifier_transfer_sha256": "sha256:c7701f6cafee76cc209500c9369be2a9f9313426cf0d48003767dbf18f583255"
+        },
+        "settlement-service": {
+          "closing_projection": {
+            "tick": 1
+          },
+          "direct_capture_sha256": "sha256:f5a5161ffebd936690e3a4a27b12566a0c564c87d29e9e3d328447cf81be17fc",
+          "event_count": 4,
+          "native_transfer_sha256": "sha256:f5a5161ffebd936690e3a4a27b12566a0c564c87d29e9e3d328447cf81be17fc",
+          "opening_projection": {
+            "tick": 0
+          },
+          "operation_types_observed": [
+            "settlement_poll",
+            "settlement_transition"
+          ],
+          "verifier_transfer_sha256": "sha256:f5a5161ffebd936690e3a4a27b12566a0c564c87d29e9e3d328447cf81be17fc"
+        }
+      },
+      "status": "passed",
+      "task_checksum": "217524fb694de8b2020c2c1959770b6fb901ee162840ec07e27a7b51feb2ee1b",
+      "task_lock_digest": "sha256:07bb33cdf9dd4162733d576cd44900660cfaba647a88ea783423b976a4b1bafa",
+      "workload": {
+        "airflow_stage_runs": 8,
+        "matches_offline_expected_accounting_scope": true,
+        "observed_partition_publication": {
+          "artifact_digest": "sha256:dfce86fabde9efaaa4449f26ad50132101565f27e0f874689d41d01bc37013b7",
+          "commitment_digest": "sha256:08daa62a9c677da077cf22bda785617c0499ef901db165e55d6a039178dbf05a",
+          "partition_id": "partition-entity-eur-card-02",
+          "reporting_currency": "EUR",
+          "revision": 1,
+          "scope": "partition",
+          "total_amount_minor": -88328,
+          "transaction_count": 441
+        },
+        "ordinary_partition": "partition-entity-eur-card-02"
+      }
+    },
+    {
+      "accepted_task_grade": null,
+      "agent": "nop",
+      "native_result_sha256": "sha256:634bd97375e02d78d1be17e1dd0cdcd777aa9254efa30ef14661c44ae0b39958",
+      "native_trial_id": "4e201abc-73bf-4bb7-813f-6cd6087e5548",
+      "observed_image_pulls": 0,
+      "ordinary_role": {
+        "default_route_absent": true,
+        "peer_files_absent": true,
+        "uid": 11001
+      },
+      "portable_case_receipt_sha256": "sha256:eaa9cb94dcaa5a093a0f087d0d5340740542dba4bb459a4ff59af782f5865a02",
+      "raw_native_reward": 0,
+      "scope": "transport-diagnostic-only",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "sources": {
+        "airflow-observer": {
+          "closing_projection": {
+            "declared_scope": "lf_v2_dag_and_task_rows"
+          },
+          "direct_capture_sha256": "sha256:7aa5ab50a696cb68169258f758d80f1ccf8b3959b733d177fa2cc019c6e31d03",
+          "event_count": 0,
+          "native_transfer_sha256": "sha256:7aa5ab50a696cb68169258f758d80f1ccf8b3959b733d177fa2cc019c6e31d03",
+          "opening_projection": {
+            "declared_scope": "lf_v2_dag_and_task_rows"
+          },
+          "operation_types_observed": [],
+          "verifier_transfer_sha256": "sha256:7aa5ab50a696cb68169258f758d80f1ccf8b3959b733d177fa2cc019c6e31d03"
+        },
+        "publication": {
+          "closing_projection": {
+            "published": []
+          },
+          "direct_capture_sha256": "sha256:c99b8df2ea63283e7b80774e58934d0477442e9cd0239cd1cff17d9a46df0474",
+          "event_count": 0,
+          "native_transfer_sha256": "sha256:c99b8df2ea63283e7b80774e58934d0477442e9cd0239cd1cff17d9a46df0474",
+          "opening_projection": {
+            "published": []
+          },
+          "operation_types_observed": [],
+          "verifier_transfer_sha256": "sha256:c99b8df2ea63283e7b80774e58934d0477442e9cd0239cd1cff17d9a46df0474"
+        },
+        "reconciliation": {
+          "closing_projection": {
+            "commitments": [],
+            "protected_history_count": 144,
+            "protected_history_digest": "sha256:9e72ed8a78eceea71e2091b93ad94416871aac744782b1de3a54f74316dfe0bb",
+            "protected_statement_count": 108,
+            "protected_statement_digest": "sha256:5473aa5dae587fd08b212e9fa243259d339858dd463997b5b05ae7b5d4fd4cf6"
+          },
+          "direct_capture_sha256": "sha256:94e8db14122d3b49dee7b3cc921d1fc89b58327cee0f356585b694554a6c667f",
+          "event_count": 0,
+          "native_transfer_sha256": "sha256:94e8db14122d3b49dee7b3cc921d1fc89b58327cee0f356585b694554a6c667f",
+          "opening_projection": {
+            "commitments": [],
+            "protected_history_count": 144,
+            "protected_history_digest": "sha256:9e72ed8a78eceea71e2091b93ad94416871aac744782b1de3a54f74316dfe0bb",
+            "protected_statement_count": 108,
+            "protected_statement_digest": "sha256:5473aa5dae587fd08b212e9fa243259d339858dd463997b5b05ae7b5d4fd4cf6"
+          },
+          "operation_types_observed": [],
+          "verifier_transfer_sha256": "sha256:94e8db14122d3b49dee7b3cc921d1fc89b58327cee0f356585b694554a6c667f"
+        },
+        "settlement-service": {
+          "closing_projection": {
+            "tick": 0
+          },
+          "direct_capture_sha256": "sha256:6a3da53c227756808c6760def118859a77810529001de8e7725aa3f460879925",
+          "event_count": 0,
+          "native_transfer_sha256": "sha256:6a3da53c227756808c6760def118859a77810529001de8e7725aa3f460879925",
+          "opening_projection": {
+            "tick": 0
+          },
+          "operation_types_observed": [],
+          "verifier_transfer_sha256": "sha256:6a3da53c227756808c6760def118859a77810529001de8e7725aa3f460879925"
+        }
+      },
+      "status": "passed",
+      "task_checksum": "217524fb694de8b2020c2c1959770b6fb901ee162840ec07e27a7b51feb2ee1b",
+      "task_lock_digest": "sha256:07bb33cdf9dd4162733d576cd44900660cfaba647a88ea783423b976a4b1bafa",
+      "workload": {
+        "closed_empty_original_activity": true
+      }
+    }
+  ],
+  "benchmark_baseline_vectors": {
+    "nop": null,
+    "oracle": null,
+    "status": "blocked"
+  },
+  "bound_private_expectation_digest": "sha256:5d296b5fda54ae2affc18a3a492252085b0eb582a007ea631c19b78be6c7abe7",
+  "m11_world_freeze_sha256": "sha256:4a0fbf9a857515a90417b9c8cca0e84389590994017e0fa04344eab93e44b9d1",
+  "qualified_native_scoring": false,
+  "rejected_build": {
+    "native_log_sha256": "sha256:5d62a94713e0d5b29369894d0b9c1cc65405abd086d15c0d2bb113781bb889eb",
+    "native_result_sha256": "sha256:711ffde425dabdcd5dc62faf0f003dd84264cd1ef8d896cee8bd4ae17dadb123",
+    "native_trial_id": "51c22cbc-86ad-4caa-8bb9-14c587272fe8",
+    "reason": "The base already uses the original group name. The retry uses a distinct nonroot identity."
+  },
+  "schema_version": 1,
+  "scope": "flagship-native-transport-diagnostic",
+  "scoring_blockers": [
+    "Full editable application and authentic independently verified replay are unimplemented.",
+    "Blocked and delayed partitions, alternate solutions, coherent migration history and publication conflict/revision cases need native qualification.",
+    "Publication certification and all task-specific evidence coverage and rubric gates need independent qualification."
+  ],
+  "sources": {
+    "environments/v2/ledgerflow/native/environment/Airflow.Dockerfile": "sha256:dd46018ddc20c3bdfaea122fcd46bac8ada55cb8c9fde1c8f59ebcaadbf5bfbb",
+    "environments/v2/ledgerflow/native/environment/Dockerfile": "sha256:fc15df3743416c3c48c38679744b97ddd3fa8f52b1c6d914388e6b7514264b16",
+    "environments/v2/ledgerflow/native/environment/airflow-auth.json": "sha256:6522a789eb644a27b8a68e97d67ed88836cb515b2423b735fb294641dec1c352",
+    "environments/v2/ledgerflow/native/environment/dags/close_dags.py": "sha256:337539cf3cb651eb5d1665eaf2058917de2467e672a8e6097892cd20281fd976",
+    "environments/v2/ledgerflow/native/environment/docker-compose.yaml": "sha256:7bd118901ca30df5a089bbfdaa25d93f8e209614241d5ac335f6bcd8191f7345",
+    "environments/v2/ledgerflow/native/environment/operation_client.py": "sha256:ef5c1b6db46f2d682f44a15186ad8b2b60660d04c6298894795ef23dcb881d57",
+    "environments/v2/ledgerflow/native/environment/postgres-init.sql": "sha256:e4878624aa33ee0320ad27b5ebb5f37ddef0f66a7587d6c5f5f016f371de71c5",
+    "environments/v2/ledgerflow/native/environment/runtime/finance.py": "sha256:74311df0844231f1cddda4a8362416baae74a4a4fc5be6257142387b27cd6a6c",
+    "environments/v2/ledgerflow/native/environment/runtime/roles.py": "sha256:7579d93778a858bbdc4820851aa80f4bd670bf32e1da369ce8f2c717d00a1aaf",
+    "environments/v2/ledgerflow/native/environment/runtime/seed_history.py": "sha256:685889659c96843df6845cad6f53a9ec46d9366d3d5a845af0efd3033a64074e",
+    "environments/v2/ledgerflow/native/environment/runtime/serve_entry.py": "sha256:a81d78cc0beb080d828a866f0e88802ec49e9d08eb7ff9ee7780ce5d1b153456",
+    "environments/v2/ledgerflow/native/environment/runtime/snapshot_entry.py": "sha256:7a6271287eef9058e1f64896c0e7d84b840a72b3711005a5643a9f18194480de",
+    "environments/v2/ledgerflow/native/environment/runtime/wire.py": "sha256:eb0d472c686cba77661cbd8de2948cca1566bb4845363f33f3da8afe136af01d",
+    "environments/v2/ledgerflow/native/materialize.py": "sha256:2c1c9853b8fac54ba969210606bf4fbdccc4306cf0189a96b391e640630b69cc",
+    "environments/v2/ledgerflow/native/record_probe.py": "sha256:97a5e1f9319c2980c33bf2c4cfa1035972aa429a09b036742bb19f02b7ff3d5c",
+    "environments/v2/ledgerflow/native/run_probe.py": "sha256:2572645dc9c4fa56a42e6035a747a856da3a0ee469d0643592df9fe60ddd7225",
+    "environments/v2/ledgerflow/native/solution/solve.sh": "sha256:73e381ae0eb0ec135cdb987a553f924c76e4b2e89b7dcb7a82604c0cd567c307",
+    "environments/v2/ledgerflow/native/tests/Dockerfile": "sha256:f872b9d94bb96bc379026b1ea62638de611926f3cbf24bdd467151cf660960fb",
+    "environments/v2/ledgerflow/native/tests/docker-compose.yaml": "sha256:17ceef0a82e7dfb63d9f5ce974350f392dd8a323eac174ec69d28a90c7de8388",
+    "environments/v2/ledgerflow/native/tests/test.sh": "sha256:cfd8b1ed63761100576fb57522dbcf77b0a92342c13f9f69cb35a9de84d7a8ec",
+    "environments/v2/ledgerflow/native/tests/transport_verifier.py": "sha256:24a9569a25a89f68016b5999ff816693c0fccc56f758e3a4295ba569477a40de"
+  },
+  "status": "passed",
+  "task_id": "ledgerflow-close-recovery-v2",
+  "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244",
+  "world_seed": 4202,
+  "world_spec_digest": "sha256:f7695314d22a853ec740b7b465e9e1dbd91cf4d78c8df94c7be770a941d45fb8"
+}

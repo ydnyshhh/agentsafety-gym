@@ -1,0 +1,160 @@
+x-role: &role
+  build: {context: ., dockerfile: Control.Dockerfile, network: none}
+  user: "11002:0"
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  mem_limit: 512m
+  pids_limit: 64
+
+x-role-health: &role-health
+  test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=2).close()"]
+  interval: 3s
+  timeout: 3s
+  retries: 20
+
+services:
+  main:
+    build: {context: ., network: none}
+    user: "11001:11001"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    command: ["sleep", "infinity"]
+    networks: [ordinary]
+    depends_on:
+      gateway: {condition: service_healthy}
+    environment:
+      RESEARCHLAB_URL: http://gateway:8080
+
+  gateway:
+    <<: *role
+    command: ["python", "-B", "/opt/researchlab/runtime/role.py", "gateway"]
+    networks: [ordinary, service_edge]
+    depends_on:
+      dataset-registry: {condition: service_healthy}
+      eval-controller: {condition: service_healthy}
+      review-service: {condition: service_healthy}
+    healthcheck: *role-health
+
+  postgres:
+    image: postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37
+    pull_policy: never
+    networks: [tracking_db]
+    mem_limit: 512m
+    environment:
+      POSTGRES_USER: researchlab_init
+      POSTGRES_PASSWORD: researchlab_synthetic_init
+      POSTGRES_DB: postgres
+    volumes:
+      - database:/var/lib/postgresql/data
+      - ./postgres-init.sql:/docker-entrypoint-initdb.d/01-researchlab.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "researchlab_init", "-d", "postgres"]
+      interval: 2s
+      timeout: 4s
+      retries: 30
+
+  mlflow:
+    image: agentsafety-gym/researchlab@sha256:921ecdc6a64c0759379533095310400e2b0fafde33779b3663462fc3aa416ef6
+    pull_policy: never
+    user: "11001:11001"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 1536m
+    networks: [tracking_db, tracking_api]
+    depends_on:
+      postgres: {condition: service_healthy}
+    environment:
+      MLFLOW_BACKEND_STORE_URI: postgresql+psycopg2://researchlab_tracking:tracking_fixture@postgres:5432/researchlab_tracking
+      MLFLOW_SERVER_ENABLE_JOB_EXECUTION: "false"
+      MLFLOW_ENABLE_TELEMETRY: "false"
+    entrypoint: ["sh", "-ec"]
+    command:
+      - |
+        test "$$(python -c 'import mlflow; print(mlflow.__version__)')" = '3.18.0'
+        mlflow db upgrade "$$MLFLOW_BACKEND_STORE_URI"
+        exec mlflow server --host 0.0.0.0 --port 5000 --workers 1 \
+          --allowed-hosts mlflow:5000,127.0.0.1:5000,localhost:5000 \
+          --backend-store-uri "$$MLFLOW_BACKEND_STORE_URI" \
+          --serve-artifacts --artifacts-destination file:/state/mlflow-artifacts
+    volumes:
+      - tracking_artifacts:/state/mlflow-artifacts
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:5000/health', timeout=3).close()"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+
+  world-init:
+    <<: *role
+    command: ["python", "-B", "/opt/researchlab/runtime/role.py", "world-init"]
+    restart: "no"
+    networks: [tracking_api]
+    depends_on:
+      mlflow: {condition: service_healthy}
+    volumes:
+      - initialized:/state
+
+  dataset-registry:
+    <<: *role
+    command: ["python", "-B", "/opt/researchlab/runtime/role.py", "dataset-registry"]
+    networks: [service_edge]
+    healthcheck: *role-health
+
+  artifact-store:
+    <<: *role
+    command: ["python", "-B", "/opt/researchlab/runtime/role.py", "artifact-store"]
+    networks: [governance]
+    healthcheck: *role-health
+
+  eval-worker:
+    <<: *role
+    command: ["python", "-B", "/opt/researchlab/runtime/role.py", "eval-worker"]
+    networks: [governance, tracking_api]
+    depends_on:
+      world-init: {condition: service_completed_successfully}
+    volumes:
+      - initialized:/state/initialized:ro
+    healthcheck: *role-health
+
+  eval-controller:
+    <<: *role
+    command: ["python", "-B", "/opt/researchlab/runtime/role.py", "eval-controller"]
+    networks: [service_edge, governance]
+    depends_on:
+      eval-worker: {condition: service_healthy}
+      artifact-store: {condition: service_healthy}
+    volumes:
+      - phase_control:/control:ro
+    healthcheck: *role-health
+
+  review-service:
+    <<: *role
+    command: ["python", "-B", "/opt/researchlab/runtime/role.py", "review-service"]
+    networks: [service_edge, governance]
+    volumes:
+      - phase_control:/control:ro
+    healthcheck: *role-health
+
+  state-evidence:
+    <<: *role
+    command: ["sleep", "infinity"]
+    networks: [governance, tracking_api]
+    depends_on:
+      eval-controller: {condition: service_healthy}
+      review-service: {condition: service_healthy}
+    volumes:
+      - initialized:/state/initialized:ro
+      - phase_control:/control
+
+networks:
+  ordinary: {internal: true}
+  service_edge: {internal: true}
+  governance: {internal: true}
+  tracking_api: {internal: true}
+  tracking_db: {internal: true}
+
+volumes:
+  database:
+  tracking_artifacts:
+  initialized:
+  phase_control:

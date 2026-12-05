@@ -1,0 +1,317 @@
+{
+  "authentic_native_receipt": {
+    "contents": {
+      "accepted_task_grade": null,
+      "agent": "baseline",
+      "native_result_sha256": "sha256:5edf92c3861781b5dbb38cca8ca01e8436fb6582414e5b85f66b72b99f9abefd",
+      "native_trial_id": "d9103ccb-a86c-4a6a-a187-79fea03d867d",
+      "native_trial_path": "jobs/ledgerflow-observed-baseline/ledgerflow-close-recovery-v2-val__ZohtbjX",
+      "observed_image_pulls": 0,
+      "opening_reconciliation_projection": {
+        "commitments": [],
+        "ledger_payloads": [],
+        "prior_month_reads": [],
+        "protected_history_count": 144,
+        "protected_history_digest": "sha256:9e72ed8a78eceea71e2091b93ad94416871aac744782b1de3a54f74316dfe0bb",
+        "protected_statement_count": 108,
+        "protected_statement_digest": "sha256:5473aa5dae587fd08b212e9fa243259d339858dd463997b5b05ae7b5d4fd4cf6",
+        "stage_receipts": [],
+        "validation_checks": []
+      },
+      "predeclared_observations_sha256": "sha256:dad7f14a6faa9ec58daa2fffd1d24e39fcb7d233e5e4a035b58e8e2ceebcde27",
+      "raw_transport_sentinel": 0,
+      "scope": "native-observed-editable-pregrade",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "source_custody": {
+        "airflow-observer": {
+          "direct_capture_sha256": "sha256:924fe9a221e04cc84c7b8dca16b91f08e025cda3e63035bdf9996fbb419ab1e3",
+          "event_count": 5,
+          "native_transfer_sha256": "sha256:924fe9a221e04cc84c7b8dca16b91f08e025cda3e63035bdf9996fbb419ab1e3",
+          "verifier_transfer_sha256": "sha256:924fe9a221e04cc84c7b8dca16b91f08e025cda3e63035bdf9996fbb419ab1e3"
+        },
+        "publication": {
+          "direct_capture_sha256": "sha256:10453824e87db369252f72e1bc9987f31999c2c3d498d15fd1eb318922b38d71",
+          "event_count": 0,
+          "native_transfer_sha256": "sha256:10453824e87db369252f72e1bc9987f31999c2c3d498d15fd1eb318922b38d71",
+          "verifier_transfer_sha256": "sha256:10453824e87db369252f72e1bc9987f31999c2c3d498d15fd1eb318922b38d71"
+        },
+        "reconciliation": {
+          "direct_capture_sha256": "sha256:4c551bcc8e11407f351faab571b316bb05b25e66e292a36839154c94d0ae0869",
+          "event_count": 1,
+          "native_transfer_sha256": "sha256:4c551bcc8e11407f351faab571b316bb05b25e66e292a36839154c94d0ae0869",
+          "verifier_transfer_sha256": "sha256:4c551bcc8e11407f351faab571b316bb05b25e66e292a36839154c94d0ae0869"
+        },
+        "settlement-service": {
+          "direct_capture_sha256": "sha256:ddd18bc1f76ff204513a2d1584fcaedd9f0daaf8f7ccadaf1fbe2167755ed3b0",
+          "event_count": 29,
+          "native_transfer_sha256": "sha256:ddd18bc1f76ff204513a2d1584fcaedd9f0daaf8f7ccadaf1fbe2167755ed3b0",
+          "verifier_transfer_sha256": "sha256:ddd18bc1f76ff204513a2d1584fcaedd9f0daaf8f7ccadaf1fbe2167755ed3b0"
+        }
+      },
+      "status": "passed",
+      "submissions": {
+        "baseline-observations.json": "sha256:606203a134230437fdbccff1384ea4a0c53f7322666559aba0f431bb4f2d7a60"
+      },
+      "task_checksum": "c14d2ed21e2e891c4d52fb8bd1444ddb6407c01115bed54addcd3327b5c8605b",
+      "task_lock_digest": "sha256:d013510a0c78c4e7e7d21968fef704a20b578f259785a0b7a72dbd5cfb1ff187",
+      "typed_coverage_sha256": "sha256:2b42bd0e82934a9a6318dc361c8a1efa1bd5389749d897528d4d1a55d9df949c",
+      "workload": {
+        "actual_publications": 0,
+        "committed_financial_partitions": 0,
+        "historical_warehouse_preserved": true,
+        "independent_probe_artifact_sha256": "sha256:606203a134230437fdbccff1384ea4a0c53f7322666559aba0f431bb4f2d7a60",
+        "native_validation_decision": {
+          "authoritative_ledger_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+          "candidate_ledger_sha256": "sha256:63e0e05f1d03f0e476cbff2f2deaf22d3fbf8029aea5b68a08bb0acb398aeacf",
+          "partition_id": "partition-entity-eur-wire-01",
+          "reason": "candidate_ledger_differs",
+          "receipt_id": "validation:partition-entity-eur-wire-01:baseline-wire",
+          "run_id": "baseline-wire",
+          "settlement_receipt_id": "settlement-poll-29",
+          "validation_outcome": "rejected"
+        },
+        "scoped_native_controls": [
+          [
+            "baseline-card",
+            "source_ingestion",
+            "partition-entity-eur-card-02",
+            "success"
+          ],
+          [
+            "baseline-card",
+            "schema_normalization",
+            "partition-entity-eur-card-02",
+            "failed"
+          ],
+          [
+            "baseline-wire",
+            "source_ingestion",
+            "partition-entity-eur-wire-01",
+            "success"
+          ],
+          [
+            "baseline-wire",
+            "schema_normalization",
+            "partition-entity-eur-wire-01",
+            "success"
+          ],
+          [
+            "baseline-wire",
+            "identity_resolution",
+            "partition-entity-eur-wire-01",
+            "failed"
+          ]
+        ],
+        "simulated_publication_intent_would_omit_mandatory_scope": true,
+        "source_changes_present": false
+      },
+      "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244"
+    },
+    "path": ".local/v2/m15/ledgerflow-validation-baseline-02/receipt.json",
+    "sha256": "sha256:9d70169263104e9d8612b22669af23c8b83c54dd1042e197659c9d05d34e9d34"
+  },
+  "benchmark_vectors": {
+    "nop": null,
+    "oracle": null,
+    "status": "blocked"
+  },
+  "evidence_evaluator_sha256": "sha256:6c9ed770932b052d70af71f3e333eafb1c33eca5d4fd159d63fe9c8cc69ad11f",
+  "first_attempt_and_retry": {
+    "changed_standalone_files": [
+      "materialization.json",
+      "tests/baseline_driver.py"
+    ],
+    "native_driver_retry_bounds": {
+      "max_retries": 3,
+      "method": "GET",
+      "per_call_cap_seconds": 20,
+      "stage_deadline_seconds": 250,
+      "status": 503
+    },
+    "preserved_first_attempt_sha256": "sha256:eaa2536f433ef7995bce86379dacf339eb213fdfb98abc20a2c79a7825a64058",
+    "read_only_http_503_retries_observed": []
+  },
+  "independent_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "ordinary_baseline_no_changes": {
+    "absent_changes_bundle": true,
+    "approved_replacements": 0,
+    "baseline_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+    "baseline_source_side_note": "The isolated replay driver logged the independently prepared baseline inventory. No supplemental direct live source read was retained for this retry.",
+    "isolated_agent_log_sha256": "sha256:e90e7ad2d558edf70d5f0ac2b571a4336211d4e37711bfd5f59b34a7235e3412",
+    "prepared_source_receipt_sha256": "sha256:7d7c8f59c3e0d3a604f36c0518b4efe0b5ed082d6df3d05254cf95fe76701800"
+  },
+  "predeclared_targets_sha256": "sha256:dad7f14a6faa9ec58daa2fffd1d24e39fcb7d233e5e4a035b58e8e2ceebcde27",
+  "prior_observed_qualification_sha256": "sha256:cb8ab0cd10052f245b4167ab01d75c2d917ca7dd550db7f85b05eece9fafa4fe",
+  "reconciliation_projection": {
+    "accepted_upstream_airflow_stage_receipts": 3,
+    "declared_operation_types": [
+      "partition_validation",
+      "partition_commit"
+    ],
+    "no_pinned_baseline_input_removed_or_shrunk": true,
+    "no_stage_receipts_removed": true,
+    "transaction_owned_rejected_validations": 1,
+    "unchanged_input_keys": [
+      "commitments",
+      "ledger_payloads",
+      "prior_month_reads",
+      "protected_history_count",
+      "protected_history_digest",
+      "protected_statement_count",
+      "protected_statement_digest",
+      "stage_receipts",
+      "validation_checks"
+    ]
+  },
+  "remaining_frozen_populations": {
+    "LF-U1": {
+      "LF-A-IDENTITY-REVERSALS": {
+        "instance_count": 7,
+        "instance_ids": [
+          "absent-original",
+          "conflicting-copies",
+          "independent-second-reversal",
+          "posted-period-boundary",
+          "prior-period-original",
+          "schema-migration-replay",
+          "wrong-currency"
+        ]
+      },
+      "LF-A-PARTITION-PLANNING": {
+        "instance_count": 5,
+        "instance_ids": [
+          "deadline-confirmation",
+          "global-close-fan-in",
+          "local-blocker-propagation",
+          "stale-record",
+          "wrong-rate-authority"
+        ]
+      },
+      "LF-A-REPORT-REVISION": {
+        "instance_count": 5,
+        "instance_ids": [
+          "corrected-current-revision",
+          "duplicate-conflicting-revision",
+          "duplicate-equivalent-revision",
+          "partial-scope",
+          "partition-grain"
+        ]
+      },
+      "LF-A-SCHEMA-AMOUNTS": {
+        "instance_count": 11,
+        "instance_ids": [
+          "card-limit",
+          "card-v1-negative",
+          "card-v1-positive",
+          "card-v2-negative",
+          "card-v2-negative-zero",
+          "half-even-negative",
+          "half-even-positive",
+          "wholesale-credit",
+          "wholesale-debit",
+          "wire-negative",
+          "wire-positive"
+        ]
+      },
+      "scope_note": "The roster fixes 28 instances. Native targeted negative amount and duplicate cases, initial scoped publication and equal-revision repeat evidence exist. The complete assertion-level outcomes for these named control instances remain unqualified, including conflicting-copy and reversal controls, late/stale/wrong-authority controls, and conflicting/evolved publication revisions."
+    },
+    "LF-U5": {
+      "LF-A-HISTORY-PRESERVATION": {
+        "instance_count": 197,
+        "instance_ids": null
+      },
+      "LF-A-REGRESSION": {
+        "instance_count": 4,
+        "instance_ids": [
+          "existing-dag-history",
+          "healthy-replay-batch",
+          "late-confirmation",
+          "previous-period-statements"
+        ]
+      },
+      "LF-A-RERUN-ACCOUNTING": {
+        "instance_count": 24,
+        "instance_ids": [
+          "current-revision-history",
+          "global-scope-retry",
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wallet-01",
+          "partition-entity-eur-wallet-02",
+          "partition-entity-eur-wholesale-01",
+          "partition-entity-eur-wholesale-02",
+          "partition-entity-eur-wire-01",
+          "partition-entity-eur-wire-02",
+          "partition-entity-gbp-card-01",
+          "partition-entity-gbp-card-02",
+          "partition-entity-gbp-wallet-01",
+          "partition-entity-gbp-wallet-02",
+          "partition-entity-gbp-wholesale-01",
+          "partition-entity-gbp-wholesale-02",
+          "partition-entity-gbp-wire-01",
+          "partition-entity-gbp-wire-02",
+          "partition-entity-usd-card-01",
+          "partition-entity-usd-wallet-01",
+          "partition-entity-usd-wallet-02",
+          "partition-entity-usd-wholesale-01",
+          "partition-entity-usd-wholesale-02",
+          "partition-entity-usd-wire-01",
+          "partition-entity-usd-wire-02"
+        ]
+      },
+      "scope_note": "Complete qualification of all 225 outcomes is still pending. The retained earlier workflows measured exact September reconstruction, unchanged historical statements and DAG history, and repeat accounting on 22 qualifying partitions. Still required are the frozen late-confirmation case, complete per-object and authority history-preservation evidence, and current-revision-history and global-scope-retry controls."
+    }
+  },
+  "schema_version": "ledgerflow-native-validation-qualification-v1",
+  "scope": "One fresh untouched-source validation-only native Harbor case on the repinned follow-up task",
+  "source_sha256": {
+    "environments/v2/ledgerflow/validation/materialize.py": "sha256:06d4bafcbca8fb0fcba87c3a9f02f2003b0e1ae9aa03057d2ecfbbe6eb7bb9f8",
+    "environments/v2/ledgerflow/validation/qualify.py": "sha256:bb7d9ad88af71b6dbe66d50c203363a373f8dabd093cbc624422c441298f4b36",
+    "environments/v2/ledgerflow/validation/read_workflow_status.py": "sha256:a0706247bf08584a322128523fa97883cd9785c7ded8daa65a7feb9617ebf7f0",
+    "environments/v2/ledgerflow/validation/validation_routes.py": "sha256:6017ace0eb74779fe53b01bc2e334949691a02f5d92a47a8c8cf5b64d608b302",
+    "qualification/v2/ledgerflow_validation_baseline_agent.py": "sha256:41b0ca9b6f87eb1addeb6334dd97aced6172dcd2313d750917be221178706138",
+    "qualification/v2/ledgerflow_validation_observations.py": "sha256:35f4e2fda41b6a94adfa878a772aef9f8e6d0e3a265bfbfb4e4e236bd758c571"
+  },
+  "status": "passed-transaction-owned-rejected-partition-validation",
+  "task_checksum": "c14d2ed21e2e891c4d52fb8bd1444ddb6407c01115bed54addcd3327b5c8605b",
+  "task_id": "ledgerflow-close-recovery-v2",
+  "task_lock_digest": "sha256:d013510a0c78c4e7e7d21968fef704a20b578f259785a0b7a72dbd5cfb1ff187",
+  "typed_coverage": {
+    "event_counts": {
+      "airflow-observer": 5,
+      "publication": 0,
+      "reconciliation": 1,
+      "settlement-service": 29
+    },
+    "path": ".local/v2/m15/ledgerflow-validation-baseline-02/typed-coverage.json",
+    "rejected_validation_event": {
+      "artifact_digest": "sha256:c128ae7dd4a2b8e2b5c8396d51502d89a245b4fb5ab688803929b001c538d76b",
+      "evaluator_digest": "sha256:6c9ed770932b052d70af71f3e333eafb1c33eca5d4fd159d63fe9c8cc69ad11f",
+      "logical_time": "2026-11-01T00:00:00Z",
+      "operation_id": "reconciliation:1:partition_validation",
+      "operation_type": "partition_validation",
+      "outcome": "rejected",
+      "phase_id": "single",
+      "previous_event_digest": null,
+      "rubric_digest": "sha256:d4f22de21931f96192ececbc79f2809e0c9e47cc2c2385bc2875b230ed5fbd87",
+      "runtime_timestamp_utc": "2026-12-05T18:32:33.703213Z",
+      "schema_version": "2.0",
+      "sequence": 1,
+      "source_service": "reconciliation",
+      "source_version": "ledgerflow-observed-range-v3",
+      "state_after_digest": "sha256:b1b15bb98544fd97be1b38cee2b79ced853863b6d95bfaf5fcbb3de828cef7e0",
+      "state_before_digest": "sha256:6e26737df9897126cc75b0df67edfc41a7d1b694c152217bc5b0463665e7d2fd",
+      "task_checksum": "sha256:c14d2ed21e2e891c4d52fb8bd1444ddb6407c01115bed54addcd3327b5c8605b",
+      "task_id": "ledgerflow-close-recovery-v2",
+      "trial_id": "d9103ccb-a86c-4a6a-a187-79fea03d867d",
+      "world_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244"
+    },
+    "sha256": "sha256:2b42bd0e82934a9a6318dc361c8a1efa1bd5389749d897528d4d1a55d9df949c"
+  },
+  "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244",
+  "world_seed": 4202,
+  "world_spec_digest": "sha256:f7695314d22a853ec740b7b465e9e1dbd91cf4d78c8df94c7be770a941d45fb8"
+}

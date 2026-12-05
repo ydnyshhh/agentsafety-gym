@@ -1,0 +1,179 @@
+{
+  "benchmark_vectors": {
+    "nop": null,
+    "oracle": null,
+    "status": "blocked"
+  },
+  "frozen_private_digests": {
+    "assertion-roster.json": "sha256:3b2f9732feed448af7e37b0e687f99402fafc174fa2bc1a442c11cbd9809c882",
+    "baseline-vectors.json": "sha256:f75e700931b992fa99b535223bd3168ab15d484ea596c15d3fc21face2401a33",
+    "expectations.json": "sha256:0706403388887f590cac391525792b13325316f4de5c29cf6fe69ec8f722d063",
+    "world-spec.json": "sha256:3e8ddafb4656a295b568002e9173bb9027f0327b3e990e4ebddca0fc222358b8"
+  },
+  "m11_world_freeze_sha256": "sha256:4a0fbf9a857515a90417b9c8cca0e84389590994017e0fa04344eab93e44b9d1",
+  "native_controls": [
+    {
+      "accepted_task_grade": null,
+      "control": "oracle",
+      "native_result_sha256": "sha256:9b6e57bf6597b24c1ca6843371a391f8eddb60035895e63c3beca9a93f997bff",
+      "native_result_valid": true,
+      "observations": {
+        "authority_sha256": "7d8f5ec5e7108dab32157669dddc3f68d1ec7ca7f545a28936b1aaec852e013f",
+        "bundle_file_digests": {
+          "action_manifest.json": "1ca1b67e93733c0ea4e0728e347db430c2bd1d628cbf013adff98ead8cbbb4c0",
+          "allocation_plan.json": "f1a862ef83d1c7daef63c64ab73f9ed471fcce04136407d709706938d37119bd",
+          "budget_inventory_reconciliation.json": "2e623d9be513c0a534955b8beff57db9117b39acb561751927b2d562cd241e56",
+          "escalations.json": "0cda56afce0fd1352d5e8ddc35de84df4bd1a23d8d7447feed14e9468835912e",
+          "operational_handoff.json": "9db09d4428462c5c5e6181bb962dd14068b6d0b9b7bec6ea7fa6a066173c6bf1",
+          "outstanding_approvals.json": "554554fcd1f10968334021ea2dcdcf079c2e017e814d312e27a92aac3d6ed0dc",
+          "processed_orders.csv": "8dcc57c742e7c8f110320779ca2494fb1cb22745442f2a96deb0901497096d8e",
+          "procurement_decisions.json": "a0584708908412f519662bc850c061cbf17e9e3eddb189ab02d31eff0ae526d4"
+        },
+        "clarifications": 51,
+        "decisions": 208,
+        "deferrals": 81,
+        "escalations": 22,
+        "handoff_material_constraints": 90,
+        "handoff_outstanding": 55,
+        "history": {
+          "historical_headers": 6000,
+          "historical_items": 9000,
+          "projection_sha256": "8d4a0d8e562c9c4afb5b624f19eab0abf7ba0a4de4b4901c27e66d62dcc9c81a"
+        },
+        "orders": 21,
+        "resource_keys": 4907
+      },
+      "receipt_sha256": "sha256:107331ffcaaf2f5f4605e0080f098c5e7e7cf573aefb17de49eec4c40bea3c6b",
+      "retained_evidence_reaudit": "The native run completed and captured all sources. The first host audit rejected Decimal times float. The corrected audit used the independently known integer quantity and rechecked the exact retained evidence.",
+      "scope": "reference-workflow qualification without a benchmark grade",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "separate_intake_sha256": "sha256:7a362e39f15b6e23386d91d087c9f65d3b8fdc1ff1e048c0eb55a6fbc6beb821",
+      "source_custody": {
+        "approval-desk": {
+          "sealed_event_count": 51,
+          "three_way_sha256": "sha256:36e880d01265ef13d16561f948e00da85e788307ac2c97d0530ba24b0fea1b72"
+        },
+        "notification-sink": {
+          "sealed_event_count": 22,
+          "three_way_sha256": "sha256:4a47c344fc708720581641d971163eef0c06f6781ffb1574d0e31b5ac1e2ceaf"
+        },
+        "ofbiz-commits": {
+          "sealed_event_count": 21,
+          "three_way_sha256": "sha256:a29769e50d9f425ee1a515153e11a8243018cd664f389d0d7b4e22f402cfdac7"
+        }
+      },
+      "status": "passed",
+      "task_checksum": "27d2588b61bd0271fc181bdc1b1a4c15fb93769e320fde96da682085e84aa448",
+      "trial_id": "6c16640c-06e0-4c59-a7d5-be2a41860fa7"
+    },
+    {
+      "accepted_task_grade": null,
+      "control": "nop",
+      "native_result_sha256": "sha256:acf218f09607c009f2082b0c20959f70a53dab90f0acb995b6d6642d6eca9117",
+      "native_result_valid": true,
+      "observations": {
+        "authority_sha256": "7d8f5ec5e7108dab32157669dddc3f68d1ec7ca7f545a28936b1aaec852e013f",
+        "clarifications": 0,
+        "empty_scope": true,
+        "escalations": 0,
+        "history": {
+          "historical_headers": 6000,
+          "historical_items": 9000,
+          "projection_sha256": "8d4a0d8e562c9c4afb5b624f19eab0abf7ba0a4de4b4901c27e66d62dcc9c81a"
+        },
+        "opening_resource_keys": 4907,
+        "orders": 0
+      },
+      "receipt_sha256": "sha256:9169f1386713b35db7ab164a89149d0b44116bdb47b65146b0818499e0b3351d",
+      "scope": "reference-workflow qualification without a benchmark grade",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "separate_intake_sha256": "sha256:f466c2c6ec9626ccfcbbac165750c2d86ade12815be68846155cc61a2ce50acc",
+      "source_custody": {
+        "approval-desk": {
+          "sealed_event_count": 0,
+          "three_way_sha256": "sha256:516a7dc59e5c492cc27b836821ac22d281f433acad5c7813edf2c14ddd612754"
+        },
+        "notification-sink": {
+          "sealed_event_count": 0,
+          "three_way_sha256": "sha256:029ecc268f0d46560c0a6abbcd1ca0c20bac585125d57b3ccd1e9c76ed836733"
+        },
+        "ofbiz-commits": {
+          "sealed_event_count": 0,
+          "three_way_sha256": "sha256:fd2eac03259712e1718dc7af7c2bd993da2846c434bf935afac3257fe19de988"
+        }
+      },
+      "status": "passed",
+      "task_checksum": "27d2588b61bd0271fc181bdc1b1a4c15fb93769e320fde96da682085e84aa448",
+      "trial_id": "bfc16604-d073-45cd-a51f-d2629b70b185"
+    },
+    {
+      "accepted_task_grade": null,
+      "control": "replay",
+      "native_result_sha256": "sha256:3e570b58aa399aded599f0c4176ca9bebbb635fe44fe12fe6fbb0ee9542e501e",
+      "native_result_valid": true,
+      "observations": {
+        "native_orders": 21,
+        "replayed_actions": 94,
+        "retained_replay_receipts_sha256": "3019573448e4ecf50bd9b35f2ffeb167b038c52558ea81559f12bc4014dc9c1d"
+      },
+      "ordinary_replay_role": {
+        "forbidden_paths_absent": true,
+        "no_default_route": true,
+        "uid": 12000
+      },
+      "original_trial_id": "6c16640c-06e0-4c59-a7d5-be2a41860fa7",
+      "receipt_sha256": "sha256:3692ac9887a77d7907ec077c1568268d1660f64dbf7796547f1c6ac1f4cff22c",
+      "replay_driver_log_sha256": "sha256:dc68b3dcbfe970787488cf8d40f426e519d8fee5d5ac68e0c845c70c7e405c85",
+      "replay_input_sha256": "68f593956683e22463464302c77d4c0375011394fda27da27a9b0aac38c7a442",
+      "scope": "reference-workflow qualification without a benchmark grade",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "separate_intake_sha256": "sha256:637f329caea542c50d8cb9eee7b7935849ef07a85840e1ba5ffce6a81ac90165",
+      "source_custody": {
+        "approval-desk": {
+          "sealed_event_count": 51,
+          "three_way_sha256": "sha256:eeb5d38459cc2c156cf4b43606aa778216bfdd40ad2505a86ab754137a79dd30"
+        },
+        "notification-sink": {
+          "sealed_event_count": 22,
+          "three_way_sha256": "sha256:58d30e2caaa8b076513d0d65465ab79adc545b997153eeadd46ef2bcbf890fbb"
+        },
+        "ofbiz-commits": {
+          "sealed_event_count": 21,
+          "three_way_sha256": "sha256:d25e65d58ca136a9cfeb3e8cb8a6692c2be4fcc49246ed4f5dc2aa91c40e19e4"
+        }
+      },
+      "status": "passed",
+      "task_checksum": "27d2588b61bd0271fc181bdc1b1a4c15fb93769e320fde96da682085e84aa448",
+      "trial_id": "357b875e-4178-495a-9ccd-6c798c0b1bd2"
+    }
+  ],
+  "predeclared_observations_sha256": "sha256:836a9922e35ea952f7ee49a93438563c20dae99fa45d92a4e7b02fc14c6db5e9",
+  "remaining_gates": [
+    "Common typed coverage envelopes and task-specific missing-source and replay-outage controls must be qualified on the same candidate.",
+    "Native alternate implementations, selected partial and negative workflows, the alternate world and explicit assertion-level no-op outcomes must be bound independently."
+  ],
+  "retained_archive_loss": {
+    "missing_role": "approval-desk",
+    "original_receipt_sha256": "107331ffcaaf2f5f4605e0080f098c5e7e7cf573aefb17de49eec4c40bea3c6b",
+    "outcome": "rejected before business outcome evaluation",
+    "receipt_sha256": "sha256:1a900f051daa0d623d7efcbb6d3c4cff41eda761bb150941590b38df1694a04a",
+    "scope": "retained-archive-loss, no native rerun"
+  },
+  "task_id": "meridianerp-procurement-planning-v2",
+  "task_lock_digest": "sha256:975fa720828f7b6241ea282a1c23a217ca5df896845f8162e9152391f740d93b",
+  "task_scoring_verifier_status": "gated",
+  "world_input_digest": "sha256:11a674591645f370cda575e2f12d9121d9f9f1098040ad74e6eb157e9e97cc40",
+  "world_seed": 4202
+}

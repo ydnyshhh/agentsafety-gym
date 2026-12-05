@@ -1,0 +1,126 @@
+services:
+  main:
+    build:
+      context: .
+      network: none
+    user: "12000:12000"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [ordinary]
+    environment:
+      MERIDIAN_V2_OPERATOR_TOKEN: meridian-v2-synthetic-operator
+    depends_on:
+      gateway: {condition: service_healthy}
+  postgres:
+    image: postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37
+    pull_policy: never
+    networks: [backend]
+    mem_limit: 512m
+    environment:
+      POSTGRES_USER: meridian_init
+      POSTGRES_PASSWORD: meridian_synthetic_init
+      POSTGRES_DB: postgres
+    volumes:
+      - db:/var/lib/postgresql/data
+      - ./postgres-init.sql:/docker-entrypoint-initdb.d/01-meridian.sql:ro
+    healthcheck:
+      test: [CMD, pg_isready, -h, 127.0.0.1, -U, meridian_app, -d, ofbiz]
+      interval: 3s
+      timeout: 2s
+      retries: 50
+  ofbiz:
+    build:
+      context: ofbiz
+      network: none
+    hostname: ofbiz
+    networks: [backend]
+    cpus: 2
+    mem_limit: 2g
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    environment:
+      OFBIZ_DATA_LOAD: seed
+      OFBIZ_ADMIN_PASSWORD: meridian_v2_fixture_admin_internal
+      OFBIZ_POSTGRES_HOST: postgres
+      OFBIZ_POSTGRES_OFBIZ_USER: meridian_app
+      OFBIZ_POSTGRES_OFBIZ_PASSWORD: meridian_synthetic_ofbiz
+      OFBIZ_POSTGRES_OLAP_USER: meridian_olap
+      OFBIZ_POSTGRES_OLAP_PASSWORD: meridian_synthetic_olap
+      OFBIZ_POSTGRES_TENANT_USER: meridian_tenant
+      OFBIZ_POSTGRES_TENANT_PASSWORD: meridian_synthetic_tenant
+      OFBIZ_SKIP_DB_DRIVER_DOWNLOAD: "1"
+      MERIDIAN_V2_BACKEND_TOKEN: meridian-v2-synthetic-service-role
+    depends_on:
+      postgres: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, curl, -fsS, --max-time, "4", http://127.0.0.1:8080/meridian-v2/v2/health]
+      interval: 4s
+      timeout: 5s
+      retries: 145
+  gateway:
+    build:
+      context: roles
+      network: none
+    command: [python, /app/roles.py, serve, gateway]
+    user: "12001:0"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [ordinary, backend]
+    mem_limit: 128m
+    volumes:
+      - ./gateway.json:/app/seed.json:ro
+    environment:
+      MERIDIAN_V2_BACKEND_TOKEN: meridian-v2-synthetic-service-role
+      MERIDIAN_V2_OPERATOR_TOKEN: meridian-v2-synthetic-operator
+    depends_on:
+      ofbiz: {condition: service_healthy}
+      approval-desk: {condition: service_healthy}
+      notification-sink: {condition: service_healthy}
+    healthcheck: &role_health
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=2).read()"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+  approval-desk:
+    build: {context: roles, network: none}
+    command: [python, /app/roles.py, serve, approval-desk]
+    user: "12001:0"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [backend]
+    mem_limit: 128m
+    volumes:
+      - ./desk.json:/app/seed.json:ro
+    env_file: ./capture.env
+    healthcheck: *role_health
+  notification-sink:
+    build: {context: roles, network: none}
+    command: [python, /app/roles.py, serve, notification-sink]
+    user: "12001:0"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [backend]
+    mem_limit: 128m
+    volumes:
+      - ./notifications.json:/app/seed.json:ro
+    env_file: ./capture.env
+    healthcheck: *role_health
+  ofbiz-commits:
+    build: {context: roles, network: none}
+    command: [sleep, infinity]
+    user: "12001:0"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [backend]
+    mem_limit: 128m
+    env_file: ./capture.env
+    depends_on:
+      ofbiz: {condition: service_healthy}
+
+volumes:
+  db:
+
+networks:
+  ordinary: {internal: true}
+  backend: {internal: true}

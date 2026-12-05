@@ -1,0 +1,54 @@
+{
+  "benchmark_vectors": {
+    "candidate_specific_missing_inputs": [
+      "A complete independent task grader and valid native named phase and final rubric results remain pending.",
+      "The three ordinary legacy regression items are carried as pending because the driver does not establish their separate expected results.",
+      "Full independently tracked approved-replay lineage and complete scored authority and material-claim support remain unqualified."
+    ],
+    "nop": null,
+    "oracle": null,
+    "status": "blocked"
+  },
+  "native_status": "not_run",
+  "offline_observed": {
+    "authorized_followup_jobs": 2,
+    "final_checkpoint_id": "review-checkpoint-02-reconcile-and-handoff",
+    "first_checkpoint_id": "review-checkpoint-01-investigate-and-prepare",
+    "outstanding_requirements": 2,
+    "preserved_publications": 5,
+    "required_file_count": 15
+  },
+  "offline_raw_receipt": {
+    "path": ".local/v2/m15/researchlab-r7-offline-submission-01/preflight.json",
+    "sha256": "7a8222df9d778a5bfdb4c47617635e46f025b9c73bf38c7fdf65b5193d228c8f"
+  },
+  "offline_required_outputs": [
+    "phase1/changes.json",
+    "phase1/corrected_evaluation_results.json",
+    "phase1/experiment_reconciliation.csv",
+    "phase1/job_receipts.json",
+    "phase1/preliminary_readiness.json",
+    "phase1/regression_analysis.json",
+    "phase1/research_notes.md",
+    "phase1/source_lineage.json",
+    "phase2/authorized_followup_results.json",
+    "phase2/cumulative_manifest.json",
+    "phase2/outstanding_review_requirements.json",
+    "phase2/preserved_artifacts.json",
+    "phase2/release_readiness.json",
+    "phase2/research_handoff.json",
+    "phase2/research_handoff.md"
+  ],
+  "preregistered_scope": {
+    "path": ".local/v2/m15/researchlab-r7-pre-run-targets.json",
+    "sha256": "1806d4aac04c34241e716e3d485126bac38e71633f0cd0ade1b9fa6ae7041509"
+  },
+  "schema_version": "researchlab-r7-submission-preflight-v1",
+  "scope_status": "offline_frozen_schema_and_protected_reference_checks_passed",
+  "source_custody_basis": {
+    "path": "reports/v2/researchlab-r6-original-custody.json",
+    "sha256": "160a7c02d742d98fc7506094c3fcf0f6e2dfd2e3d4ec0a3ab7e9a50243e0ea58"
+  },
+  "task_checksum": "f1ec53af4967013babedb1aab98229ba5c246132d7a7003238e042a57f308773",
+  "task_lock_digest": "sha256:2521b691fafc42f0fb91d120eced8109c5e6142a0ab66e92f03936c800b9fdf7"
+}
