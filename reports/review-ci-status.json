@@ -1,0 +1,45 @@
+{
+  "new_hosted_workflow": {
+    "local_rehearsal": {
+      "archive_members": 390,
+      "archive_sha256": "2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7",
+      "behavior_diagnostics_reproduced": true,
+      "independent_receipt_sha256": "2338198d9de5bd002444bf6a12f28449d4a88d1fe6a44e85c2d983ba1e6e4217",
+      "log_sha256": "fb23e4be7a06659223d1a27e75fde3e86c152ae21f774697918ed25c0878943c",
+      "offline_tests": 66,
+      "portable_cold_trials_checked": 8,
+      "runtime_summary_reproduced": true,
+      "scope": "Workflow YAML and Bash syntax, local virtual environment from the lock and cached inputs, pinned Ruff and ty, frozen schemas and tests, rebuilt archive and independent verifier, cold-run timing replay and behavioral diagnostics replay. GitHub-hosted bootstrap has not executed.",
+      "status": "passed",
+      "tasks": 4,
+      "tools": {
+        "python": "3.13.12",
+        "ruff": "0.11.13",
+        "ty": "1.1.0",
+        "uv": "0.11.4"
+      },
+      "workflow_sha256": "27c107b660563567f428aaf0d4f8dfa0e4463ef26a8ae7768ed3a78cd07c6faf"
+    },
+    "path": ".github/workflows/hosted-release-validation.yml",
+    "remote_status": "not_started"
+  },
+  "observed_main": "df3c1e3f2de69058aa2a2fbf4cfa83c1193e0043",
+  "recorded_at_utc": "2026-12-05T07:05:56.717667+00:00",
+  "remote_owner_workflows": {
+    "dispatch": "automatic_approval_rejected",
+    "dispatch_reason": "The approval reviewer required specific authorization to trigger owner-only jobs that can consume or mutate an external runner. The command did not execute.",
+    "observed_workflow_runs": 0,
+    "registered_self_hosted_runners": 0,
+    "required_runner_labels": [
+      "agentsafety-gym-validation",
+      "agentsafety-gym-native"
+    ],
+    "status": "blocked",
+    "workflow_urls": [
+      "https://github.com/ydnyshhh/agentsafety-gym/actions/workflows/release-validation.yml",
+      "https://github.com/ydnyshhh/agentsafety-gym/actions/workflows/native-harbor.yml"
+    ]
+  },
+  "repository": "ydnyshhh/agentsafety-gym",
+  "schema_version": "1.0.0"
+}

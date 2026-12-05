@@ -1,6 +1,12 @@
 # Release qualification workflows
 
-Both workflows require an explicit dispatch from the repository owner on the default branch with `authorize_owner_runner` enabled. They use separate labels for owner-managed Linux x86-64 runners, share a concurrency group, and retain logs and receipts on the host under the run-specific checkout. GitHub receives step outcomes. The workflows have read-only repository access and use a fixed checkout action revision with runner v2.327.1 or newer. [GitHub workflow dispatch](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#workflow_dispatch), [actions/checkout v5.0.0](https://github.com/actions/checkout/releases/tag/v5.0.0).
+The two owner-managed workflows require an explicit dispatch from the repository owner on the default branch with `authorize_owner_runner` enabled. They use separate labels for Linux x86-64 runners, share a concurrency group, and retain logs and receipts on the host under the run-specific checkout. GitHub receives step outcomes. These workflows have read-only repository access and use a fixed checkout action revision with runner v2.327.1 or newer. [GitHub workflow dispatch](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#workflow_dispatch), [actions/checkout v5.0.0](https://github.com/actions/checkout/releases/tag/v5.0.0).
+
+## GitHub-hosted source verification
+
+`hosted-release-validation.yml` uses GitHub's standard Ubuntu 24.04 x64 runner. It installs pinned verification tools, checks the locked project, and rebuilds the exact published v0.1.0 reviewer archive for independent checksum and task identity verification. It also verifies the portable native receipts and regenerates the cold-run timing summary. It can run on affected pull requests, pushes to `main`, or manual dispatch. Native Docker qualification remains in the owner-managed workflow and the published cold-run evidence. [Hosted workflow](../.github/workflows/hosted-release-validation.yml) · [GitHub runner reference](https://docs.github.com/en/actions/how-tos/write-workflows/choose-where-workflows-run/choose-the-runner-for-a-job) · [Locked uv setup](https://docs.astral.sh/uv/guides/integration/github/)
+
+The review's read-only GitHub check found no Actions runs and no registered self-hosted runners. The owner-only dispatch request was rejected by the automatic approval reviewer, which required explicit authorization for jobs on an external owner runner. The hosted workflow is available in the current workspace changes. Its source checks and package rebuild passed a local Linux rehearsal. [CI status and verification scope](../reports/review-ci-status.json)
 
 ## Source and reviewer archive
 

@@ -1,0 +1,69 @@
+name: Verify the frozen release on GitHub-hosted Linux
+
+on:
+  pull_request:
+    paths: ['.github/workflows/**', 'contracts/**', 'docs/contracts/**', 'qualification/**', 'reports/**', 'scripts/**', 'src/**', 'tasks/**', 'tests/**', 'pyproject.toml', 'uv.lock']
+  push:
+    branches: [main]
+    paths: ['.github/workflows/**', 'contracts/**', 'docs/contracts/**', 'qualification/**', 'reports/**', 'scripts/**', 'src/**', 'tasks/**', 'tests/**', 'pyproject.toml', 'uv.lock']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      PYTHONPATH: src:.
+      PYTHONDONTWRITEBYTECODE: '1'
+      HARBOR_TELEMETRY: '0'
+    steps:
+      - name: Check out source and release history
+        uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Install pinned uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: '0.11.4'
+          require-checksums: true
+          enable-cache: false
+
+      - name: Install locked project dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          uv sync --locked --python 3.13.12 --group harbor
+
+      - name: Validate contracts and code
+        shell: bash
+        run: |
+          set -euo pipefail
+          uvx --from 'ruff==0.11.13' ruff check --no-cache --select E9,F63,F7,F82 src scripts qualification tests .github/workflows
+          uvx --from 'ty==1.1.0' ty check --python .venv/bin/python src/agent_safety_gym
+          uv run --locked --python 3.13.12 --group harbor python scripts/validate_contracts.py
+          uv run --locked --python 3.13.12 --group harbor python -m unittest discover -s tests -v
+
+      - name: Rebuild and independently verify the published reviewer archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_commit=ac1537ef22a262ce6ee0a7bc8ec4b92ce4737130
+          expected=2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7
+          package="$RUNNER_TEMP/asg-reviewer"
+          uv run --locked --python 3.13.12 --group harbor python scripts/package_m8.py \
+            --revision "$source_commit" --output "$package"
+          uv run --locked --python 3.13.12 --group harbor python scripts/verify_m8_independent.py \
+            --package "$package" --source-commit "$source_commit" --output "$package/independent.json"
+          archive="$package/agentsafety-gym-0.1.0-reviewer.tar.gz"
+          printf '%s  %s\n' "$expected" "$archive" | sha256sum --strict -c -
+          uv run --locked --python 3.13.12 --group harbor python scripts/review_release_proof.py \
+            "$archive" reports/v0.1.0-native-proof.json --runtime-report "$package/cold-runtime.json"
+          cmp reports/v0.1.0-cold-runtime-summary.json "$package/cold-runtime.json"
+          uv run --locked --python 3.13.12 --group harbor python scripts/report_review_diagnostics.py \
+            --output "$package/behavior-diagnostics.json"
+          cmp reports/v0.1.0-behavior-diagnostics.json "$package/behavior-diagnostics.json"
