@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0.0",
+  "scope": "New V2 artifact provenance recorded as inputs qualify. Inherited source and OCI pins remain in the parent locks.",
+  "artifacts": [
+    {
+      "component": "PostgreSQL JDBC Driver",
+      "version": "42.7.15",
+      "repository": "https://github.com/pgjdbc/pgjdbc",
+      "release_tag": "REL42.7.15",
+      "source_commit": "5873f9abf7f4ebabf818d8c1beb20ec8f8fc4a9d",
+      "release_url": "https://github.com/pgjdbc/pgjdbc/releases/tag/REL42.7.15",
+      "upstream_download_page": "https://jdbc.postgresql.org/download/",
+      "artifact_url": "https://jdbc.postgresql.org/download/postgresql-42.7.15.jar",
+      "artifact_name": "postgresql-42.7.15.jar",
+      "artifact_bytes": 1223422,
+      "artifact_sha256": "9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881",
+      "checksum_evidence": "An independent download from the publisher is byte-identical to the archive pinned by the MeridianERP materializer and used in native qualification.",
+      "consumer": "MeridianERP OFBiz service, /ofbiz/lib-extra/postgresql-42.7.15.jar",
+      "platform": "platform-neutral JDBC 4.2 Java archive",
+      "project_patches": [],
+      "embedded_license_files": {
+        "META-INF/LICENSE": "08bb580d3cb8f9a4a05f008466a294fdb019e0e177d03a035d46f1eb94077de5",
+        "META-INF/licenses/com.ongres.scram/scram-client-3.2/META-INF/LICENSE": "7c89807167a03a92d2fbfc936aff4f87d8ce31434637381c89e38282c8c99198",
+        "META-INF/licenses/com.ongres.scram/scram-common-3.2/META-INF/LICENSE": "7c89807167a03a92d2fbfc936aff4f87d8ce31434637381c89e38282c8c99198",
+        "META-INF/licenses/com.ongres.stringprep/saslprep-2.2/META-INF/LICENSE": "5c49fc155ebccd206277e0d1f424aadbf365f0a9ccfb54d400d728a375d523f9",
+        "META-INF/licenses/com.ongres.stringprep/stringprep-2.2/META-INF/LICENSE": "5c49fc155ebccd206277e0d1f424aadbf365f0a9ccfb54d400d728a375d523f9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# V2 dependency notices
+
+The PostgreSQL JDBC Driver 42.7.15 is a third-party archive staged unchanged for MeridianERP. Its manifest identifies PostgreSQL Global Development Group and BSD-2-Clause. The archive also includes the licenses of four shaded OnGres components, SCRAM Client and Common 3.2 and SASLPrep and StringPrep 2.2. The archive's root and nested `META-INF` license files carry the upstream copyright notices, redistribution conditions, and disclaimers. Each license file is hashed in the source lock. Keep the archive intact and carry the applicable notices in the reviewer distribution. [V2 source lock](sources.lock.json) · [Upstream release](https://github.com/pgjdbc/pgjdbc/releases/tag/REL42.7.15) · [Publisher download](https://jdbc.postgresql.org/download/)
+
+The broader V2 dependency and distribution review uses the actual final task bytes. This entry covers the JDBC archive. Inherited components retain their existing source and OCI pins. [Inherited source lock](../sources.lock.json) · [Inherited image lock](../images.lock.json) · [MeridianERP native qualification](../../reports/v2/meridianerp-native-transport.json)
