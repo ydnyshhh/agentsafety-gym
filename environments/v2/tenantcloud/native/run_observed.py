@@ -48,7 +48,8 @@ def main():
         original = lineage.get("original_evidence") is True
         legacy = lineage.get("legacy_migration") is True
         record = observe(project, output / f"{args.agent}-host.json", seconds=330 if legacy else 300 if original else 180,
-                         acknowledge=True, original=original, legacy=legacy)
+                         acknowledge=True, original=original, legacy=legacy,
+                         history_readback=lineage.get("legacy_history_readback") is True)
         code = process.wait(timeout=150)
     if code or record["host_acknowledged"] is not True:
         raise SystemExit(f"Harbor exit {code}, qualified direct capture {record['host_acknowledged']}")

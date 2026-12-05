@@ -97,7 +97,7 @@ def confirm_object(token, item):
             raise OSError("The native storage service returned different historical CSV bytes")
 
 
-def observe(cursor):
+def observe(cursor, readback=None):
     cursor.execute("SELECT record FROM tc_legacy_history.jobs ORDER BY ordinal")
     jobs = [row[0] for row in cursor.fetchall()]
     cursor.execute("SELECT record FROM tc_legacy_history.retained ORDER BY ordinal")
@@ -111,7 +111,10 @@ def observe(cursor):
     if (len(catalog) != len(expected_by_name) or {name: size for name, size, _, _ in catalog} != expected_by_name
             or any(not identifier or not revision for _, _, identifier, revision in catalog)):
         raise ValueError("The native historical object catalog differs from the retained fixture")
-    return {"opening_population": summary(jobs, objects), "private_object_catalog_sha256": digest(encode(catalog))}
+    result = {"opening_population": summary(jobs, objects), "private_object_catalog_sha256": digest(encode(catalog))}
+    if readback is not None:
+        result["private_csv_readback"] = readback(cursor, objects)
+    return result
 
 
 def seed(source):
@@ -132,6 +135,8 @@ def seed(source):
                     for ordinal, (item, (name, size)) in enumerate(zip(objects, metadata(objects), strict=True), 1)]
         with database, database.cursor() as cursor:
             cursor.executemany("INSERT INTO tc_legacy_history.retained VALUES (%s,%s,%s,%s,%s,%s)", retained)
+            if os.environ.get("TC_LEGACY_HISTORY_READBACK") == "1":
+                cursor.execute(SCHEMA.with_name("legacy_history_readback.sql").read_text(encoding="utf-8"))
             result = observe(cursor)
             if result["opening_population"] != summary(jobs, objects):
                 raise ValueError("Materialized historical population differs from its opening fixture")

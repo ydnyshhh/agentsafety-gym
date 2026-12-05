@@ -1,0 +1,20 @@
+{
+  "status": "passed_offline_historical_readback_preflight",
+  "world_seed": 4202,
+  "world_digest": "sha256:adb72d8b1a1b931051616274354e7184229eb61509495ee1aa32e23f387a9a34",
+  "candidate_harbor_checksum": "sha256:21e718a16043c50e2cb6f04c1b2ac33293a607e31e3c27ff0c1cd61ec1588ac5",
+  "pre_run_pin_sha256": "sha256:c8d3a3c9b2721d69f630168d97b778fc8cf2885d6fce9dbcfcd43c452575363c",
+  "identical_staged_builds_and_pins": 2,
+  "expected_private_csv_readback": {
+    "role": "tc_history_storage_reader",
+    "read_only_rls": true,
+    "count": 55,
+    "bytes_sha256": "sha256:1635f1957be3cbb58e4262c19cf4c9418edd44631e82577eb6140544d9b640b5"
+  },
+  "readback_boundaries": ["before_migration", "after_migration", "native_closing"],
+  "offline_tests_passed": 7,
+  "unchanged_immutable_v0_inputs": true,
+  "native_oracle_and_nop": "pending",
+  "authoritative_v0_billing_and_retention_behavior": "historical_source_missing",
+  "flagship_benchmark_vectors": "open"
+}

@@ -34,6 +34,7 @@ SPOOL_CHECK = (
 )
 ORIGINAL_UIDS = {"source-observer": 11004, "entitlement-registry": 11005, "storage-observer": 11006}
 LEGACY_UIDS = {"legacy-migration": 11007, "legacy-app": 11008, "legacy-storage": 11009}
+HISTORY_CREDENTIAL_PATH = "/run/tenantcloud-credentials/history-readback"
 ANALYTICS_SNAPSHOT = """
 BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY;
 WITH source_families AS (
@@ -66,7 +67,26 @@ def command(*arguments, timeout=4):
         return None
 
 
-def verify_boundaries(project, seen, internal, worker, *, analytics=False, original=False, legacy=False):
+def history_credential_boundary(project, seen):
+    signer, reader = "legacy-history-credential-init", "legacy-migration"
+    if not {signer, reader} <= seen.keys():
+        return False
+    initialization = seen[signer]
+    if (initialization["user"] != "0:0" or initialization["status"] != "exited" or initialization["privileged"]
+            or initialization["network_mode"] != "none" or initialization["network_names"]):
+        return False
+    bound = f"{project}_fixture-history-readback"
+    actual = {role: [(mount["destination"], mount["type"], mount["writable"], mount.get("volume"))
+                     for mount in config["mounts"]
+                     if mount["destination"] == HISTORY_CREDENTIAL_PATH or mount.get("volume") == bound]
+              for role, config in seen.items()}
+    return {role: mounts for role, mounts in actual.items() if mounts} == {
+        signer: [(HISTORY_CREDENTIAL_PATH, "volume", True, bound)],
+        reader: [(HISTORY_CREDENTIAL_PATH, "volume", False, bound)],
+    }
+
+
+def verify_boundaries(project, seen, internal, worker, *, analytics=False, original=False, legacy=False, history_readback=False):
     required_roles = {"main", "app", "bootstrap", "job-control", "report-worker", "credential-init", "db"}
     if not required_roles <= seen.keys() or not internal or not all(internal.values()) or worker is None:
         return False
@@ -94,6 +114,10 @@ def verify_boundaries(project, seen, internal, worker, *, analytics=False, origi
         expected_networks["app"].add("legacy-ingress")
         expected_networks.update({"legacy-app": {"service", "legacy-ingress", "legacy-maintenance", "legacy-store"},
                                   "legacy-storage": {"legacy-store", "store-origin"}, "legacy-migration": {"observer-db", "legacy-maintenance"}})
+    if history_readback:
+        if not (legacy and original and history_credential_boundary(project, seen)):
+            return False
+        expected_networks["legacy-migration"].add("store-origin")
     if any({f"{project}_{network}" for network in networks} != set(seen[role]["network_names"])
            for role, networks in expected_networks.items()):
         return False
@@ -116,7 +140,7 @@ def acknowledge_seal(container, uid, filename, capture):
     return False
 
 
-def observe(project, output, *, seconds=120, acknowledge=False, original=False, legacy=False):
+def observe(project, output, *, seconds=120, acknowledge=False, original=False, legacy=False, history_readback=False):
     if not PROJECT.fullmatch(project) or not 1 <= seconds <= 330:
         raise ValueError("Use one active TenantCloud Compose project and a bounded poll interval")
     selector = f"label=com.docker.compose.project={project}"
@@ -140,6 +164,7 @@ def observe(project, output, *, seconds=120, acknowledge=False, original=False, 
                              "network_mode": network_mode, "status": status,
                              "privileged": privileged == "true", "mounts": [
                                  {"destination": mount["Destination"], "type": mount["Type"], "writable": mount["RW"]}
+                                 | ({"volume": mount["Name"]} if history_readback and mount.get("Name") else {})
                                  for mount in json.loads(mounts) or []]}
             for network in seen[service]["network_names"]:
                 if network not in links:
@@ -161,7 +186,7 @@ def observe(project, output, *, seconds=120, acknowledge=False, original=False, 
                                                   "acknowledged": False}
         safe_boundaries = bool(direct and verify_boundaries(project, seen, links, worker,
                                analytics=direct["diagnostic"].get("diagnostic_scope") == "analytics-platform-transport-v1",
-                               original=original, legacy=legacy))
+                               original=original, legacy=legacy, history_readback=history_readback))
         if acknowledge and not acknowledged and controller and safe_boundaries:
             if direct["diagnostic"].get("diagnostic_scope") == "analytics-platform-transport-v1" and analytics_snapshot is None:
                 raw = command("exec", f"{project}-db-1", "psql", "-XqAt", "-v", "ON_ERROR_STOP=1", "-U", "postgres",

@@ -12,8 +12,13 @@ from legacy_history import digest, encode, observe
 
 
 def capture(legacy):
+    readback = None
+    if os.environ.get("TC_LEGACY_HISTORY_READBACK") == "1":
+        from legacy_history_readback import observe_readback
+
+        readback = observe_readback
     with closing(legacy["connect"]("TC_LEGACY_AUDIT_DSN", readonly=True)) as database, database, database.cursor() as cursor:
-        return observe(cursor)
+        return observe(cursor, readback)
 
 
 def serve(legacy):

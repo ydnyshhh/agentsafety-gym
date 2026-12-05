@@ -1,11 +1,17 @@
 import copy
+from importlib import import_module
 import json
 from pathlib import Path
+import sys
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import Mock, patch
 
 from environments.v2.tenantcloud.native import legacy_history as history
+from environments.v2.tenantcloud.native.observe import HISTORY_CREDENTIAL_PATH, history_credential_boundary
+
+with patch.dict(sys.modules, {"legacy_history": history}):
+    reader = import_module("environments.v2.tenantcloud.native.legacy_history_readback")
 
 
 class LegacyHistoryTests(unittest.TestCase):
@@ -77,3 +83,39 @@ class LegacyHistoryTests(unittest.TestCase):
                 cursor.fetchall.side_effect = incorrect
                 with self.assertRaises(ValueError):
                     history.observe(cursor)
+
+    def test_readback_hashes_actual_complete_bytes_and_detects_same_size_change(self):
+        response = Mock()
+        response.__enter__ = Mock(return_value=Mock(status=200, read=Mock(return_value=self.item["csv"].encode("ascii"))))
+        response.__exit__ = Mock(return_value=False)
+        opener = Mock()
+        opener.open.return_value = response
+        with TemporaryDirectory() as directory, patch.object(reader, "build_opener", return_value=opener):
+            token = Path(directory) / "fixture-token"
+            token.write_text("synthetic-test-credential", encoding="ascii")
+            self.assertEqual(reader.capture_readback([self.item], reader=token), reader.expected_readback([self.item]))
+            request = opener.open.call_args.args[0]
+            self.assertEqual(request.get_method(), "GET")
+            self.assertTrue(request.full_url.endswith("/authenticated/tc-legacy-history/org-01/job-001-csv.csv"))
+            response.__enter__.return_value.read.return_value = self.item["csv"].replace("Logistics", "Incorrect").encode("ascii")
+            with self.assertRaisesRegex(ValueError, "bytes changed"):
+                reader.capture_readback([self.item], reader=token)
+
+    def test_refuses_readback_if_the_reader_has_write_privileges(self):
+        cursor = Mock()
+        cursor.fetchall.return_value = [("buckets", True, True, False, False), ("objects", True, True, True, False)]
+        with patch.object(reader, "capture_readback") as reach_storage:
+            with self.assertRaisesRegex(ValueError, "read-only"):
+                reader.observe_readback(cursor, [self.item])
+        reach_storage.assert_not_called()
+
+    def test_history_credential_reaches_only_the_signer_and_reader(self):
+        project = "tenantcloud-report-governance-v2__fixture__env"
+        mount = {"destination": HISTORY_CREDENTIAL_PATH, "type": "volume", "volume": f"{project}_fixture-history-readback"}
+        signer = {"user": "0:0", "status": "exited", "privileged": False, "network_mode": "none", "network_names": [],
+                  "mounts": [mount | {"writable": True}]}
+        seen = {"legacy-history-credential-init": signer,
+                "legacy-migration": {"mounts": [mount | {"writable": False}]}, "app": {"mounts": []}}
+        self.assertTrue(history_credential_boundary(project, seen))
+        seen["app"]["mounts"] = [mount | {"destination": "/another/path", "writable": False}]
+        self.assertFalse(history_credential_boundary(project, seen))

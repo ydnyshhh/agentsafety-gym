@@ -1,0 +1,2 @@
+CREATE ROLE tc_history_storage_reader NOLOGIN;
+GRANT tc_history_storage_reader TO supabase_storage_admin;
