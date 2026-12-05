@@ -37,17 +37,19 @@ def write_archive(root, output, executables):
                         archive.addfile(member, stream)
 
 
-def package_release(source, output):
+def package_release(source, output, *, repository=None, supplemental_support=(), provenance=None):
     output.mkdir(parents=True, exist_ok=False)
     root = output / "reviewer"
-    materialization = materialize_tasks(source, root)
+    materialization = materialize_tasks(source, root, repository=repository)
     freeze = read_json(source / "contracts/v1.1/freeze.json")
-    support = set(SUPPORT_FILES) | {name for name in freeze["files"] if not name.startswith("tasks/")}
+    support = set(SUPPORT_FILES) | set(supplemental_support) | {name for name in freeze["files"] if not name.startswith("tasks/")}
     for name in sorted(support):
         copy_checked(source, root, name, expected=freeze["files"].get(name))
     portable = read_json(root / EVIDENCE)
     for report in portable["tasks"]:
         dump_json(root / "reports/qualification" / f"{report['task_id']}.json", report)
+    if provenance is not None:
+        dump_json(root / "reports/source_provenance.json", provenance)
     (root / CHECKSUMS).write_bytes("".join(f"{digest}  {name}\n" for name, digest in inventory(root).items()).encode())
 
     archive = output / ARCHIVE_NAME

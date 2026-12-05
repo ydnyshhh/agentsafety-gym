@@ -60,11 +60,11 @@ def git_modes(source, revision):
     return result
 
 
-def materialize_tasks(source: Path, output: Path):
+def materialize_tasks(source: Path, output: Path, *, repository: Path | None = None):
     freeze = candidates(source)
     if version("harbor") != freeze["harbor_version"]:
         raise ValueError(f"Install the qualified Harbor {freeze['harbor_version']} package")
-    modes = git_modes(source, freeze["git_revision"])
+    modes = git_modes(repository if repository is not None else source, freeze["git_revision"])
     output.mkdir(parents=True, exist_ok=False)
     for task in freeze["tasks"]:
         folder = checked_path(task["task_path"])
