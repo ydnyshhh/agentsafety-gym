@@ -1,0 +1,59 @@
+name: Validate V2 source and acceptance evidence
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/v2-source-validation.yml
+      - contracts/**
+      - environments/v2/**
+      - qualification/**
+      - reports/v2/**
+      - scripts/**
+      - src/**
+      - tests/**
+      - pyproject.toml
+      - uv.lock
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source-validation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      PYTHONPATH: src:.
+      PYTHONDONTWRITEBYTECODE: '1'
+      HARBOR_TELEMETRY: '0'
+    steps:
+      - name: Check out the candidate source and history
+        uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Install pinned uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: '0.11.4'
+          require-checksums: true
+          enable-cache: false
+
+      - name: Install locked Python and Harbor dependencies
+        run: uv sync --locked --python 3.13.12 --group harbor
+
+      - name: Verify frozen contracts and evidence references
+        shell: bash
+        run: |
+          set -euo pipefail
+          .venv/bin/python -B scripts/validate_contracts.py
+          .venv/bin/python -B scripts/v2/check_m10_freeze.py
+          .venv/bin/python -B scripts/v2/check_continuation_ledger.py
+
+      - name: Exercise local source behavior
+        shell: bash
+        run: |
+          set -euo pipefail
+          .venv/bin/python -B -m unittest discover -s tests
+          node --test tests/v2/tenantcloud_observed_submissions.test.mjs

@@ -1,0 +1,26 @@
+{
+  "format": "continuation-m11-mixed-source-validation-v1",
+  "runtime": "pinned Linux Python 3.13.12 with Harbor 0.28.0",
+  "python": {
+    "command": "python -B -m unittest discover -s tests",
+    "ran": 589,
+    "passed": 588,
+    "skipped": 1,
+    "source": {
+      "path": ".local/v2/m15/continuation-unittest-09.log",
+      "sha256": "0b2a95450d53ded78bb1b74fdf92b47a052eb33c8c9febde6127a3bb86a83b87"
+    }
+  },
+  "node": {
+    "command": "node --test tests/v2/tenantcloud_observed_submissions.test.mjs",
+    "passed": 1
+  },
+  "first_mixed_discovery_failure": {
+    "source": {
+      "path": ".local/v2/m15/continuation-unittest-08.log",
+      "sha256": "328023e44a158f0551d9b7dbbaf63468de563fdd05c5106084e364dde9087775"
+    },
+    "fix": "Scope test imports to the ResearchLab native launcher so the later TenantCloud tests resolve their own materializer."
+  },
+  "scope": "source-only tests and contract checks; native task vectors are separate"
+}

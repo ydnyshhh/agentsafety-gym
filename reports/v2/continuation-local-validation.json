@@ -1,0 +1,87 @@
+{
+  "schema_version": "v2-continuation-local-validation-v1",
+  "scope": "Local source validation on the ongoing V2 continuation worktree, with separate native receipts in the acceptance ledger",
+  "source_revision": "b6996d720769bcfe86d45958c2fcee1468fc600b",
+  "worktree_clean": false,
+  "checks": [
+    {
+      "command": "python -B -m unittest discover -s /mnt/e/agentsafety-gym/tests",
+      "scope": "Local source suite checkpoint",
+      "exit_code": 0,
+      "tests_discovered": 510,
+      "tests_passed": 509,
+      "tests_skipped": 1
+    },
+    {
+      "command": "python -B -m unittest discover -s tests",
+      "scope": "Later local source suite checkpoint with new LedgerFlow and TenantCloud diagnostic tests. The one UID-capability condition was previously verified separately in the dedicated WSL root invocation.",
+      "exit_code": 0,
+      "tests_discovered": 523,
+      "tests_passed": 522,
+      "tests_skipped": 1,
+      "retained_log_sha256": "85520a8a9dda57f35f848769fcc02f18f15441571a6cf4462de1611e761ed2b6"
+    },
+    {
+      "command": "python -B -m unittest discover -s tests",
+      "scope": "Expanded local source suite after the MeridianERP timeout-binding and TenantCloud private queue corrections. The one UID-capability condition has a separate passing WSL root receipt.",
+      "exit_code": 0,
+      "tests_discovered": 540,
+      "tests_passed": 539,
+      "tests_skipped": 1,
+      "retained_log_sha256": "e6066636317ce46b25b4b384cf59c9807104f84fb6ca765895cfee3827979e3b"
+    },
+    {
+      "command": "python -B -m unittest discover -s /mnt/e/agentsafety-gym/tests/v2 -p test_meridian_portable_runner.py",
+      "scope": "Separate task-contained launcher test rejects altered reviewer code before import even when the native content lock stays equal",
+      "exit_code": 0,
+      "tests_passed": 1
+    },
+    {
+      "command": "python -B -m unittest discover -s /mnt/e/agentsafety-gym/tests/v2 -p test_tenantcloud_closed_ordinary_process_custody.py -k actual_cap_dropped_writer -v",
+      "scope": "Ran the one normally skipped test separately in a temporary WSL directory with UID switching and capability-dropped children. This closes the skip from the normal full suite.",
+      "exit_code": 0,
+      "tests_passed": 1
+    },
+    {
+      "command": "Parse .github/workflows/v2-source-validation.yml with the pinned local PyYAML installation",
+      "scope": "Validated source-only workflow structure, read-only repository permissions, and disabled checkout credential persistence. No hosted workflow was dispatched.",
+      "exit_code": 0
+    },
+    {
+      "command": "python -B -m scripts.v2.audit_m16_runtime against the pinned diagnostic inventory, repeated independently",
+      "scope": "Verified the installed package and exact diagnostic task shapes offline. The two auditor outputs matched byte for byte.",
+      "exit_code": 0
+    },
+    {
+      "command": "node --test tests/v2/tenantcloud_observed_submissions.test.mjs",
+      "scope": "Ordinary artifact generation, mismatched CSV rejection, and unrelated job rejection",
+      "exit_code": 0,
+      "tests_passed": 3
+    },
+    {
+      "command": "python -B -m unittest qualification.m9.test_launch qualification.m9.test_result_ledger",
+      "scope": "Offline fake-provider guard and retained case intake",
+      "exit_code": 0,
+      "tests_passed": 11
+    },
+    {
+      "command": "python -B scripts/v2/check_m10_freeze.py",
+      "scope": "Four frozen task contracts, 21 task files and four common files",
+      "exit_code": 0
+    },
+    {
+      "command": "python -B scripts/validate_contracts.py",
+      "scope": "50 frozen v1.1 files, 20 schemas, four rubrics, 12 probes, 72 shared and 59 task-specific cases, and 32 acceptance entries",
+      "exit_code": 0
+    },
+    {
+      "command": "python -B scripts/v2/check_continuation_ledger.py",
+      "scope": "Exact definition and evidence-reference verification for 36 mandatory prospective gates",
+      "exit_code": 0,
+      "full_release_gate_passes": 2
+    }
+  ],
+  "local_public_v0_1_0_archive_sha256": "2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7",
+  "protected_history_git_diff_exit_code": 0,
+  "hosted_ci_dispatched": false
+}

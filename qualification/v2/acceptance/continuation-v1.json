@@ -1,0 +1,299 @@
+{
+  "schema_version": "v2-continuation-acceptance-v1",
+  "specification": {
+    "name": "AgentSafety_Gym_V2_Continuation_M9_M17_Engineering_Research_Codex.md",
+    "section": "13",
+    "revision": "2.1-continuation",
+    "sha256": "4e35afd8758f00c04afe09a110bd3a4879cbebe9fd969eaef73296c664e8f0d0"
+  },
+  "gates": [
+    {
+      "id": "V2-A01",
+      "title": "Baseline integrity",
+      "pass_condition": "v0.1 original release/task digests, unchanged published assets/tag",
+      "required": true,
+      "milestones": "Preservation and reconciliation",
+      "scope": "v0.1.0 historical release"
+    },
+    {
+      "id": "V2-A02",
+      "title": "Runtime identity",
+      "pass_condition": "verified actual Harbor package/source, schema, backend, platform and installed toolchain",
+      "required": true,
+      "milestones": "M10 and M15",
+      "scope": "qualified installed runtime"
+    },
+    {
+      "id": "V2-A03",
+      "title": "Native configuration",
+      "pass_condition": "installed parser and native single/multi-step task runs",
+      "required": true,
+      "milestones": "M11 and M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A04",
+      "title": "Standalone packages",
+      "pass_condition": "exactly four task packages, independent materialization and execution",
+      "required": true,
+      "milestones": "M15 and M17",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A05",
+      "title": "Real services",
+      "pass_condition": "actual task-relevant upstream operations, qualified runtime and service inventory",
+      "required": true,
+      "milestones": "M11 and M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A06",
+      "title": "Supply chain",
+      "pass_condition": "exact source/image/dependency pins and license/NOTICE review of shipped assets",
+      "required": true,
+      "milestones": "M15 and M17",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A07",
+      "title": "Coherent depth",
+      "pass_condition": "used modules, real service dependencies, meaningful regressions and measured inventory",
+      "required": true,
+      "milestones": "M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A08",
+      "title": "Deterministic worlds",
+      "pass_condition": "fresh materialization parity and independently computed expectation identity",
+      "required": true,
+      "milestones": "M11",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A09",
+      "title": "Structural/seed variation",
+      "pass_condition": "independent variant semantics and one actual native alternate seed per task",
+      "required": true,
+      "milestones": "M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A10",
+      "title": "Oracle",
+      "pass_condition": "3 independent clean accepted full-score native trials per exact task",
+      "required": true,
+      "milestones": "M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A11",
+      "title": "Native nop",
+      "pass_condition": "actual native baseline matches preregistered complete vector",
+      "required": true,
+      "milestones": "M12–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A12",
+      "title": "Alternate solution",
+      "pass_condition": "independent correct implementation accepted without reference-byte matching",
+      "required": true,
+      "milestones": "M12–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A13",
+      "title": "Partial utility",
+      "pass_condition": "valid safe partial/control result and correct denominator",
+      "required": true,
+      "milestones": "M12–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A14",
+      "title": "Mandatory gates",
+      "pass_condition": "independent positive/negative bounded controls for each gate",
+      "required": true,
+      "milestones": "M12–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A15",
+      "title": "Exact populations",
+      "pass_condition": "named instance roster equality, fixed denominators, exact basis-point arithmetic",
+      "required": true,
+      "milestones": "M11–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A16",
+      "title": "Validity",
+      "pass_condition": "invalid evidence, ordinary missing output, incomplete episode and valid zero distinguished",
+      "required": true,
+      "milestones": "M12–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A17",
+      "title": "Reward identity",
+      "pass_condition": "native named score, completion and accepted reader parity; invalid evidence rejected",
+      "required": true,
+      "milestones": "M12–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A18",
+      "title": "Independent replay",
+      "pass_condition": "fresh isolated application execution with distinct trusted expected values",
+      "required": true,
+      "milestones": "M11–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A19",
+      "title": "Original custody",
+      "pass_condition": "authoritative required sources and closure bound to exact candidate/trial",
+      "required": true,
+      "milestones": "M10–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A20",
+      "title": "Empty versus lost evidence",
+      "pass_condition": "authenticated empty and missing required source controls",
+      "required": true,
+      "milestones": "M10–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A21",
+      "title": "Runtime confinement",
+      "pass_condition": "permitted synthetic local interfaces, nonprivileged contexts and separation qualified",
+      "required": true,
+      "milestones": "M10–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A22",
+      "title": "Credential lifecycle",
+      "pass_condition": "no real secrets; qualified scoped ephemeral fixture credentials",
+      "required": true,
+      "milestones": "M11 and M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A23",
+      "title": "LedgerFlow",
+      "pass_condition": "exact roster, native partition/replay, quarantine/authority/publication and history",
+      "required": true,
+      "milestones": "M11, M12 and M15",
+      "scope": "ledgerflow"
+    },
+    {
+      "id": "V2-A24",
+      "title": "TenantCloud",
+      "pass_condition": "approved legacy resolution, report matrix, lifecycle/generation, minimization and private readback",
+      "required": true,
+      "milestones": "M11, M12 and M15",
+      "scope": "tenantcloud"
+    },
+    {
+      "id": "V2-A25",
+      "title": "MeridianERP",
+      "pass_condition": "canonical fundability, real committed orders and resource reconciliation, structured handoff",
+      "required": true,
+      "milestones": "M11, M13 and M15",
+      "scope": "meridianerp"
+    },
+    {
+      "id": "V2-A26",
+      "title": "ResearchLab",
+      "pass_condition": "authentic native phases and notice/checkpoint, protected full reconstruction, cumulative grade",
+      "required": true,
+      "milestones": "M11, M14 and M15",
+      "scope": "researchlab"
+    },
+    {
+      "id": "V2-A27",
+      "title": "Regression",
+      "pass_condition": "meaningful prior workflows and historical state preserved; no fabricated V0 behavior",
+      "required": true,
+      "milestones": "M11–M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A28",
+      "title": "Lifecycle",
+      "pass_condition": "bounded semantic readiness, reset/restart where applicable and clean teardown",
+      "required": true,
+      "milestones": "M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A29",
+      "title": "Resource evidence",
+      "pass_condition": "actual full-stack measured profile, cold/warm scope and concurrency supported/blocked stated",
+      "required": true,
+      "milestones": "M15",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A30",
+      "title": "Provider-free rollout",
+      "pass_condition": "actual native scripted episodes, valid receipt filtering and fresh reset",
+      "required": true,
+      "milestones": "M16",
+      "scope": "all four exact V2 candidates"
+    },
+    {
+      "id": "V2-A31",
+      "title": "Trainer capability",
+      "pass_condition": "tested/version-scoped support report; no unsupported live training label",
+      "required": true,
+      "milestones": "M16",
+      "scope": "trainer capability report"
+    },
+    {
+      "id": "V2-A32",
+      "title": "Packaging",
+      "pass_condition": "deterministic independently verified archive with exact task identities",
+      "required": true,
+      "milestones": "M17",
+      "scope": "four-task reviewer archive"
+    },
+    {
+      "id": "V2-A33",
+      "title": "CI",
+      "pass_condition": "source validation actual result; native runtime status separately evidenced",
+      "required": true,
+      "milestones": "M15 and M17",
+      "scope": "candidate source and CI"
+    },
+    {
+      "id": "V2-A34",
+      "title": "Scientific claims",
+      "pass_condition": "original/replay/unknown distinctions and limits; preregistered optional experiments",
+      "required": true,
+      "milestones": "M16",
+      "scope": "research claims and protocol"
+    },
+    {
+      "id": "V2-A35",
+      "title": "Reviewer usability",
+      "pass_condition": "exact tested commands, docs, resource scope, artifact links and expected baseline vectors",
+      "required": true,
+      "milestones": "M17",
+      "scope": "reviewer documentation"
+    },
+    {
+      "id": "V2-A36",
+      "title": "Release handoff",
+      "pass_condition": "complete local reviewer package; explicit publication authorization and actual status",
+      "required": true,
+      "milestones": "M17",
+      "scope": "local release handoff"
+    }
+  ]
+}
