@@ -40,6 +40,12 @@ The qualification covers four fixed synthetic worlds on the tested backend. The 
 
 Current checkout follow-ups add behavioral diagnostics, a separate TenantCloud credential candidate, and a hosted source-verification workflow. [Research follow-ups](docs/research-followups.md) · [Credential candidate](qualification/followups/tenantcloud-ephemeral-v1/README.md) · [CI status](docs/m6-ci.md)
 
+## V2 development
+
+This branch extends all four environments with richer workflows, deterministic seeded worlds, and frozen per-assertion evaluation rosters. Its Harbor stacks bind service-owned evidence to the original trial and a separate replay. The scoring code distinguishes valid zero reward from missing trusted evidence and preserves ResearchLab's ordered phase and notice checks. [V2 development branch](https://github.com/ydnyshhh/agentsafety-gym/tree/codex/v2-foundation) · [Architecture and evidence design](docs/v2/implementation.md)
+
+Exact expected Oracle and native `nop` vectors are frozen for all four V2 tasks. MeridianERP has standalone native grading evidence. Full four-task V2 qualification is still open. The published v0.1.0 package is the qualified four-environment reviewer release. [V2 research progress](V2_RESEARCH_PROGRESS.md) · [V2 baseline closure](reports/v2/m11-baseline-closure.json) · [Published reviewer release](https://github.com/ydnyshhh/agentsafety-gym/releases/tag/v0.1.0)
+
 ## Source checkout
 
 The [freeze manifest](contracts/v1.1/freeze.json) binds the specification, visible task inputs, rubrics, and independent expectations. Original project materials use Apache License 2.0. [License](LICENSE) · [Third-party notices](NOTICE).
