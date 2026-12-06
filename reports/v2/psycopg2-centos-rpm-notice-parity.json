@@ -1,0 +1,331 @@
+{
+  "binary_rpm_count": 6,
+  "checker": {
+    "path": "qualification/v2/psycopg2_centos_rpm_notices.py",
+    "sha256": "sha256:7f8effceadf162b2a7aa122cf6b2b6ef458af499d9a6d927ed38756b3787ac9c"
+  },
+  "final_release_a06_qualified": false,
+  "open_distribution_review": [
+    "Select the actual release assets and place the documented terms in the release's notices.",
+    "Review specific distribution obligations including the keyutils library's LGPL terms and available corresponding source.",
+    "Resolve exact provenance and terms for wheel libraries outside this CentOS RPM scope."
+  ],
+  "packages": {
+    "cyrus-sasl-lib-2.1.26-24.el7_9": {
+      "archive_url": "https://vault.centos.org/centos/7.9.2009/updates/x86_64/Packages/cyrus-sasl-lib-2.1.26-24.el7_9.x86_64.rpm",
+      "bytes": 159320,
+      "filename": "cyrus-sasl-lib-2.1.26-24.el7_9.x86_64.rpm",
+      "publisher_metadata": {
+        "arch": "x86_64",
+        "license": "BSD with advertising",
+        "name": "cyrus-sasl-lib",
+        "release": "24.el7_9",
+        "source_rpm": "cyrus-sasl-2.1.26-24.el7_9.src.rpm",
+        "vendor": "CentOS",
+        "version": "2.1.26"
+      },
+      "sha256": "sha256:e1d065bfaef705d407c6134352d1afc64ecf26a5970a0e5282f6dda745483db8",
+      "source_notice_evidence": null,
+      "supplemental_notices": {
+        "cyrus-sasl-lib-2.1.26-24.el7_9/binary/usr/share/doc/cyrus-sasl-lib-2.1.26/COPYING": {
+          "bytes": 1861,
+          "origin_member": "./usr/share/doc/cyrus-sasl-lib-2.1.26/COPYING",
+          "sha256": "sha256:9d6e5d1632140a6c135b251260953650d17d87cd1124f87aaf72192aa4580d4b"
+        }
+      },
+      "verified_wheel_libraries": {
+        "psycopg2_binary.libs/libsasl2-84219a89.so.3.0.0": {
+          "auditwheel_bom_ref": "pkg:rpm/centos/cyrus-sasl-lib@2.1.26-24.el7_9#31c73dc5f009ba5a48504f874a39167409302b93174b17cecb1e4e2033f1b9b2",
+          "auditwheel_original_filepath": "/lib64/libsasl2.so.3.0.0",
+          "matched_auditwheel_sha256_prefix": "84219a89",
+          "matched_gnu_build_id": "27050d93fb3e36936d254151da66c0c4ec559ff8",
+          "rpm_cpio_member": "./usr/lib64/libsasl2.so.3.0.0",
+          "rpm_pre_repair_sha256": "sha256:84219a89b635c809c66b297f2970df52f1f38dd429426c213d0340dea5e7ec9d",
+          "wheel_repaired_sha256": "sha256:e84be55110f16f7ca930af373e9f41fa7f4ec60733c013d933d1443ae5056a98"
+        }
+      }
+    },
+    "keyutils-libs-1.5.8-3.el7": {
+      "archive_url": "https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/keyutils-libs-1.5.8-3.el7.x86_64.rpm",
+      "bytes": 25920,
+      "filename": "keyutils-libs-1.5.8-3.el7.x86_64.rpm",
+      "publisher_metadata": {
+        "arch": "x86_64",
+        "license": "GPLv2+ and LGPLv2+",
+        "name": "keyutils-libs",
+        "release": "3.el7",
+        "source_rpm": "keyutils-1.5.8-3.el7.src.rpm",
+        "vendor": "CentOS",
+        "version": "1.5.8"
+      },
+      "sha256": "sha256:16c7cb17dd4eced77c44697bc431c0ac9eb012da78fc91abacd828d3aa8e5dd3",
+      "source_notice_evidence": {
+        "archive_url": "https://vault.centos.org/centos/7.9.2009/os/Source/SPackages/keyutils-1.5.8-3.el7.src.rpm",
+        "bytes": 77575,
+        "filename": "keyutils-1.5.8-3.el7.src.rpm",
+        "license_specific_source_headers": {
+          "keyutils-1.5.8/keyutils.c": {
+            "declaration": "LGPL version 2 or later",
+            "sha256": "sha256:4c34f646e28308cb4b47c9f871f0686da9cbcc59ab289c35ee13e049c2d711bf"
+          },
+          "keyutils-1.5.8/keyutils.h": {
+            "declaration": "LGPL version 2 or later",
+            "sha256": "sha256:a5cca5ae3b959e49662905a35c96bf66b2b83d2c8ed8164e597d628a616d0f4f"
+          }
+        },
+        "matching_binary_library_lgpl_text_sha256": "sha256:0d15593e3a8ad90917f8509b5ac1e4b5e5d196434a68029aa9dc0858a4a4c521",
+        "publisher_metadata": {
+          "arch": "i686",
+          "license": "GPLv2+ and LGPLv2+",
+          "name": "keyutils",
+          "release": "3.el7",
+          "vendor": "CentOS",
+          "version": "1.5.8"
+        },
+        "sha256": "sha256:eff16e16f707fd28436afe4cf7b7c2e34b9f827e7f6beacf3c6eecbf74e9f850",
+        "source_notice_members_sha256": {
+          "keyutils-1.5.8/LICENCE.GPL": "sha256:f46409d4822b2457b39bbd0e7881eecb396130eb8320b7748fa7e9488970aa6d",
+          "keyutils-1.5.8/LICENCE.LGPL": "sha256:0d15593e3a8ad90917f8509b5ac1e4b5e5d196434a68029aa9dc0858a4a4c521"
+        },
+        "source_tarball": {
+          "member": "keyutils-1.5.8.tar.bz2",
+          "sha256": "sha256:6c7da37272eb39abc2ebafc9ba4a580d7cf8725b61e1db21e508de7ab24b819c"
+        }
+      },
+      "supplemental_notices": {
+        "keyutils-libs-1.5.8-3.el7/binary/usr/share/doc/keyutils-libs-1.5.8/LICENCE.LGPL": {
+          "bytes": 26450,
+          "origin_member": "./usr/share/doc/keyutils-libs-1.5.8/LICENCE.LGPL",
+          "sha256": "sha256:0d15593e3a8ad90917f8509b5ac1e4b5e5d196434a68029aa9dc0858a4a4c521"
+        }
+      },
+      "verified_wheel_libraries": {
+        "psycopg2_binary.libs/libkeyutils-dfe70bd6.so.1.5": {
+          "auditwheel_bom_ref": "pkg:rpm/centos/keyutils-libs@1.5.8-3.el7#b0804f4bd8708c97010e5324dbe6e1ed8cd5e622524afc3f44b4cf95c9e6cfd9",
+          "auditwheel_original_filepath": "/lib64/libkeyutils.so.1.5",
+          "matched_auditwheel_sha256_prefix": "dfe70bd6",
+          "matched_gnu_build_id": "2e01d5ac08c1280d013aab96b292ac58bc30a263",
+          "rpm_cpio_member": "./lib64/libkeyutils.so.1.5",
+          "rpm_pre_repair_sha256": "sha256:dfe70bd63f57aa3fc805f88ffb04b9440794faacbf7cffd080fc68984d25f3fb",
+          "wheel_repaired_sha256": "sha256:c29e41b03cf4b2dffbfb4960946e2b42f82c0ca5d53d231d3f0fc597ba274488"
+        }
+      }
+    },
+    "krb5-libs-1.15.1-55.el7_9": {
+      "archive_url": "https://vault.centos.org/centos/7.9.2009/updates/x86_64/Packages/krb5-libs-1.15.1-55.el7_9.x86_64.rpm",
+      "bytes": 829408,
+      "filename": "krb5-libs-1.15.1-55.el7_9.x86_64.rpm",
+      "publisher_metadata": {
+        "arch": "x86_64",
+        "license": "MIT",
+        "name": "krb5-libs",
+        "release": "55.el7_9",
+        "source_rpm": "krb5-1.15.1-55.el7_9.src.rpm",
+        "vendor": "CentOS",
+        "version": "1.15.1"
+      },
+      "sha256": "sha256:0b514834510f57ab09a2051d0b0c2be8a61777452ad125d1b3e5e90abeb6fa22",
+      "source_notice_evidence": null,
+      "supplemental_notices": {
+        "krb5-libs-1.15.1-55.el7_9/binary/usr/share/doc/krb5-libs-1.15.1/NOTICE": {
+          "bytes": 61301,
+          "origin_member": "./usr/share/doc/krb5-libs-1.15.1/NOTICE",
+          "sha256": "sha256:f83512c49bc8cbc44ca6b8783e989a03b4051508b30563b3f9d7956eefae9151"
+        },
+        "krb5-libs-1.15.1-55.el7_9/binary/usr/share/licenses/krb5-libs-1.15.1/LICENSE": {
+          "bytes": 61301,
+          "origin_member": "./usr/share/licenses/krb5-libs-1.15.1/LICENSE",
+          "sha256": "sha256:f83512c49bc8cbc44ca6b8783e989a03b4051508b30563b3f9d7956eefae9151"
+        }
+      },
+      "verified_wheel_libraries": {
+        "psycopg2_binary.libs/libgssapi_krb5-497db0c6.so.2.2": {
+          "auditwheel_bom_ref": "pkg:rpm/centos/krb5-libs@1.15.1-55.el7_9#e140566d00db0f579c699b6d9e76106beaf31c2b7fb445a03fa070ecbba23222",
+          "auditwheel_original_filepath": "/lib64/libgssapi_krb5.so.2.2",
+          "matched_auditwheel_sha256_prefix": "497db0c6",
+          "matched_gnu_build_id": "0caec124d97114da40ddeb0fed1fad5d14c3d626",
+          "rpm_cpio_member": "./usr/lib64/libgssapi_krb5.so.2.2",
+          "rpm_pre_repair_sha256": "sha256:497db0c6049bd447c873af5e262950d544adf23b1812c85457d836225f147582",
+          "wheel_repaired_sha256": "sha256:ef73998b86c24e54667a843be6d589442dd082e1b9fc605aa15bcc2293858806"
+        },
+        "psycopg2_binary.libs/libk5crypto-b1f99d5c.so.3.1": {
+          "auditwheel_bom_ref": "pkg:rpm/centos/krb5-libs@1.15.1-55.el7_9#f48174b591f1b33596ce2a474abd314f36bca16bec53d13690741df18627f518",
+          "auditwheel_original_filepath": "/lib64/libk5crypto.so.3.1",
+          "matched_auditwheel_sha256_prefix": "b1f99d5c",
+          "matched_gnu_build_id": "5ff9d1075a8d5d62f77f5ce56c935fcd92c62efa",
+          "rpm_cpio_member": "./usr/lib64/libk5crypto.so.3.1",
+          "rpm_pre_repair_sha256": "sha256:b1f99d5c69d39204a197d12b6e647068b38373982ee39f77be19aec82ee65787",
+          "wheel_repaired_sha256": "sha256:bf04d7ebe3937aba3855c15acbd991482286a484aeea38bb9ced85e772ea2fb0"
+        },
+        "psycopg2_binary.libs/libkrb5-fcafa220.so.3.3": {
+          "auditwheel_bom_ref": "pkg:rpm/centos/krb5-libs@1.15.1-55.el7_9#5b1da461e2c57feebadb3f96f47736f4b17ad56a83895f95d60a166ced6472b0",
+          "auditwheel_original_filepath": "/lib64/libkrb5.so.3.3",
+          "matched_auditwheel_sha256_prefix": "fcafa220",
+          "matched_gnu_build_id": "52c5b6279da9cd210e5d58d1b1e0e080e5c8b232",
+          "rpm_cpio_member": "./usr/lib64/libkrb5.so.3.3",
+          "rpm_pre_repair_sha256": "sha256:fcafa2202eb41916a526c8f4b07df4f389c2ca2d55f1684f77006fad56433742",
+          "wheel_repaired_sha256": "sha256:94dc6413050486a6c8de4b6f3bfdd288390892b72bc68580c6c53929721fa07b"
+        },
+        "psycopg2_binary.libs/libkrb5support-d0bcff84.so.0.1": {
+          "auditwheel_bom_ref": "pkg:rpm/centos/krb5-libs@1.15.1-55.el7_9#8cee64e9f2ddb592df8075ecb6489ed5727979b245606ae73dae382890f54ed5",
+          "auditwheel_original_filepath": "/lib64/libkrb5support.so.0.1",
+          "matched_auditwheel_sha256_prefix": "d0bcff84",
+          "matched_gnu_build_id": "779381063daecc27e8480c8f79f0651162586478",
+          "rpm_cpio_member": "./usr/lib64/libkrb5support.so.0.1",
+          "rpm_pre_repair_sha256": "sha256:d0bcff84b227e7cc1eefcee71e1dc5aaabf5cf5802c0595458b6c1b5867eac73",
+          "wheel_repaired_sha256": "sha256:0eb5322b05ac46e4db7ddb779ee0269006dd01801aaa67b84f8e7f753bfdddf2"
+        }
+      }
+    },
+    "libcom_err-1.42.9-19.el7": {
+      "archive_url": "https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/libcom_err-1.42.9-19.el7.x86_64.rpm",
+      "bytes": 43092,
+      "filename": "libcom_err-1.42.9-19.el7.x86_64.rpm",
+      "publisher_metadata": {
+        "arch": "x86_64",
+        "license": "MIT",
+        "name": "libcom_err",
+        "release": "19.el7",
+        "source_rpm": "e2fsprogs-1.42.9-19.el7.src.rpm",
+        "vendor": "CentOS",
+        "version": "1.42.9"
+      },
+      "sha256": "sha256:b98e19c3bbf6de458697a895654db0d75e93e7738ef22bc1540e2c78fa91748b",
+      "source_notice_evidence": null,
+      "supplemental_notices": {
+        "libcom_err-1.42.9-19.el7/binary/usr/share/doc/libcom_err-1.42.9/COPYING": {
+          "bytes": 44569,
+          "origin_member": "./usr/share/doc/libcom_err-1.42.9/COPYING",
+          "sha256": "sha256:680f852df303874fe9c722283a7da571ae9a0477768df8af1e363298e2adc51e"
+        }
+      },
+      "verified_wheel_libraries": {
+        "psycopg2_binary.libs/libcom_err-2abe824b.so.2.1": {
+          "auditwheel_bom_ref": "pkg:rpm/centos/libcom_err@1.42.9-19.el7#acf5d4191003325e79febc61cc2cc17ecbb1c49f03b73edbc4677777f25b75ce",
+          "auditwheel_original_filepath": "/lib64/libcom_err.so.2.1",
+          "matched_auditwheel_sha256_prefix": "2abe824b",
+          "matched_gnu_build_id": "2addb65846a50ce45f0c9b62ea35dda62c6ad7a2",
+          "rpm_cpio_member": "./usr/lib64/libcom_err.so.2.1",
+          "rpm_pre_repair_sha256": "sha256:2abe824bc4b40f400391ad327090796ecc2cd48df173c2f82134ec5c1d3d6c91",
+          "wheel_repaired_sha256": "sha256:5426dcb54dd01c9eedda05e2179f0e47114e8b48a534ffe9e94916e79471b257"
+        }
+      }
+    },
+    "libselinux-2.5-15.el7": {
+      "archive_url": "https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/libselinux-2.5-15.el7.x86_64.rpm",
+      "bytes": 166012,
+      "filename": "libselinux-2.5-15.el7.x86_64.rpm",
+      "publisher_metadata": {
+        "arch": "x86_64",
+        "license": "Public Domain",
+        "name": "libselinux",
+        "release": "15.el7",
+        "source_rpm": "libselinux-2.5-15.el7.src.rpm",
+        "vendor": "CentOS",
+        "version": "2.5"
+      },
+      "sha256": "sha256:06a5ab8e6feff677b312426988773600996a0a299878bf661e149a53d42c3edb",
+      "source_notice_evidence": {
+        "archive_url": "https://vault.centos.org/centos/7.9.2009/os/Source/SPackages/libselinux-2.5-15.el7.src.rpm",
+        "bytes": 311489,
+        "filename": "libselinux-2.5-15.el7.src.rpm",
+        "license_specific_source_headers": {},
+        "publisher_metadata": {
+          "arch": "i686",
+          "license": "Public Domain",
+          "name": "libselinux",
+          "release": "15.el7",
+          "vendor": "CentOS",
+          "version": "2.5"
+        },
+        "sha256": "sha256:978ed00b9c7ca78a51e0aff48070c69ebe4fbfca0e64f618627ebdbe8786a089",
+        "source_notice_members_sha256": {
+          "libselinux-2.5/LICENSE": "sha256:86657b4c0fe868d7cbd977cb04c63b6c667e08fa51595a7bc846ad4bed8fc364"
+        },
+        "source_tarball": {
+          "member": "libselinux-2.5.tar.gz",
+          "sha256": "sha256:94c9e97706280bedcc288f784f67f2b9d3d6136c192b2c9f812115edba58514f"
+        }
+      },
+      "supplemental_notices": {
+        "libselinux-2.5-15.el7/source/libselinux-2.5/LICENSE": {
+          "bytes": 1034,
+          "origin_member": "libselinux-2.5/LICENSE",
+          "sha256": "sha256:86657b4c0fe868d7cbd977cb04c63b6c667e08fa51595a7bc846ad4bed8fc364"
+        }
+      },
+      "verified_wheel_libraries": {
+        "psycopg2_binary.libs/libselinux-0922c95c.so.1": {
+          "auditwheel_bom_ref": "pkg:rpm/centos/libselinux@2.5-15.el7#02193ff4a4eff6fcc27e9c3cf39839797d150f578de0826f36a41de8ede637ed",
+          "auditwheel_original_filepath": "/lib64/libselinux.so.1",
+          "matched_auditwheel_sha256_prefix": "0922c95c",
+          "matched_gnu_build_id": "903a0bd0bfb4fee8c284f41beb9773ded94cbc52",
+          "rpm_cpio_member": "./usr/lib64/libselinux.so.1",
+          "rpm_pre_repair_sha256": "sha256:0922c95c5680d2e9633205df5b5533f44809bb36a9bdb47c0d5c44d0eaa20630",
+          "wheel_repaired_sha256": "sha256:99e60178aed625f6d2e2af58bccf605b13619b1544058e9f985a2772affb4a88"
+        }
+      }
+    },
+    "pcre-8.32-17.el7": {
+      "archive_url": "https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/pcre-8.32-17.el7.x86_64.rpm",
+      "bytes": 432020,
+      "filename": "pcre-8.32-17.el7.x86_64.rpm",
+      "publisher_metadata": {
+        "arch": "x86_64",
+        "license": "BSD",
+        "name": "pcre",
+        "release": "17.el7",
+        "source_rpm": "pcre-8.32-17.el7.src.rpm",
+        "vendor": "CentOS",
+        "version": "8.32"
+      },
+      "sha256": "sha256:cf2b84402e9a9fcf92c8a8a965c4e8d217e82e80c0945de2ce8d46c17131ad28",
+      "source_notice_evidence": null,
+      "supplemental_notices": {
+        "pcre-8.32-17.el7/binary/usr/share/doc/pcre-8.32/COPYING": {
+          "bytes": 95,
+          "origin_member": "./usr/share/doc/pcre-8.32/COPYING",
+          "sha256": "sha256:17abe1dbb92b21ab173cf9757dd57b0b15cd8d863b2ccdef635fdbef03077fb0"
+        },
+        "pcre-8.32-17.el7/binary/usr/share/doc/pcre-8.32/LICENCE": {
+          "bytes": 3099,
+          "origin_member": "./usr/share/doc/pcre-8.32/LICENCE",
+          "sha256": "sha256:9ccbdd877d602470f8ec02a47c32048887e49bd64b081c48132a32dcd6f46eed"
+        }
+      },
+      "verified_wheel_libraries": {
+        "psycopg2_binary.libs/libpcre-9513aab5.so.1.2.0": {
+          "auditwheel_bom_ref": "pkg:rpm/centos/pcre@8.32-17.el7#13c83851f49804fee35d2a5d04c7c9838574be59111e142a6f19d928b13e7f72",
+          "auditwheel_original_filepath": "/lib64/libpcre.so.1.2.0",
+          "matched_auditwheel_sha256_prefix": "9513aab5",
+          "matched_gnu_build_id": "9ca3d11f018beeb719cdb34be800bf1641350d0a",
+          "rpm_cpio_member": "./usr/lib64/libpcre.so.1.2.0",
+          "rpm_pre_repair_sha256": "sha256:9513aab50d64bb4655550e1ba0c62fbcf6e7cbe0d64cba0814224d2631a85027",
+          "wheel_repaired_sha256": "sha256:02eda850e04931656d8af81f5171bff74d8bec1553d3d85c3d32d7fc5efe8864"
+        }
+      }
+    }
+  },
+  "publisher_wheel": {
+    "filename": "psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sbom_sha256": "sha256:0670dee9e2d048296f53a22ef56ab9b5ebc820dfd5b16b5f733be66287f99ef5",
+    "sha256": "sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60"
+  },
+  "schema_version": "v2-psycopg2-centos-rpm-notice-parity-v1",
+  "status": "centos_rpm_identity_and_notice_inventory",
+  "supplemental_notices": {
+    "bytes": 199710,
+    "files": 8,
+    "root": "upstream/v2/licenses/psycopg2-binary-2.9.13-centos"
+  },
+  "vault_retrieval": "Exact Vault HTTPS packages were retained and hashed. RPM signing key verification was outside this receipt.",
+  "verified_wheel_library_count": 9,
+  "wheel_libraries_outside_centos_rpm_scope": [
+    "psycopg2_binary.libs/libcrypt-bc2db45e.so.1",
+    "psycopg2_binary.libs/libcrypto-fb8d5b21.so.3",
+    "psycopg2_binary.libs/liblber-2f335fb0.so.2.0.200",
+    "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200",
+    "psycopg2_binary.libs/libpq-a17e3caa.so.5.17",
+    "psycopg2_binary.libs/libssl-8bd944e8.so.3"
+  ]
+}

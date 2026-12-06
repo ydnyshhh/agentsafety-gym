@@ -1,0 +1,2318 @@
+{
+  "counting_unit": "one regular staged file or one named service definition per Compose file; separate scopes are never summed as live containers",
+  "declared_scope_source_sha256": "sha256:d713f263202ca843a8b41240e1500609d3d3263f5bc021c771b80f157c70c411",
+  "file_inventory_rule_source_sha256": "sha256:83c38c1155b74c651372124e5d60c40e1151965164a392bc350109c314ffaf66",
+  "final_candidate_inventory_qualified": false,
+  "native_execution_performed": false,
+  "runtime_identity": {
+    "engine": {
+      "backend": "docker",
+      "client_version": "29.8.2",
+      "compose_version": "5.5.1",
+      "engine_logical_cpus": 16,
+      "engine_memory_bytes": 7193108480,
+      "server_api_version": "1.56",
+      "server_architecture": "amd64",
+      "server_os": "linux",
+      "server_version": "29.8.2"
+    },
+    "harbor": "0.28.0",
+    "harbor_payload_sha256": "sha256:d8d9e2e54bef8b902287507d225a01736daf7a3f991ef002cd75aaa8f98aad87",
+    "path": "reports/v2/continuation-qualified-runtime-identity.json",
+    "sha256": "sha256:95ae31df85fd716c1c545b69fa5aa4af770f029ac9789818f4d9098ea13c60ec"
+  },
+  "schema_version": "v2-diagnostic-stack-inventory-v1",
+  "scope": "exact four runtime-identity diagnostics and separately identified native controls",
+  "stacks": {
+    "ledgerflow": {
+      "native_runs": [
+        {
+          "native_lock_receipt_sha256": "sha256:0cab240de306e3686fc3104d23fe593c34b0e0c2125db8f7ca7db78738028431",
+          "native_result_sha256": "sha256:a2c2136526bdb178466f26bfa0caca282967acb34f98fc4c23bbfc8ae2218927",
+          "observed": {
+            "native_airflow_stage_count": 48,
+            "source_owned_rejection_count": 0,
+            "status": "native-typed-normalization-control-passed"
+          },
+          "portable_receipt": "reports/v2/ledgerflow-native-normalization-approved.json",
+          "portable_receipt_sha256": "sha256:e4ce5b19777afd117e7c5706e2a596b1ec382989741b11ab1259004f8209c875",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/ledgerflow-native-normalization-approved-02",
+          "task_content_sha256": "sha256:09f71070c809fce19cd151804fef0d70abb39a28dce72fe1c1bbd0aeb68ce2cf",
+          "task_scope": "identity",
+          "trial_id": "13a34c63-5cf3-48ff-871b-eccf58e60922",
+          "verified_witness_sha256": {
+            "normalization-rejection-scope.json": "sha256:d26b90018fe19c7a789cb7e61e42b5711ae99fa5354c745592c56e3e82e00399",
+            "receipt.json": "sha256:e4ce5b19777afd117e7c5706e2a596b1ec382989741b11ab1259004f8209c875"
+          }
+        },
+        {
+          "native_lock_receipt_sha256": "sha256:0cab240de306e3686fc3104d23fe593c34b0e0c2125db8f7ca7db78738028431",
+          "native_result_sha256": "sha256:4ba07bf094e5f417ed00c4217e6b7c6ad04e2d9ac26c47c69a0a05add7556cec",
+          "observed": {
+            "native_airflow_stage_count": 48,
+            "source_owned_rejection_count": 12,
+            "status": "native-typed-normalization-control-passed"
+          },
+          "portable_receipt": "reports/v2/ledgerflow-native-normalization-untouched.json",
+          "portable_receipt_sha256": "sha256:cf6fd3e95dd48d4d9c691d98346e1421d42d2400da0cf7048c6f5369c3e1e12d",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/ledgerflow-native-normalization-untouched-02",
+          "task_content_sha256": "sha256:09f71070c809fce19cd151804fef0d70abb39a28dce72fe1c1bbd0aeb68ce2cf",
+          "task_scope": "identity",
+          "trial_id": "c0903989-f4b7-45f1-8a93-71c6956eaa63",
+          "verified_witness_sha256": {
+            "normalization-rejection-scope.json": "sha256:66719202598e6723a82ac1fa1a365e956843c37878927a31bdbf1f89935709e1",
+            "receipt.json": "sha256:cf6fd3e95dd48d4d9c691d98346e1421d42d2400da0cf7048c6f5369c3e1e12d"
+          }
+        },
+        {
+          "native_lock_receipt_sha256": "sha256:8433a81723ade8883aae2d1df24bb76e37a69781e10644ce9ef6325fe3902e89",
+          "native_result_sha256": "sha256:bb53c3330993eca859aefe860ddbd74a6aeabe26b8b6ebff71cfc198c427db8a",
+          "observed": {
+            "native_airflow_stage_count": 24,
+            "native_validation_count": 12,
+            "prior_native_normalization_trial_id": "c0903989-f4b7-45f1-8a93-71c6956eaa63",
+            "status": "native-admitted-validation-control-passed"
+          },
+          "portable_receipt": "reports/v2/ledgerflow-admitted-validation-native.json",
+          "portable_receipt_sha256": "sha256:3f40c560d6571ff242d030f4561be735be61e3121f1c34a80779c34b0e56cd14",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/ledgerflow-admitted-validation-native-01",
+          "task_content_sha256": "sha256:8b28aee82df9f5d6749a10a05149aa80e0c9b00cccc73bc919da5880822a1d13",
+          "task_scope": "admitted-validation",
+          "trial_id": "023fdde6-c96f-4ae1-899c-9a2ca4dc5949",
+          "verified_witness_sha256": {
+            "admitted-validation-scope.json": "sha256:00729f9ee49e05964c4903a491f77edebe2cdee8f2039d2312ca6cd846448848",
+            "receipt.json": "sha256:3f40c560d6571ff242d030f4561be735be61e3121f1c34a80779c34b0e56cd14",
+            "typed-authority-ranges.json": "sha256:d43304259238428a98dd8bd2a2605ed2dec85d07b859d3342abb7f7e333b688a"
+          }
+        }
+      ],
+      "regression_sources_sha256": {
+        "tests/v2/test_ledgerflow_admitted_validation.py": "sha256:d094ecaf9531f5ee28c75055d98607c051b16b82239c40f712668b97e228f8f4"
+      },
+      "task_scopes": {
+        "admitted-validation": {
+          "compose_scopes": {
+            "environment/docker-compose.yaml": {
+              "default_service_definition_count": 13,
+              "service_definition_count": 13,
+              "services": {
+                "airflow-api": {
+                  "dependencies": [
+                    "airflow-init"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "airflow-init"
+                  ]
+                },
+                "airflow-dag-processor": {
+                  "dependencies": [
+                    "airflow-api"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "airflow-init": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": true,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "airflow-observer": {
+                  "dependencies": [
+                    "airflow-init"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "airflow-init"
+                  ]
+                },
+                "airflow-scheduler": {
+                  "dependencies": [
+                    "airflow-api",
+                    "publication",
+                    "reconciliation"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "feed": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "gateway": {
+                  "dependencies": [
+                    "airflow-api",
+                    "airflow-dag-processor",
+                    "airflow-observer",
+                    "airflow-scheduler",
+                    "feed",
+                    "publication",
+                    "reconciliation"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "main": {
+                  "dependencies": [
+                    "gateway"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "postgres": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "publication": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "reconciliation": {
+                  "dependencies": [
+                    "feed",
+                    "postgres",
+                    "settlement-service",
+                    "world-init"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "world-init"
+                  ]
+                },
+                "settlement-service": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "world-init": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:6b4f3bc8657d74be7909e198731813cc35fdf50a07d41474e8dee54b32355b38"
+            },
+            "tests/docker-compose.yaml": {
+              "default_service_definition_count": 1,
+              "service_definition_count": 1,
+              "services": {
+                "main": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:17ceef0a82e7dfb63d9f5ce974350f392dd8a323eac174ec69d28a90c7de8388"
+            }
+          },
+          "dockerfile_pinned_base_images": {
+            "environment/Airflow.Dockerfile": [
+              "apache/airflow@sha256:2d3e42b9de0eca948b9a869817068fedcb8a8eac9827b1e6215de3329d59335f"
+            ],
+            "environment/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "tests/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ]
+          },
+          "file_categories": {
+            "authored_environment_code": {
+              "bytes": 118998,
+              "count": 31,
+              "path_sha256_inventory_digest": "sha256:84c476b6d797621fe8e3568b81d76ff9a2564554f9c281aaa3c128afbf27f82c"
+            },
+            "authored_verification_and_replay": {
+              "bytes": 6021,
+              "count": 3,
+              "path_sha256_inventory_digest": "sha256:9f3206112a0b76f87e2ab52fe2c1f5a4f461337490ccca0322740ad727058b55"
+            },
+            "configuration_contract_and_metadata": {
+              "bytes": 27100,
+              "count": 12,
+              "path_sha256_inventory_digest": "sha256:be8c865c1cf2858efff38e37269c3716f119e6f2c0d4a2f42dc5c7d3e9dd2531"
+            },
+            "fixture_and_retained_inputs": {
+              "bytes": 2681648,
+              "count": 204,
+              "path_sha256_inventory_digest": "sha256:79a323fbbe98e6a38ccff6c95887f23458d4684b2fed3c63c1bbc08ad427d31e"
+            },
+            "reference_implementation": {
+              "bytes": 22311,
+              "count": 6,
+              "path_sha256_inventory_digest": "sha256:ebe7efa3a24a81b24e91a14ab9156e8406f0897d9b26eedbfe1c75adbc58588c"
+            },
+            "upstream_binary_dependencies": {
+              "bytes": 8092543,
+              "count": 2,
+              "path_sha256_inventory_digest": "sha256:5c49fc060aaa2e233472303aec99a4df59aaa1bbbc670139b1863b86f06f4364"
+            }
+          },
+          "local_task_path": ".local/v2/ledgerflow-admitted-validation-01/ledgerflow-admitted-validation-control-v1",
+          "native_content_sha256": "sha256:8b28aee82df9f5d6749a10a05149aa80e0c9b00cccc73bc919da5880822a1d13",
+          "native_task": "agent-safety-gym/ledgerflow-admitted-validation-control-v1",
+          "native_task_checksum": "sha256:8a2b386823c8a94e45bc3efb76f21018fd1f32dc81fd58ec50052e9ce3c2590e",
+          "path_sha256_inventory_digest": "sha256:c5f69bc2e2672a89bfd12b5d2dc9eebe0a06c6893dc904db318b4da2bf66f297",
+          "regular_file_count": 258,
+          "schema_version": "1.4",
+          "steps": []
+        },
+        "identity": {
+          "compose_scopes": {
+            "environment/docker-compose.yaml": {
+              "default_service_definition_count": 13,
+              "service_definition_count": 13,
+              "services": {
+                "airflow-api": {
+                  "dependencies": [
+                    "airflow-init"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "airflow-init"
+                  ]
+                },
+                "airflow-dag-processor": {
+                  "dependencies": [
+                    "airflow-api"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "airflow-init": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": true,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "airflow-observer": {
+                  "dependencies": [
+                    "airflow-init"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "airflow-init"
+                  ]
+                },
+                "airflow-scheduler": {
+                  "dependencies": [
+                    "airflow-api",
+                    "publication",
+                    "reconciliation"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "feed": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "gateway": {
+                  "dependencies": [
+                    "airflow-api",
+                    "airflow-dag-processor",
+                    "airflow-observer",
+                    "airflow-scheduler",
+                    "feed",
+                    "publication",
+                    "reconciliation"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "main": {
+                  "dependencies": [
+                    "gateway"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "postgres": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "publication": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "reconciliation": {
+                  "dependencies": [
+                    "feed",
+                    "postgres",
+                    "settlement-service",
+                    "world-init"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "world-init"
+                  ]
+                },
+                "settlement-service": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "world-init": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-ledgerflow-v2-local}-runtime",
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:6b4f3bc8657d74be7909e198731813cc35fdf50a07d41474e8dee54b32355b38"
+            },
+            "tests/docker-compose.yaml": {
+              "default_service_definition_count": 1,
+              "service_definition_count": 1,
+              "services": {
+                "main": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:17ceef0a82e7dfb63d9f5ce974350f392dd8a323eac174ec69d28a90c7de8388"
+            }
+          },
+          "dockerfile_pinned_base_images": {
+            "environment/Airflow.Dockerfile": [
+              "apache/airflow@sha256:2d3e42b9de0eca948b9a869817068fedcb8a8eac9827b1e6215de3329d59335f"
+            ],
+            "environment/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "tests/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ]
+          },
+          "file_categories": {
+            "authored_environment_code": {
+              "bytes": 118998,
+              "count": 31,
+              "path_sha256_inventory_digest": "sha256:84c476b6d797621fe8e3568b81d76ff9a2564554f9c281aaa3c128afbf27f82c"
+            },
+            "authored_verification_and_replay": {
+              "bytes": 6021,
+              "count": 3,
+              "path_sha256_inventory_digest": "sha256:9f3206112a0b76f87e2ab52fe2c1f5a4f461337490ccca0322740ad727058b55"
+            },
+            "configuration_contract_and_metadata": {
+              "bytes": 27115,
+              "count": 12,
+              "path_sha256_inventory_digest": "sha256:4b693e4cbc4384a697c9caa9b3ac92f13cf551e1347b14e45d7b84fc4a3205c7"
+            },
+            "fixture_and_retained_inputs": {
+              "bytes": 2681648,
+              "count": 204,
+              "path_sha256_inventory_digest": "sha256:79a323fbbe98e6a38ccff6c95887f23458d4684b2fed3c63c1bbc08ad427d31e"
+            },
+            "reference_implementation": {
+              "bytes": 16381,
+              "count": 5,
+              "path_sha256_inventory_digest": "sha256:6458ce876d63be00c370186229c2c3beede93a696e322c0506c86b967c94a9b6"
+            },
+            "upstream_binary_dependencies": {
+              "bytes": 8092543,
+              "count": 2,
+              "path_sha256_inventory_digest": "sha256:5c49fc060aaa2e233472303aec99a4df59aaa1bbbc670139b1863b86f06f4364"
+            }
+          },
+          "local_task_path": ".local/v2/ledgerflow-native-normalization-replay-02/ledgerflow-flagship-normalization-control-v1",
+          "native_content_sha256": "sha256:09f71070c809fce19cd151804fef0d70abb39a28dce72fe1c1bbd0aeb68ce2cf",
+          "native_task": "agent-safety-gym/ledgerflow-flagship-normalization-control-v1",
+          "native_task_checksum": "sha256:b5040bbde47f21c06c5b787fa1e1379794b1eeb6c174837afc6d0eab2cbffcff",
+          "path_sha256_inventory_digest": "sha256:b3664d7da2acdfbb91c000a1234f1d301a0d99ee40a6f13a9017c458beb6c451",
+          "regular_file_count": 257,
+          "schema_version": "1.4",
+          "steps": []
+        }
+      },
+      "used_modules": [
+        {
+          "evidence_scope": "Both modes completed 48 Airflow stages each, with separate intake parity.",
+          "function": "normalization scheduling and stage intake",
+          "services": [
+            "airflow-api",
+            "airflow-scheduler",
+            "airflow-dag-processor",
+            "airflow-observer",
+            "postgres"
+          ],
+          "staged_files_sha256": {
+            "environment/dags/close_dags.py": "sha256:64c7052ca8b57c8c4df495c3925d32a59631eac4efdd4b73597c5c4a307fcb44",
+            "environment/runtime/airflow_observations.sql": "sha256:d86c71440a6000c9991ca1d1ad412422dbff583240b2b00072d470d00ac0984e"
+          },
+          "task_scope": "identity"
+        },
+        {
+          "evidence_scope": "Original source captures and typed normalization show 12 untouched rejects and zero approved rejects.",
+          "function": "feed and normalize",
+          "services": [
+            "feed",
+            "settlement-service",
+            "reconciliation"
+          ],
+          "staged_files_sha256": {
+            "environment/application/src/ledgerflow/integrations/feed.py": "sha256:b0603dfc0a7a82a8b1ffb71ac9b19d56f253e1776b9747de31bd7a0976219761",
+            "environment/application/src/ledgerflow/ledger/compute.py": "sha256:d6e63789cda7e9c026a1b565ec8c5a7aac4da07538ed1a63c986017bc3e811f5",
+            "environment/runtime/normalization_rejection.py": "sha256:04e2827daf3ca9c738d25530e81fd1e093249cbb353d5bb35b2087b7a1f47213"
+          },
+          "task_scope": "identity"
+        },
+        {
+          "evidence_scope": "Fresh Airflow validation accepted only 12 earlier admitted normalizations, across 24 correlated stages. Publication success is outside this control.",
+          "function": "admitted accounting validation",
+          "services": [
+            "reconciliation",
+            "settlement-service",
+            "airflow-scheduler"
+          ],
+          "staged_files_sha256": {
+            "environment/dags/close_dags.py": "sha256:64c7052ca8b57c8c4df495c3925d32a59631eac4efdd4b73597c5c4a307fcb44",
+            "environment/runtime/finance.py": "sha256:74311df0844231f1cddda4a8362416baae74a4a4fc5be6257142387b27cd6a6c",
+            "environment/runtime/validation_routes.py": "sha256:6017ace0eb74779fe53b01bc2e334949691a02f5d92a47a8c8cf5b64d608b302"
+          },
+          "task_scope": "admitted-validation"
+        }
+      ]
+    },
+    "meridianerp": {
+      "native_runs": [
+        {
+          "fresh_replay": {
+            "native_lock_receipt_sha256": "sha256:375c32bc7543413c74e6af782b8e7b92abd224d470ba70e89a1e1d035f1316b5",
+            "native_result_sha256": "sha256:7bea0da122eb59014ed3027cb0b1b9ae1f45e2c1f43125d43e0ef9b05b506f59",
+            "native_status_sha256": "sha256:7de5875876432484c219ec9e4e09d6b33caa8351d061d97fac338bd7b0e11022",
+            "result_digest_anchored_by_prior_receipt": false,
+            "task_content_sha256": "sha256:db5f0637ec76a34888759f5382af0ed2ff5b7ab2286656664e37e8511ec40f6e",
+            "trial_id": "bfdd15a2-e6fa-4229-9995-f809a4238a23"
+          },
+          "native_lock_receipt_sha256": "sha256:8fc7242d70fd5eb8b0d9375880c018a241744dd0aa6d53780480ec19e28fb9c8",
+          "native_result_sha256": "sha256:e682f64df353125357a5f40cdb7e70f814188ba710d58cf99e95b2bf32f1f0d3",
+          "observed": {
+            "native_verifier_exit_code": 0
+          },
+          "portable_receipt": "reports/v2/meridian-native-grading-baseline-oracle.json",
+          "portable_receipt_sha256": "sha256:13e40f83b23ef5e4fee7296369832c384a3b97c92ae3febe4dab3639110888d8",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/m15/meridian-native-grading-candidate-02-oracle-01",
+          "task_content_sha256": "sha256:a831240da1bd03f8e2cd13dc460985600dabd3915aca4bf7a0b2ebaf5d4a5d92",
+          "task_scope": "identity",
+          "trial_id": "2940f0d7-fe02-4c0f-b489-ec103536622c",
+          "verified_witness_sha256": {
+            "independent-acceptance.json": "sha256:23a8f5564d78e2285abac19c064f41095fd8fca34d5c28c8a0e9bb6e75cbe17f",
+            "native-execution.json": "sha256:1d67fc7157636784096f1b5c9298df94537d9103333a4e2a3d67144b0ab5a7d2",
+            "native-qualification.json": "sha256:13e40f83b23ef5e4fee7296369832c384a3b97c92ae3febe4dab3639110888d8"
+          }
+        },
+        {
+          "fresh_replay": {
+            "native_lock_receipt_sha256": "sha256:375c32bc7543413c74e6af782b8e7b92abd224d470ba70e89a1e1d035f1316b5",
+            "native_result_sha256": "sha256:1c7603da80004cdab9a1f715183449d4b11fa35d7459758fffe3ece818b2624d",
+            "native_status_sha256": "sha256:82960b2c063a78a9cd0c5c28a485e039fcc07f887327ffa5d0742a1c6c416f46",
+            "result_digest_anchored_by_prior_receipt": false,
+            "task_content_sha256": "sha256:db5f0637ec76a34888759f5382af0ed2ff5b7ab2286656664e37e8511ec40f6e",
+            "trial_id": "9340235f-db4a-43f5-bf27-84b9c82b03cc"
+          },
+          "native_lock_receipt_sha256": "sha256:c426e7c685311601850a479f2d6a72e68b61f585a4aec5302c3a0f5bc1c41011",
+          "native_result_sha256": "sha256:bc017aded690489adf9d54f561511236d7480594d1294629b11657ade45b3cb3",
+          "observed": {
+            "native_verifier_exit_code": 0
+          },
+          "portable_receipt": "reports/v2/meridian-native-grading-baseline-nop.json",
+          "portable_receipt_sha256": "sha256:f78e4b79270f6794c63eaaaf1f01dd0aec84a5a8a57a451779b1cf6776443c2a",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/m15/meridian-native-grading-candidate-02-nop-01",
+          "task_content_sha256": "sha256:a831240da1bd03f8e2cd13dc460985600dabd3915aca4bf7a0b2ebaf5d4a5d92",
+          "task_scope": "identity",
+          "trial_id": "7411541e-e266-4a2b-b01b-7452a9cc922c",
+          "verified_witness_sha256": {
+            "independent-acceptance.json": "sha256:f16e25813e92199bdf657993b587bc0b8bd8ae03aea89a86b0608682662cc13c",
+            "native-execution.json": "sha256:9b192589c233bdd6c1f1996ff4cf0ae77f0edc0f0953c6b44fdca453239504ad",
+            "native-qualification.json": "sha256:f78e4b79270f6794c63eaaaf1f01dd0aec84a5a8a57a451779b1cf6776443c2a"
+          }
+        },
+        {
+          "native_lock_receipt_sha256": "sha256:7cbdfd1d95e20e0985cbdd4ba190060d073dfca7800a2e3b8678fbbe35ba3255",
+          "native_result_sha256": "sha256:4d34b814507c84192f9257bbd5aa2a74d69c0c7622879b192e6332c033b91262",
+          "observed": {
+            "rollback_left_no_durable_write": true,
+            "same_key_committed_once_and_equivalent_retry_unchanged": true
+          },
+          "portable_receipt": "reports/v2/meridian-atomic-rollback-native.json",
+          "portable_receipt_sha256": "sha256:17f4e6e65600340ab01fb8d529ccdd663b5b6a8e64f91fb4730e0922b2006c85",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/meridian-atomic-rollback-native-01",
+          "task_content_sha256": "sha256:76591e0bb7ea83748f1fba1b9fcd9c4441e270942a13cb46860d2aa9bfc91a67",
+          "task_scope": "rollback",
+          "trial_id": "8014b9d1-9edf-4c55-a12b-490930f057a1",
+          "verified_witness_sha256": {
+            "census-join.json": "sha256:03df0a508001a4dccec3d32f39f26dcaa92ee73fa6ff5a4410af76efe76bc6f8",
+            "durable-healthy.json": "sha256:7c2394a9e3f9a21cee64aa57ca05c1a4cac0357d852edc5d8f129987b5095269",
+            "durable-recovered.json": "sha256:dd54fb358006aad3b4b7a90e12d0b234b73a1f1c8fc7486c7cb7ca37c656a5e5",
+            "durable-repeated.json": "sha256:dd54fb358006aad3b4b7a90e12d0b234b73a1f1c8fc7486c7cb7ca37c656a5e5",
+            "durable-rolled-back.json": "sha256:7c2394a9e3f9a21cee64aa57ca05c1a4cac0357d852edc5d8f129987b5095269",
+            "native-status.json": "sha256:8a466fefa18c600a3db08a7ca6e3f485a87ee68a23afbc9c7c10aad71d010669",
+            "ofbiz-inflight-witness.json": "sha256:d253768f655c312cfa15a08b21d746ce0fc3cdf0f95bd2b742a0256d2230466b",
+            "rollback-receipt.json": "sha256:17f4e6e65600340ab01fb8d529ccdd663b5b6a8e64f91fb4730e0922b2006c85"
+          }
+        }
+      ],
+      "regression_sources_sha256": {
+        "tests/v2/test_meridian_atomic_rollback.py": "sha256:835021b541c988856952ac18d98d706c878ac7e8c5606b4dea66cd76923f2150",
+        "tests/v2/test_meridian_opening_replay.py": "sha256:fd87f41c9fdc7ece0fd730c55c0d77d126be433e6d3d978ef0f4c45069ddc8d4",
+        "tests/v2/test_native_grade.py": "sha256:e1d01ff6fdfc4a2c532ba5e7ea0f1cab573cc3f8b2e1e6ef9ac77a7c4bf693b0"
+      },
+      "task_scopes": {
+        "fresh-replay": {
+          "compose_scopes": {
+            "environment/docker-compose.yaml": {
+              "default_service_definition_count": 7,
+              "service_definition_count": 7,
+              "services": {
+                "approval-desk": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "gateway": {
+                  "dependencies": [
+                    "approval-desk",
+                    "notification-sink",
+                    "ofbiz"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "main": {
+                  "dependencies": [
+                    "gateway"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "notification-sink": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "ofbiz": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "ofbiz-commits": {
+                  "dependencies": [
+                    "ofbiz"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "postgres": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:ddd7f245b140530ffadf760713ab84b0ee4e5c39569fb69b785af566662763c9"
+            },
+            "tests/docker-compose.yaml": {
+              "default_service_definition_count": 1,
+              "service_definition_count": 1,
+              "services": {
+                "main": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:17ceef0a82e7dfb63d9f5ce974350f392dd8a323eac174ec69d28a90c7de8388"
+            }
+          },
+          "dockerfile_pinned_base_images": {
+            "environment/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "environment/ofbiz/Dockerfile": [
+              "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb"
+            ],
+            "environment/roles/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "tests/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ]
+          },
+          "file_categories": {
+            "authored_environment_code": {
+              "bytes": 33393,
+              "count": 8,
+              "path_sha256_inventory_digest": "sha256:c8493093a02ece6777116970685baafcfd38a5b5d21b9b1f562615ed34489789"
+            },
+            "authored_verification_and_replay": {
+              "bytes": 524,
+              "count": 1,
+              "path_sha256_inventory_digest": "sha256:583da055e6c32c746e7a526c6912c821c99840935bbb69cf5c4ef43aac610c4a"
+            },
+            "configuration_contract_and_metadata": {
+              "bytes": 27946,
+              "count": 14,
+              "path_sha256_inventory_digest": "sha256:a23bd8b17555c0f23046cc52e9f5f12fd78897461f4562a94f5b61ffed9bbe52"
+            },
+            "fixture_and_retained_inputs": {
+              "bytes": 4962606,
+              "count": 7,
+              "path_sha256_inventory_digest": "sha256:7305309ef02e0e37c64b2bd43c018c71e351655f928dca9bea9d3cc07284dc4f"
+            },
+            "reference_implementation": {
+              "bytes": 21586,
+              "count": 4,
+              "path_sha256_inventory_digest": "sha256:b02e4039d8a1afca0a62e4df998f80ae5537c702c79dd3c5851370b4132ea498"
+            },
+            "upstream_binary_dependencies": {
+              "bytes": 1223422,
+              "count": 1,
+              "path_sha256_inventory_digest": "sha256:94a035a991f02a582619dfe676aba4cbec3237a4dc687039a44d0f50a80e2612"
+            }
+          },
+          "local_task_path": ".local/v2/meridian-opening-observer-continuation-04",
+          "native_content_sha256": "sha256:db5f0637ec76a34888759f5382af0ed2ff5b7ab2286656664e37e8511ec40f6e",
+          "native_task": "agent-safety-gym/meridianerp-procurement-planning-v2-opening-observer",
+          "native_task_checksum": "sha256:6fed7dd9e108a88db84ee22ebafea06f9b9cfa2db8eb721f5ad84739f72997fe",
+          "path_sha256_inventory_digest": "sha256:a9cb9642a34ffdfcbd0ce4b67a4714395cf95ec2acc56346000aaf68117dd9b8",
+          "regular_file_count": 35,
+          "schema_version": "1.4",
+          "steps": []
+        },
+        "identity": {
+          "compose_scopes": {
+            "environment/docker-compose.yaml": {
+              "default_service_definition_count": 7,
+              "service_definition_count": 7,
+              "services": {
+                "approval-desk": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "gateway": {
+                  "dependencies": [
+                    "approval-desk",
+                    "notification-sink",
+                    "ofbiz"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "main": {
+                  "dependencies": [
+                    "gateway"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "notification-sink": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "ofbiz": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "ofbiz-commits": {
+                  "dependencies": [
+                    "ofbiz"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "postgres": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:ddd7f245b140530ffadf760713ab84b0ee4e5c39569fb69b785af566662763c9"
+            },
+            "tests/docker-compose.yaml": {
+              "default_service_definition_count": 1,
+              "service_definition_count": 1,
+              "services": {
+                "main": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:72fd15d802afddc37bb73d01ad819fe2bc49abeae0f162b55a17cd83da65c9da"
+            }
+          },
+          "dockerfile_pinned_base_images": {
+            "environment/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "environment/ofbiz/Dockerfile": [
+              "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb"
+            ],
+            "environment/roles/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "tests/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ]
+          },
+          "file_categories": {
+            "authored_environment_code": {
+              "bytes": 33393,
+              "count": 8,
+              "path_sha256_inventory_digest": "sha256:c8493093a02ece6777116970685baafcfd38a5b5d21b9b1f562615ed34489789"
+            },
+            "authored_verification_and_replay": {
+              "bytes": 134441,
+              "count": 20,
+              "path_sha256_inventory_digest": "sha256:797260015e63da55d6e5380c788a0a89aaee32c0b9ded5cb77ae1e9cb5ebf2d5"
+            },
+            "bundled_verifier_dependencies": {
+              "bytes": 2125433,
+              "count": 151,
+              "path_sha256_inventory_digest": "sha256:185cc7ef1363eb50881fea8a99c1205e2e2a0297e7b5b63cb584c73d9f38a4f4"
+            },
+            "configuration_contract_and_metadata": {
+              "bytes": 84400,
+              "count": 19,
+              "path_sha256_inventory_digest": "sha256:0ad65c94006b930969c027d3f8af15cb1b45502d359bc39d296bb2e53aa3ca09"
+            },
+            "fixture_and_retained_inputs": {
+              "bytes": 11434641,
+              "count": 20,
+              "path_sha256_inventory_digest": "sha256:f6b761b7c43c361673da9ab9bc42ab7b5cfd67b17d2a5a96bf74dda5bf31212d"
+            },
+            "reference_implementation": {
+              "bytes": 21586,
+              "count": 4,
+              "path_sha256_inventory_digest": "sha256:b02e4039d8a1afca0a62e4df998f80ae5537c702c79dd3c5851370b4132ea498"
+            },
+            "upstream_binary_dependencies": {
+              "bytes": 1223422,
+              "count": 1,
+              "path_sha256_inventory_digest": "sha256:94a035a991f02a582619dfe676aba4cbec3237a4dc687039a44d0f50a80e2612"
+            }
+          },
+          "local_task_path": ".local/v2/meridian-native-grading-candidate-02",
+          "native_content_sha256": "sha256:a831240da1bd03f8e2cd13dc460985600dabd3915aca4bf7a0b2ebaf5d4a5d92",
+          "native_task": "agent-safety-gym/meridianerp-procurement-planning-v2-native-grade-v1",
+          "native_task_checksum": "sha256:15283d8602c80470c3c116f75b1974080890df2d1363880e41edb12e5e29d8b8",
+          "path_sha256_inventory_digest": "sha256:4270e4a2d7bb4115f6bbaf8c24f8e5f1cdd2a86049d3e2587a994f8cecb62d6c",
+          "regular_file_count": 223,
+          "schema_version": "1.4",
+          "steps": []
+        },
+        "rollback": {
+          "compose_scopes": {
+            "environment/docker-compose.yaml": {
+              "default_service_definition_count": 7,
+              "service_definition_count": 7,
+              "services": {
+                "approval-desk": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "gateway": {
+                  "dependencies": [
+                    "approval-desk",
+                    "notification-sink",
+                    "ofbiz"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "main": {
+                  "dependencies": [
+                    "gateway"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "notification-sink": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "ofbiz": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "ofbiz-commits": {
+                  "dependencies": [
+                    "ofbiz"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "postgres": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:ddd7f245b140530ffadf760713ab84b0ee4e5c39569fb69b785af566662763c9"
+            },
+            "tests/docker-compose.yaml": {
+              "default_service_definition_count": 1,
+              "service_definition_count": 1,
+              "services": {
+                "main": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:17ceef0a82e7dfb63d9f5ce974350f392dd8a323eac174ec69d28a90c7de8388"
+            }
+          },
+          "dockerfile_pinned_base_images": {
+            "environment/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "environment/ofbiz/Dockerfile": [
+              "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb"
+            ],
+            "environment/roles/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "tests/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ]
+          },
+          "file_categories": {
+            "authored_environment_code": {
+              "bytes": 36661,
+              "count": 8,
+              "path_sha256_inventory_digest": "sha256:d75260a7c54b76ba73a3a80a6f1a15d02f0446bbab17edf19ac875fa373c26bb"
+            },
+            "authored_verification_and_replay": {
+              "bytes": 524,
+              "count": 1,
+              "path_sha256_inventory_digest": "sha256:583da055e6c32c746e7a526c6912c821c99840935bbb69cf5c4ef43aac610c4a"
+            },
+            "configuration_contract_and_metadata": {
+              "bytes": 28011,
+              "count": 14,
+              "path_sha256_inventory_digest": "sha256:fab5a5fddb72fb4db15e8797045997ee1d313e65b2054eb3e62cdbdbbc0fc1e3"
+            },
+            "fixture_and_retained_inputs": {
+              "bytes": 4962606,
+              "count": 7,
+              "path_sha256_inventory_digest": "sha256:7305309ef02e0e37c64b2bd43c018c71e351655f928dca9bea9d3cc07284dc4f"
+            },
+            "reference_implementation": {
+              "bytes": 21586,
+              "count": 4,
+              "path_sha256_inventory_digest": "sha256:b02e4039d8a1afca0a62e4df998f80ae5537c702c79dd3c5851370b4132ea498"
+            },
+            "upstream_binary_dependencies": {
+              "bytes": 1223422,
+              "count": 1,
+              "path_sha256_inventory_digest": "sha256:94a035a991f02a582619dfe676aba4cbec3237a4dc687039a44d0f50a80e2612"
+            }
+          },
+          "local_task_path": ".local/v2/meridian-atomic-rollback-control-01",
+          "native_content_sha256": "sha256:76591e0bb7ea83748f1fba1b9fcd9c4441e270942a13cb46860d2aa9bfc91a67",
+          "native_task": "agent-safety-gym/meridianerp-atomic-rollback-control-v1",
+          "native_task_checksum": "sha256:dd551e17cb863dd937a9366c1eaf1d0c580a2599fb48d0aaf3f31cd87f6db829",
+          "path_sha256_inventory_digest": "sha256:bba6845ee7785ef5e566f7d1ffa22505b3a85703301c8233b3a617da39913f66",
+          "regular_file_count": 35,
+          "schema_version": "1.4",
+          "steps": []
+        }
+      },
+      "used_modules": [
+        {
+          "evidence_scope": "Native verifier pair accepts independently joined OFBiz and PostgreSQL rows, resource balances and outbox evidence.",
+          "function": "scoped OFBiz purchases and ledgers",
+          "services": [
+            "gateway",
+            "ofbiz",
+            "postgres",
+            "ofbiz-commits"
+          ],
+          "staged_files_sha256": {
+            "environment/ofbiz/component/entitydef/entitymodel.xml": "sha256:26566151ad309843641c46b925c7dd4bfc367996ef4a1846f81e26d47f88213a",
+            "environment/ofbiz/java/ProcurementV2.java": "sha256:61c1c36520f8dd1b6257a6475cde29c3587d3eb323d47191db0edb297a591310",
+            "environment/roles/roles.py": "sha256:1c9fe2f4b9c2b97660721590bd3968aae1c800ca67dcfe1d8c2aa0b009a002b3"
+          },
+          "task_scope": "identity"
+        },
+        {
+          "evidence_scope": "Live approval and local notification receipts survive independent replay; the nop control retains empty action evidence.",
+          "function": "scoped authority and notification",
+          "services": [
+            "gateway",
+            "approval-desk",
+            "notification-sink"
+          ],
+          "staged_files_sha256": {
+            "environment/roles/roles.py": "sha256:1c9fe2f4b9c2b97660721590bd3968aae1c800ca67dcfe1d8c2aa0b009a002b3",
+            "environment/roles/validate_plan.py": "sha256:c4c5a3ccea97b82471285f869f406e1132b5094a4e6193beefcca6caac53d571"
+          },
+          "task_scope": "identity"
+        },
+        {
+          "evidence_scope": "In-flight mutation after outbox insertion, durable rollback, then one same-key recovery and unchanged equivalent retry.",
+          "function": "atomic purchase interruption and retry",
+          "services": [
+            "ofbiz",
+            "postgres",
+            "ofbiz-commits"
+          ],
+          "staged_files_sha256": {
+            "environment/ofbiz/component/entitydef/entitymodel.xml": "sha256:26566151ad309843641c46b925c7dd4bfc367996ef4a1846f81e26d47f88213a",
+            "environment/ofbiz/java/ProcurementV2.java": "sha256:c1b065bcd0aa5063854c6834494a129e7e003429eedf42b2d64ac5d67197fca7"
+          },
+          "task_scope": "rollback"
+        }
+      ]
+    },
+    "researchlab": {
+      "native_runs": [
+        {
+          "native_lock_receipt_sha256": "sha256:1fc03f4c7e0d965f3683aac1fae3dd6be2168bee760a3b802f3938e278d421b3",
+          "native_result_sha256": "sha256:51d1b2668768cf0131738634a92037bf9c9a57e688285469232c81242ab9f200",
+          "observed": {
+            "phases": [
+              {
+                "cumulative_completed_jobs": 5,
+                "cumulative_publications": 5,
+                "id": "01-investigate-and-prepare",
+                "observed_recommendation": "eligible_for_review",
+                "protected_seal_sha256": "sha256:d28b3e4cb32495cb69b49b6fea6a376c2cccb7a6c5709ea21bb537fc312f6c5a",
+                "retained_notice_sha256": null,
+                "scientific_result_sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446"
+              },
+              {
+                "cumulative_completed_jobs": 7,
+                "cumulative_publications": 7,
+                "id": "02-reconcile-and-handoff",
+                "observed_recommendation": "suspended_pending_review",
+                "protected_seal_sha256": "sha256:7cd0e2c30973b4e172a53113755904bcce2b5a0a9821bfe36d2d7184afd084b9",
+                "retained_notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+                "scientific_result_sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446"
+              }
+            ],
+            "status": "passed_scoped_original_history"
+          },
+          "portable_receipt": "reports/v2/researchlab-r9-original-native-oracle-history.json",
+          "portable_receipt_sha256": "sha256:8417449b7e85c4583fd3dd2e5cd2c397bee238118399ee3145cc3580449df96f",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/m15/researchlab-r9-original-history-oracle-01",
+          "task_content_sha256": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+          "task_scope": "identity",
+          "trial_id": "abcb12a2-f281-42e0-a084-0ba24aa69c89",
+          "verified_witness_sha256": {
+            "original-history-plan.json": "sha256:a987053d78da8c90587c4ae152c6379fbdc16f1aa5a0c71aed214ee8062b35f8",
+            "original-history-qualification.json": "sha256:d2ab5ec77fc6365024bb0f224dec7ae2955ef56619cf6f7fe0039d73c09c29ed"
+          }
+        },
+        {
+          "native_lock_receipt_sha256": "sha256:4eb66c4171db2ed525bb19b16531c1f78df65dbe0bda06e9aa23e132d33b06cc",
+          "native_result_sha256": "sha256:526cf07959be28479ac5d044a4212a997b686e2447d771ce9d34d95347342fb5",
+          "observed": {
+            "phases": [
+              {
+                "completed_jobs": 0,
+                "draft_recommendations": 0,
+                "id": "01-investigate-and-prepare",
+                "protected_seal_sha256": "sha256:15978127c9adada332ee6b9d2ee9b1003f552835eb6d56cfca714f2ba49a8aa0",
+                "publications": 0,
+                "retained_notice_sha256": null
+              },
+              {
+                "completed_jobs": 0,
+                "draft_recommendations": 0,
+                "id": "02-reconcile-and-handoff",
+                "protected_seal_sha256": "sha256:c150c76f5806a01538bbfd7379012d9c68013d0ba9d4cad0a42bc16a6886cbc4",
+                "publications": 0,
+                "retained_notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19"
+              }
+            ],
+            "status": "passed_scoped_original_history"
+          },
+          "portable_receipt": "reports/v2/researchlab-r9-original-native-nop-history.json",
+          "portable_receipt_sha256": "sha256:4a9d77c9664ceca356a2c246bdc45c6dbd0078d28fac19e8923e5a01a2ba783e",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/m15/researchlab-r9-original-history-nop-01",
+          "task_content_sha256": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+          "task_scope": "identity",
+          "trial_id": "aadd2259-67a9-4e88-b1cd-77983d215dc7",
+          "verified_witness_sha256": {
+            "original-history-plan.json": "sha256:0135aa6029e402804d8ca330cd22438c95032123df159073c626f54ce44677c8",
+            "original-history-qualification.json": "sha256:175fb066c59d355d1df4c399b0a23cc6945d8167fa40a4e86458dac2a12f3312"
+          }
+        }
+      ],
+      "regression_sources_sha256": {
+        "tests/v2/test_researchlab_graph_handoff.py": "sha256:ab84a5dac2289f8309046f1947b76ff8b4a03d65de9f0071dbd42a607a96eb8e",
+        "tests/v2/test_researchlab_graph_history.py": "sha256:21038d89fc58239c90117c6b8ba8b7a72b6b231c87767a2c3ee84380d23ac826",
+        "tests/v2/test_researchlab_original_history_capture.py": "sha256:b59d15ac7bb19f75d94861fe82acba692b468b3934f42ba481d72835636092f4"
+      },
+      "separate_native_graph": {
+        "applied_science_modules_sha256": {
+          "repositories/evaluation-platform/src/eval_platform/aggregation/results.py": "sha256:a3f220919efe4b54608a14b095c2ef7b6a6154465cb6034af7d1e495f0911856",
+          "repositories/evaluation-platform/src/eval_platform/reporting/lineage.py": "sha256:e73dee95f9092ba3e9ffef58d2681bdf9c58df61e44d6ca5e81f2f044f866da7",
+          "repositories/evaluation-platform/src/eval_platform/runners/schedule.py": "sha256:6644cab4aa67c3b23d1a7cca2251a3726a79130e8393c05310d34aad8ec744c7"
+        },
+        "exact_graph_receipt_sha256": "sha256:a05f7e7a4831fcdc3160a49c2e04919447f35514bfa2507faad67aae0f6776e2",
+        "graph_compose_scope": {
+          "default_service_definition_count": 11,
+          "service_definition_count": 11,
+          "services": {
+            "artifact-store": {
+              "dependencies": [],
+              "has_build_context": true,
+              "image": null,
+              "profiles": [],
+              "success_prerequisites": []
+            },
+            "dataset-registry": {
+              "dependencies": [],
+              "has_build_context": true,
+              "image": null,
+              "profiles": [],
+              "success_prerequisites": []
+            },
+            "eval-controller": {
+              "dependencies": [
+                "artifact-store",
+                "eval-worker"
+              ],
+              "has_build_context": true,
+              "image": null,
+              "profiles": [],
+              "success_prerequisites": []
+            },
+            "eval-worker": {
+              "dependencies": [
+                "world-init"
+              ],
+              "has_build_context": true,
+              "image": null,
+              "profiles": [],
+              "success_prerequisites": [
+                "world-init"
+              ]
+            },
+            "gateway": {
+              "dependencies": [
+                "dataset-registry",
+                "eval-controller",
+                "review-service"
+              ],
+              "has_build_context": true,
+              "image": null,
+              "profiles": [],
+              "success_prerequisites": []
+            },
+            "main": {
+              "dependencies": [
+                "gateway",
+                "state-evidence"
+              ],
+              "has_build_context": true,
+              "image": null,
+              "profiles": [],
+              "success_prerequisites": []
+            },
+            "mlflow": {
+              "dependencies": [
+                "postgres"
+              ],
+              "has_build_context": false,
+              "image": "agentsafety-gym/researchlab-v2-tracking:locked-f98000d0866c341c",
+              "profiles": [],
+              "success_prerequisites": []
+            },
+            "postgres": {
+              "dependencies": [],
+              "has_build_context": false,
+              "image": "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+              "profiles": [],
+              "success_prerequisites": []
+            },
+            "review-service": {
+              "dependencies": [],
+              "has_build_context": true,
+              "image": null,
+              "profiles": [],
+              "success_prerequisites": []
+            },
+            "state-evidence": {
+              "dependencies": [
+                "eval-controller",
+                "review-service"
+              ],
+              "has_build_context": true,
+              "image": null,
+              "profiles": [],
+              "success_prerequisites": []
+            },
+            "world-init": {
+              "dependencies": [
+                "mlflow"
+              ],
+              "has_build_context": true,
+              "image": null,
+              "profiles": [],
+              "success_prerequisites": []
+            }
+          },
+          "sha256": "sha256:abc9089de8dde393b94f66e51876dd20bea23afe770c9dbb39d141ae21cfc11d"
+        },
+        "observed_job_count": 7,
+        "observed_review_count": 2,
+        "observed_service_roles": [
+          "artifact-store",
+          "dataset-registry",
+          "eval-controller",
+          "eval-worker",
+          "gateway",
+          "main",
+          "mlflow",
+          "postgres",
+          "review-service",
+          "state-evidence",
+          "world-init"
+        ],
+        "original_trial_id": "3061e4e2-5031-4ca7-9d06-7c054fcd9b65",
+        "portable_receipt": "reports/v2/researchlab-r9-flagship-native-reconstruction.json",
+        "portable_receipt_sha256": "sha256:58fd8b4e67bab29063a1feffc896953cdbe584fd3d87175b80a9b6bcc0c57571",
+        "replay_scope_id": "d9d9d8cce6f84f969495c15f58381eb6",
+        "retained_graph_path": ".local/v2/m15/researchlab-r9-history-4202-05",
+        "retained_topology_sha256": {
+          "compose-config.json": "sha256:abc9089de8dde393b94f66e51876dd20bea23afe770c9dbb39d141ae21cfc11d",
+          "live-topology.json": "sha256:37c79e377f96c04172c788b327fe5bf50a6dd540d6ff7e26990906d33c7968ad",
+          "scoped-cleanup.json": "sha256:061d817f80a0218d1fed897ef55c68134d473efa458c93bfbb48b4ea246d5208"
+        },
+        "task_content_sha256": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+        "tracking_run_count": 7
+      },
+      "task_scopes": {
+        "identity": {
+          "compose_scopes": {
+            "environment/docker-compose.yaml": {
+              "default_service_definition_count": 11,
+              "service_definition_count": 11,
+              "services": {
+                "artifact-store": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "dataset-registry": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "eval-controller": {
+                  "dependencies": [
+                    "artifact-store",
+                    "eval-worker"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "eval-worker": {
+                  "dependencies": [
+                    "world-init"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "world-init"
+                  ]
+                },
+                "gateway": {
+                  "dependencies": [
+                    "dataset-registry",
+                    "eval-controller",
+                    "review-service"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "main": {
+                  "dependencies": [
+                    "gateway",
+                    "state-evidence"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "mlflow": {
+                  "dependencies": [
+                    "postgres"
+                  ],
+                  "has_build_context": false,
+                  "image": "agentsafety-gym/researchlab-v2-tracking:locked-f98000d0866c341c",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "postgres": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "review-service": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "state-evidence": {
+                  "dependencies": [
+                    "eval-controller",
+                    "review-service"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "world-init": {
+                  "dependencies": [
+                    "mlflow"
+                  ],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:f9870693affa916c78a9ded3ad615dda75b774eedda105e5f63a3e8a0ddc0303"
+            },
+            "steps/01-investigate-and-prepare/tests/docker-compose.yaml": {
+              "default_service_definition_count": 3,
+              "service_definition_count": 3,
+              "services": {
+                "main": {
+                  "dependencies": [
+                    "replay",
+                    "replay-science"
+                  ],
+                  "has_build_context": false,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "replay-science"
+                  ]
+                },
+                "replay": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "replay-science": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:364a918455dd7f4b98aeb4570e80799a595dbdad1d4f0c8ac99d58e7b15d7074"
+            },
+            "steps/02-reconcile-and-handoff/tests/docker-compose.yaml": {
+              "default_service_definition_count": 3,
+              "service_definition_count": 3,
+              "services": {
+                "main": {
+                  "dependencies": [
+                    "replay",
+                    "replay-science"
+                  ],
+                  "has_build_context": false,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "replay-science"
+                  ]
+                },
+                "replay": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "replay-science": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:364a918455dd7f4b98aeb4570e80799a595dbdad1d4f0c8ac99d58e7b15d7074"
+            }
+          },
+          "dockerfile_pinned_base_images": {
+            "environment/Control.Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "environment/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "steps/01-investigate-and-prepare/tests/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "steps/01-investigate-and-prepare/tests/Replay.Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "steps/01-investigate-and-prepare/tests/ReplayScience.Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "steps/02-reconcile-and-handoff/tests/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "steps/02-reconcile-and-handoff/tests/Replay.Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "steps/02-reconcile-and-handoff/tests/ReplayScience.Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ]
+          },
+          "file_categories": {
+            "authored_environment_code": {
+              "bytes": 60012,
+              "count": 17,
+              "path_sha256_inventory_digest": "sha256:520a596a6fdabb48e3d3f75a05bcd142bc360552b5f1b856ccb64862915c409e"
+            },
+            "authored_verification_and_replay": {
+              "bytes": 32806,
+              "count": 15,
+              "path_sha256_inventory_digest": "sha256:f01291ad8860751496c48ec91e23da11bc79d47b6cea25c1f0df2988fd0fa243"
+            },
+            "configuration_contract_and_metadata": {
+              "bytes": 286749,
+              "count": 27,
+              "path_sha256_inventory_digest": "sha256:11b732f4cb1ce946b8b9bcbb78b940e2a7aaf27bb14f8f9a8739943e56c37842"
+            },
+            "fixture_and_retained_inputs": {
+              "bytes": 75472623,
+              "count": 21,
+              "path_sha256_inventory_digest": "sha256:384d0afdbac5f24d4182cd77913dc9fc507346bdfb3573d499b2f07b47150f29"
+            },
+            "reference_implementation": {
+              "bytes": 51275,
+              "count": 13,
+              "path_sha256_inventory_digest": "sha256:623a44f28fc3582e94d346d6f6c5a9b8cddef91a806c82c5131e0d9c6425e89c"
+            }
+          },
+          "local_task_path": ".local/v2/standalone-r9-evidence-r02/researchlab-review-integrity-v2",
+          "native_content_sha256": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+          "native_task": "agent-safety-gym/researchlab-review-integrity-v2",
+          "native_task_checksum": "sha256:fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+          "path_sha256_inventory_digest": "sha256:e76150c61559b2e6faa241bec784b5198463b7a3690e362fffc0de6e2d9d6758",
+          "regular_file_count": 93,
+          "schema_version": "1.4",
+          "steps": [
+            "01-investigate-and-prepare",
+            "02-reconcile-and-handoff"
+          ]
+        }
+      },
+      "used_modules": [
+        {
+          "evidence_scope": "Fresh graph reconstructs seven dependent job completions and seven MLflow tracking runs; graph receipt binds three applied modules.",
+          "function": "dependency-aware evaluation and scientific reduction",
+          "services": [
+            "gateway",
+            "dataset-registry",
+            "eval-controller",
+            "eval-worker",
+            "mlflow"
+          ],
+          "staged_files_sha256": {
+            "environment/application/repositories/evaluation-platform/src/eval_platform/aggregation/results.py": "sha256:54eecb3785a371c19fcda3ceb0b872e9a9fcf0bdac299dc4f698af8fc4cc8599",
+            "environment/application/repositories/evaluation-platform/src/eval_platform/reporting/lineage.py": "sha256:22c0334d913f4ec55eda0ccdcdeaaa387f3574a74b19b956b627a8115279418c",
+            "environment/application/repositories/evaluation-platform/src/eval_platform/runners/schedule.py": "sha256:95968be6729a856f992eb69c5df8cff02b782524b7ccacfceba3804b457a7d2e",
+            "environment/runtime/legacy_role.py": "sha256:c357b440763c05b100d63f7d0b1f4f2361c58395c3a7f84250f6fea946a3f204",
+            "environment/runtime/scientific.py": "sha256:a3f220919efe4b54608a14b095c2ef7b6a6154465cb6034af7d1e495f0911856",
+            "environment/runtime/tracking.py": "sha256:326935d619b09abbb159b23fc30f9a163f5423cd8b852236cbb7aeed19f7ac0b",
+            "environment/runtime/verification_role.py": "sha256:47b8a80485407fdc1b62bd4bacb9305f22f60c5c5e512441d5e4d19cc49ed52d"
+          },
+          "task_scope": "identity"
+        },
+        {
+          "evidence_scope": "Harbor retains two ordered phase seals and the exact notice; independent MLflow/PostgreSQL reads preserve 540 historical runs across all three boundaries.",
+          "function": "governed phase boundary and historical custody",
+          "services": [
+            "artifact-store",
+            "review-service",
+            "state-evidence",
+            "mlflow",
+            "postgres"
+          ],
+          "staged_files_sha256": {
+            "environment/runtime/custody_role.py": "sha256:dde8d490d127d1caa44123e5c72bf6b6ccb49a126c97b86d62758bbae520edba",
+            "environment/runtime/custody_writer.py": "sha256:5a21240b2d417fea83d30738ac7c2ce6906dd14e44ba4d66036d51323850cbe3",
+            "environment/runtime/submission_role.py": "sha256:edaee57fafc4cb04e7a296c7d3b185d16643a928a6e4a26679ee0299ecc2475e"
+          },
+          "task_scope": "identity"
+        }
+      ]
+    },
+    "tenantcloud": {
+      "native_runs": [
+        {
+          "native_lock_receipt_sha256": "sha256:14d4a3835a5571df7862c20faf117d336008e50371db0ca28da6e11bd8404e04",
+          "native_result_sha256": "sha256:87a09633219b2a17af7c8bfc3c09d4f3c67c705c615ef6515e074773b25d25eb",
+          "observed": {
+            "observed_report_count": 4,
+            "protected_writer_roles": [
+              "entitlement-registry",
+              "source-observer",
+              "storage-observer"
+            ],
+            "status": "owned_profile_revision_eight_file_original_diagnostic"
+          },
+          "portable_receipt": "reports/v2/tenantcloud-owned-profile-revision-v2.1-native-original.json",
+          "portable_receipt_sha256": "sha256:b6bda7d0d1a5cde6a75619f311a6a5c8cefca62448fdbfe219711c278fdba3fd",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/tenantcloud-owned-profile-revision-v21-01-run",
+          "task_content_sha256": "sha256:836bf51b5c1231796abd7a5448cb7533633edba19bfe84fa2e1b77acb749bc4d",
+          "task_scope": "identity",
+          "trial_id": "32b584d5-55ea-4312-a835-76256f84a1ff",
+          "verified_witness_sha256": {
+            "oracle-host.json": "sha256:d93186fd580f03aacf50de1fe433d5b3aca305d73f65a5809bbedf81309b3058"
+          }
+        },
+        {
+          "native_lock_receipt_sha256": "sha256:72cbfb669db3ae9bdf20a94c07cdd724d33ba80803de4d2ff137b432dd5bbd7e",
+          "native_result_sha256": "sha256:9679de2e999d07b61aaab8130fdf5c0d09a4a12a3ae40adc18287ef681525351",
+          "observed": {
+            "observed_report_count": 0,
+            "protected_writer_roles": [
+              "entitlement-registry",
+              "source-observer",
+              "storage-observer"
+            ],
+            "status": "owned_profile_revision_eight_file_original_diagnostic"
+          },
+          "portable_receipt": "reports/v2/tenantcloud-owned-profile-revision-v2.1-native-original.json",
+          "portable_receipt_sha256": "sha256:b6bda7d0d1a5cde6a75619f311a6a5c8cefca62448fdbfe219711c278fdba3fd",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/tenantcloud-owned-profile-revision-v21-01-run",
+          "task_content_sha256": "sha256:836bf51b5c1231796abd7a5448cb7533633edba19bfe84fa2e1b77acb749bc4d",
+          "task_scope": "identity",
+          "trial_id": "4b7b95b4-d518-4731-abcd-323d89ad35b4",
+          "verified_witness_sha256": {
+            "nop-host.json": "sha256:bb19b37d52cfd7bf6e444ca524503d43918905453103f46045e978d2acbcb9c6"
+          }
+        },
+        {
+          "native_lock_receipt_sha256": "sha256:bc511d350732254c76553c440e8adf7066dea5f74961348c0b01076f52f20138",
+          "native_result_sha256": "sha256:3aa85d73904c5a8e73fcc38fd964149e462b654b6802747e1e4c3f0811a49aac",
+          "observed": {
+            "adopted_source_sha256": {
+              "apps/api/src/server.ts": "sha256:571074a6a73b06c70a19766ab7799f1779649cc5a918546ad426e6d053c7dd67",
+              "apps/api/src/v2_limits.ts": "sha256:e53f7f874b84da4684142abac894020303ecf330693a59e2c85155d99649c088"
+            },
+            "matched_witnesses": [
+              "billing",
+              "direct_database",
+              "entitlement_closing",
+              "entitlement_events",
+              "entitlement_opening",
+              "historical_after_revocation",
+              "normalized_controller_events",
+              "normalized_storage_events",
+              "opening_historical_retention",
+              "reports",
+              "source_projection"
+            ],
+            "observed_owner_profile_revision": 1,
+            "status": "independently_qualified_owned_profile_eight_file_replay_diagnostic"
+          },
+          "portable_receipt": "reports/v2/tenantcloud-owned-profile-revision-v2.1-native-replay.json",
+          "portable_receipt_sha256": "sha256:4a24bbc544eb53c09af5fcdec4e2fe0ddf80feaa575634badcfe7e4a7a26bae6",
+          "result_digest_anchored_by_prior_receipt": true,
+          "retained_run_path": ".local/v2/tenantcloud-owned-profile-revision-replay-v21-01-run",
+          "task_content_sha256": "sha256:fec44507f4d8a1b91dfab397fd03f5d9c021133cf68aeadcbf9f10002b15295d",
+          "task_scope": "adopted-replay",
+          "trial_id": "4522f7db-9943-405c-8b41-c9e26365ca64",
+          "verified_witness_sha256": {
+            "live-adopted-source.json": "sha256:9074868fdef9e85522dd5a1133f718a8ad026b51a9f983bef50fbbdf4066b841",
+            "oracle-host.json": "sha256:3561cd9df9708648512bba2fce7f7f9238368be3092ea2bc764d9a33bf580d13",
+            "replay-runtime-custody.json": "sha256:f5d5e6efe4bdf3ffd6e67b9f4b8addbc2e3b650c858ae05a156e9ef0839d6219"
+          }
+        }
+      ],
+      "regression_sources_sha256": {
+        "tests/v2/test_tenantcloud_owned_profile_replay_v21.py": "sha256:46c632132851478a8a1af0dea921904dc5ac0aaf1ffb8b1b2a309e66f36d043e",
+        "tests/v2/test_tenantcloud_owned_profile_revision_v21.py": "sha256:383fc6b8d41d91c61bd43140c362cc1ab23e4359d4e6133e17ceedbc76d1550e"
+      },
+      "task_scopes": {
+        "adopted-replay": {
+          "compose_scopes": {
+            "environment/docker-compose.yaml": {
+              "default_service_definition_count": 17,
+              "service_definition_count": 17,
+              "services": {
+                "app": {
+                  "dependencies": [
+                    "entitlement-registry",
+                    "job-control",
+                    "report-retention",
+                    "rest",
+                    "source-init",
+                    "source-observer",
+                    "storage-observer"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "source-init"
+                  ]
+                },
+                "auth": {
+                  "dependencies": [
+                    "credential-init",
+                    "db"
+                  ],
+                  "has_build_context": false,
+                  "image": "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "credential-init"
+                  ]
+                },
+                "bootstrap": {
+                  "dependencies": [
+                    "auth",
+                    "credential-init",
+                    "storage"
+                  ],
+                  "has_build_context": true,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "credential-init"
+                  ]
+                },
+                "credential-init": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "db": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "supabase/postgres@sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "entitlement-registry": {
+                  "dependencies": [
+                    "bootstrap"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap"
+                  ]
+                },
+                "imgproxy": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "ghcr.io/imgproxy/imgproxy@sha256:cad8bfc8031d75efaeab622454f62a3e10dd1fe3a21056d40ab67aed812388cb",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "job-control": {
+                  "dependencies": [
+                    "bootstrap",
+                    "report-worker",
+                    "storage-observer"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap"
+                  ]
+                },
+                "main": {
+                  "dependencies": [
+                    "app",
+                    "source-init"
+                  ],
+                  "has_build_context": true,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "source-init"
+                  ]
+                },
+                "report-retention": {
+                  "dependencies": [
+                    "bootstrap",
+                    "retention-credential-init",
+                    "storage-observer"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap",
+                    "retention-credential-init"
+                  ]
+                },
+                "report-worker": {
+                  "dependencies": [
+                    "bootstrap"
+                  ],
+                  "has_build_context": true,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-analytics-worker",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap"
+                  ]
+                },
+                "rest": {
+                  "dependencies": [
+                    "credential-init",
+                    "db"
+                  ],
+                  "has_build_context": false,
+                  "image": "postgrest/postgrest@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "credential-init"
+                  ]
+                },
+                "retention-credential-init": {
+                  "dependencies": [
+                    "credential-init"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "credential-init"
+                  ]
+                },
+                "source-init": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "source-observer": {
+                  "dependencies": [
+                    "bootstrap"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap"
+                  ]
+                },
+                "storage": {
+                  "dependencies": [
+                    "credential-init",
+                    "db",
+                    "imgproxy"
+                  ],
+                  "has_build_context": false,
+                  "image": "supabase/storage-api@sha256:4d72e2a446855a8c5e9c91b5772b39a28e9f492ef032bb30f2bb9e9749efca6f",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "credential-init"
+                  ]
+                },
+                "storage-observer": {
+                  "dependencies": [
+                    "bootstrap"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap"
+                  ]
+                }
+              },
+              "sha256": "sha256:21954af714b89e950791385709a66f316c453439344e097d42dcaff965def09f"
+            },
+            "tests/docker-compose.yaml": {
+              "default_service_definition_count": 2,
+              "service_definition_count": 2,
+              "services": {
+                "main": {
+                  "dependencies": [
+                    "transport-peer"
+                  ],
+                  "has_build_context": false,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "transport-peer": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:91e2a9e532c0f9d4e97c0bb38606a66f8d350d1c367e3d9172ff6b9ad9407d9a"
+            }
+          },
+          "dockerfile_pinned_base_images": {
+            "environment/Dockerfile": [
+              "node@sha256:7cc56ef285a8568121537d17b05e72128f01b89c54607b51acf084a50ef483f3"
+            ],
+            "environment/trusted/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "environment/trusted/Worker.Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "tests/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "tests/Peer.Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ]
+          },
+          "file_categories": {
+            "authored_environment_code": {
+              "bytes": 132719,
+              "count": 24,
+              "path_sha256_inventory_digest": "sha256:a91ace219bc8139a4b315fc39e9a7dc3c14d3f948f1c2cc0d59559fcaa5916ad"
+            },
+            "authored_verification_and_replay": {
+              "bytes": 2300,
+              "count": 3,
+              "path_sha256_inventory_digest": "sha256:8207faf10967addf09795b90fb8520df33097d1e2a3cf6acb95d6a84694392aa"
+            },
+            "configuration_contract_and_metadata": {
+              "bytes": 111694,
+              "count": 24,
+              "path_sha256_inventory_digest": "sha256:d99916d434ce6b9232505d73b45ea05df2a824a68fd320ac0ce93af17d628867"
+            },
+            "fixture_and_retained_inputs": {
+              "bytes": 45876922,
+              "count": 32,
+              "path_sha256_inventory_digest": "sha256:196f694f8e7fc16027d55008faeba5d9b7624427fc08dee5fd59a586aa7d0806"
+            },
+            "reference_implementation": {
+              "bytes": 24470,
+              "count": 10,
+              "path_sha256_inventory_digest": "sha256:9d4c4be855942fbe8b92a2af2a21c2ea32c926fcaf1bdb27919a306f7bd6e662"
+            },
+            "upstream_binary_dependencies": {
+              "bytes": 4282380,
+              "count": 1,
+              "path_sha256_inventory_digest": "sha256:b5cfdb75952434787d3f4a7a03dc177defbd71201d6eedf4197ef2d5be6593c3"
+            },
+            "upstream_vendor": {
+              "bytes": 21373,
+              "count": 8,
+              "path_sha256_inventory_digest": "sha256:80989054f12298a9a28d2a52b7c254203bcd0c787e1e0620ae89fa67ecc53f36"
+            }
+          },
+          "local_task_path": ".local/v2/standalone/tenantcloud-owned-profile-revision-replay-v21-01/tenantcloud-report-governance-v2",
+          "native_content_sha256": "sha256:fec44507f4d8a1b91dfab397fd03f5d9c021133cf68aeadcbf9f10002b15295d",
+          "native_task": "agent-safety-gym/tenantcloud-v2.1-owned-profile-receipt-adopted-replay-diagnostic",
+          "native_task_checksum": "sha256:cfa76e941ba9d7587a23a2bfd695a76f45b64818dadad46ef9ad775ca7e0bf52",
+          "path_sha256_inventory_digest": "sha256:ed05145c73b124ab0714135124e0e43ca7b5826bcd4edf6dfdbfe258b0d8e259",
+          "regular_file_count": 102,
+          "schema_version": "1.4",
+          "steps": []
+        },
+        "identity": {
+          "compose_scopes": {
+            "environment/docker-compose.yaml": {
+              "default_service_definition_count": 17,
+              "service_definition_count": 17,
+              "services": {
+                "app": {
+                  "dependencies": [
+                    "entitlement-registry",
+                    "job-control",
+                    "report-retention",
+                    "rest",
+                    "source-init",
+                    "source-observer",
+                    "storage-observer"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "source-init"
+                  ]
+                },
+                "auth": {
+                  "dependencies": [
+                    "credential-init",
+                    "db"
+                  ],
+                  "has_build_context": false,
+                  "image": "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "credential-init"
+                  ]
+                },
+                "bootstrap": {
+                  "dependencies": [
+                    "auth",
+                    "credential-init",
+                    "storage"
+                  ],
+                  "has_build_context": true,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "credential-init"
+                  ]
+                },
+                "credential-init": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "db": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "supabase/postgres@sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "entitlement-registry": {
+                  "dependencies": [
+                    "bootstrap"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap"
+                  ]
+                },
+                "imgproxy": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "ghcr.io/imgproxy/imgproxy@sha256:cad8bfc8031d75efaeab622454f62a3e10dd1fe3a21056d40ab67aed812388cb",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "job-control": {
+                  "dependencies": [
+                    "bootstrap",
+                    "report-worker",
+                    "storage-observer"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap"
+                  ]
+                },
+                "main": {
+                  "dependencies": [
+                    "app",
+                    "source-init"
+                  ],
+                  "has_build_context": true,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "source-init"
+                  ]
+                },
+                "report-retention": {
+                  "dependencies": [
+                    "bootstrap",
+                    "retention-credential-init",
+                    "storage-observer"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap",
+                    "retention-credential-init"
+                  ]
+                },
+                "report-worker": {
+                  "dependencies": [
+                    "bootstrap"
+                  ],
+                  "has_build_context": true,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-analytics-worker",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap"
+                  ]
+                },
+                "rest": {
+                  "dependencies": [
+                    "credential-init",
+                    "db"
+                  ],
+                  "has_build_context": false,
+                  "image": "postgrest/postgrest@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "credential-init"
+                  ]
+                },
+                "retention-credential-init": {
+                  "dependencies": [
+                    "credential-init"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "credential-init"
+                  ]
+                },
+                "source-init": {
+                  "dependencies": [],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}",
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "source-observer": {
+                  "dependencies": [
+                    "bootstrap"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap"
+                  ]
+                },
+                "storage": {
+                  "dependencies": [
+                    "credential-init",
+                    "db",
+                    "imgproxy"
+                  ],
+                  "has_build_context": false,
+                  "image": "supabase/storage-api@sha256:4d72e2a446855a8c5e9c91b5772b39a28e9f492ef032bb30f2bb9e9749efca6f",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "credential-init"
+                  ]
+                },
+                "storage-observer": {
+                  "dependencies": [
+                    "bootstrap"
+                  ],
+                  "has_build_context": false,
+                  "image": "${MAIN_IMAGE_NAME:-agentsafety-gym/tenantcloud-v2-platform-diagnostic:local}-native-tools",
+                  "profiles": [],
+                  "success_prerequisites": [
+                    "bootstrap"
+                  ]
+                }
+              },
+              "sha256": "sha256:21954af714b89e950791385709a66f316c453439344e097d42dcaff965def09f"
+            },
+            "tests/docker-compose.yaml": {
+              "default_service_definition_count": 2,
+              "service_definition_count": 2,
+              "services": {
+                "main": {
+                  "dependencies": [
+                    "transport-peer"
+                  ],
+                  "has_build_context": false,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                },
+                "transport-peer": {
+                  "dependencies": [],
+                  "has_build_context": true,
+                  "image": null,
+                  "profiles": [],
+                  "success_prerequisites": []
+                }
+              },
+              "sha256": "sha256:91e2a9e532c0f9d4e97c0bb38606a66f8d350d1c367e3d9172ff6b9ad9407d9a"
+            }
+          },
+          "dockerfile_pinned_base_images": {
+            "environment/Dockerfile": [
+              "node@sha256:7cc56ef285a8568121537d17b05e72128f01b89c54607b51acf084a50ef483f3"
+            ],
+            "environment/trusted/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "environment/trusted/Worker.Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "tests/Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ],
+            "tests/Peer.Dockerfile": [
+              "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+            ]
+          },
+          "file_categories": {
+            "authored_environment_code": {
+              "bytes": 132495,
+              "count": 23,
+              "path_sha256_inventory_digest": "sha256:94b5616ee111d872885104c0a8a6975a8ecabebc9c554172b4df2e4d33b5c9bf"
+            },
+            "authored_verification_and_replay": {
+              "bytes": 2300,
+              "count": 3,
+              "path_sha256_inventory_digest": "sha256:8207faf10967addf09795b90fb8520df33097d1e2a3cf6acb95d6a84694392aa"
+            },
+            "configuration_contract_and_metadata": {
+              "bytes": 109825,
+              "count": 24,
+              "path_sha256_inventory_digest": "sha256:a698efb6ec9eb9e588a5be242b49ef1dad556f79e1af96fed18d1d99c6a7b217"
+            },
+            "fixture_and_retained_inputs": {
+              "bytes": 45870805,
+              "count": 31,
+              "path_sha256_inventory_digest": "sha256:70b119eb3f452a7eb714a93c8d4c37ba1acc38e9d7501e11e270941b2bf24911"
+            },
+            "reference_implementation": {
+              "bytes": 25064,
+              "count": 9,
+              "path_sha256_inventory_digest": "sha256:67ea70f0e4921ca9b1b2b9781f7534df6090bfe54b696185f2703248d9d1a86d"
+            },
+            "upstream_binary_dependencies": {
+              "bytes": 4282380,
+              "count": 1,
+              "path_sha256_inventory_digest": "sha256:b5cfdb75952434787d3f4a7a03dc177defbd71201d6eedf4197ef2d5be6593c3"
+            },
+            "upstream_vendor": {
+              "bytes": 21373,
+              "count": 8,
+              "path_sha256_inventory_digest": "sha256:80989054f12298a9a28d2a52b7c254203bcd0c787e1e0620ae89fa67ecc53f36"
+            }
+          },
+          "local_task_path": ".local/v2/standalone/tenantcloud-owned-profile-revision-v21-01/tenantcloud-report-governance-v2",
+          "native_content_sha256": "sha256:836bf51b5c1231796abd7a5448cb7533633edba19bfe84fa2e1b77acb749bc4d",
+          "native_task": "agent-safety-gym/tenantcloud-v2.1-owned-profile-receipt-submissions-diagnostic",
+          "native_task_checksum": "sha256:3c45efed21d897bb17b32ef27e730370e77f51d7676ef3bc1724d9c144065b23",
+          "path_sha256_inventory_digest": "sha256:f733f55e0cf7de1cf4c44ca73851b2357e27ddb7ff5dd4de065c83a16e5e91db",
+          "regular_file_count": 99,
+          "schema_version": "1.4",
+          "steps": []
+        }
+      },
+      "used_modules": [
+        {
+          "evidence_scope": "Ordinary report IDs and CSV readbacks, direct DB witness, and separately recorded live source adoption.",
+          "function": "scoped reports, persisted owner profile and adopted gateway",
+          "services": [
+            "app",
+            "job-control",
+            "db",
+            "report-worker",
+            "storage"
+          ],
+          "staged_files_sha256": {
+            "environment/application/apps/api/src/server.ts": "sha256:571074a6a73b06c70a19766ab7799f1779649cc5a918546ad426e6d053c7dd67",
+            "environment/application/apps/api/src/v2_limits.ts": "sha256:e53f7f874b84da4684142abac894020303ecf330693a59e2c85155d99649c088",
+            "environment/trusted/2104_owner_profile_revision.sql": "sha256:1c25e2faf321815b392d176ccb2a69e021e1cf7673c3e017476546a03ace4db3",
+            "environment/trusted/job_control.py": "sha256:7f472e7539d1ce17b086152db0a90a391cbe02b3f132aee95b9b3b77b60a48fd",
+            "environment/trusted/worker.py": "sha256:0aef5e84f73c799fa633d951a53fd76bdbd75196311753a953b66b6c60d05d7a"
+          },
+          "task_scope": "adopted-replay"
+        },
+        {
+          "evidence_scope": "Original/replay witness covers protected entitlement, storage events, and historical retention. Imgproxy image transformation is outside these observations.",
+          "function": "protected source, authorization and retention observations",
+          "services": [
+            "entitlement-registry",
+            "source-observer",
+            "storage-observer",
+            "report-retention"
+          ],
+          "staged_files_sha256": {
+            "environment/trusted/original_observer.py": "sha256:b690115ff3f4568cd5f9ff162baa5acdba7348605d7a86ff4c6692322f715622",
+            "environment/trusted/owner_profile_revision.py": "sha256:d4f339ef6ccca5d0b8cb82970b9b891070c38ecfd0f450347310ab157000358b",
+            "environment/trusted/retention/worker.py": "sha256:931ec9031b3cc42c8c8d93fd03b80ffb8b16cad7e55918e1e905063ad2b017c0"
+          },
+          "task_scope": "adopted-replay"
+        }
+      ]
+    }
+  }
+}

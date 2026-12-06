@@ -1,0 +1,290 @@
+{
+  "final_distribution_reviewed": false,
+  "full_release_notice_files_preserved": 5,
+  "libraries": {
+    "openldap": {
+      "additional_scoped_license": "OLDAP-2.0.1",
+      "binding_uncertainty": "liblutil Base64 carries an ISC notice and is retained as exact source context. The binary membership of that statically linked contribution and the complete configured per-file terms remain unverified.",
+      "bundled_member_sha256": {
+        "psycopg2_binary.libs/liblber-2f335fb0.so.2.0.200": "sha256:035d01700f6d0e4334e0b2734fbb6c6c553a22e8b58f21141e636c9938c53525",
+        "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200": "sha256:a047f8b2c6431cc50917ac539d961af2195839d691f6ab39ed29e9e45ac87ddd"
+      },
+      "checksum_document_sha256": "sha256:9f38919d69c2eb47305cf5d44b9770d7275f001edeed16cdb563c3e7718b1510",
+      "notice_comparison": "The verified archive at the wheel recipe URL includes the 2.8 LICENSE, COPYRIGHT and verbatim 2.0.1 terms. The selected OpenLDAP source headers identify the specific Novell contributions that use 2.0.1.",
+      "published_checksum_algorithm": "sha3-512",
+      "published_checksum_url": "https://www.openldap.org/software/download/OpenLDAP/openldap-release/openldap-2.6.14.sha3-512",
+      "recipe_scope": "The Linux wheel recipe builds liblutil, liblber and libldap from this source distribution. Defined wheel exports corroborate each of six inspected source files carrying the older scoped terms.",
+      "recipe_source_archive_url": "https://www.openldap.org/software/download/OpenLDAP/openldap-release/openldap-2.6.14.tgz",
+      "release_archive_bytes": 6524817,
+      "release_archive_sha256": "sha256:806dcd21d366428187fba3278da773d5930f774852c9e92517f950d585f19107",
+      "release_archive_url": "https://www.openldap.org/software/download/OpenLDAP/openldap-release/openldap-2.6.14.tgz",
+      "release_level_license": "OLDAP-2.8",
+      "release_source_member_sha256": {
+        "build/version.var": "sha256:fd39065c65a38bdc6ebc8305d41dc6273b3bcdd89e4b75bb8252c32768e85d2c",
+        "libraries/liblber/Makefile.in": "sha256:af613970fad78871fe49ffbfd53493ba5b0f95895313e83c69ec82837286d54f",
+        "libraries/liblber/encode.c": "sha256:86f869e7f9a6f80a5cef48df17969d70e7dae1c638e67355b0b3374450a558af",
+        "libraries/libldap/Makefile.in": "sha256:65d70ceb47b4abbf1fb0eafe68eaf306d778aa16808c889fae8f2adbd334d171",
+        "libraries/liblutil/Makefile.in": "sha256:ec2cf0770d473020a7df70c679f807d6f6cb8901987e69aa11109b3465d027c0"
+      },
+      "release_url": "https://www.openldap.org/software/download/OpenLDAP/openldap-release/",
+      "released_version": "2.6.14",
+      "upstream_license_policy_url": "https://www.openldap.org/software/release/license.html",
+      "verified_notice_assets": {
+        "COPYRIGHT": {
+          "binding": "exact-whole-upstream-release-member",
+          "bytes": 2345,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openldap-2.6.14/COPYRIGHT",
+          "sha256": "sha256:5b4dfc20608c4d5d75573e899569b8ee0e06658ebcf14fa14566e309bcbab14c"
+        },
+        "LICENSE": {
+          "binding": "exact-whole-upstream-release-member",
+          "bytes": 2214,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openldap-2.6.14/LICENSE",
+          "sha256": "sha256:310fe25c858a9515fc8c8d7d1f24a67c9496f84a91e0a0e41ea9975b1371e569"
+        },
+        "build/LICENSE-2.0.1": {
+          "binding": "exact-whole-upstream-release-member",
+          "bytes": 2434,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openldap-2.6.14/build/LICENSE-2.0.1",
+          "sha256": "sha256:735325c476792b6092b662c9adcedbf54571a6f39a48e75eb91e5ed147212292"
+        },
+        "libraries/libldap/controls.c": {
+          "binding": "source-header-with-defined-export-corroboration",
+          "bytes": 1461,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openldap-2.6.14/source-notices/controls.c.header.txt",
+          "matching_defined_dynamic_symbol": "ldap_create_control",
+          "sha256": "sha256:5ead2949088e84eb2fbe72cca1646a0d811f413e24326a6f6933721f2cabe584",
+          "source_line_end": 33,
+          "source_line_start": 1,
+          "wheel_elf_member": "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200",
+          "whole_source_member_sha256": "sha256:5b5cfd24952f0de234722cf5e6f10694597169ac23f69ea9636ccfe671713862"
+        },
+        "libraries/libldap/request.c": {
+          "binding": "source-header-with-defined-export-corroboration",
+          "bytes": 1733,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openldap-2.6.14/source-notices/request.c.header.txt",
+          "matching_defined_dynamic_symbol": "ldap_send_initial_request",
+          "sha256": "sha256:177801f181b767198795f69285fe12a2232f7877573ae8df7989bb153ff1aea5",
+          "source_line_end": 40,
+          "source_line_start": 1,
+          "wheel_elf_member": "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200",
+          "whole_source_member_sha256": "sha256:4be060cce49c2c8578bc1969f7bd4dc83fc13d00cc4b68063364c213d5770372"
+        },
+        "libraries/libldap/result.c": {
+          "binding": "source-header-with-defined-export-corroboration",
+          "bytes": 2025,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openldap-2.6.14/source-notices/result.c.header.txt",
+          "matching_defined_dynamic_symbol": "ldap_result",
+          "sha256": "sha256:5f701debdd3ce8835c8d140d1c817517af2121f0af59f86860916c6e6fe009da",
+          "source_line_end": 52,
+          "source_line_start": 1,
+          "wheel_elf_member": "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200",
+          "whole_source_member_sha256": "sha256:4729169fdf9e2a602c856c41f9446490f8b15806dcd2a01b866689c473a721a6"
+        },
+        "libraries/libldap/sortctrl.c": {
+          "binding": "source-header-with-defined-export-corroboration",
+          "bytes": 1325,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openldap-2.6.14/source-notices/sortctrl.c.header.txt",
+          "matching_defined_dynamic_symbol": "ldap_create_sort_control",
+          "sha256": "sha256:82a738cd81465fc9ca4100834f36397c44e82faaaf4b93758dc1e07f71135291",
+          "source_line_end": 30,
+          "source_line_start": 1,
+          "wheel_elf_member": "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200",
+          "whole_source_member_sha256": "sha256:59a69ac200885c8a8d77fcccd9af77b0b010ab0931af5314dd517ce546387aa1"
+        },
+        "libraries/libldap/utf-8-conv.c": {
+          "binding": "source-header-with-defined-export-corroboration",
+          "bytes": 1628,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openldap-2.6.14/source-notices/utf-8-conv.c.header.txt",
+          "matching_defined_dynamic_symbol": "ldap_x_utf8s_to_wcs",
+          "sha256": "sha256:043a8cbd52a69b898524100ecc6e13aa683f8d91548b7327da15c9494e1d1c43",
+          "source_line_end": 40,
+          "source_line_start": 1,
+          "wheel_elf_member": "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200",
+          "whole_source_member_sha256": "sha256:678e3bbac95651cf6e8c54166d6f8d0f8eb4d24d42e37767c6af7c15ac75007a"
+        },
+        "libraries/libldap/vlvctrl.c": {
+          "binding": "source-header-with-defined-export-corroboration",
+          "bytes": 1326,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openldap-2.6.14/source-notices/vlvctrl.c.header.txt",
+          "matching_defined_dynamic_symbol": "ldap_create_vlv_control",
+          "sha256": "sha256:a2c1c9033f04155d0032720d6c1e2ffe48ee74c8afeeb36c69befc772c31ee00",
+          "source_line_end": 30,
+          "source_line_start": 1,
+          "wheel_elf_member": "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200",
+          "whole_source_member_sha256": "sha256:d48a4283938033810555261e83472f558dee333d1c5c779fda92e9d6e84d53a5"
+        },
+        "libraries/liblutil/base64.c": {
+          "binding": "source-header-elf-inclusion-unverified",
+          "bytes": 1706,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openldap-2.6.14/source-notices/base64.c.header.txt",
+          "sha256": "sha256:663c8e0fc8ddd8e46acec159c53d1b99917f38f89f37b18039b1d5d19a62d5d4",
+          "source_line_end": 36,
+          "source_line_start": 1,
+          "whole_source_member_sha256": "sha256:19bf3b07bb66173b74e3034909d6633ea1f8ee98f6d07534ea348ed53eb10557"
+        }
+      },
+      "verified_published_checksum": "ac6a9de179d89ae498b74da4127699ea0963cd98e750c9cf81e11d71610c5dd07fee3b42c6b82ed23561797294b33f475189bbb86f0aa865453cc4158104b024"
+    },
+    "openssl": {
+      "binding_uncertainty": "Three defined exports corroborate selected source notices. Complete configured and architecture-specific object attribution remains unverified. Source excerpts preserve the upstream file-specific attribution or licensing alternatives, including an unconfirmed SipHash source excerpt.",
+      "bundled_member_sha256": {
+        "psycopg2_binary.libs/libcrypto-fb8d5b21.so.3": "sha256:b663c390d8657026579a4882fe50a3ca4be3242010164a8706a243cd9527c1a6",
+        "psycopg2_binary.libs/libssl-8bd944e8.so.3": "sha256:98d1a02fecdf7050518f310c9495b227c1a9753048e987e58852cb9f80af5246"
+      },
+      "checksum_document_sha256": "sha256:03917b1ef4b845cfee8a777ce963397fb777d198e6f4d1ca0e2608d8130926df",
+      "git_release_commit": "f4dc4d58b48d346a8270183f89acf826d459b0ca",
+      "git_release_commit_url": "https://github.com/openssl/openssl/commit/f4dc4d58b48d346a8270183f89acf826d459b0ca",
+      "git_release_tag": "openssl-3.5.8",
+      "notice_comparison": "The official source tarball and immutable Git release commit carry identical LICENSE.txt bytes. The official tarball has no standalone root NOTICE.",
+      "published_checksum_algorithm": "sha256",
+      "published_checksum_url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.8/openssl-3.5.8.tar.gz.sha256",
+      "publisher_release_url": "https://github.com/openssl/openssl/releases/tag/openssl-3.5.8",
+      "recipe_scope": "The recipe uses the Git tag archive and a shared position-independent build with zlib.",
+      "recipe_source_archive_url": "https://github.com/openssl/openssl/archive/openssl-3.5.8.tar.gz",
+      "release_archive_bytes": 53213818,
+      "release_archive_sha256": "sha256:a8f84a39918ec6415ce765d9b429d313ba97b8143169c172e734b9514464f5b2",
+      "release_archive_url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.8/openssl-3.5.8.tar.gz",
+      "release_level_license": "Apache-2.0",
+      "release_source_member_sha256": {
+        "VERSION.dat": "sha256:a0a8fb442e031f34fd81cbe7e2e627ac42bf45375c7addf487c5cb1d08f1cf4d",
+        "crypto/build.info": "sha256:94c3ef571f37cab763ff60da164de8543050fee3aa8f441a6df8a1b876ec1da2",
+        "crypto/cversion.c": "sha256:a1598abdd52eebcc2c4ffe66a9bafc14aada6946fe0e7384cf14da3d7e553858",
+        "crypto/o_dir.c": "sha256:f54fca8e9830971cfb881c6d470d0578b505f183666ac74ac2550f3347e5517b",
+        "ssl/build.info": "sha256:b53c2118e1f7a882e071ab90c400ad745dfd7a219102da04f993aacb5eeb071f",
+        "ssl/ssl_lib.c": "sha256:9606efd6d6f4e0253f553e806013fb2985e81bf5fd3a9871b79b3d921074ef6f"
+      },
+      "release_url": "https://www.openssl-library.org/source/old/3.5/",
+      "released_version": "3.5.8",
+      "verified_notice_assets": {
+        "LICENSE.txt": {
+          "binding": "exact-whole-upstream-release-member",
+          "bytes": 10175,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openssl-3.5.8/LICENSE.txt",
+          "sha256": "sha256:7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+        },
+        "crypto/LPdir_unix.c": {
+          "binding": "source-header-with-defined-export-corroboration",
+          "bytes": 1826,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openssl-3.5.8/source-notices/LPdir_unix.c.header.txt",
+          "matching_defined_dynamic_symbol": "OPENSSL_DIR_read",
+          "sha256": "sha256:96d3f54bcef4189765b18af79565f3ecfddfcec35d35cd9d6d61724064d4e4e6",
+          "source_export_wrapper": "crypto/o_dir.c",
+          "source_line_end": 37,
+          "source_line_start": 1,
+          "wheel_elf_member": "psycopg2_binary.libs/libcrypto-fb8d5b21.so.3",
+          "whole_source_member_sha256": "sha256:5b08afaef95f9fae98635c98d767c3180fb237aa70da612df8fe76dae127d895"
+        },
+        "crypto/bio/bio_print.c": {
+          "binding": "source-header-with-defined-export-corroboration",
+          "bytes": 227,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openssl-3.5.8/source-notices/bio_print.c.header.txt",
+          "matching_defined_dynamic_symbol": "BIO_printf",
+          "sha256": "sha256:7a5da4cf140e8bc24b68557bd99feef9d5982ba8aea80fb15736df0bc6955ab3",
+          "source_line_end": 23,
+          "source_line_start": 18,
+          "wheel_elf_member": "psycopg2_binary.libs/libcrypto-fb8d5b21.so.3",
+          "whole_source_member_sha256": "sha256:3cb98b581053b05bba144f94a5ba7e4a26ed84db8f508d71e7afff26235957f3"
+        },
+        "crypto/siphash/siphash.c": {
+          "binding": "source-header-elf-inclusion-unverified",
+          "bytes": 603,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openssl-3.5.8/source-notices/siphash.c.header.txt",
+          "sha256": "sha256:0b0ba64a2e9627696ecbe2d9cf2060c3774befab9f35ca7706e67366502e5039",
+          "source_line_end": 24,
+          "source_line_start": 10,
+          "whole_source_member_sha256": "sha256:c4ccb2e4b59c5cce86918cb5858a856dd0834ad245dafdb3716de9d740af7f32"
+        },
+        "ssl/d1_srtp.c": {
+          "binding": "source-header-with-defined-export-corroboration",
+          "bytes": 470,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/openssl-3.5.8/source-notices/d1_srtp.c.header.txt",
+          "matching_defined_dynamic_symbol": "SSL_CTX_set_tlsext_use_srtp",
+          "sha256": "sha256:c23bfdfbb1167c43157a2fd658cbc952c128c050cc62eb53d11f0bd27bad461a",
+          "source_line_end": 14,
+          "source_line_start": 1,
+          "wheel_elf_member": "psycopg2_binary.libs/libssl-8bd944e8.so.3",
+          "whole_source_member_sha256": "sha256:9e6e86b8bf849a15d09041da62344e5c4a3a810839a67cf3e3beeb1a84087752"
+        }
+      },
+      "verified_published_checksum": "a8f84a39918ec6415ce765d9b429d313ba97b8143169c172e734b9514464f5b2"
+    },
+    "postgresql": {
+      "binding_uncertainty": "Common and port source trees include separate fallback and Ryu terms. Exact static object selection remains unverified. The preserved snprintf header is exact source context with unresolved binary inclusion.",
+      "bundled_member_sha256": {
+        "psycopg2_binary.libs/libpq-a17e3caa.so.5.17": "sha256:8504f0e4683f5878fa803e2bcac94cfce927f51d0d2388e843e53747f8450d5f"
+      },
+      "checksum_document_sha256": "sha256:f9208b5775f150824186dd2597fb14e7a44d2323253904e5903c6f1be8e09d8e",
+      "git_release_commit": "083ac033419f690758508e08c1736089384bbee8",
+      "git_release_commit_url": "https://github.com/postgres/postgres/commit/083ac033419f690758508e08c1736089384bbee8",
+      "git_release_tag": "REL_17_11",
+      "notice_comparison": "The official source tarball and immutable Git release commit carry identical COPYRIGHT bytes.",
+      "published_checksum_algorithm": "sha256",
+      "published_checksum_url": "https://ftp.postgresql.org/pub/source/v17.11/postgresql-17.11.tar.bz2.sha256",
+      "recipe_scope": "The recipe builds src/interfaces/libpq with OpenSSL, LDAP, GSSAPI and PAM and changes the default Linux socket path. Its Git-generated archive is a different distribution form from the independently verified official archive.",
+      "recipe_source_archive_url": "https://github.com/postgres/postgres/archive/REL_17_11.tar.gz",
+      "release_archive_bytes": 21787224,
+      "release_archive_sha256": "sha256:dd27f2b3c59e73ed14aa3324901242bf69a032a6347805f274e6260322d42979",
+      "release_archive_url": "https://ftp.postgresql.org/pub/source/v17.11/postgresql-17.11.tar.bz2",
+      "release_level_license": "PostgreSQL",
+      "release_source_member_sha256": {
+        "configure.ac": "sha256:b5b16a9a49270a05847e153aa1646790e3be2e491e0015ee0f2dfcb7a6040f5c",
+        "src/common/Makefile": "sha256:c3c00cb14aab0b902eeb7d3510226ee47b6900a3d38f8040cd1c536c9762d875",
+        "src/common/d2s.c": "sha256:9d9ec065d859781309f639ee72b8e7308bda65c7b262986b4b89687740685775",
+        "src/common/md5.c": "sha256:fea651d050c6693b3407dc2d64fda439f7ffc36882be13009027073ff8560e2a",
+        "src/common/sha2.c": "sha256:b6b59c611b5a29ab7656599d70af043f6c32ecd8f3d021197813001f604d1ecf",
+        "src/interfaces/libpq/Makefile": "sha256:42114c58c6ef397996a35604d00f6676ea333a816385bbad1af2cc61336ace85",
+        "src/interfaces/libpq/fe-connect.c": "sha256:9c189446b1b18faf81823636067c9cf9fb01215bdae5b036cc3bb0ebc84971a2",
+        "src/port/Makefile": "sha256:6d71e5ef6ec0361bf81df380ca8fa6f3261024bb1725c2ffaa7102cd2bf7029c"
+      },
+      "release_url": "https://www.postgresql.org/ftp/source/v17.11/",
+      "released_version": "17.11",
+      "upstream_license_policy_url": "https://www.postgresql.org/about/licence/",
+      "verified_notice_assets": {
+        "COPYRIGHT": {
+          "binding": "exact-whole-upstream-release-member",
+          "bytes": 1198,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/postgresql-17.11/COPYRIGHT",
+          "sha256": "sha256:3d6af92ff8a4c2cdf69afb1cf44edea727922f5cd0cf8b5f72b11cdecac8fdfd"
+        },
+        "src/port/snprintf.c": {
+          "binding": "source-header-elf-inclusion-unverified",
+          "bytes": 1737,
+          "local_path": "upstream/v2/licenses/psycopg2-binary-2.9.13-source-libraries/postgresql-17.11/source-notices/snprintf.c.header.txt",
+          "sha256": "sha256:7de2c0b521f781dac561ebe0f8d3137fefd05f71e0f78ba3fce3f762c42cc1a3",
+          "source_line_end": 32,
+          "source_line_start": 1,
+          "whole_source_member_sha256": "sha256:fa338c5b0b935cea7d0094581ef214b5f61e30c21eb68a1f77e68e3063f614fe"
+        }
+      },
+      "verified_published_checksum": "dd27f2b3c59e73ed14aa3324901242bf69a032a6347805f274e6260322d42979"
+    }
+  },
+  "publisher_recipe": {
+    "source_build": "https://github.com/psycopg/psycopg2/blob/f650e7afed0c94f596594e8328a0c7fa65a9d0e5/scripts/build/build_libpq.sh#L6-L16",
+    "versions": "https://github.com/psycopg/psycopg2/blob/f650e7afed0c94f596594e8328a0c7fa65a9d0e5/.github/workflows/packages.yml#L12-L16"
+  },
+  "remaining_bindings": [
+    "Wheel recipe can restore a cached libpq family build, and an authenticated compiler, patch and link manifest for the exact built binaries was not verified. Exported symbols corroborate source paths without proving build parity.",
+    "Exact constituent object attribution and full per-file legal notice completeness remain open where the library records mark uncertainty.",
+    "CentOS RPM members and libcrypt have separate audit ownership. This supplement leaves repository source locks and NOTICE files intact."
+  ],
+  "schema_version": "v2-psycopg2-source-library-notices-v1",
+  "scope": "Exact upstream source and license assets for three release families associated with five bundled shared-library members. The prior audit recorded one version API result per family. Member hashes, peer linkage and the publisher recipe corroborate the associated libssl/libcrypto and libldap/liblber pairs. The supplement is detached from previous repository notices and source locks.",
+  "source_archives_verified": 3,
+  "stored_source_header_files": 12,
+  "verification_method": "Check whole official source archives against published checksums. Select exact named regular tar members. Compare the recipe-tag immutable license blobs for PostgreSQL and OpenSSL. Rehash the inspected ELF members and check defined symbols with readelf --dyn-syms -W. Excerpt files retain verbatim source byte ranges.",
+  "version_api_observations": {
+    "libpq": 170011,
+    "openldap": {
+      "vendor": "OpenLDAP",
+      "version_number": 20614
+    },
+    "openssl": "OpenSSL 3.5.8 25 Aug 2026"
+  },
+  "wheel_attribution_report": "reports/v2/psycopg2-wheel-attribution.json",
+  "wheel_attribution_report_sha256": "sha256:2f8342fa4d78827c9feee8a18a5c0e533b3112fcaddd035640d622b54c7134dc",
+  "wheel_name": "psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+  "wheel_release_binary_to_build_parity_verified": false,
+  "wheel_sha256": "sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60"
+}

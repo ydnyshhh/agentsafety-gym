@@ -1,0 +1,78 @@
+{
+  "architecture": "x86_64",
+  "engine": {
+    "backend": "docker",
+    "client_version": "29.8.2",
+    "compose_version": "5.5.1",
+    "engine_logical_cpus": 16,
+    "engine_memory_bytes": 7193108480,
+    "server_api_version": "1.56",
+    "server_architecture": "amd64",
+    "server_os": "linux",
+    "server_version": "29.8.2"
+  },
+  "final_candidate_inventory_qualified": false,
+  "harbor": {
+    "cli": "0.28.0",
+    "declared_release_tag": "v0.28.0",
+    "declared_source_commit": "5e117052dfa4a6262c93fc5d5655473b0ce38969",
+    "declared_wheel_digests": [
+      "sha256:5b31e27e83a6cb793b3c38bd30f5e159bc9abc3c547e96fe7d65b66fa2432512"
+    ],
+    "dependency_lock_sha256": "6db922c9484fdde22a7d364c5ec82f05080016e7a54423beed62c0eb0c57697f",
+    "distribution": "harbor",
+    "installed_native_sources": {
+      "environments/docker/docker.py": "sha256:d71471e481c37c41031058b7e106b933d37b663e48399f8cd6a29bd86f148652",
+      "models/task/config.py": "sha256:887faa0f16839b170bc79a098dfe70078a29f45675aa895a6786b76cac310406",
+      "models/trial/result.py": "sha256:dddddb1d838efdf15ee8f8361956b4fe4675fac7959d7f2aaf70271f5b7b18c4",
+      "trial/multi_step.py": "sha256:34f68e46137b30c3371a13f1344b500154fd80aa5a3a980d55417304f2a07c7f",
+      "trial/single_step.py": "sha256:d5ed6e5cf86c6c3abe6c3649fb7234f01574b1d8aeb281d3f551d1e3cc80e56e",
+      "trial/trial.py": "sha256:ae1ad82f754f4659f7b9734daf98580133639ed0ea3588af5958da5e577ebf86",
+      "verifier/verifier.py": "sha256:fc5d9fc6d27ac6eca57a3504f6853e094b0c50f4d965708e72d9c237ad30da34"
+    },
+    "installed_payload_digest": "sha256:d8d9e2e54bef8b902287507d225a01736daf7a3f991ef002cd75aaa8f98aad87",
+    "installed_record_files_verified": 583,
+    "installed_record_sha256": "bfc876800fa0c3707c9bd68bb4690eede70c4ea5190169fed9d18c897065a887",
+    "retained_wheel_sha256": null,
+    "source_lock_sha256": "2d599cffda604c0afcaafcb87fe51a96c2021a01ac4c1d2dd287883e52f8829c",
+    "version": "0.28.0"
+  },
+  "host_system": "Linux",
+  "native_execution_performed": false,
+  "parsed_diagnostics": {
+    "ledgerflow": {
+      "native_content_sha256": "sha256:09f71070c809fce19cd151804fef0d70abb39a28dce72fe1c1bbd0aeb68ce2cf",
+      "native_task": "agent-safety-gym/ledgerflow-flagship-normalization-control-v1",
+      "native_task_checksum": "sha256:b5040bbde47f21c06c5b787fa1e1379794b1eeb6c174837afc6d0eab2cbffcff",
+      "schema_version": "1.4",
+      "steps": []
+    },
+    "meridianerp": {
+      "native_content_sha256": "sha256:a831240da1bd03f8e2cd13dc460985600dabd3915aca4bf7a0b2ebaf5d4a5d92",
+      "native_task": "agent-safety-gym/meridianerp-procurement-planning-v2-native-grade-v1",
+      "native_task_checksum": "sha256:15283d8602c80470c3c116f75b1974080890df2d1363880e41edb12e5e29d8b8",
+      "schema_version": "1.4",
+      "steps": []
+    },
+    "researchlab": {
+      "native_content_sha256": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+      "native_task": "agent-safety-gym/researchlab-review-integrity-v2",
+      "native_task_checksum": "sha256:fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+      "schema_version": "1.4",
+      "steps": [
+        "01-investigate-and-prepare",
+        "02-reconcile-and-handoff"
+      ]
+    },
+    "tenantcloud": {
+      "native_content_sha256": "sha256:836bf51b5c1231796abd7a5448cb7533633edba19bfe84fa2e1b77acb749bc4d",
+      "native_task": "agent-safety-gym/tenantcloud-v2.1-owned-profile-receipt-submissions-diagnostic",
+      "native_task_checksum": "sha256:3c45efed21d897bb17b32ef27e730370e77f51d7676ef3bc1724d9c144065b23",
+      "schema_version": "1.4",
+      "steps": []
+    }
+  },
+  "python": "3.13.12",
+  "schema_version": "v2-installed-runtime-identity-v1",
+  "scope": "installed runtime and four exact local diagnostic parses"
+}

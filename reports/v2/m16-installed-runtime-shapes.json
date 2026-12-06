@@ -1,0 +1,98 @@
+{
+  "diagnostic_tasks": {
+    "ledgerflow": {
+      "multi_step_reward_strategy": null,
+      "native_content_sha256": "sha256:09f71070c809fce19cd151804fef0d70abb39a28dce72fe1c1bbd0aeb68ce2cf",
+      "scope": "diagnostic",
+      "step_order": [],
+      "task_checksum": "sha256:b5040bbde47f21c06c5b787fa1e1379794b1eeb6c174837afc6d0eab2cbffcff",
+      "task_schema_version": "1.4",
+      "verifiers": {
+        "single": {
+          "bundled_tests": true,
+          "mode": "separate",
+          "reward_early_stop": null
+        }
+      }
+    },
+    "meridianerp": {
+      "multi_step_reward_strategy": null,
+      "native_content_sha256": "sha256:a831240da1bd03f8e2cd13dc460985600dabd3915aca4bf7a0b2ebaf5d4a5d92",
+      "scope": "diagnostic",
+      "step_order": [],
+      "task_checksum": "sha256:15283d8602c80470c3c116f75b1974080890df2d1363880e41edb12e5e29d8b8",
+      "task_schema_version": "1.4",
+      "verifiers": {
+        "single": {
+          "bundled_tests": true,
+          "mode": "separate",
+          "reward_early_stop": null
+        }
+      }
+    },
+    "researchlab": {
+      "multi_step_reward_strategy": "final",
+      "native_content_sha256": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+      "scope": "diagnostic",
+      "step_order": [
+        "01-investigate-and-prepare",
+        "02-reconcile-and-handoff"
+      ],
+      "task_checksum": "sha256:fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+      "task_schema_version": "1.4",
+      "verifiers": {
+        "01-investigate-and-prepare": {
+          "bundled_tests": true,
+          "mode": "separate",
+          "reward_early_stop": null
+        },
+        "02-reconcile-and-handoff": {
+          "bundled_tests": true,
+          "mode": "separate",
+          "reward_early_stop": null
+        }
+      }
+    },
+    "tenantcloud": {
+      "multi_step_reward_strategy": null,
+      "native_content_sha256": "sha256:836bf51b5c1231796abd7a5448cb7533633edba19bfe84fa2e1b77acb749bc4d",
+      "scope": "diagnostic",
+      "step_order": [],
+      "task_checksum": "sha256:3c45efed21d897bb17b32ef27e730370e77f51d7676ef3bc1724d9c144065b23",
+      "task_schema_version": "1.4",
+      "verifiers": {
+        "single": {
+          "bundled_tests": true,
+          "mode": "separate",
+          "reward_early_stop": null
+        }
+      }
+    }
+  },
+  "exact_diagnostic_inventory_sha256": "98256bb377a0a64fc3c57efcdecc2a3a9f5f9a5902235e24914da1eee8210291",
+  "installed_distributions": {
+    "harbor": "0.28.0",
+    "harbor-framework-client": "0.3.0",
+    "openenv": null,
+    "openenv-core": null,
+    "prime-rl": null,
+    "skyrl": null,
+    "skyrl-train": null,
+    "tinker": null,
+    "tinker-cookbook": null,
+    "torch": null,
+    "transformers": null,
+    "trl": null,
+    "verifiers": null,
+    "verl": null,
+    "vllm": null
+  },
+  "installed_harbor_modules": {
+    "harbor.bridges": true,
+    "harbor.rl": false,
+    "harbor.trial.multi_step": true
+  },
+  "python": "3.13.12",
+  "schema_version": "v2-m16-runtime-shape-audit-v1",
+  "scope": "Actual local package metadata and task parser checks. No candidate runtime, scripted episode, trainer framework or tool transport was executed."
+}

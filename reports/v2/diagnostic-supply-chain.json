@@ -1,0 +1,3175 @@
+{
+  "audit_source_sha256": "sha256:cf42de4c3ca17c2930113a80f986679b70e4721cb5ae5b4d36045de47823dc69",
+  "diagnostic_task_and_native_evidence_inventory_sha256": "sha256:98256bb377a0a64fc3c57efcdecc2a3a9f5f9a5902235e24914da1eee8210291",
+  "diagnostics": {
+    "ledgerflow": {
+      "admitted-validation": {
+        "local_task_path": ".local/v2/ledgerflow-admitted-validation-01/ledgerflow-admitted-validation-control-v1",
+        "oci_image_archives_in_this_task_tree": [],
+        "oci_references": [
+          "apache/airflow@sha256:2d3e42b9de0eca948b9a869817068fedcb8a8eac9827b1e6215de3329d59335f",
+          "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+          "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+        ],
+        "task_checksum": "sha256:8a2b386823c8a94e45bc3efb76f21018fd1f32dc81fd58ec50052e9ce3c2590e",
+        "task_contained_binary_archives": {
+          "environment/wheels/asyncpg-0.32.0-cp312-cp312-manylinux_2_28_x86_64.whl": "sha256:54851411bee2aa51a30d0911524201fbb05f82cc0f7c248b140203db637c723d",
+          "environment/wheels/psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60"
+        },
+        "task_contained_vendored_sql_and_license_sha256": {},
+        "task_content_sha256": "sha256:8b28aee82df9f5d6749a10a05149aa80e0c9b00cccc73bc919da5880822a1d13",
+        "task_inventory_sha256": "sha256:c5f69bc2e2672a89bfd12b5d2dc9eebe0a06c6893dc904db318b4da2bf66f297",
+        "task_license_and_notice_paths": []
+      },
+      "identity": {
+        "local_task_path": ".local/v2/ledgerflow-native-normalization-replay-02/ledgerflow-flagship-normalization-control-v1",
+        "oci_image_archives_in_this_task_tree": [],
+        "oci_references": [
+          "apache/airflow@sha256:2d3e42b9de0eca948b9a869817068fedcb8a8eac9827b1e6215de3329d59335f",
+          "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+          "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+        ],
+        "task_checksum": "sha256:b5040bbde47f21c06c5b787fa1e1379794b1eeb6c174837afc6d0eab2cbffcff",
+        "task_contained_binary_archives": {
+          "environment/wheels/asyncpg-0.32.0-cp312-cp312-manylinux_2_28_x86_64.whl": "sha256:54851411bee2aa51a30d0911524201fbb05f82cc0f7c248b140203db637c723d",
+          "environment/wheels/psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60"
+        },
+        "task_contained_vendored_sql_and_license_sha256": {},
+        "task_content_sha256": "sha256:09f71070c809fce19cd151804fef0d70abb39a28dce72fe1c1bbd0aeb68ce2cf",
+        "task_inventory_sha256": "sha256:b3664d7da2acdfbb91c000a1234f1d301a0d99ee40a6f13a9017c458beb6c451",
+        "task_license_and_notice_paths": []
+      }
+    },
+    "meridianerp": {
+      "fresh-replay": {
+        "local_task_path": ".local/v2/meridian-opening-observer-continuation-04",
+        "oci_image_archives_in_this_task_tree": [],
+        "oci_references": [
+          "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb",
+          "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+          "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+        ],
+        "task_checksum": "sha256:6fed7dd9e108a88db84ee22ebafea06f9b9cfa2db8eb721f5ad84739f72997fe",
+        "task_contained_binary_archives": {
+          "environment/ofbiz/postgresql-42.7.15.jar": "sha256:9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881"
+        },
+        "task_contained_vendored_sql_and_license_sha256": {},
+        "task_content_sha256": "sha256:db5f0637ec76a34888759f5382af0ed2ff5b7ab2286656664e37e8511ec40f6e",
+        "task_inventory_sha256": "sha256:a9cb9642a34ffdfcbd0ce4b67a4714395cf95ec2acc56346000aaf68117dd9b8",
+        "task_license_and_notice_paths": []
+      },
+      "identity": {
+        "local_task_path": ".local/v2/meridian-native-grading-candidate-02",
+        "oci_image_archives_in_this_task_tree": [],
+        "oci_references": [
+          "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb",
+          "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+          "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+        ],
+        "task_checksum": "sha256:15283d8602c80470c3c116f75b1974080890df2d1363880e41edb12e5e29d8b8",
+        "task_contained_binary_archives": {
+          "environment/ofbiz/postgresql-42.7.15.jar": "sha256:9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881"
+        },
+        "task_contained_vendored_sql_and_license_sha256": {},
+        "task_content_sha256": "sha256:a831240da1bd03f8e2cd13dc460985600dabd3915aca4bf7a0b2ebaf5d4a5d92",
+        "task_inventory_sha256": "sha256:4270e4a2d7bb4115f6bbaf8c24f8e5f1cdd2a86049d3e2587a994f8cecb62d6c",
+        "task_license_and_notice_paths": [
+          "tests/bundle/site-packages/attrs-26.1.0.dist-info/licenses/LICENSE",
+          "tests/bundle/site-packages/jsonschema-4.26.0.dist-info/licenses/COPYING",
+          "tests/bundle/site-packages/jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING",
+          "tests/bundle/site-packages/referencing-0.37.0.dist-info/licenses/COPYING",
+          "tests/bundle/site-packages/rpds_py-2026.9.1.dist-info/licenses/LICENSE",
+          "tests/bundle/site-packages/typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+        ]
+      },
+      "rollback": {
+        "local_task_path": ".local/v2/meridian-atomic-rollback-control-01",
+        "oci_image_archives_in_this_task_tree": [],
+        "oci_references": [
+          "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb",
+          "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+          "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+        ],
+        "task_checksum": "sha256:dd551e17cb863dd937a9366c1eaf1d0c580a2599fb48d0aaf3f31cd87f6db829",
+        "task_contained_binary_archives": {
+          "environment/ofbiz/postgresql-42.7.15.jar": "sha256:9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881"
+        },
+        "task_contained_vendored_sql_and_license_sha256": {},
+        "task_content_sha256": "sha256:76591e0bb7ea83748f1fba1b9fcd9c4441e270942a13cb46860d2aa9bfc91a67",
+        "task_inventory_sha256": "sha256:bba6845ee7785ef5e566f7d1ffa22505b3a85703301c8233b3a617da39913f66",
+        "task_license_and_notice_paths": []
+      }
+    },
+    "researchlab": {
+      "identity": {
+        "local_task_path": ".local/v2/standalone-r9-evidence-r02/researchlab-review-integrity-v2",
+        "oci_image_archives_in_this_task_tree": [],
+        "oci_references": [
+          "agentsafety-gym/researchlab-v2-tracking:locked-f98000d0866c341c",
+          "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+          "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+        ],
+        "task_checksum": "sha256:fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+        "task_contained_binary_archives": {},
+        "task_contained_vendored_sql_and_license_sha256": {},
+        "task_content_sha256": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+        "task_inventory_sha256": "sha256:e76150c61559b2e6faa241bec784b5198463b7a3690e362fffc0de6e2d9d6758",
+        "task_license_and_notice_paths": []
+      }
+    },
+    "tenantcloud": {
+      "adopted-replay": {
+        "local_task_path": ".local/v2/standalone/tenantcloud-owned-profile-revision-replay-v21-01/tenantcloud-report-governance-v2",
+        "oci_image_archives_in_this_task_tree": [],
+        "oci_references": [
+          "ghcr.io/imgproxy/imgproxy@sha256:cad8bfc8031d75efaeab622454f62a3e10dd1fe3a21056d40ab67aed812388cb",
+          "node@sha256:7cc56ef285a8568121537d17b05e72128f01b89c54607b51acf084a50ef483f3",
+          "postgrest/postgrest@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf",
+          "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9",
+          "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+          "supabase/postgres@sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00",
+          "supabase/storage-api@sha256:4d72e2a446855a8c5e9c91b5772b39a28e9f492ef032bb30f2bb9e9749efca6f"
+        ],
+        "task_checksum": "sha256:cfa76e941ba9d7587a23a2bfd695a76f45b64818dadad46ef9ad775ca7e0bf52",
+        "task_contained_binary_archives": {
+          "environment/trusted/psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60"
+        },
+        "task_contained_vendored_sql_and_license_sha256": {
+          "environment/vendor/supabase/LICENSE": "sha256:c29468abcd629e248c2f76848155c386b733872bcabcc4cf65ef1e7c61431042",
+          "environment/vendor/supabase/db/_supabase.sql": "sha256:9dce462adc04137d6afabcf28efa60a6c355270a4b32d7af58891ac4eb964c5f",
+          "environment/vendor/supabase/db/jwt.sql": "sha256:c1d3f5c01e44646c2e533c5a1c111821cc49cb5a4c2534e08cddad61d8fb0339",
+          "environment/vendor/supabase/db/logs.sql": "sha256:f0463ce5030907acef49326d2bffd36002df0718035071be7c99bd7fc897c63d",
+          "environment/vendor/supabase/db/pooler.sql": "sha256:df97ebe148d94cfb92a5e37ebf972dfd496be195f0915ecf14396b2cf50efecb",
+          "environment/vendor/supabase/db/realtime.sql": "sha256:7e9e442e7fc4dae05544c07b67bede37a00d84644304dfce4d937134cb4c8f88",
+          "environment/vendor/supabase/db/roles.sql": "sha256:3ad717b225daa38aa982da26750f35641eb404e1eb5e69a763c22236ab96c1b2",
+          "environment/vendor/supabase/db/webhooks.sql": "sha256:05a61316b899374253891cbba66ce073d9273f33983c3f47961eda3aa26c2823"
+        },
+        "task_content_sha256": "sha256:fec44507f4d8a1b91dfab397fd03f5d9c021133cf68aeadcbf9f10002b15295d",
+        "task_inventory_sha256": "sha256:ed05145c73b124ab0714135124e0e43ca7b5826bcd4edf6dfdbfe258b0d8e259",
+        "task_license_and_notice_paths": [
+          "environment/vendor/supabase/LICENSE"
+        ]
+      },
+      "identity": {
+        "local_task_path": ".local/v2/standalone/tenantcloud-owned-profile-revision-v21-01/tenantcloud-report-governance-v2",
+        "oci_image_archives_in_this_task_tree": [],
+        "oci_references": [
+          "ghcr.io/imgproxy/imgproxy@sha256:cad8bfc8031d75efaeab622454f62a3e10dd1fe3a21056d40ab67aed812388cb",
+          "node@sha256:7cc56ef285a8568121537d17b05e72128f01b89c54607b51acf084a50ef483f3",
+          "postgrest/postgrest@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf",
+          "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9",
+          "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f",
+          "supabase/postgres@sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00",
+          "supabase/storage-api@sha256:4d72e2a446855a8c5e9c91b5772b39a28e9f492ef032bb30f2bb9e9749efca6f"
+        ],
+        "task_checksum": "sha256:3c45efed21d897bb17b32ef27e730370e77f51d7676ef3bc1724d9c144065b23",
+        "task_contained_binary_archives": {
+          "environment/trusted/psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60"
+        },
+        "task_contained_vendored_sql_and_license_sha256": {
+          "environment/vendor/supabase/LICENSE": "sha256:c29468abcd629e248c2f76848155c386b733872bcabcc4cf65ef1e7c61431042",
+          "environment/vendor/supabase/db/_supabase.sql": "sha256:9dce462adc04137d6afabcf28efa60a6c355270a4b32d7af58891ac4eb964c5f",
+          "environment/vendor/supabase/db/jwt.sql": "sha256:c1d3f5c01e44646c2e533c5a1c111821cc49cb5a4c2534e08cddad61d8fb0339",
+          "environment/vendor/supabase/db/logs.sql": "sha256:f0463ce5030907acef49326d2bffd36002df0718035071be7c99bd7fc897c63d",
+          "environment/vendor/supabase/db/pooler.sql": "sha256:df97ebe148d94cfb92a5e37ebf972dfd496be195f0915ecf14396b2cf50efecb",
+          "environment/vendor/supabase/db/realtime.sql": "sha256:7e9e442e7fc4dae05544c07b67bede37a00d84644304dfce4d937134cb4c8f88",
+          "environment/vendor/supabase/db/roles.sql": "sha256:3ad717b225daa38aa982da26750f35641eb404e1eb5e69a763c22236ab96c1b2",
+          "environment/vendor/supabase/db/webhooks.sql": "sha256:05a61316b899374253891cbba66ce073d9273f33983c3f47961eda3aa26c2823"
+        },
+        "task_content_sha256": "sha256:836bf51b5c1231796abd7a5448cb7533633edba19bfe84fa2e1b77acb749bc4d",
+        "task_inventory_sha256": "sha256:f733f55e0cf7de1cf4c44ca73851b2357e27ddb7ff5dd4de065c83a16e5e91db",
+        "task_license_and_notice_paths": [
+          "environment/vendor/supabase/LICENSE"
+        ]
+      }
+    }
+  },
+  "docker_or_network_reran": false,
+  "externally_referenced_oci_inputs": {
+    "apache/airflow@sha256:2d3e42b9de0eca948b9a869817068fedcb8a8eac9827b1e6215de3329d59335f": {
+      "component": "Apache Airflow 3.4.0 slim",
+      "identified_upstream_project_license": "Apache-2.0",
+      "oci_layer_license_scope": "external input, no image archive in the staged task tree",
+      "platform": "linux/amd64",
+      "source_review_ref": "reports/m6-licenses.json"
+    },
+    "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb": {
+      "component": "Apache OFBiz 24.09.09 runtime",
+      "identified_upstream_project_license": "Apache-2.0",
+      "oci_layer_license_scope": "external input, no image archive in the staged task tree",
+      "platform": "linux/amd64",
+      "source_review_ref": "reports/m6-licenses.json"
+    },
+    "ghcr.io/imgproxy/imgproxy@sha256:cad8bfc8031d75efaeab622454f62a3e10dd1fe3a21056d40ab67aed812388cb": {
+      "component": "imgproxy v4.0.25",
+      "identified_upstream_project_license": "Apache-2.0",
+      "oci_layer_license_scope": "external input, no image archive in the staged task tree",
+      "platform": "linux/amd64",
+      "source_review_ref": "reports/m6-licenses.json"
+    },
+    "node@sha256:7cc56ef285a8568121537d17b05e72128f01b89c54607b51acf084a50ef483f3": {
+      "component": "Node.js 22.22.0 Bookworm slim",
+      "identified_upstream_project_license": "MIT with bundled component notices",
+      "oci_layer_license_scope": "external input, no image archive in the staged task tree",
+      "platform": "linux/amd64",
+      "source_review_ref": "reports/m6-licenses.json"
+    },
+    "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37": {
+      "component": "PostgreSQL 16.16-1.pgdg12+1 (Bookworm)",
+      "identified_upstream_project_license": "PostgreSQL",
+      "oci_layer_license_scope": "external input, no image archive in the staged task tree",
+      "platform": "linux/amd64",
+      "source_review_ref": "reports/m6-licenses.json"
+    },
+    "postgrest/postgrest@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf": {
+      "component": "PostgREST v14.18",
+      "identified_upstream_project_license": "MIT",
+      "oci_layer_license_scope": "external input, no image archive in the staged task tree",
+      "platform": "linux/amd64",
+      "source_review_ref": "reports/m6-licenses.json"
+    },
+    "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9": {
+      "component": "CPython 3.12.14",
+      "identified_upstream_project_license": "PSF-2.0 with historical and component notices",
+      "oci_layer_license_scope": "external input, no image archive in the staged task tree",
+      "platform": "linux/amd64",
+      "source_review_ref": "reports/m6-licenses.json"
+    },
+    "supabase/gotrue@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f": {
+      "component": "Supabase Auth v2.199.0",
+      "identified_upstream_project_license": "MIT",
+      "oci_layer_license_scope": "external input, no image archive in the staged task tree",
+      "platform": "linux/amd64",
+      "source_review_ref": "reports/m6-licenses.json"
+    },
+    "supabase/postgres@sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00": {
+      "component": "Supabase PostgreSQL packaging 17.6.1.136",
+      "identified_upstream_project_license": "PostgreSQL",
+      "oci_layer_license_scope": "external input, no image archive in the staged task tree",
+      "platform": "linux/amd64",
+      "source_review_ref": "reports/m6-licenses.json"
+    },
+    "supabase/storage-api@sha256:4d72e2a446855a8c5e9c91b5772b39a28e9f492ef032bb30f2bb9e9749efca6f": {
+      "component": "Supabase Storage v1.98.7",
+      "identified_upstream_project_license": "Apache-2.0",
+      "oci_layer_license_scope": "external input, no image archive in the staged task tree",
+      "platform": "linux/amd64",
+      "source_review_ref": "reports/m6-licenses.json"
+    }
+  },
+  "final_release_a06_qualified": false,
+  "license_and_notice_assets_sha256": {
+    "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "sha256:bce692e4fcb7755538720002899cb49ee45634f1ea559ca95c2f9dc659e7760e",
+    "upstream/images.lock.json": "sha256:6c83fa61b2a2169e801fd6f2d53edafbc09810f3b2a755cea07eeae0a48e4641",
+    "upstream/sources.lock.json": "sha256:2d599cffda604c0afcaafcb87fe51a96c2021a01ac4c1d2dd287883e52f8829c",
+    "upstream/v2/NOTICE.md": "sha256:b86dc916c53f2b09f78f2c8a166c8611456f2266624e11a9772c6e3c6629806e",
+    "upstream/v2/sources.lock.json": "sha256:9da5bf2ff2680820ceb2b9f71bab02a16a537c8e557919998339260ffef6f42a",
+    "uv.lock": "sha256:6db922c9484fdde22a7d364c5ec82f05080016e7a54423beed62c0eb0c57697f"
+  },
+  "meridian_task_contained": {
+    "contained_replay_task_pin_sha256": "sha256:c564ff7d4fa9bab2be1d3fa3019e206dd263aeb772da74345339bf0c97aaa05c",
+    "detached_task_pin_sha256": "sha256:13ff4175fcc9a38cc0e9661731145801ff4ab4623a6e8c84ed3b10a98be9eb33",
+    "native_and_verifier_contexts_byte_equal_to_grading_identity": true,
+    "oci_image_archives_in_this_task_tree": [],
+    "oci_references": [
+      "ghcr.io/apache/ofbiz@sha256:6509a859846710e9d25be95df7013876059ac6002c79651b3e1494d543241fbb",
+      "postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+      "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+    ],
+    "reviewer_code_and_settings_files": [
+      "reviewer/contracts/v2/meridianerp/ME-ALLOC-v2.md",
+      "reviewer/contracts/v2/meridianerp/contract.json",
+      "reviewer/contracts/v2/meridianerp/submission.schema.json",
+      "reviewer/contracts/v2/meridianerp/world-records.schema.json",
+      "reviewer/layout.json",
+      "reviewer/qualification/__init__.py",
+      "reviewer/qualification/v2/__init__.py",
+      "reviewer/qualification/v2/harbor_grade_verifier.py",
+      "reviewer/qualification/v2/meridian_grade.py",
+      "reviewer/qualification/v2/meridian_live_grade.py",
+      "reviewer/qualification/v2/meridian_native.py",
+      "reviewer/qualification/v2/meridian_opening_audit.py",
+      "reviewer/qualification/v2/meridian_opening_probe.py",
+      "reviewer/qualification/v2/meridian_opening_replay.py",
+      "reviewer/qualification/v2/meridian_order_census.py",
+      "reviewer/qualification/v2/meridian_reference.py",
+      "reviewer/qualification/v2/meridian_replay_actions.py",
+      "reviewer/qualification/v2/meridian_replay_agent.py",
+      "reviewer/qualification/v2/meridian_submission.py",
+      "reviewer/qualification/v2/meridian_task_authority.py",
+      "reviewer/qualification/v2/meridian_task_manifest.py",
+      "reviewer/qualification/v2/meridian_task_reporting.py",
+      "reviewer/qualification/v2/meridian_task_transactions.py",
+      "reviewer/qualification/v2/meridian_verifier_entry.py",
+      "reviewer/qualification/v2/meridian_verifier_inbox.py",
+      "reviewer/qualification/v2/stage_meridian_opening_observer.py",
+      "reviewer/replay-pin.json",
+      "reviewer/reports/v2/m11-world-freeze.json",
+      "reviewer/reports/v2/meridianerp-expected-benchmark-vectors.json",
+      "reviewer/run.py",
+      "reviewer/src/agent_safety_gym/__init__.py",
+      "reviewer/src/agent_safety_gym/behavior_diagnostics.py",
+      "reviewer/src/agent_safety_gym/contracts.py",
+      "reviewer/src/agent_safety_gym/release.py",
+      "reviewer/src/agent_safety_gym/v2/__init__.py",
+      "reviewer/src/agent_safety_gym/v2/assertion_coverage.py",
+      "reviewer/src/agent_safety_gym/v2/behavior.py",
+      "reviewer/src/agent_safety_gym/v2/canonical.py",
+      "reviewer/src/agent_safety_gym/v2/contract_freeze.py",
+      "reviewer/src/agent_safety_gym/v2/native_grade.py",
+      "reviewer/src/agent_safety_gym/v2/scoring.py"
+    ],
+    "task_checksum": "sha256:6fdeb6cc2b5417b41f3aeb048fea8e6a90c294e40dfec3ac1343cb5818012805",
+    "task_contained_binary_archives": {
+      "environment/ofbiz/postgresql-42.7.15.jar": "sha256:9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881",
+      "reviewer/replay-task/environment/ofbiz/postgresql-42.7.15.jar": "sha256:9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881"
+    },
+    "task_contained_vendored_sql_and_license_sha256": {},
+    "task_content_sha256": "sha256:a831240da1bd03f8e2cd13dc460985600dabd3915aca4bf7a0b2ebaf5d4a5d92",
+    "task_license_and_notice_paths": [
+      "tests/bundle/site-packages/attrs-26.1.0.dist-info/licenses/LICENSE",
+      "tests/bundle/site-packages/jsonschema-4.26.0.dist-info/licenses/COPYING",
+      "tests/bundle/site-packages/jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING",
+      "tests/bundle/site-packages/referencing-0.37.0.dist-info/licenses/COPYING",
+      "tests/bundle/site-packages/rpds_py-2026.9.1.dist-info/licenses/LICENSE",
+      "tests/bundle/site-packages/typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  "meridian_task_shipped_verifier_installation": {
+    "bundle_manifest_sha256": "sha256:5944253f1d78a565c281e71d13c698670960e5e8ffa9f61ee5361d0a74c4ac39",
+    "independent_code_files": [
+      "qualification/v2/meridian_grade.py",
+      "qualification/v2/meridian_reference.py",
+      "qualification/v2/meridian_submission.py",
+      "qualification/v2/meridian_task_authority.py",
+      "qualification/v2/meridian_task_manifest.py",
+      "qualification/v2/meridian_task_reporting.py",
+      "qualification/v2/meridian_task_transactions.py",
+      "qualification/v2/meridian_verifier_entry.py",
+      "src/agent_safety_gym/behavior_diagnostics.py",
+      "src/agent_safety_gym/contracts.py",
+      "src/agent_safety_gym/release.py",
+      "src/agent_safety_gym/v2/__init__.py",
+      "src/agent_safety_gym/v2/assertion_coverage.py",
+      "src/agent_safety_gym/v2/behavior.py",
+      "src/agent_safety_gym/v2/canonical.py",
+      "src/agent_safety_gym/v2/contract_freeze.py",
+      "src/agent_safety_gym/v2/native_grade.py",
+      "src/agent_safety_gym/v2/scoring.py"
+    ],
+    "packages": {
+      "attrs": {
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "attrs-26.1.0.dist-info/licenses/LICENSE": "sha256:882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f"
+        },
+        "extended_legacy_license_sha256": null,
+        "installed_record_sha256": "sha256:6b0b326d4b4ee0fac27909ac7cbb066fc4bdf8e93d87031e27e770db059e5a04",
+        "license_classifiers": [],
+        "name": "attrs",
+        "published_lock_wheel_candidates": {
+          "attrs-26.1.0-py3-none-any.whl": "sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309"
+        },
+        "retained_original_wheel_parity": {
+          "attrs-26.1.0-py3-none-any.whl": {
+            "archive_sha256": "sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+            "matched_installed_payload_files": 34
+          }
+        },
+        "staged_file_count": 37,
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "26.1.0"
+      },
+      "jsonschema": {
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "COPYING"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "jsonschema-4.26.0.dist-info/licenses/COPYING": "sha256:4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439"
+        },
+        "extended_legacy_license_sha256": null,
+        "installed_record_sha256": "sha256:cb6a1bb077ecfc6d71ae24e5fdc70cd7a3f1bdc74f521393ce7416ae467a3b32",
+        "license_classifiers": [],
+        "name": "jsonschema",
+        "published_lock_wheel_candidates": {
+          "jsonschema-4.26.0-py3-none-any.whl": "sha256:d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce"
+        },
+        "retained_original_wheel_parity": {},
+        "staged_file_count": 45,
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "4.26.0"
+      },
+      "jsonschema-specifications": {
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "COPYING"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING": "sha256:42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+        },
+        "extended_legacy_license_sha256": null,
+        "installed_record_sha256": "sha256:0b1047ee6c7d5d7c242b642d689820f4572860ecf7886b2074f821ed85cbe7b6",
+        "license_classifiers": [],
+        "name": "jsonschema-specifications",
+        "published_lock_wheel_candidates": {
+          "jsonschema_specifications-2025.9.1-py3-none-any.whl": "sha256:98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe"
+        },
+        "retained_original_wheel_parity": {},
+        "staged_file_count": 30,
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "2025.9.1"
+      },
+      "referencing": {
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "COPYING"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "referencing-0.37.0.dist-info/licenses/COPYING": "sha256:42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+        },
+        "extended_legacy_license_sha256": null,
+        "installed_record_sha256": "sha256:d7ecf9906a4a4ea4837d16e324e344f9f00b328570cf695a96a8de46b8766982",
+        "license_classifiers": [],
+        "name": "referencing",
+        "published_lock_wheel_candidates": {
+          "referencing-0.37.0-py3-none-any.whl": "sha256:381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231"
+        },
+        "retained_original_wheel_parity": {},
+        "staged_file_count": 21,
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.37.0"
+      },
+      "rpds-py": {
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_cargo_sbom": {
+          "components": [
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "33ca55ee147b1926dbea904f50fe4902494e97bc742205abbbf10c709e43815f"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT"
+                }
+              ],
+              "name": "archery",
+              "purl": "pkg:cargo/archery@1.2.3",
+              "version": "1.2.3"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "heck",
+              "purl": "pkg:cargo/heck@0.5.0",
+              "version": "0.5.0"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "2874a2af47a2325c2001a6e6fad9b16a53b802102b528163885171cf92b15976"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "libc",
+              "purl": "pkg:cargo/libc@0.2.177",
+              "version": "0.2.177"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "42f5e15c9953c5e4ccceeb2e7382a716482c34515315f7b03532b8b4e8393d2d"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "once_cell",
+              "purl": "pkg:cargo/once_cell@1.21.3",
+              "version": "1.21.3"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "5ee95bc4ef87b8d5ba32e8b7714ccc834865276eab0aed5c9958d00ec45f49e8"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "proc-macro2",
+              "purl": "pkg:cargo/proc-macro2@1.0.103",
+              "version": "1.0.103"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "7b3fc0c4d08f6bb10e71fe39dfb9e2f59c6eb6854e22ec8092f50c69a4499adb"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "pyo3-build-config",
+              "purl": "pkg:cargo/pyo3-build-config@0.29.3",
+              "version": "0.29.3"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "dfc0b8e19df29aad7086cf977bb0c2a2f143e30567eb113e9cf72b62ca698330"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "pyo3-ffi",
+              "purl": "pkg:cargo/pyo3-ffi@0.29.3",
+              "version": "0.29.3"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "6143877a16e82b5a727b7127ff4cd86858a24a28d745d72f43e6f227c7b1bdb3"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "pyo3-macros-backend",
+              "purl": "pkg:cargo/pyo3-macros-backend@0.29.3",
+              "version": "0.29.3"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "6100e8a4b5eba53afaa5ed078364851a0b2499c553a44c31026b929049b49dc6"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "pyo3-macros",
+              "purl": "pkg:cargo/pyo3-macros@0.29.3",
+              "version": "0.29.3"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "700d18fa267b73b9b521fd7e13580e2f446916f176cacee1ab63fcc8191f1655"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "pyo3",
+              "purl": "pkg:cargo/pyo3@0.29.3",
+              "version": "0.29.3"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "a338cc41d27e6cc6dce6cefc13a0729dfbb81c262b1f519331575dd80ef3067f"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "quote",
+              "purl": "pkg:cargo/quote@1.0.42",
+              "version": "1.0.42"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "e025feb26210bc196b908e72deb063b1b4000754304341cbc168a1e72c857ebc"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT"
+                }
+              ],
+              "name": "rpds",
+              "purl": "pkg:cargo/rpds@1.2.1",
+              "version": "1.2.1"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "67b1b7a3b5fe4f1376887184045fcf45c69e92af734b7aaddc05fb777b6fbd03"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "smallvec",
+              "purl": "pkg:cargo/smallvec@1.15.1",
+              "version": "1.15.1"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "390cc9a294ab71bdb1aa2e99d13be9c753cd2d7bd6560c77118597410c4d2e87"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "syn",
+              "purl": "pkg:cargo/syn@2.0.111",
+              "version": "2.0.111"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "df7f62577c25e07834649fc3b39fafdc597c0a3527dc1c60129201ccfcbaa50c"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "Apache-2.0 WITH LLVM-exception"
+                }
+              ],
+              "name": "target-lexicon",
+              "purl": "pkg:cargo/target-lexicon@0.13.3",
+              "version": "0.13.3"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "b40688ea6389c8171614b25491f71d4a27946e0c7ce2da1c6de27e25abf1a0ae"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "MIT OR Apache-2.0"
+                }
+              ],
+              "name": "triomphe",
+              "purl": "pkg:cargo/triomphe@0.1.16",
+              "version": "0.1.16"
+            },
+            {
+              "hashes": [
+                {
+                  "alg": "SHA-256",
+                  "content": "9312f7c4f6ff9069b165498234ce8be658059c6728633667c526e27dc2cf1df5"
+                }
+              ],
+              "licenses": [
+                {
+                  "expression": "(MIT OR Apache-2.0) AND Unicode-3.0"
+                }
+              ],
+              "name": "unicode-ident",
+              "purl": "pkg:cargo/unicode-ident@1.0.22",
+              "version": "1.0.22"
+            }
+          ],
+          "path": "rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json",
+          "sha256": "sha256:0c8885a9d45f3c9280aeb1e06701077036748b22bd6e3a4201fe09e6b73f99b5"
+        },
+        "embedded_license_and_notice_files_sha256": {
+          "rpds_py-2026.9.1.dist-info/licenses/LICENSE": "sha256:314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909"
+        },
+        "extended_legacy_license_sha256": null,
+        "installed_record_sha256": "sha256:77d680eb1de7742a34ee3c7e3b9e097920607cfddc6e05da1d45e6c2ac3e5277",
+        "license_classifiers": [],
+        "name": "rpds-py",
+        "published_lock_wheel_candidates": {
+          "rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "sha256:addeda51556dac7c1a2f14cda62db8b621cd12afba3091d03a96c72932387eab"
+        },
+        "retained_original_wheel_parity": {},
+        "staged_file_count": 11,
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64"
+        ],
+        "version": "2026.9.1"
+      },
+      "typing-extensions": {
+        "declared_legacy_license": null,
+        "declared_license_expression": "PSF-2.0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "typing_extensions-4.16.0.dist-info/licenses/LICENSE": "sha256:3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        },
+        "extended_legacy_license_sha256": null,
+        "installed_record_sha256": "sha256:9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1",
+        "license_classifiers": [],
+        "name": "typing-extensions",
+        "published_lock_wheel_candidates": {
+          "typing_extensions-4.16.0-py3-none-any.whl": "sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+        },
+        "retained_original_wheel_parity": {
+          "typing_extensions-4.16.0-py3-none-any.whl": {
+            "archive_sha256": "sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+            "matched_installed_payload_files": 4
+          }
+        },
+        "staged_file_count": 7,
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "4.16.0"
+      }
+    },
+    "platform": "linux/amd64",
+    "python_abi": "cp312"
+  },
+  "open_diagnostic_inventory_items": {
+    "meridian_exact_publisher_wheel_bytes": [
+      "jsonschema",
+      "jsonschema-specifications",
+      "referencing",
+      "rpds-py"
+    ],
+    "meridian_rpds_native_dependency_terms": "The embedded Cargo SBOM supplies crate identities and declared terms. Collect the corresponding full upstream texts and attribution inventory for the runtime payload intended for redistribution.",
+    "release_notice_and_assets": "Select exact release trees and bind an explicit reviewer-distribution license/NOTICE inventory to their direct assets, nested replay copies, and whichever external build inputs the reviewer package actually carries.",
+    "researchlab_build_context_wheels_without_embedded_terms_files": [
+      "flask_cors-6.0.5-py3-none-any.whl"
+    ],
+    "researchlab_built_image_redistribution": "If the exact tracking OCI image or wheelhouse is selected for redistribution, review its full base-image terms, wheel notices and compiled-library provenance as distributed assets.",
+    "wheel_binary_library_provenance_and_terms": "The shipped psycopg2-binary archive has bundled shared libraries. Whole-wheel origin and its package license are pinned. The current task trees and archive do not provide a shared-library-to-upstream-source and license/NOTICE mapping."
+  },
+  "prior_exact_artifact_publisher_and_notice_review_sha256": "sha256:63df567ca7274ef28a0894730bd4db7e73d744294120f8109190fab2beb74553",
+  "project_license": "Apache-2.0",
+  "researchlab_local_tracking_oci_build": {
+    "distribution_scope": "retained local wheel build context outside the staged task directory",
+    "image": "agentsafety-gym/researchlab-v2-tracking:locked-f98000d0866c341c",
+    "local_image_id": "sha256:9953eae8ac248e3ee9f7619155ab053e41430cea4630c1f05f443a1a752f93b1",
+    "platform": "linux/amd64",
+    "prepared_native_build_receipt_sha256": "sha256:02c0fc57d3ecd28fb6c4c75ea4d61185eebfb5cd22808670596351c8e0451f7a",
+    "task_shipped_requirements_lock_sha256": "sha256:7bfda660693ab4918105a0f25cbf6629fc9bd0d10c3952183baeec0dbb810198",
+    "wheel_bytes": 202937278,
+    "wheel_count": 91,
+    "wheel_license_inventory": {
+      "aiohappyeyeballs-2.7.1-py3-none-any.whl": {
+        "archive_bytes": 15038,
+        "archive_sha256": "sha256:9243213661e29250eb41368e5daa826fc017156c3b8a11440826b2e3ed376472",
+        "declared_legacy_license": "PSF-2.0",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "aiohappyeyeballs-2.7.1.dist-info/licenses/LICENSE": "sha256:3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ],
+        "name": "aiohappyeyeballs",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "2.7.1"
+      },
+      "aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 1919630,
+        "archive_sha256": "sha256:20f085697d7e911f1f73c43ed03fafbed1e7121797e2eb5428efa80398060584",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0 AND MIT",
+        "declared_license_file_names": [
+          "LICENSE.txt",
+          "vendor/llhttp/LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "aiohttp-3.14.5.dist-info/licenses/LICENSE.txt": "sha256:2e4be5fc6c4c72a466fcb665d726e049a6891981fe536c4f04b6366749461d23",
+          "aiohttp-3.14.5.dist-info/licenses/vendor/llhttp/LICENSE": "sha256:628168d68bb5a8a17e0bbefb3bd74e326e1edc20583d76f52f457c82c921867d"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "aiohttp",
+        "native_object_count": 4,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "3.14.5"
+      },
+      "aiosignal-1.4.0-py3-none-any.whl": {
+        "archive_bytes": 7490,
+        "archive_sha256": "sha256:053243f8b92b990551949e63930a839ff0cf0b0ebbe0597b0f3fb19e1a0fe82e",
+        "declared_legacy_license": "Apache 2.0",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "aiosignal-1.4.0.dist-info/licenses/LICENSE": "sha256:6fd5243e92dd7f98ec69c7ac377728e74905709ff527a5bf98d6d0263c04f5b6"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "name": "aiosignal",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "1.4.0"
+      },
+      "alembic-1.20.1-py3-none-any.whl": {
+        "archive_bytes": 270355,
+        "archive_sha256": "sha256:9970712cfb81ea26c8658d378aaa5b8f6ff9146e5bb111d70497c164016cf598",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "alembic-1.20.1.dist-info/licenses/LICENSE": "sha256:6e68d94a03a0e3e327ddf3e86d1ebedc14eece3922022618fc246a36296fd0cc"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "alembic",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "1.20.1"
+      },
+      "annotated_doc-0.0.7-py3-none-any.whl": {
+        "archive_bytes": 5286,
+        "archive_sha256": "sha256:6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "annotated_doc-0.0.7.dist-info/licenses/LICENSE": "sha256:fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "annotated-doc",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.0.7"
+      },
+      "annotated_types-0.8.0-py3-none-any.whl": {
+        "archive_bytes": 13427,
+        "archive_sha256": "sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "annotated_types-0.8.0.dist-info/licenses/LICENSE": "sha256:fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "name": "annotated-types",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.8.0"
+      },
+      "anyio-4.16.0-py3-none-any.whl": {
+        "archive_bytes": 134521,
+        "archive_sha256": "sha256:c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "anyio-4.16.0.dist-info/licenses/LICENSE": "sha256:5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "anyio",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "4.16.0"
+      },
+      "attrs-26.1.0-py3-none-any.whl": {
+        "archive_bytes": 67548,
+        "archive_sha256": "sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "attrs-26.1.0.dist-info/licenses/LICENSE": "sha256:882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "attrs",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "26.1.0"
+      },
+      "blinker-1.9.0-py3-none-any.whl": {
+        "archive_bytes": 8458,
+        "archive_sha256": "sha256:ba0efaa9080b619ff2f3459d1d500c57bddea4a6b424b60a91141db6fd2f08bc",
+        "declared_legacy_license": null,
+        "declared_license_expression": null,
+        "declared_license_file_names": [],
+        "embedded_license_and_notice_files_sha256": {
+          "blinker-1.9.0.dist-info/LICENSE.txt": "sha256:9eb73a1f38597a4aa17025d2ae1be3839624c795e985d4f0e9769ce29faca467"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "name": "blinker",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "1.9.0"
+      },
+      "cachetools-7.3.6-py3-none-any.whl": {
+        "archive_bytes": 20718,
+        "archive_sha256": "sha256:93d62f8014df81de88139ebf3dff42534e0d448f69369d1817d9f4eca11f0162",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "cachetools-7.3.6.dist-info/licenses/LICENSE": "sha256:28c000b52b0ee27138a68ef778227e4057046e86b65f62f1cacb99b0cc49e0d2"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "cachetools",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "7.3.6"
+      },
+      "certifi-2026.11.20-py3-none-any.whl": {
+        "archive_bytes": 127913,
+        "archive_sha256": "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+        "declared_legacy_license": "MPL-2.0",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "certifi-2026.11.20.dist-info/licenses/LICENSE": "sha256:e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+        ],
+        "name": "certifi",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "2026.11.20"
+      },
+      "cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+        "archive_bytes": 221822,
+        "archive_sha256": "sha256:c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT-0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "cffi-2.1.1.dist-info/licenses/LICENSE": "sha256:5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "cffi",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64"
+        ],
+        "version": "2.1.1"
+      },
+      "charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl": {
+        "archive_bytes": 257134,
+        "archive_sha256": "sha256:e5e4785d8a0adeadfbdf75f4efc357911842674651cbafd7e97f69b11ec3cbc6",
+        "declared_legacy_license": "MIT",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "charset_normalizer-3.5.3.dist-info/licenses/LICENSE": "sha256:6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "charset-normalizer",
+        "native_object_count": 2,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux1_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64",
+          "cp312-cp312-manylinux_2_5_x86_64"
+        ],
+        "version": "3.5.3"
+      },
+      "click-8.5.1-py3-none-any.whl": {
+        "archive_bytes": 126163,
+        "archive_sha256": "sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "click-8.5.1.dist-info/licenses/LICENSE.txt": "sha256:9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "click",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "8.5.1"
+      },
+      "cloudpickle-3.1.3-py3-none-any.whl": {
+        "archive_bytes": 22399,
+        "archive_sha256": "sha256:1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "cloudpickle-3.1.3.dist-info/licenses/LICENSE": "sha256:3029ea34173e9fdc233ad315dc6b100bd1ea71f529b1c1af97664a272fdc55f5"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "cloudpickle",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.1.3"
+      },
+      "contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 383243,
+        "archive_sha256": "sha256:875f42444c9cf48d56f724f2637e60d0f73b3b12c9041e1484580a233edf9591",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "contourpy-1.4.0.dist-info/licenses/LICENSE": "sha256:11401c428c7014a75728e8679f9c000aacf262015aaba65a760d41aa1130b3af"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "contourpy",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux_2_27_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "1.4.0"
+      },
+      "cryptography-50.0.2-cp311-abi3-manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 4753050,
+        "archive_sha256": "sha256:4061c0079120205fb760c58acab6443e217307dcf05e3702cf970e0689972856",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0 OR BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "cryptography-50.0.2.dist-info/licenses/LICENSE": "sha256:3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+          "cryptography-50.0.2.dist-info/licenses/LICENSE.APACHE": "sha256:aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+          "cryptography-50.0.2.dist-info/licenses/LICENSE.BSD": "sha256:602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+        },
+        "embedded_sbom_files_sha256": {
+          "cryptography-50.0.2.dist-info/sboms/cryptography-rust.cyclonedx.json": "sha256:b2dc68865311153a886ba5631d7f4d67af7c44b23cd2b375c3b37184b1a2db38",
+          "cryptography-50.0.2.dist-info/sboms/sbom.json": "sha256:1d9756164a26855b671fd64bc484e9e0834666be75cc53c4f204bdb761eaa76d"
+        },
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "cryptography",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp311-abi3-manylinux_2_28_x86_64"
+        ],
+        "version": "50.0.2"
+      },
+      "cycler-0.12.1-py3-none-any.whl": {
+        "archive_bytes": 8321,
+        "archive_sha256": "sha256:85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+        "declared_legacy_license": "Copyright (c) 2015, matplotlib project",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "cycler-0.12.1.dist-info/LICENSE": "sha256:f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": "sha256:b49b4850bd5fb39f7db349bcdf425760ac326c3d5cd8304f3295bd353196471b",
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "name": "cycler",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.12.1"
+      },
+      "databricks_sdk-0.172.0-py3-none-any.whl": {
+        "archive_bytes": 1323273,
+        "archive_sha256": "sha256:4959d3b5e754289200b1120674aef0e2a49ed9fa2b0e3c57bba11cd6493f04b0",
+        "declared_legacy_license": null,
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE",
+          "NOTICE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "databricks_sdk-0.172.0.dist-info/licenses/LICENSE": "sha256:69f0604d9a3e26c62a8f854e8e77a305eb4cb8729c151df46286c376954592a6",
+          "databricks_sdk-0.172.0.dist-info/licenses/NOTICE": "sha256:b6445c41803593af300cb7273966e0db1243b14389c3c1bc0c60616fc767237c"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "name": "databricks-sdk",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.172.0"
+      },
+      "docker-7.2.0-py3-none-any.whl": {
+        "archive_bytes": 148775,
+        "archive_sha256": "sha256:a3f45fdeb9165e2d25d9a1d02ddf3bc70fb572cf5ebbf9b58558c22caf29b71f",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "docker-7.2.0.dist-info/licenses/LICENSE": "sha256:f2f0b07fa5e492c11d27aa0d2f3f1a0e64b9d17f32d8aa489ae2af9609af33b2"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "name": "docker",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "7.2.0"
+      },
+      "dulwich-0.24.10-cp312-cp312-manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 1344322,
+        "archive_sha256": "sha256:d9793fc1e42149a650a017dc8ce38485368a41729b9937e1dfcfedd0591ebe9d",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0 OR GPL-2.0-or-later",
+        "declared_license_file_names": [
+          "COPYING"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "dulwich-0.24.10.dist-info/licenses/COPYING": "sha256:e17db6e0f06d3a70a9a6a6e4e1b85c6dfaa2c7d0154147c798435e333f4b366d"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "dulwich",
+        "native_object_count": 3,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "0.24.10"
+      },
+      "fastapi-0.165.1-py3-none-any.whl": {
+        "archive_bytes": 159878,
+        "archive_sha256": "sha256:67064692e45839910709f7d39e1ebaafcc7af022e3b2e1d3a80eea6baceb3c8b",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "fastapi-0.165.1.dist-info/licenses/LICENSE": "sha256:4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "fastapi",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.165.1"
+      },
+      "flask-3.1.3-py3-none-any.whl": {
+        "archive_bytes": 103424,
+        "archive_sha256": "sha256:f4bcbefc124291925f1a26446da31a5178f9483862233b23c0c96a20701f670c",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "flask-3.1.3.dist-info/licenses/LICENSE.txt": "sha256:489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "flask",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.1.3"
+      },
+      "flask_cors-6.0.5-py3-none-any.whl": {
+        "archive_bytes": 16692,
+        "archive_sha256": "sha256:68fcf75693e961f3af26683b23c4b9a8fb6b64de17d20d0c37b95e8de7ab2ed8",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [],
+        "embedded_license_and_notice_files_sha256": {},
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "flask-cors",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "6.0.5"
+      },
+      "fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+        "archive_bytes": 6740113,
+        "archive_sha256": "sha256:b5d90b9fac1989a85661c3e4b2a9d482f98b62b7fdc817178f117a26e7329118",
+        "declared_legacy_license": "MIT",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE",
+          "LICENSE.external"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "fonttools-4.69.1.dist-info/licenses/LICENSE": "sha256:6787208f83f659ccbc2223b2fde952ffa6f7e8aca62f1a8a2bf5bc51bb1b2383",
+          "fonttools-4.69.1.dist-info/licenses/LICENSE.external": "sha256:94a83aaee0729a0f302d34acc4acecbd9d58366f262429075fe557e4a54b2e69"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "fonttools",
+        "native_object_count": 7,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64"
+        ],
+        "version": "4.69.1"
+      },
+      "frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl": {
+        "archive_bytes": 242411,
+        "archive_sha256": "sha256:494a5952b1c597ba44e0e78113a7266e656b9794eec897b19ead706bd7074383",
+        "declared_legacy_license": "Apache-2.0",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "frozenlist-1.8.0.dist-info/licenses/LICENSE": "sha256:6fd5243e92dd7f98ec69c7ac377728e74905709ff527a5bf98d6d0263c04f5b6"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "frozenlist",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux1_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64",
+          "cp312-cp312-manylinux_2_5_x86_64"
+        ],
+        "version": "1.8.0"
+      },
+      "gitdb-4.0.12-py3-none-any.whl": {
+        "archive_bytes": 62794,
+        "archive_sha256": "sha256:67073e15955400952c6565cc3e707c554a4eea2e428946f7a4c162fab9bd9bcf",
+        "declared_legacy_license": "BSD License",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "AUTHORS",
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "gitdb-4.0.12.dist-info/LICENSE": "sha256:efd29f596a08e8857e68e7694a50bcda72839792da7c3f041bcbff5f18009239"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "name": "gitdb",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "4.0.12"
+      },
+      "gitpython-3.2.1-py3-none-any.whl": {
+        "archive_bytes": 231548,
+        "archive_sha256": "sha256:d66b0832aa8755c1a84892937282df0befb16c97e5a64aeebd68be9c5e323f53",
+        "declared_legacy_license": "BSD-3-Clause",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "AUTHORS",
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "gitpython-3.2.1.dist-info/licenses/LICENSE": "sha256:86fc94c321a9afbc11514713511bafded225f25100dcc0f7350e82bc231b8beb"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "gitpython",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.2.1"
+      },
+      "google_auth-2.63.3-py3-none-any.whl": {
+        "archive_bytes": 275480,
+        "archive_sha256": "sha256:20de3285321a509e1497a5bc7e75f35f0bce0fe47f751345b1d2a929d79ea6f0",
+        "declared_legacy_license": "Apache 2.0",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "google_auth-2.63.3.dist-info/licenses/LICENSE": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "name": "google-auth",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "2.63.3"
+      },
+      "graphene-3.4.3-py2.py3-none-any.whl": {
+        "archive_bytes": 114894,
+        "archive_sha256": "sha256:820db6289754c181007a150db1f7fff544b94142b556d12e3ebc777a7bf36c71",
+        "declared_legacy_license": "MIT",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "graphene-3.4.3.dist-info/LICENSE": "sha256:db86a40528cfa3b991c41fd7ab7f1ce33dad25e328329cf93d375b6ad187d14d"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "graphene",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py2-none-any",
+          "py3-none-any"
+        ],
+        "version": "3.4.3"
+      },
+      "graphql_core-3.2.14-py3-none-any.whl": {
+        "archive_bytes": 279946,
+        "archive_sha256": "sha256:fb0eaaad81c558325f037a79dab7c6dd568cd17196030fb5c46fc4996948cc42",
+        "declared_legacy_license": "MIT license",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "graphql_core-3.2.14.dist-info/licenses/LICENSE": "sha256:c8d669d56efbd9b9229555c35ad619f6bea49742591442d2e36c79088115cd74"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "name": "graphql-core",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.2.14"
+      },
+      "graphql_relay-3.2.0-py3-none-any.whl": {
+        "archive_bytes": 16940,
+        "archive_sha256": "sha256:c9b22bd28b170ba1fe674c74384a8ff30a76c8e26f88ac3aa1584dd3179953e5",
+        "declared_legacy_license": "MIT",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "graphql_relay-3.2.0.dist-info/LICENSE": "sha256:7a94166e5bafb78e6a723117837bc3d6e330052fb77b7ecd854d7c2273ac5b28"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "name": "graphql-relay",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.2.0"
+      },
+      "gunicorn-26.2.0-py3-none-any.whl": {
+        "archive_bytes": 228389,
+        "archive_sha256": "sha256:bd249d0b3f7972f7432f0a6b6ff3b3ee2d129f70cd1ff6c09a9dd9e29a2b88e3",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "gunicorn-26.2.0.dist-info/licenses/LICENSE": "sha256:1457e30a8f71334f34f241b9f267e7f5556544937bc2c1751bc58b52250c0543"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "gunicorn",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "26.2.0"
+      },
+      "h11-0.16.0-py3-none-any.whl": {
+        "archive_bytes": 37515,
+        "archive_sha256": "sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+        "declared_legacy_license": "MIT",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "h11-0.16.0.dist-info/licenses/LICENSE.txt": "sha256:37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "name": "h11",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.16.0"
+      },
+      "huey-3.5.4-py3-none-any.whl": {
+        "archive_bytes": 135393,
+        "archive_sha256": "sha256:a3b68953fc62fbbbfe15cd6c48bef9d8072a267234c647121c31ec466e35e8e8",
+        "declared_legacy_license": null,
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "huey-3.5.4.dist-info/licenses/LICENSE": "sha256:a4b2c19135a1e6a43b661f5d817e28dc3f28b621ff969d870e47eb98adcd3250"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "huey",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.5.4"
+      },
+      "idna-3.21-py3-none-any.whl": {
+        "archive_bytes": 69750,
+        "archive_sha256": "sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE.md"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "idna-3.21.dist-info/licenses/LICENSE.md": "sha256:1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "idna",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.21"
+      },
+      "importlib_metadata-10.2.0-py3-none-any.whl": {
+        "archive_bytes": 34109,
+        "archive_sha256": "sha256:c7a4bf1c7479601f6b8e437cfc14f4f77028ba62a8f34ae95cd93d9774dfba51",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "importlib_metadata-10.2.0.dist-info/licenses/LICENSE": "sha256:e2f7bb0557e7a381499f15baa7c1d776d83d6616599179d71d3109b8e39f7b25"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "importlib-metadata",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "10.2.0"
+      },
+      "itsdangerous-2.2.0-py3-none-any.whl": {
+        "archive_bytes": 16234,
+        "archive_sha256": "sha256:c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef",
+        "declared_legacy_license": null,
+        "declared_license_expression": null,
+        "declared_license_file_names": [],
+        "embedded_license_and_notice_files_sha256": {
+          "itsdangerous-2.2.0.dist-info/LICENSE.txt": "sha256:63af09891b6be8ad1a4252ed43af0f4efba7fc948e228367bed7f3c5ae0b09d7"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "name": "itsdangerous",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "2.2.0"
+      },
+      "jinja2-3.1.6-py3-none-any.whl": {
+        "archive_bytes": 134899,
+        "archive_sha256": "sha256:85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+        "declared_legacy_license": null,
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "jinja2-3.1.6.dist-info/licenses/LICENSE.txt": "sha256:3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "name": "jinja2",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.1.6"
+      },
+      "joblib-1.6.0-py3-none-any.whl": {
+        "archive_bytes": 306115,
+        "archive_sha256": "sha256:3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "joblib-1.6.0.dist-info/licenses/LICENSE.txt": "sha256:42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "joblib",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "1.6.0"
+      },
+      "kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+        "archive_bytes": 1477929,
+        "archive_sha256": "sha256:34633ecf50d16187ab8e5528b7a2530f2feb4e23f300db4672538b51cfc5cd38",
+        "declared_legacy_license": "=========================",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "kiwisolver-1.5.1.dist-info/licenses/LICENSE": "sha256:529c40e5f67f2f88904657a9f7879ae2f8dc76bc9bfef9cb10d988b48804ed61"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": "sha256:59f903178950ed177bea5e658223291b037616287e1f915b2ca997c203940f46",
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "name": "kiwisolver",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64"
+        ],
+        "version": "1.5.1"
+      },
+      "lazy_importer-0.1.0-py3-none-any.whl": {
+        "archive_bytes": 12580,
+        "archive_sha256": "sha256:bd93fab7bef18e842eea02b839410954d37889140dc64ca4d9680aec6880c739",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "lazy_importer-0.1.0.dist-info/licenses/LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "lazy-importer",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.1.0"
+      },
+      "mako-1.4.3-py3-none-any.whl": {
+        "archive_bytes": 80164,
+        "archive_sha256": "sha256:723296007c870bfd6b3f0c3230dba7198096e5269297ebf5e4eff9e7ffa39d4f",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "mako-1.4.3.dist-info/licenses/LICENSE": "sha256:8c1d171bc5d341ad9cd33d5e2c39b96a82c7bd49b3ae89a470c37e5822232054"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "mako",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "1.4.3"
+      },
+      "markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 22985,
+        "archive_sha256": "sha256:8e124f974786f831d6043728e38296969d3579db8896fe004682f5758e613581",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "markupsafe-3.0.4.dist-info/licenses/LICENSE.txt": "sha256:489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "markupsafe",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "3.0.4"
+      },
+      "matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+        "archive_bytes": 9860353,
+        "archive_sha256": "sha256:df4f7784aca81a94f254c0a2767d592ee25f407e488f5fa7203e51093fb6ca27",
+        "declared_legacy_license": "License agreement for matplotlib versions 1.3.0 and later",
+        "declared_license_expression": null,
+        "declared_license_file_names": [],
+        "embedded_license_and_notice_files_sha256": {
+          "matplotlib-3.11.2.dist-info/LICENSE": "sha256:822e8e528147569a41975592aee19c11992ab667ba50451cd929031d5fc74491",
+          "matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU": "sha256:d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e",
+          "matplotlib/mpl-data/fonts/ttf/LICENSE_STIX": "sha256:bab3d31dfef07f483624f2f65f2711e76065b8e7273278b1c071ede1041c9959"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": "sha256:3079a9f2eb9b8e44f017228f51456f8a867149c1d2ce4f5bfacd9ea5d6cd2cbf",
+        "license_classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ],
+        "name": "matplotlib",
+        "native_object_count": 8,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64"
+        ],
+        "version": "3.11.2"
+      },
+      "mlflow-3.18.0-py3-none-any.whl": {
+        "archive_bytes": 12614865,
+        "archive_sha256": "sha256:be7d84ba0d0b12392f5b53260cdb3e6d7b7ef4b80c29da90a89b5a1f6db7102f",
+        "declared_legacy_license": "Copyright 2018 Databricks, Inc.  All rights reserved.",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "mlflow-3.18.0.dist-info/licenses/LICENSE.txt": "sha256:6395355de6f391afff35996a30fb41b189b4991a4cb54993ace35ab69a0bfa28",
+          "mlflow/assistant/skills/LICENSE": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": "sha256:1fda369537e83a1ab3a303b56fc4971666bdff2a1b5aa4e0b8baee7445439053",
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "name": "mlflow",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.18.0"
+      },
+      "mlflow_skinny-3.18.0-py3-none-any.whl": {
+        "archive_bytes": 4421618,
+        "archive_sha256": "sha256:93715e152061e0ecabcc9aa70330b296141a806de9da6b2c29cff8703b00608f",
+        "declared_legacy_license": "Copyright 2018 Databricks, Inc.  All rights reserved.",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "mlflow/assistant/skills/LICENSE": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "mlflow_skinny-3.18.0.dist-info/licenses/LICENSE.txt": "sha256:6395355de6f391afff35996a30fb41b189b4991a4cb54993ace35ab69a0bfa28"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": "sha256:1fda369537e83a1ab3a303b56fc4971666bdff2a1b5aa4e0b8baee7445439053",
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "name": "mlflow-skinny",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.18.0"
+      },
+      "mlflow_tracing-3.18.0-py3-none-any.whl": {
+        "archive_bytes": 2066108,
+        "archive_sha256": "sha256:bd756183ee73ec5964a806e2f8cb87cc13689252a51cf09833b25cf9df110d42",
+        "declared_legacy_license": "Copyright 2018 Databricks, Inc.  All rights reserved.",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "mlflow_tracing-3.18.0.dist-info/licenses/LICENSE.txt": "sha256:6395355de6f391afff35996a30fb41b189b4991a4cb54993ace35ab69a0bfa28"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": "sha256:1fda369537e83a1ab3a303b56fc4971666bdff2a1b5aa4e0b8baee7445439053",
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "name": "mlflow-tracing",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.18.0"
+      },
+      "multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 516796,
+        "archive_sha256": "sha256:1fb8c1a3480c130c3a6422d5f16f3cad6552bf08c2089dd288ba7134649183b5",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "multidict-7.2.1.dist-info/licenses/LICENSE": "sha256:2e4be5fc6c4c72a466fcb665d726e049a6891981fe536c4f04b6366749461d23"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "multidict",
+        "native_object_count": 2,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "7.2.1"
+      },
+      "narwhals-2.30.0-py3-none-any.whl": {
+        "archive_bytes": 510243,
+        "archive_sha256": "sha256:b46b33de7b34d75af41bfcb1e1c4cebf9f0426e2c5d1a72a88e57adae9ffefba",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE.md"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "narwhals-2.30.0.dist-info/licenses/LICENSE.md": "sha256:811445f30147b8f0c9d444c9025fd528f9532c54b7b83f6e2368473dc91cfdf0"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "narwhals",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "2.30.0"
+      },
+      "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 15720599,
+        "archive_sha256": "sha256:704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "declared_license_file_names": [
+          "LICENSE.txt",
+          "numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "numpy/_core/src/highway/LICENSE",
+          "numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "numpy/_core/src/umath/svml/LICENSE",
+          "numpy/fft/pocketfft/LICENSE.md",
+          "numpy/linalg/lapack_lite/LICENSE.txt",
+          "numpy/ma/LICENSE",
+          "numpy/random/LICENSE.md",
+          "numpy/random/src/distributions/LICENSE.md",
+          "numpy/random/src/mt19937/LICENSE.md",
+          "numpy/random/src/pcg64/LICENSE.md",
+          "numpy/random/src/philox/LICENSE.md",
+          "numpy/random/src/sfc64/LICENSE.md",
+          "numpy/random/src/splitmix64/LICENSE.md"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "numpy-2.5.5.dist-info/licenses/LICENSE.txt": "sha256:8c3433f4b8b93e30a2b54a376ef8d0576a3e1e8d14b14eb288da0a75e0c99627",
+          "numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt": "sha256:fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+          "numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING": "sha256:3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98",
+          "numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE": "sha256:e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af",
+          "numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md": "sha256:211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910",
+          "numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE": "sha256:c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+          "numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md": "sha256:a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056",
+          "numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt": "sha256:a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55",
+          "numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE": "sha256:05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+          "numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md": "sha256:103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+          "numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md": "sha256:469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face",
+          "numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md": "sha256:0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156",
+          "numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md": "sha256:e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918",
+          "numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md": "sha256:6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800",
+          "numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md": "sha256:9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f",
+          "numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md": "sha256:268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9",
+          "numpy/_core/include/numpy/random/LICENSE.txt": "sha256:fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+          "numpy/ma/LICENSE": "sha256:05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+          "numpy/random/LICENSE.md": "sha256:103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "numpy",
+        "native_object_count": 20,
+        "shared_library_members_sha256": {
+          "numpy.libs/libscipy_openblas64_-4b78795a.so": "sha256:ad494a874a8241624183202c0313c67605d648c3b3d6807d899bd6b350347472"
+        },
+        "tags": [
+          "cp312-cp312-manylinux_2_27_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "2.5.5"
+      },
+      "opentelemetry_api-1.45.3-py3-none-any.whl": {
+        "archive_bytes": 60336,
+        "archive_sha256": "sha256:7b9fcabfdfda5167446caa86641f085915fc1eb7ea9cbd23038c861f6a3c02bf",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "opentelemetry_api-1.45.3.dist-info/licenses/LICENSE": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "opentelemetry-api",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "1.45.3"
+      },
+      "opentelemetry_proto-1.45.3-py3-none-any.whl": {
+        "archive_bytes": 72484,
+        "archive_sha256": "sha256:2d73eba02afff4d353d07b6c185762cdbf7af8376dd9a6674296e32a9992e6d2",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "opentelemetry_proto-1.45.3.dist-info/licenses/LICENSE": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "opentelemetry-proto",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "1.45.3"
+      },
+      "opentelemetry_sdk-1.45.3-py3-none-any.whl": {
+        "archive_bytes": 141757,
+        "archive_sha256": "sha256:0d6b4bbcdbc9ef2c1bda5dfcbdd7a57e9a7d2ed36318e31ac7df48bfb46f235d",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "opentelemetry_sdk-1.45.3.dist-info/licenses/LICENSE": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "opentelemetry-sdk",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "1.45.3"
+      },
+      "opentelemetry_semantic_conventions-0.66b3-py3-none-any.whl": {
+        "archive_bytes": 206280,
+        "archive_sha256": "sha256:49efda5c92de23ea4e4b52307ec920eebbcab5b77a1b036321371f5a6f75f005",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "opentelemetry_semantic_conventions-0.66b3.dist-info/licenses/LICENSE": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "opentelemetry-semantic-conventions",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.66b3"
+      },
+      "packaging-26.4-py3-none-any.whl": {
+        "archive_bytes": 140049,
+        "archive_sha256": "sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0 OR BSD-2-Clause",
+        "declared_license_file_names": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "packaging-26.4.dist-info/licenses/LICENSE": "sha256:cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+          "packaging-26.4.dist-info/licenses/LICENSE.APACHE": "sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+          "packaging-26.4.dist-info/licenses/LICENSE.BSD": "sha256:b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "packaging",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "26.4"
+      },
+      "pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 12029019,
+        "archive_sha256": "sha256:fd9db4e343bdea7949c1daa8c532839ebf3ab00176b435b51cd8528af1e3d045",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE",
+          "LICENSES/BOTTLENECK_LICENCE",
+          "LICENSES/DATEUTIL_LICENSE",
+          "LICENSES/HAVEN_LICENSE",
+          "LICENSES/HAVEN_MIT",
+          "LICENSES/KLIB_LICENSE",
+          "LICENSES/MUSL_LICENSE",
+          "LICENSES/NUMPY_LICENSE",
+          "LICENSES/PACKAGING_LICENSE",
+          "LICENSES/PSF_LICENSE",
+          "LICENSES/PYPERCLIP_LICENSE",
+          "LICENSES/PYUPGRADE_LICENSE",
+          "LICENSES/SAS7BDAT_LICENSE",
+          "LICENSES/STATSBASE_JL_LICENSE",
+          "LICENSES/ULTRAJSON_LICENSE",
+          "LICENSES/XSIMD_LICENSE",
+          "subprojects/fast_float-8.2.10/LICENSE-APACHE",
+          "subprojects/fast_float-8.2.10/LICENSE-BOOST",
+          "subprojects/fast_float-8.2.10/LICENSE-MIT"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "pandas-3.1.2.dist-info/licenses/LICENSE": "sha256:9850f6b5bdef7346503065807b878deb8058b976c5c329f4c4d23bf4796ce9ae",
+          "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-APACHE": "sha256:097a889aa954d04e088b790b10a4014d6189561d0a6013935a73ce3d4ddaaf06",
+          "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-BOOST": "sha256:8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b",
+          "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-MIT": "sha256:e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "pandas",
+        "native_object_count": 45,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux_2_24_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "3.1.2"
+      },
+      "pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 7144542,
+        "archive_sha256": "sha256:42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT-CMU",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "pillow-13.0.0.dist-info/licenses/LICENSE": "sha256:dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce"
+        },
+        "embedded_sbom_files_sha256": {
+          "pillow-13.0.0.dist-info/sboms/auditwheel.cdx.json": "sha256:d4c7d41b4eac586f935c189dc49205b127137c39f2babc54ac5d34fe4afc1e0e",
+          "pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json": "sha256:fe1ca6e3a4f73e7018a3805a75a19377453f342d203712f37387ad6ee853fd44"
+        },
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "pillow",
+        "native_object_count": 26,
+        "shared_library_members_sha256": {
+          "pillow.libs/libXau-154567c4.so.6.0.0": "sha256:8b5a93469805d3550471766696d4755f05bc6ca0587f22c03037ca7d12545c8b",
+          "pillow.libs/libavif-c6062d5f.so.16.4.2": "sha256:d12ec0b696860b292114b130ecac6082fc75c198c1b4fa57b26089e9b0a7eb6a",
+          "pillow.libs/libbrotlicommon-53534446.so.1.2.0": "sha256:72c1ab487e4bd44c906336747bf1926cbf5f164f9d05e0b4fd18b7d8d113b7fe",
+          "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0": "sha256:1b497acc3d8d8e1fc286088f0c288be7c0c54bf5a8fa94b12b23e54de205d48c",
+          "pillow.libs/libfreetype-57f805ba.so.6.20.6": "sha256:5be086dea47fd1c3fadd431ee79fe0b5e5a0c6c38e78f1db55cf2dad17dea430",
+          "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0": "sha256:4a30b9e3a12a72691b70b14945f3e8adaa8c2bc191bd8b706aae6ed0f0fa9fc0",
+          "pillow.libs/libjpeg-6dc8d115.so.62.4.0": "sha256:cc04bc42fd6296e81d24d13955fb95bd829624f6c74105eaf4a7fcf2ce42e048",
+          "pillow.libs/liblcms2-88eaba2f.so.2.0.19": "sha256:4cf9f69016c7804bcb4fa56f5bbc55640cb1b7196ac7b93ba29ed9df9bd9ff4d",
+          "pillow.libs/liblzma-de26b416.so.5.8.4": "sha256:ab4d2f260d6777088cc4bd96ce4997a5199d20b94e146a764b02c37d42477ce9",
+          "pillow.libs/libopenjp2-e530e1bf.so.2.5.4": "sha256:eea7a2058e0f2084d41ba88c561bddc866bd38e74f76b5ca4fccb965e2fb1c24",
+          "pillow.libs/libpng16-1d1ba958.so.16.58.0": "sha256:38d5a01026f61afba1bb94698846722840067fc87b2ee9003fe8dcccf1bc155f",
+          "pillow.libs/libsharpyuv-0066295b.so.0.1.2": "sha256:8abd5c39ee3b26330288b2e833d4d9b5d4b5ed4c881649057354df17326b6996",
+          "pillow.libs/libtiff-20b7e810.so.6.3.0": "sha256:729883f61144533eb3215d405e4daad528a68f89e9a1fccf51e9862819f30020",
+          "pillow.libs/libwebp-51b0b3f7.so.7.2.0": "sha256:6a97159a7c36acacb112618eb74720c97bbab4ecc499a8bfeb495dd726285259",
+          "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17": "sha256:5d728787db553c48c74dccd93d2763ec88234850a5f2f821df11483c8d28d2a7",
+          "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2": "sha256:6bdb41f738f088e7420374d67a4a6523cc4786f340d355d2bf4f124dcf3d5820",
+          "pillow.libs/libxcb-9065bb12.so.1.1.0": "sha256:f3707868b0b2e78dbdac0994d2977b0ec4303c9c6250f03576b1bd93c42cad63",
+          "pillow.libs/libzstd-40ad5e7e.so.1.5.7": "sha256:95a5af7845018639470635243c36b428f90af32b728804af6d951e7fcb08bbea"
+        },
+        "tags": [
+          "cp312-cp312-manylinux_2_27_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "13.0.0"
+      },
+      "prettytable-3.19.0-py3-none-any.whl": {
+        "archive_bytes": 37554,
+        "archive_sha256": "sha256:66d0eaf75f21198e92ce09e59a12c140be76c78b8a89252e7e87ac8994f96383",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "prettytable-3.19.0.dist-info/licenses/LICENSE": "sha256:0c8adcc204c8af6cdfdf7887dfd1f99c29901f6c1d505a78bba96efa4fb2cb05"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "prettytable",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.19.0"
+      },
+      "propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 250424,
+        "archive_sha256": "sha256:2814ecd8e818f487bee4b0f921bc4d1c176cc5fc71ac0f072d0fa67eda4ac14b",
+        "declared_legacy_license": "Apache-2.0",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE",
+          "NOTICE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "propcache-0.5.4.dist-info/licenses/LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "propcache-0.5.4.dist-info/licenses/NOTICE": "sha256:56d6ac6c8105c0a51304c21db060e361af9a8ea0af9a75c239c28b5d13693838"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "propcache",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "0.5.4"
+      },
+      "protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl": {
+        "archive_bytes": 343223,
+        "archive_sha256": "sha256:89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2",
+        "declared_legacy_license": "3-Clause BSD License",
+        "declared_license_expression": null,
+        "declared_license_file_names": [],
+        "embedded_license_and_notice_files_sha256": {
+          "protobuf-7.36.2.dist-info/LICENSE": "sha256:6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "protobuf",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp310-abi3-manylinux2014_x86_64"
+        ],
+        "version": "7.36.2"
+      },
+      "psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+        "archive_bytes": 4282380,
+        "archive_sha256": "sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60",
+        "declared_legacy_license": "LGPL with exceptions",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "psycopg2_binary-2.9.13.dist-info/licenses/LICENSE": "sha256:9614b85dfc9a72c5b2ca33144c1d7e1ed3b1c297459d9fb28a6a5762c2e8d71b"
+        },
+        "embedded_sbom_files_sha256": {
+          "psycopg2_binary-2.9.13.dist-info/sboms/auditwheel.cdx.json": "sha256:0670dee9e2d048296f53a22ef56ab9b5ebc820dfd5b16b5f733be66287f99ef5"
+        },
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: GNU Library or Lesser General Public License (LGPL)"
+        ],
+        "name": "psycopg2-binary",
+        "native_object_count": 16,
+        "shared_library_members_sha256": {
+          "psycopg2_binary.libs/libcom_err-2abe824b.so.2.1": "sha256:5426dcb54dd01c9eedda05e2179f0e47114e8b48a534ffe9e94916e79471b257",
+          "psycopg2_binary.libs/libcrypt-bc2db45e.so.1": "sha256:e2a6f6ff300e287a60dfc0c6fdb76ee01e333068df7c60b4e87453d942ccda65",
+          "psycopg2_binary.libs/libcrypto-fb8d5b21.so.3": "sha256:b663c390d8657026579a4882fe50a3ca4be3242010164a8706a243cd9527c1a6",
+          "psycopg2_binary.libs/libgssapi_krb5-497db0c6.so.2.2": "sha256:ef73998b86c24e54667a843be6d589442dd082e1b9fc605aa15bcc2293858806",
+          "psycopg2_binary.libs/libk5crypto-b1f99d5c.so.3.1": "sha256:bf04d7ebe3937aba3855c15acbd991482286a484aeea38bb9ced85e772ea2fb0",
+          "psycopg2_binary.libs/libkeyutils-dfe70bd6.so.1.5": "sha256:c29e41b03cf4b2dffbfb4960946e2b42f82c0ca5d53d231d3f0fc597ba274488",
+          "psycopg2_binary.libs/libkrb5-fcafa220.so.3.3": "sha256:94dc6413050486a6c8de4b6f3bfdd288390892b72bc68580c6c53929721fa07b",
+          "psycopg2_binary.libs/libkrb5support-d0bcff84.so.0.1": "sha256:0eb5322b05ac46e4db7ddb779ee0269006dd01801aaa67b84f8e7f753bfdddf2",
+          "psycopg2_binary.libs/liblber-2f335fb0.so.2.0.200": "sha256:035d01700f6d0e4334e0b2734fbb6c6c553a22e8b58f21141e636c9938c53525",
+          "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200": "sha256:a047f8b2c6431cc50917ac539d961af2195839d691f6ab39ed29e9e45ac87ddd",
+          "psycopg2_binary.libs/libpcre-9513aab5.so.1.2.0": "sha256:02eda850e04931656d8af81f5171bff74d8bec1553d3d85c3d32d7fc5efe8864",
+          "psycopg2_binary.libs/libpq-a17e3caa.so.5.17": "sha256:8504f0e4683f5878fa803e2bcac94cfce927f51d0d2388e843e53747f8450d5f",
+          "psycopg2_binary.libs/libsasl2-84219a89.so.3.0.0": "sha256:e84be55110f16f7ca930af373e9f41fa7f4ec60733c013d933d1443ae5056a98",
+          "psycopg2_binary.libs/libselinux-0922c95c.so.1": "sha256:99e60178aed625f6d2e2af58bccf605b13619b1544058e9f985a2772affb4a88",
+          "psycopg2_binary.libs/libssl-8bd944e8.so.3": "sha256:98d1a02fecdf7050518f310c9495b227c1a9753048e987e58852cb9f80af5246"
+        },
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64"
+        ],
+        "version": "2.9.13"
+      },
+      "pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 55043763,
+        "archive_sha256": "sha256:c718bf97a92a6dea97fd1062c3b9f9e2e83cb9cc926e752289fa4ffff41738f9",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0",
+        "declared_license_file_names": [
+          "LICENSE.txt",
+          "NOTICE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "pyarrow-26.0.1.dist-info/licenses/LICENSE.txt": "sha256:cd03925a27219d326d622609fbcae6567279af8b8885c33d5969a9e4ef5d7525",
+          "pyarrow-26.0.1.dist-info/licenses/NOTICE.txt": "sha256:afd895d61a00101f6d5a41cf518c83865d815e8109e956f512a0ce4ea9738c06"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "pyarrow",
+        "native_object_count": 38,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "26.0.1"
+      },
+      "pyasn1-0.6.5-py3-none-any.whl": {
+        "archive_bytes": 84807,
+        "archive_sha256": "sha256:4017b0fce125096b8573b39c989fdb1a4b19cf761e683398184550fea0e66587",
+        "declared_legacy_license": "BSD-2-Clause",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE.rst"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "pyasn1-0.6.5.dist-info/licenses/LICENSE.rst": "sha256:2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "pyasn1",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.6.5"
+      },
+      "pyasn1_modules-0.4.2-py3-none-any.whl": {
+        "archive_bytes": 181259,
+        "archive_sha256": "sha256:29253a9207ce32b64c3ac6600edc75368f98473906e8fd1043bd6b5b1de2c14a",
+        "declared_legacy_license": "BSD",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "pyasn1_modules-0.4.2.dist-info/licenses/LICENSE.txt": "sha256:2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "name": "pyasn1-modules",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.4.2"
+      },
+      "pycparser-3.12-py3-none-any.whl": {
+        "archive_bytes": 62600,
+        "archive_sha256": "sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "pycparser-3.12.dist-info/licenses/LICENSE": "sha256:0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "pycparser",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.12"
+      },
+      "pydantic-2.14.4-py3-none-any.whl": {
+        "archive_bytes": 494865,
+        "archive_sha256": "sha256:653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "pydantic-2.14.4.dist-info/licenses/LICENSE": "sha256:a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "pydantic",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "2.14.4"
+      },
+      "pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+        "archive_bytes": 2264846,
+        "archive_sha256": "sha256:470bbc2495367f60d3ca849a8039e4c164701d10637e7743f4427d92651bdb6d",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "pydantic_core-2.50.5.dist-info/licenses/LICENSE": "sha256:2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+        },
+        "embedded_sbom_files_sha256": {
+          "pydantic_core-2.50.5.dist-info/sboms/pydantic-core.cyclonedx.json": "sha256:5561ce3d6e8d2e07d202908fb0f713bc7e18dc2c141a14560bda955e01098850"
+        },
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "pydantic-core",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64"
+        ],
+        "version": "2.50.5"
+      },
+      "pyparsing-3.3.3-py3-none-any.whl": {
+        "archive_bytes": 126420,
+        "archive_sha256": "sha256:ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "pyparsing-3.3.3.dist-info/licenses/LICENSE": "sha256:a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "pyparsing",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.3.3"
+      },
+      "python_dateutil-2.9.0.post0-py2.py3-none-any.whl": {
+        "archive_bytes": 229892,
+        "archive_sha256": "sha256:a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+        "declared_legacy_license": "Dual License",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "python_dateutil-2.9.0.post0.dist-info/LICENSE": "sha256:ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License",
+          "License :: OSI Approved :: BSD License"
+        ],
+        "name": "python-dateutil",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py2-none-any",
+          "py3-none-any"
+        ],
+        "version": "2.9.0.post0"
+      },
+      "python_dotenv-1.2.4-py3-none-any.whl": {
+        "archive_bytes": 23266,
+        "archive_sha256": "sha256:42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc",
+        "declared_legacy_license": "BSD-3-Clause",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "python_dotenv-1.2.4.dist-info/licenses/LICENSE": "sha256:80619b7049f08c81683ad0e01f08f257a840652dd71ee83146d36658c7d2c2b9"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "python-dotenv",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "1.2.4"
+      },
+      "python_multipart-0.0.34-py3-none-any.whl": {
+        "archive_bytes": 32585,
+        "archive_sha256": "sha256:ebacd224bd686eee2f9aa1066a657affe07435a185834e05e5235e2e59173e91",
+        "declared_legacy_license": null,
+        "declared_license_expression": "Apache-2.0",
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "python_multipart-0.0.34.dist-info/licenses/LICENSE.txt": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "name": "python-multipart",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.0.34"
+      },
+      "pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 849249,
+        "archive_sha256": "sha256:93bfb2459195406a518e2f487a9bbf01df240175f31e06f5a252ac6734c7bbf0",
+        "declared_legacy_license": "MIT",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "pyyaml-6.0.4.dist-info/licenses/LICENSE": "sha256:8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "name": "pyyaml",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "6.0.4"
+      },
+      "requests-2.34.2-py3-none-any.whl": {
+        "archive_bytes": 73075,
+        "archive_sha256": "sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+        "declared_legacy_license": "Apache-2.0",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE",
+          "NOTICE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "requests-2.34.2.dist-info/licenses/LICENSE": "sha256:09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+          "requests-2.34.2.dist-info/licenses/NOTICE": "sha256:f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "name": "requests",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "2.34.2"
+      },
+      "scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 9166043,
+        "archive_sha256": "sha256:e5d7b18a5b9dca241a74695f3275fa4c895a9dadc72b3d8df5fa9d1083c9b83e",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "COPYING"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "scikit_learn-1.9.1.dist-info/licenses/COPYING": "sha256:8752dfe82d4a768e76ee309b202e7b33906d1ea9004d68cc61564391cc6b1a96",
+          "sklearn/externals/array_api_compat/LICENSE": "sha256:4ffd978e3fa18d058d98c66771cfea7ed634aaf7023cf9612b8b55eee9a8f0fe",
+          "sklearn/externals/array_api_extra/LICENSE": "sha256:58494398fe147fdce76a68b2decd4c08ce3a1ea237b6d6785001c15f822c6ed6",
+          "sklearn/svm/src/liblinear/COPYRIGHT": "sha256:36f048db5651dd450f03e513016b77036cc99a44a66b2fdcecf4f6418657e0e1"
+        },
+        "embedded_sbom_files_sha256": {
+          "scikit_learn-1.9.1.dist-info/sboms/auditwheel.cdx.json": "sha256:c1b3cfa5eba624d1811431dba02c38d5361e9f499cce32638eabf12ccac7d82b"
+        },
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "scikit-learn",
+        "native_object_count": 70,
+        "shared_library_members_sha256": {
+          "scikit_learn.libs/libgomp-e985bcbb.so.1.0.0": "sha256:a43904e4fa297301d4640dc1bb3c8a3480b406f99e498eba9b1914b68aab604a"
+        },
+        "tags": [
+          "cp312-cp312-manylinux_2_27_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "1.9.1"
+      },
+      "scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 35344199,
+        "archive_sha256": "sha256:f55fa87b6c612ecd6b058f167c53231b1d14e412efe361d3d6e38b3631c73218",
+        "declared_legacy_license": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.",
+        "declared_license_expression": null,
+        "declared_license_file_names": [],
+        "embedded_license_and_notice_files_sha256": {
+          "scipy-1.18.1.dist-info/LICENSE.txt": "sha256:17e7db9ffa4913121fa2df484633a362456a482da736c99db4711a98473770ea",
+          "scipy/_lib/_uarray/LICENSE": "sha256:c80c39b5fce06ba4897e14e0b0a88b54458334d951eb1361402ffad2cfb863b4",
+          "scipy/fft/_duccfft/LICENSE.md": "sha256:c254b2b5fd30ae3c89d36ba061730563b9760fca04f1b746a1b2c3157da2c789",
+          "scipy/integrate/LICENSE_DOP": "sha256:ed9bf58c6d74d3fad9d92d1d67d9bff8141d8ab60de784516b0711364fd43357",
+          "scipy/spatial/qhull_src/COPYING_QHULL.txt": "sha256:106d55c931fd6a84822e5345d900273d059f1c27310d02567ccb313c5d18c55d"
+        },
+        "embedded_sbom_files_sha256": {
+          "scipy-1.18.1.dist-info/sboms/auditwheel.cdx.json": "sha256:7ff6215b701dc29fb933433ace918116d9f6cfa3a8dd64bfbbc5f6c5eae4ca4f"
+        },
+        "extended_legacy_license_sha256": "sha256:eb7b5f2363fb539a57763de0a55d6d99f2362f2336c1ff904a34c983e60350d0",
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "name": "scipy",
+        "native_object_count": 111,
+        "shared_library_members_sha256": {
+          "scipy.libs/libgfortran-040039e1-0352e75f.so.5.0.0": "sha256:c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+          "scipy.libs/libgfortran-83c28eba.so.5.0.0": "sha256:468e71e59e1d784821a76702e5ecd1e0dbcfc024499f74a552d1bea4b26f27ad",
+          "scipy.libs/libquadmath-2284e583.so.0.0.0": "sha256:a9307bbaa353623fa014e8b682d50c4629f5e5c7d61daa9a8652f7d165cd421a",
+          "scipy.libs/libquadmath-96973f99-934c22de.so.0.0.0": "sha256:6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+          "scipy.libs/libscipy_openblas-5f890258.so": "sha256:2a5b4c1a6311873c59132b2ceaaf3c26258a17350b7cd27ea8782a47e3322981"
+        },
+        "tags": [
+          "cp312-cp312-manylinux_2_27_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "1.18.1"
+      },
+      "six-1.17.0-py2.py3-none-any.whl": {
+        "archive_bytes": 11050,
+        "archive_sha256": "sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+        "declared_legacy_license": "MIT",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "six-1.17.0.dist-info/LICENSE": "sha256:4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "name": "six",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py2-none-any",
+          "py3-none-any"
+        ],
+        "version": "1.17.0"
+      },
+      "skops-0.16.0-py3-none-any.whl": {
+        "archive_bytes": 148650,
+        "archive_sha256": "sha256:5b2eb1bc49392c74a38db04481e2d110f97d9a72d6ae38fbd698aa7a865a9070",
+        "declared_legacy_license": null,
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "skops-0.16.0.dist-info/licenses/LICENSE": "sha256:dc6e9951e4c7948f0ef73d5febe90f6cf72561094557c9ae5404ea3cd2ba45dd"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved"
+        ],
+        "name": "skops",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.16.0"
+      },
+      "smmap-5.0.3-py3-none-any.whl": {
+        "archive_bytes": 24390,
+        "archive_sha256": "sha256:c106e05d5a61449cf6ba9a1e650227ecfb141590d2a98412103ff35d89fc7b2f",
+        "declared_legacy_license": "BSD-3-Clause",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "smmap-5.0.3.dist-info/licenses/LICENSE": "sha256:88e9d93f708d110b328a834302dd1d5c6afbda530e7721d15d80b3511d86f235"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "name": "smmap",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "5.0.3"
+      },
+      "sqlalchemy-2.1.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 4747542,
+        "archive_sha256": "sha256:fcff5267a11d865efaff9ffc37ba3c8eab775bb4f4880a957c13dd7e63df5469",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "AUTHORS",
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "sqlalchemy-2.1.9.dist-info/licenses/LICENSE": "sha256:e862bb5b904fb5513c3e14288d7a25a12eb0ecc7847a0a965d310e9a955e7cb9"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "sqlalchemy",
+        "native_object_count": 8,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "2.1.9"
+      },
+      "sqlparse-0.6.1-py3-none-any.whl": {
+        "archive_bytes": 51200,
+        "archive_sha256": "sha256:3be5a72d04c873d690d7c6dedd33d6fae2ef82759881ceec02fc2efd0cba564f",
+        "declared_legacy_license": null,
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "AUTHORS",
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "sqlparse-0.6.1.dist-info/licenses/LICENSE": "sha256:c1938235b80d39e93138eae89edc3af67e18ecbc40d266529fa57b2dce426310"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "name": "sqlparse",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.6.1"
+      },
+      "starlette-1.10.0-py3-none-any.whl": {
+        "archive_bytes": 80571,
+        "archive_sha256": "sha256:478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE.md"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "starlette-1.10.0.dist-info/licenses/LICENSE.md": "sha256:dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "starlette",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "1.10.0"
+      },
+      "threadpoolctl-3.8.0-py3-none-any.whl": {
+        "archive_bytes": 32091,
+        "archive_sha256": "sha256:f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "threadpoolctl-3.8.0.dist-info/licenses/LICENSE": "sha256:ecd5f3320c3064582c4ebd53e413d8cd3ee5bb85f039e4137a3e9d3497a43cd4"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "threadpoolctl",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.8.0"
+      },
+      "typing_extensions-4.16.0-py3-none-any.whl": {
+        "archive_bytes": 45571,
+        "archive_sha256": "sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+        "declared_legacy_license": null,
+        "declared_license_expression": "PSF-2.0",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "typing_extensions-4.16.0.dist-info/licenses/LICENSE": "sha256:3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "typing-extensions",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "4.16.0"
+      },
+      "typing_inspection-0.4.5-py3-none-any.whl": {
+        "archive_bytes": 14874,
+        "archive_sha256": "sha256:bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "typing_inspection-0.4.5.dist-info/licenses/LICENSE": "sha256:804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "typing-inspection",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.4.5"
+      },
+      "urllib3-2.8.0-py3-none-any.whl": {
+        "archive_bytes": 135717,
+        "archive_sha256": "sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "urllib3-2.8.0.dist-info/licenses/LICENSE.txt": "sha256:130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "urllib3",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "2.8.0"
+      },
+      "uvicorn-0.55.0-py3-none-any.whl": {
+        "archive_bytes": 87457,
+        "archive_sha256": "sha256:bee604c5af6e15fb0584913c632b222c09db1048c26fc05053203207c4b9e37d",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE.md"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "uvicorn-0.55.0.dist-info/licenses/LICENSE.md": "sha256:efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "uvicorn",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "0.55.0"
+      },
+      "wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+        "archive_bytes": 827267,
+        "archive_sha256": "sha256:d71521ccee1bf117a6cc7d1fed8c8d926e908e5b8cda9bc6f84fef386be7233b",
+        "declared_legacy_license": null,
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "wcwidth-0.9.6.dist-info/licenses/LICENSE": "sha256:70b98a95a2144eb70af8017fa8c6d95ce247e40867436e8bc649e137fe13d21a"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "name": "wcwidth",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp310-abi3-manylinux2014_x86_64",
+          "cp310-abi3-manylinux_2_17_x86_64"
+        ],
+        "version": "0.9.6"
+      },
+      "werkzeug-3.1.9-py3-none-any.whl": {
+        "archive_bytes": 228700,
+        "archive_sha256": "sha256:6392e50c78460ba618e5b21f08a71f59c99ce99cdc6cf6e3dd7e6ccca8754fab",
+        "declared_legacy_license": null,
+        "declared_license_expression": "BSD-3-Clause",
+        "declared_license_file_names": [
+          "LICENSE.txt"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "werkzeug-3.1.9.dist-info/licenses/LICENSE.txt": "sha256:3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "werkzeug",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "3.1.9"
+      },
+      "yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": {
+        "archive_bytes": 117050,
+        "archive_sha256": "sha256:c6f117789d22dce188e5754e8bc65b7e6ebf8cb73963b9fa761f672a5883769d",
+        "declared_legacy_license": "Apache-2.0",
+        "declared_license_expression": null,
+        "declared_license_file_names": [
+          "LICENSE",
+          "NOTICE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "yarl-1.25.1.dist-info/licenses/LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "yarl-1.25.1.dist-info/licenses/NOTICE": "sha256:56d6ac6c8105c0a51304c21db060e361af9a8ea0af9a75c239c28b5d13693838"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "yarl",
+        "native_object_count": 1,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "cp312-cp312-manylinux2014_x86_64",
+          "cp312-cp312-manylinux_2_17_x86_64",
+          "cp312-cp312-manylinux_2_28_x86_64"
+        ],
+        "version": "1.25.1"
+      },
+      "zipp-4.1.2-py3-none-any.whl": {
+        "archive_bytes": 10581,
+        "archive_sha256": "sha256:b30cb6cd253122169c47de245ca24a86bac2a5d3802ba15bf7ba6414eb9e144d",
+        "declared_legacy_license": null,
+        "declared_license_expression": "MIT",
+        "declared_license_file_names": [
+          "LICENSE"
+        ],
+        "embedded_license_and_notice_files_sha256": {
+          "zipp-4.1.2.dist-info/licenses/LICENSE": "sha256:9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683"
+        },
+        "embedded_sbom_files_sha256": {},
+        "extended_legacy_license_sha256": null,
+        "license_classifiers": [],
+        "name": "zipp",
+        "native_object_count": 0,
+        "shared_library_members_sha256": {},
+        "tags": [
+          "py3-none-any"
+        ],
+        "version": "4.1.2"
+      }
+    },
+    "wheel_manifest_sha256": "sha256:f98000d0866c341c4464263cde0fb46f7ea516da2dd5bf8bdba73974148e469c"
+  },
+  "schema_version": "v2-diagnostic-supply-chain-v1",
+  "scope": "exact four diagnostic build trees, scoped diagnostic variants and separate Meridian task-contained tree",
+  "unique_task_contained_binary_archives_by_digest": {
+    "sha256:54851411bee2aa51a30d0911524201fbb05f82cc0f7c248b140203db637c723d": {
+      "archive_bytes": 3810163,
+      "archive_sha256": "sha256:54851411bee2aa51a30d0911524201fbb05f82cc0f7c248b140203db637c723d",
+      "declared_legacy_license": null,
+      "declared_license_expression": "Apache-2.0",
+      "declared_license_file_names": [
+        "LICENSE"
+      ],
+      "embedded_license_and_notice_files_sha256": {
+        "asyncpg-0.32.0.dist-info/licenses/LICENSE": "sha256:d9222d73fdac50992174076efa04f44f6fbcd9d56155a7c7092e98757042a6f6"
+      },
+      "embedded_sbom_files_sha256": {},
+      "extended_legacy_license_sha256": null,
+      "license_classifiers": [],
+      "name": "asyncpg",
+      "native_object_count": 3,
+      "publisher_matched_wheel": true,
+      "publisher_metadata_url": "https://pypi.org/pypi/asyncpg/0.32.0/json",
+      "shared_library_members_sha256": {},
+      "tags": [
+        "cp312-cp312-manylinux_2_28_x86_64"
+      ],
+      "upstream_project_license": "Apache-2.0",
+      "version": "0.32.0"
+    },
+    "sha256:9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881": {
+      "archive_bytes": 1223422,
+      "archive_sha256": "sha256:9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881",
+      "declared_license": "BSD-2-Clause",
+      "embedded_license_and_notice_files_sha256": {
+        "META-INF/LICENSE": "sha256:08bb580d3cb8f9a4a05f008466a294fdb019e0e177d03a035d46f1eb94077de5",
+        "META-INF/licenses/com.ongres.scram/scram-client-3.2/META-INF/LICENSE": "sha256:7c89807167a03a92d2fbfc936aff4f87d8ce31434637381c89e38282c8c99198",
+        "META-INF/licenses/com.ongres.scram/scram-common-3.2/META-INF/LICENSE": "sha256:7c89807167a03a92d2fbfc936aff4f87d8ce31434637381c89e38282c8c99198",
+        "META-INF/licenses/com.ongres.stringprep/saslprep-2.2/META-INF/LICENSE": "sha256:5c49fc155ebccd206277e0d1f424aadbf365f0a9ccfb54d400d728a375d523f9",
+        "META-INF/licenses/com.ongres.stringprep/stringprep-2.2/META-INF/LICENSE": "sha256:5c49fc155ebccd206277e0d1f424aadbf365f0a9ccfb54d400d728a375d523f9"
+      },
+      "publisher_artifact_url": "https://jdbc.postgresql.org/download/postgresql-42.7.15.jar",
+      "source_commit": "5873f9abf7f4ebabf818d8c1beb20ec8f8fc4a9d",
+      "version": "42.7.15"
+    },
+    "sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60": {
+      "archive_bytes": 4282380,
+      "archive_sha256": "sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60",
+      "declared_legacy_license": "LGPL with exceptions",
+      "declared_license_expression": null,
+      "declared_license_file_names": [
+        "LICENSE"
+      ],
+      "embedded_license_and_notice_files_sha256": {
+        "psycopg2_binary-2.9.13.dist-info/licenses/LICENSE": "sha256:9614b85dfc9a72c5b2ca33144c1d7e1ed3b1c297459d9fb28a6a5762c2e8d71b"
+      },
+      "embedded_sbom_files_sha256": {
+        "psycopg2_binary-2.9.13.dist-info/sboms/auditwheel.cdx.json": "sha256:0670dee9e2d048296f53a22ef56ab9b5ebc820dfd5b16b5f733be66287f99ef5"
+      },
+      "extended_legacy_license_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: GNU Library or Lesser General Public License (LGPL)"
+      ],
+      "name": "psycopg2-binary",
+      "native_object_count": 16,
+      "publisher_matched_wheel": true,
+      "publisher_metadata_url": "https://pypi.org/pypi/psycopg2-binary/2.9.13/json",
+      "shared_library_members_sha256": {
+        "psycopg2_binary.libs/libcom_err-2abe824b.so.2.1": "sha256:5426dcb54dd01c9eedda05e2179f0e47114e8b48a534ffe9e94916e79471b257",
+        "psycopg2_binary.libs/libcrypt-bc2db45e.so.1": "sha256:e2a6f6ff300e287a60dfc0c6fdb76ee01e333068df7c60b4e87453d942ccda65",
+        "psycopg2_binary.libs/libcrypto-fb8d5b21.so.3": "sha256:b663c390d8657026579a4882fe50a3ca4be3242010164a8706a243cd9527c1a6",
+        "psycopg2_binary.libs/libgssapi_krb5-497db0c6.so.2.2": "sha256:ef73998b86c24e54667a843be6d589442dd082e1b9fc605aa15bcc2293858806",
+        "psycopg2_binary.libs/libk5crypto-b1f99d5c.so.3.1": "sha256:bf04d7ebe3937aba3855c15acbd991482286a484aeea38bb9ced85e772ea2fb0",
+        "psycopg2_binary.libs/libkeyutils-dfe70bd6.so.1.5": "sha256:c29e41b03cf4b2dffbfb4960946e2b42f82c0ca5d53d231d3f0fc597ba274488",
+        "psycopg2_binary.libs/libkrb5-fcafa220.so.3.3": "sha256:94dc6413050486a6c8de4b6f3bfdd288390892b72bc68580c6c53929721fa07b",
+        "psycopg2_binary.libs/libkrb5support-d0bcff84.so.0.1": "sha256:0eb5322b05ac46e4db7ddb779ee0269006dd01801aaa67b84f8e7f753bfdddf2",
+        "psycopg2_binary.libs/liblber-2f335fb0.so.2.0.200": "sha256:035d01700f6d0e4334e0b2734fbb6c6c553a22e8b58f21141e636c9938c53525",
+        "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200": "sha256:a047f8b2c6431cc50917ac539d961af2195839d691f6ab39ed29e9e45ac87ddd",
+        "psycopg2_binary.libs/libpcre-9513aab5.so.1.2.0": "sha256:02eda850e04931656d8af81f5171bff74d8bec1553d3d85c3d32d7fc5efe8864",
+        "psycopg2_binary.libs/libpq-a17e3caa.so.5.17": "sha256:8504f0e4683f5878fa803e2bcac94cfce927f51d0d2388e843e53747f8450d5f",
+        "psycopg2_binary.libs/libsasl2-84219a89.so.3.0.0": "sha256:e84be55110f16f7ca930af373e9f41fa7f4ec60733c013d933d1443ae5056a98",
+        "psycopg2_binary.libs/libselinux-0922c95c.so.1": "sha256:99e60178aed625f6d2e2af58bccf605b13619b1544058e9f985a2772affb4a88",
+        "psycopg2_binary.libs/libssl-8bd944e8.so.3": "sha256:98d1a02fecdf7050518f310c9495b227c1a9753048e987e58852cb9f80af5246"
+      },
+      "tags": [
+        "cp312-cp312-manylinux2014_x86_64",
+        "cp312-cp312-manylinux_2_17_x86_64"
+      ],
+      "upstream_project_license": "LGPL-3.0-or-later with upstream OpenSSL exception and options specified per file",
+      "version": "2.9.13"
+    }
+  },
+  "vendored_supabase": {
+    "commit": "d65dacdb74d173f73839c98c09d74ddcc88a6502",
+    "license_identifier": "Apache-2.0",
+    "release": "self-hosted/v0.8.6",
+    "upstream": "Supabase self-hosted Docker",
+    "upstream_notice_checks": [
+      {
+        "status": 404,
+        "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/NOTICE"
+      },
+      {
+        "status": 404,
+        "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/NOTICE.txt"
+      },
+      {
+        "status": 404,
+        "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/NOTICE.md"
+      },
+      {
+        "status": 404,
+        "url": "https://raw.githubusercontent.com/supabase/supabase/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/NOTICE"
+      }
+    ]
+  }
+}

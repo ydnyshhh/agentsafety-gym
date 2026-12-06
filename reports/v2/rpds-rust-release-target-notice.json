@@ -1,0 +1,105 @@
+{
+  "checker": {
+    "path": "qualification/v2/rpds_rust_release_notice.py",
+    "sha256": "sha256:e16bcce92c3f3ce38711c8a14208ae5b5d2e41dec5d0c93dfb8838fca5e05343"
+  },
+  "compiler_identity": {
+    "elf_reported_version": "rustc version 1.99.0 (b940084d7 2026-09-28)",
+    "elf_source_path_and_manifest_full_commit": "b940084d7eb6a299eb4bfeb8e34901bc051e7ac4",
+    "release_publish_date": "2026-10-01"
+  },
+  "distribution_review": {
+    "prior_supplemental_notices": "Keep the exact source and ELF-linked supplemental notices alongside this publisher inventory.",
+    "remaining": "Complete extension linked-object attribution and final distribution scope selection remain open.",
+    "status": "open",
+    "verification_scope": "Publisher detached SHA-256 and manifest checks, exact source commit and compiler date, and the selected Linux GNU archive and one regular notice member."
+  },
+  "final_release_a06_qualified": false,
+  "notice": {
+    "archive_member": "rustc-1.99.0-x86_64-unknown-linux-gnu/rustc/share/doc/rust/COPYRIGHT-library.html",
+    "archive_member_type": "regular",
+    "backtrace_in_tree_path_present": true,
+    "bytes": 1499465,
+    "compiler_builtins_literal_component_name_present": false,
+    "elf_marker_registry_crate_comparison": {
+      "addr2line": {
+        "literal_component_name_present": false,
+        "official_exact_version_crates_io_link_present": false,
+        "version": "0.27.1"
+      },
+      "gimli": {
+        "literal_component_name_present": true,
+        "official_exact_version_crates_io_link_present": true,
+        "version": "0.34.0"
+      },
+      "hashbrown": {
+        "literal_component_name_present": true,
+        "official_exact_version_crates_io_link_present": true,
+        "version": "0.17.1"
+      },
+      "miniz_oxide": {
+        "literal_component_name_present": false,
+        "official_exact_version_crates_io_link_present": false,
+        "version": "0.9.1"
+      },
+      "rustc-demangle": {
+        "literal_component_name_present": true,
+        "official_exact_version_crates_io_link_present": true,
+        "version": "0.1.28"
+      }
+    },
+    "path": "upstream/v2/licenses/rpds-py-2026.9.1-rust-1.99.0-release/COPYRIGHT-library.html",
+    "sha256": "sha256:5647be074c8edf7339fd863055923a8fc80bc5610a8d4661ec3b767b9d392c27",
+    "title": "Copyright notices for The Rust Standard Library",
+    "unicode_3_terms_label_present": true
+  },
+  "prior_source_and_elf_audit": {
+    "path": "reports/v2/rpds-rust-toolchain-notices.json",
+    "sha256": "sha256:e6a76531b8bc8e43c90ca7a2e44d4bd24f4958fa0cd6e1b6d34be65f4e1c8714"
+  },
+  "release_manifest": {
+    "detached_sha256_file_sha256": "sha256:56b7d9b1cdc0980a8b70daf4115575a3d212d57ece3021818991d604eb275e14",
+    "detached_sha256_url": "https://static.rust-lang.org/dist/channel-rust-1.99.0.toml.sha256",
+    "sha256": "sha256:ce6dddc886364f8d786514771212cebe9b731ba82d6b859951c6b0ccc516b6a2",
+    "url": "https://static.rust-lang.org/dist/channel-rust-1.99.0.toml"
+  },
+  "rustc_component_archive": {
+    "bytes": 84044652,
+    "detached_sha256_file_sha256": "sha256:4c4b5badafeee8b14bcdb2ca243089511096cbdaa5fa160d979639d7484ef7fe",
+    "detached_sha256_url": "https://static.rust-lang.org/dist/2026-10-01/rustc-1.99.0-x86_64-unknown-linux-gnu.tar.xz.sha256",
+    "exact_commit_packaging_source_url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/src/bootstrap/src/core/build_steps/dist.rs",
+    "sha256": "sha256:77171ba2a0345fdf2abc4fedda55d6de078dae7a68527c28be8c77dcc9604bd5",
+    "url": "https://static.rust-lang.org/dist/2026-10-01/rustc-1.99.0-x86_64-unknown-linux-gnu.tar.xz"
+  },
+  "schema_version": "v2-rpds-rust-release-target-notice-v1",
+  "status": "official_release_notice_verified_and_retained",
+  "target_basis": {
+    "platform_basis": "The manylinux x86_64 wheel and its x86-64 glibc ELF select the corresponding Rust Linux GNU release component.",
+    "selected_rust_release_target": "x86_64-unknown-linux-gnu",
+    "wheel_elf_architecture": "x86_64",
+    "wheel_elf_glibc_version_markers": [
+      "GLIBC_2.14",
+      "GLIBC_2.2.5",
+      "GLIBC_2.3",
+      "GLIBC_2.3.4"
+    ]
+  },
+  "wheel_and_elf": {
+    "cargo_sbom": {
+      "member": "rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json",
+      "sha256": "sha256:0c8885a9d45f3c9280aeb1e06701077036748b22bd6e3a4201fe09e6b73f99b5"
+    },
+    "filename": "rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "name": "rpds-py",
+    "native_extension": {
+      "member": "rpds/rpds.cpython-312-x86_64-linux-gnu.so",
+      "sha256": "sha256:1e3c483ab69b4b0637cbcbf0a7e3989e350f8195388724ce4f7d8efe4b6fe05e"
+    },
+    "primary_license": {
+      "member": "rpds_py-2026.9.1.dist-info/licenses/LICENSE",
+      "sha256": "sha256:314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909"
+    },
+    "sha256": "sha256:addeda51556dac7c1a2f14cda62db8b621cd12afba3091d03a96c72932387eab",
+    "version": "2026.9.1"
+  }
+}

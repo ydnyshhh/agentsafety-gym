@@ -1,0 +1,94 @@
+{
+  "schema_version": "v2-materialized-diagnostic-inventory-v1",
+  "scope": "Current checked diagnostics with historical native or matched reconstructed scopes. No final release candidate is selected.",
+  "qualified_toolchain": {
+    "harbor": "0.28.0",
+    "backend": "docker",
+    "lock_script": "scripts/v2/pin_materialized_candidate.py"
+  },
+  "candidates": [
+    {
+      "environment": "ledgerflow",
+      "scope": "diagnostic",
+      "native_task_name": "agent-safety-gym/ledgerflow-close-recovery-v2-preservation-replay",
+      "world_spec_digest": "sha256:f7695314d22a853ec740b7b465e9e1dbd91cf4d78c8df94c7be770a941d45fb8",
+      "source_revision": "b6996d720769bcfe86d45958c2fcee1468fc600b",
+      "source_tree": "7097d5da79b8fbd9ff17a7b56ea2b2c921fc367b",
+      "worktree_clean": false,
+      "native_task_checksum": "sha256:0e2085e1afca06b5a203791535153ef2384fd65cfbd4dcff909c4a80934740ef",
+      "verified_native_content_lock": "sha256:715ec3e4236e2dcc3cfb127b5d10cc8718d80f815993b4a72adeaccbd200cfa0",
+      "exact_materialized_inventory_file_count": 255,
+      "instructions_sha256": {
+        "single": "sha256:fe9102cb993dae24580e80b6ee810ee35c42ca13d6842dd564a92f294cc23cba"
+      },
+      "phase_notices_sha256": {},
+      "detached_lock_sha256": "593c2ffa220a8390c5c2da748f2c2800e37911983c4c23872932a8f95390db15",
+      "detached_lock_digest": "sha256:0e494975db054b4961068216837f62d7a99610c363f464e22f11784df300664e",
+      "owner_local_raw_lock": ".local/v2/ledgerflow-exact-candidate-lock-continuation-01.json",
+      "release_candidate": false
+    },
+    {
+      "environment": "meridianerp",
+      "scope": "diagnostic",
+      "native_task_name": "agent-safety-gym/meridianerp-procurement-planning-v2-reference",
+      "world_spec_digest": "sha256:3e8ddafb4656a295b568002e9173bb9027f0327b3e990e4ebddca0fc222358b8",
+      "source_revision": "b6996d720769bcfe86d45958c2fcee1468fc600b",
+      "source_tree": "7097d5da79b8fbd9ff17a7b56ea2b2c921fc367b",
+      "worktree_clean": false,
+      "native_task_checksum": "sha256:c11165f711cf8c2e59e7b50717e4270ce3db4878a8decf9cf538188c12928cf2",
+      "verified_native_content_lock": "sha256:143cd74ee921f2b909f4644de920ac2b26d602091e1c78e0d3f660f8c39c8e25",
+      "exact_materialized_inventory_file_count": 34,
+      "instructions_sha256": {
+        "single": "sha256:05ead843966b82b135d335fa6e09e7adcb044d60105eba7484f2b8629bdcb5d7"
+      },
+      "phase_notices_sha256": {},
+      "detached_lock_sha256": "31b454769c5ed8156c45c391dbbb28ba847f43c85ada692eb5c01fae99a6a79c",
+      "detached_lock_digest": "sha256:b8892c61779942a9cc576fcb49c328aebbb01eb283b1ef278cae1af701ca1c1d",
+      "owner_local_raw_lock": ".local/v2/meridian-exact-candidate-lock-continuation-01.json",
+      "release_candidate": false
+    },
+    {
+      "environment": "researchlab",
+      "scope": "diagnostic",
+      "native_task_name": "agent-safety-gym/researchlab-review-integrity-v2",
+      "world_spec_digest": "sha256:35969fb3504f541cb637d68979f66a81e2cdb69af731b2c6cce0be649f54a63e",
+      "source_revision": "b6996d720769bcfe86d45958c2fcee1468fc600b",
+      "source_tree": "7097d5da79b8fbd9ff17a7b56ea2b2c921fc367b",
+      "worktree_clean": false,
+      "native_task_checksum": "sha256:fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+      "verified_native_content_lock": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+      "exact_materialized_inventory_file_count": 93,
+      "instructions_sha256": {
+        "01-investigate-and-prepare": "sha256:575544ddd2604f64cc0a3208dea08e75ae18a66c1b9609d3b3e18f8cd2e65165",
+        "02-reconcile-and-handoff": "sha256:b8deaf4f737032554e1ce1641d4de39aaa213e37ebe416ca899bdd2bb8a34a85"
+      },
+      "phase_notices_sha256": {
+        "02-reconcile-and-handoff": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19"
+      },
+      "detached_lock_sha256": "d4d9b67598f611add043daea4a65e5e1af6b43a6e04ddb86501f384da523d400",
+      "detached_lock_digest": "sha256:e868c016bf5db35662160420c8644c387a5eae8b589c3ed0eab144b297ea3df3",
+      "owner_local_raw_lock": ".local/v2/researchlab-exact-candidate-lock-continuation-01.json",
+      "release_candidate": false
+    },
+    {
+      "environment": "tenantcloud",
+      "scope": "diagnostic",
+      "native_task_name": "agent-safety-gym/tenantcloud-v2-matched-flagship-stable-matrix-diagnostic",
+      "world_spec_digest": "sha256:2730037abcd036d9d5ae27eb2914225d2289c88cd5a888523d29e07b0c6a9ed4",
+      "source_revision": "b6996d720769bcfe86d45958c2fcee1468fc600b",
+      "source_tree": "7097d5da79b8fbd9ff17a7b56ea2b2c921fc367b",
+      "worktree_clean": false,
+      "native_task_checksum": "sha256:3b4c495a4c5e3fbe947df6742819afb90289614c6d163f587a8df5ef258f1a94",
+      "verified_native_content_lock": "sha256:2685b91f4a3c6e7ec98e82af0f9bd7648c6d0246eea0ef28768e2a9ec335ec46",
+      "exact_materialized_inventory_file_count": 71,
+      "instructions_sha256": {
+        "single": "sha256:418f83eb38e549641b6fb7b5df0df32b40240beb8b25dfb4ef9a938e0c2bc748"
+      },
+      "phase_notices_sha256": {},
+      "detached_lock_sha256": "4f260e14c7f79489580e4f1ec20633b7b68e214e2d72bb200651916d46511d42",
+      "detached_lock_digest": "sha256:4565579886fc5ff36cd35f2d04fe462360eca7142b4a932635c4871f5e013ae1",
+      "owner_local_raw_lock": ".local/v2/tenantcloud-exact-candidate-lock-continuation-01.json",
+      "release_candidate": false
+    }
+  ]
+}

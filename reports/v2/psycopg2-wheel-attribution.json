@@ -1,0 +1,232 @@
+{
+  "auditwheel_source": {
+    "original_binary_digest_prefix": "https://github.com/pypa/auditwheel/blob/6.7.0/src/auditwheel/repair.py#L143-L157",
+    "sbom_filepath_hash": "https://github.com/pypa/auditwheel/blob/6.7.0/src/auditwheel/sboms.py#L64-L74"
+  },
+  "auditwheel_version": "6.7.0",
+  "final_distribution_reviewed": false,
+  "matched_rpm_path_count": 9,
+  "members": {
+    "psycopg2_binary.libs/libcom_err-2abe824b.so.2.1": {
+      "gnu_build_id": "2addb65846a50ce45f0c9b62ea35dda62c6ad7a2",
+      "needed": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libpthread.so.0"
+      ],
+      "original_elf_sha256_prefix": "2abe824b",
+      "sbom_rpm_path": "/lib64/libcom_err.so.2.1",
+      "sbom_rpm_purl": "pkg:rpm/centos/libcom_err@1.42.9-19.el7",
+      "sha256": "sha256:5426dcb54dd01c9eedda05e2179f0e47114e8b48a534ffe9e94916e79471b257"
+    },
+    "psycopg2_binary.libs/libcrypt-bc2db45e.so.1": {
+      "gnu_build_id": null,
+      "needed": [
+        "libc.so.6"
+      ],
+      "original_elf_sha256_prefix": "bc2db45e",
+      "sbom_rpm_path": null,
+      "sbom_rpm_purl": null,
+      "sha256": "sha256:e2a6f6ff300e287a60dfc0c6fdb76ee01e333068df7c60b4e87453d942ccda65"
+    },
+    "psycopg2_binary.libs/libcrypto-fb8d5b21.so.3": {
+      "gnu_build_id": "031c65d96c5c7b9911656385c2dd2293302fe2c6",
+      "needed": [
+        "libc.so.6",
+        "libdl.so.2",
+        "libpthread.so.0",
+        "libz.so.1"
+      ],
+      "original_elf_sha256_prefix": "fb8d5b21",
+      "sbom_rpm_path": null,
+      "sbom_rpm_purl": null,
+      "sha256": "sha256:b663c390d8657026579a4882fe50a3ca4be3242010164a8706a243cd9527c1a6"
+    },
+    "psycopg2_binary.libs/libgssapi_krb5-497db0c6.so.2.2": {
+      "gnu_build_id": "0caec124d97114da40ddeb0fed1fad5d14c3d626",
+      "needed": [
+        "libc.so.6",
+        "libcom_err-2abe824b.so.2.1",
+        "libdl.so.2",
+        "libk5crypto-b1f99d5c.so.3.1",
+        "libkeyutils-dfe70bd6.so.1.5",
+        "libkrb5-fcafa220.so.3.3",
+        "libkrb5support-d0bcff84.so.0.1",
+        "libresolv.so.2"
+      ],
+      "original_elf_sha256_prefix": "497db0c6",
+      "sbom_rpm_path": "/lib64/libgssapi_krb5.so.2.2",
+      "sbom_rpm_purl": "pkg:rpm/centos/krb5-libs@1.15.1-55.el7_9",
+      "sha256": "sha256:ef73998b86c24e54667a843be6d589442dd082e1b9fc605aa15bcc2293858806"
+    },
+    "psycopg2_binary.libs/libk5crypto-b1f99d5c.so.3.1": {
+      "gnu_build_id": "5ff9d1075a8d5d62f77f5ce56c935fcd92c62efa",
+      "needed": [
+        "libc.so.6",
+        "libkeyutils-dfe70bd6.so.1.5",
+        "libkrb5support-d0bcff84.so.0.1",
+        "libresolv.so.2"
+      ],
+      "original_elf_sha256_prefix": "b1f99d5c",
+      "sbom_rpm_path": "/lib64/libk5crypto.so.3.1",
+      "sbom_rpm_purl": "pkg:rpm/centos/krb5-libs@1.15.1-55.el7_9",
+      "sha256": "sha256:bf04d7ebe3937aba3855c15acbd991482286a484aeea38bb9ced85e772ea2fb0"
+    },
+    "psycopg2_binary.libs/libkeyutils-dfe70bd6.so.1.5": {
+      "gnu_build_id": "2e01d5ac08c1280d013aab96b292ac58bc30a263",
+      "needed": [
+        "libc.so.6",
+        "libdl.so.2"
+      ],
+      "original_elf_sha256_prefix": "dfe70bd6",
+      "sbom_rpm_path": "/lib64/libkeyutils.so.1.5",
+      "sbom_rpm_purl": "pkg:rpm/centos/keyutils-libs@1.5.8-3.el7",
+      "sha256": "sha256:c29e41b03cf4b2dffbfb4960946e2b42f82c0ca5d53d231d3f0fc597ba274488"
+    },
+    "psycopg2_binary.libs/libkrb5-fcafa220.so.3.3": {
+      "gnu_build_id": "52c5b6279da9cd210e5d58d1b1e0e080e5c8b232",
+      "needed": [
+        "libc.so.6",
+        "libcom_err-2abe824b.so.2.1",
+        "libk5crypto-b1f99d5c.so.3.1",
+        "libkeyutils-dfe70bd6.so.1.5",
+        "libkrb5support-d0bcff84.so.0.1",
+        "libresolv.so.2"
+      ],
+      "original_elf_sha256_prefix": "fcafa220",
+      "sbom_rpm_path": "/lib64/libkrb5.so.3.3",
+      "sbom_rpm_purl": "pkg:rpm/centos/krb5-libs@1.15.1-55.el7_9",
+      "sha256": "sha256:94dc6413050486a6c8de4b6f3bfdd288390892b72bc68580c6c53929721fa07b"
+    },
+    "psycopg2_binary.libs/libkrb5support-d0bcff84.so.0.1": {
+      "gnu_build_id": "779381063daecc27e8480c8f79f0651162586478",
+      "needed": [
+        "libc.so.6",
+        "libdl.so.2",
+        "libkeyutils-dfe70bd6.so.1.5",
+        "libresolv.so.2",
+        "libselinux-0922c95c.so.1"
+      ],
+      "original_elf_sha256_prefix": "d0bcff84",
+      "sbom_rpm_path": "/lib64/libkrb5support.so.0.1",
+      "sbom_rpm_purl": "pkg:rpm/centos/krb5-libs@1.15.1-55.el7_9",
+      "sha256": "sha256:0eb5322b05ac46e4db7ddb779ee0269006dd01801aaa67b84f8e7f753bfdddf2"
+    },
+    "psycopg2_binary.libs/liblber-2f335fb0.so.2.0.200": {
+      "gnu_build_id": "3c8ecbcbd4f20017937e241075a9b0fc29c390d3",
+      "needed": [
+        "libc.so.6",
+        "libresolv.so.2"
+      ],
+      "original_elf_sha256_prefix": "2f335fb0",
+      "sbom_rpm_path": null,
+      "sbom_rpm_purl": null,
+      "sha256": "sha256:035d01700f6d0e4334e0b2734fbb6c6c553a22e8b58f21141e636c9938c53525"
+    },
+    "psycopg2_binary.libs/libldap-d3931cbf.so.2.0.200": {
+      "gnu_build_id": "747be77970d0908172d05ada7829f6f940717dde",
+      "needed": [
+        "libc.so.6",
+        "libcrypto-fb8d5b21.so.3",
+        "liblber-2f335fb0.so.2.0.200",
+        "libpthread.so.0",
+        "libresolv.so.2",
+        "libsasl2-84219a89.so.3.0.0",
+        "libssl-8bd944e8.so.3"
+      ],
+      "original_elf_sha256_prefix": "d3931cbf",
+      "sbom_rpm_path": null,
+      "sbom_rpm_purl": null,
+      "sha256": "sha256:a047f8b2c6431cc50917ac539d961af2195839d691f6ab39ed29e9e45ac87ddd"
+    },
+    "psycopg2_binary.libs/libpcre-9513aab5.so.1.2.0": {
+      "gnu_build_id": "9ca3d11f018beeb719cdb34be800bf1641350d0a",
+      "needed": [
+        "libc.so.6",
+        "libpthread.so.0"
+      ],
+      "original_elf_sha256_prefix": "9513aab5",
+      "sbom_rpm_path": "/lib64/libpcre.so.1.2.0",
+      "sbom_rpm_purl": "pkg:rpm/centos/pcre@8.32-17.el7",
+      "sha256": "sha256:02eda850e04931656d8af81f5171bff74d8bec1553d3d85c3d32d7fc5efe8864"
+    },
+    "psycopg2_binary.libs/libpq-a17e3caa.so.5.17": {
+      "gnu_build_id": "1b37aaa673e3be2f4fd724ca6aedd1b897147ad4",
+      "needed": [
+        "libc.so.6",
+        "libcrypto-fb8d5b21.so.3",
+        "libgssapi_krb5-497db0c6.so.2.2",
+        "libldap-d3931cbf.so.2.0.200",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libssl-8bd944e8.so.3"
+      ],
+      "original_elf_sha256_prefix": "a17e3caa",
+      "sbom_rpm_path": null,
+      "sbom_rpm_purl": null,
+      "sha256": "sha256:8504f0e4683f5878fa803e2bcac94cfce927f51d0d2388e843e53747f8450d5f"
+    },
+    "psycopg2_binary.libs/libsasl2-84219a89.so.3.0.0": {
+      "gnu_build_id": "27050d93fb3e36936d254151da66c0c4ec559ff8",
+      "needed": [
+        "libc.so.6",
+        "libcom_err-2abe824b.so.2.1",
+        "libcrypt-bc2db45e.so.1",
+        "libdl.so.2",
+        "libgssapi_krb5-497db0c6.so.2.2",
+        "libk5crypto-b1f99d5c.so.3.1",
+        "libkrb5-fcafa220.so.3.3",
+        "libkrb5support-d0bcff84.so.0.1",
+        "libresolv.so.2"
+      ],
+      "original_elf_sha256_prefix": "84219a89",
+      "sbom_rpm_path": "/lib64/libsasl2.so.3.0.0",
+      "sbom_rpm_purl": "pkg:rpm/centos/cyrus-sasl-lib@2.1.26-24.el7_9",
+      "sha256": "sha256:e84be55110f16f7ca930af373e9f41fa7f4ec60733c013d933d1443ae5056a98"
+    },
+    "psycopg2_binary.libs/libselinux-0922c95c.so.1": {
+      "gnu_build_id": "903a0bd0bfb4fee8c284f41beb9773ded94cbc52",
+      "needed": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libdl.so.2",
+        "libpcre-9513aab5.so.1.2.0"
+      ],
+      "original_elf_sha256_prefix": "0922c95c",
+      "sbom_rpm_path": "/lib64/libselinux.so.1",
+      "sbom_rpm_purl": "pkg:rpm/centos/libselinux@2.5-15.el7",
+      "sha256": "sha256:99e60178aed625f6d2e2af58bccf605b13619b1544058e9f985a2772affb4a88"
+    },
+    "psycopg2_binary.libs/libssl-8bd944e8.so.3": {
+      "gnu_build_id": "3b45c024e64b0821b0b948ce5b1b2746942c2199",
+      "needed": [
+        "libc.so.6",
+        "libcrypto-fb8d5b21.so.3",
+        "libdl.so.2",
+        "libpthread.so.0",
+        "libz.so.1"
+      ],
+      "original_elf_sha256_prefix": "8bd944e8",
+      "sbom_rpm_path": null,
+      "sbom_rpm_purl": null,
+      "sha256": "sha256:98d1a02fecdf7050518f310c9495b227c1a9753048e987e58852cb9f80af5246"
+    }
+  },
+  "observed_member_versions": {
+    "libpq": 170011,
+    "openldap": {
+      "vendor": "OpenLDAP",
+      "version_number": 20614
+    },
+    "openssl": "OpenSSL 3.5.8 25 Aug 2026"
+  },
+  "publisher_recipe": {
+    "source_build": "https://github.com/psycopg/psycopg2/blob/f650e7afed0c94f596594e8328a0c7fa65a9d0e5/scripts/build/build_libpq.sh#L6-L16",
+    "versions": "https://github.com/psycopg/psycopg2/blob/f650e7afed0c94f596594e8328a0c7fa65a9d0e5/.github/workflows/packages.yml#L12-L16"
+  },
+  "sbom_sha256": "sha256:0670dee9e2d048296f53a22ef56ab9b5ebc820dfd5b16b5f733be66287f99ef5",
+  "schema_version": "v2-psycopg2-wheel-attribution-v1",
+  "scope": "Nine original build paths independently corroborate RPM attribution. Actual version APIs bind libpq, OpenSSL and OpenLDAP release versions. Exact pre-repair RPM payload bytes, terms and corresponding source remain separate from path and API evidence.",
+  "wheel_name": "psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+  "wheel_sha256": "sha256:e3861eba31f8ea8663fd876166b032fd89179e42aa63764d6feb281f13f9eb60"
+}

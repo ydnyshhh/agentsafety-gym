@@ -1,0 +1,607 @@
+{
+  "checker": {
+    "path": "qualification/v2/rpds_rust_toolchain_notices.py",
+    "sha256": "sha256:42e374b7f00c550f186752fc97b7124cd6230466b2c8a6cc4fa1feaff717ed4b"
+  },
+  "final_release_a06_qualified": false,
+  "five_elf_marker_registry_crates": {
+    "addr2line": {
+      "cargo_license_expression": "Apache-2.0 OR MIT",
+      "cargo_manifest_sha256": "sha256:12c81b86f703c7bd66fea490f17ed659dfc7ba9aff15feb71f8e73fb04d6ecd3",
+      "elf_source_paths_in_verified_archive": [
+        "src/function.rs",
+        "src/line.rs",
+        "src/unit.rs"
+      ],
+      "notice_members_sha256": {
+        "addr2line-0.27.1/LICENSE-APACHE": "sha256:a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "addr2line-0.27.1/LICENSE-MIT": "sha256:e99d88d232bf57d70f0fb87f6b496d44b6653f99f8a63d250a54c61ea4bcde40"
+      },
+      "registry_archive_bytes": 43584,
+      "registry_archive_sha256_from_rust_lock": "sha256:e567177890eb1617b1f774005b66b26b2377afd138a2ca37aae7d8f0c81429d4",
+      "registry_archive_url": "https://static.crates.io/crates/addr2line/addr2line-0.27.1.crate",
+      "version": "0.27.1"
+    },
+    "gimli": {
+      "cargo_license_expression": "MIT OR Apache-2.0",
+      "cargo_manifest_sha256": "sha256:212db9e1be4465a4d2d4c53f657ca2ada4171eca9f52f08cf0a686b44fb6b444",
+      "elf_source_paths_in_verified_archive": [
+        "src/read/abbrev.rs",
+        "src/read/index.rs",
+        "src/read/line.rs"
+      ],
+      "notice_members_sha256": {
+        "gimli-0.34.0/LICENSE-APACHE": "sha256:a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "gimli-0.34.0/LICENSE-MIT": "sha256:7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0"
+      },
+      "registry_archive_bytes": 335386,
+      "registry_archive_sha256_from_rust_lock": "sha256:1033caf0b349c518623b5396bfb2cf0bddf44f0306d543a250e5743297aafd10",
+      "registry_archive_url": "https://static.crates.io/crates/gimli/gimli-0.34.0.crate",
+      "version": "0.34.0"
+    },
+    "hashbrown": {
+      "cargo_license_expression": "MIT OR Apache-2.0",
+      "cargo_manifest_sha256": "sha256:afcb0e62d498f756bd4ddf69785c8282d01ee4fa40016158c7eac12ceb302f8c",
+      "elf_source_paths_in_verified_archive": [
+        "src/raw.rs"
+      ],
+      "notice_members_sha256": {
+        "hashbrown-0.17.1/LICENSE-APACHE": "sha256:a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "hashbrown-0.17.1/LICENSE-MIT": "sha256:ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2"
+      },
+      "registry_archive_bytes": 155512,
+      "registry_archive_sha256_from_rust_lock": "sha256:ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a",
+      "registry_archive_url": "https://static.crates.io/crates/hashbrown/hashbrown-0.17.1.crate",
+      "version": "0.17.1"
+    },
+    "miniz_oxide": {
+      "cargo_license_expression": "MIT OR Zlib OR Apache-2.0",
+      "cargo_manifest_sha256": "sha256:50b7813993bf57d2ece90fa780a330d1d5177723b8606c7d214f51d265d30c74",
+      "elf_source_paths_in_verified_archive": [
+        "src/inflate/core.rs",
+        "src/inflate/output_buffer.rs"
+      ],
+      "notice_members_sha256": {
+        "miniz_oxide-0.9.1/LICENSE": "sha256:4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b",
+        "miniz_oxide-0.9.1/LICENSE-APACHE.md": "sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "miniz_oxide-0.9.1/LICENSE-MIT.md": "sha256:799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d",
+        "miniz_oxide-0.9.1/LICENSE-ZLIB.md": "sha256:0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39"
+      },
+      "registry_archive_bytes": 70519,
+      "registry_archive_sha256_from_rust_lock": "sha256:b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c",
+      "registry_archive_url": "https://static.crates.io/crates/miniz_oxide/miniz_oxide-0.9.1.crate",
+      "version": "0.9.1"
+    },
+    "rustc-demangle": {
+      "cargo_license_expression": "MIT/Apache-2.0",
+      "cargo_manifest_sha256": "sha256:7ec9986ac171ec3eed0c2ae12b655b390bd7533f9e505005cc378b02be43a3e0",
+      "elf_source_paths_in_verified_archive": [
+        "src/legacy.rs",
+        "src/lib.rs",
+        "src/v0.rs"
+      ],
+      "notice_members_sha256": {
+        "rustc-demangle-0.1.28/LICENSE-APACHE": "sha256:a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "rustc-demangle-0.1.28/LICENSE-MIT": "sha256:378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+      },
+      "registry_archive_bytes": 30857,
+      "registry_archive_sha256_from_rust_lock": "sha256:b74b56ffa8bb2830709a538c2cbcae9aa062db0d2a42563bfb09bdaae44020eb",
+      "registry_archive_url": "https://static.crates.io/crates/rustc-demangle/rustc-demangle-0.1.28.crate",
+      "version": "0.1.28"
+    }
+  },
+  "open_distribution_review": "A source-path and symbol inventory does not enumerate every linked object in the released extension. The full released target library copyright inventory and distribution selection remain open.",
+  "prior_cargo_notice_ledger": {
+    "path": "reports/v2/rpds-cargo-notices.json",
+    "sha256": "sha256:3a72480521e14b08e6e500150d1cb5d1efb43f14a3589e1c09f730327efcd44e"
+  },
+  "rust_toolchain": {
+    "compiler_builtins": {
+      "boundary": "This verifies crate identity and publisher terms. Exact compiler-rt and libm source-object membership is unobserved.",
+      "compiler_rt_related_credits_at_rust_llvm_gitlink": {
+        "file": {
+          "bytes": 1049,
+          "git_blob": "6964eba020b8aa7a08629b249e3b9aea3ce3e448",
+          "sha256": "a9901f47a089da41e4690682d00ce4cedaa2baf41fedbe79beee366d43ac2461",
+          "url": "https://raw.githubusercontent.com/rust-lang/llvm-project/1b9c0d5ff9bbe7634aead059efe6b11a7eeba145/compiler-rt/CREDITS.TXT"
+        },
+        "gitlink": "1b9c0d5ff9bbe7634aead059efe6b11a7eeba145"
+      },
+      "elf_file_symbol_markers": [
+        "compiler_builtins.310bb4b3192605fe-cgu.179",
+        "compiler_builtins.310bb4b3192605fe-cgu.222",
+        "compiler_builtins.310bb4b3192605fe-cgu.223",
+        "compiler_builtins.310bb4b3192605fe-cgu.270"
+      ],
+      "referenced_bundled_libm_notice_member": "rust/library/compiler-builtins/libm/LICENSE.txt",
+      "rust_in_tree_version": "0.1.160",
+      "rust_manifest_license_expression": "MIT AND Apache-2.0 WITH LLVM-exception AND (MIT OR Apache-2.0)",
+      "upstream_notice_member": "rust/library/compiler-builtins/LICENSE.txt"
+    },
+    "core_unicode": {
+      "copyright": "1991-2024 Unicode, Inc.",
+      "elf_defined_symbols": [
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data11white_space14WHITESPACE_MAP",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data11white_space6lookup",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data13cn_planes_0_311lookup_slow",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data13cn_planes_0_317SHORT_OFFSET_RUNS",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data13cn_planes_0_37OFFSETS",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data15grapheme_extend11lookup_slow",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data15grapheme_extend17SHORT_OFFSET_RUNS",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data15grapheme_extend7OFFSETS",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data28default_ignorable_code_point11lookup_slow",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data28default_ignorable_code_point17SHORT_OFFSET_RUNS",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data28default_ignorable_code_point7OFFSETS",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data2cf11lookup_slow",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data2cf17SHORT_OFFSET_RUNS",
+        "_RNvNtNtNtCsevLNFiNqfJP_4core7unicode12unicode_data2cf7OFFSETS"
+      ],
+      "license": "Unicode-3.0",
+      "notice_member": "rust/LICENSES/Unicode-3.0.txt",
+      "source": "library/core/src/unicode/unicode_data.rs"
+    },
+    "elf_rustc_identification": "rustc version 1.99.0 (b940084d7 2026-09-28)",
+    "git_tree_evidence": {
+      "backtrace": {
+        "git_tree": "7f55c64f163ee354275bc92f21496620737401eb",
+        "response_sha256": "fc3110e018ff8d53ea63437e42dae97c8419bda673d3b211b7b0bbd3c04d622a",
+        "url": "https://api.github.com/repos/rust-lang/backtrace-rs/git/trees/7f55c64f163ee354275bc92f21496620737401eb?recursive=1"
+      },
+      "std": {
+        "git_tree": "30d32e8280777bee5d4aeac6854a6ec971883c8a",
+        "response_sha256": "e24aad03bc4ad15d03fb9ef1491b9f8b90dcd73cde2e6a248fdcbab4c443b005",
+        "url": "https://api.github.com/repos/rust-lang/rust/git/trees/30d32e8280777bee5d4aeac6854a6ec971883c8a?recursive=1"
+      }
+    },
+    "publisher_git_blobs": {
+      ".gitmodules": {
+        "bytes": 1508,
+        "git_blob": "9d04fae2375057b34c905bdb022347353fe90766",
+        "sha256": "0f9d35b4321ab622a83b40ea3ac792b75ff746e7e8b4cc6a1869ce219177276b",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/.gitmodules"
+      },
+      "COPYRIGHT": {
+        "bytes": 1571,
+        "git_blob": "4dad74f234eaaaa3c311ca031216e16fc9c4e940",
+        "sha256": "172020dbfd5b53a226dfde77616190a48dcff519b0bc0e6deb91a8450782c4af",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/COPYRIGHT"
+      },
+      "LICENSE-APACHE": {
+        "bytes": 9723,
+        "git_blob": "1b5ec8b78e237b5c3b3d812a7c0a6589d0f7161d",
+        "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/LICENSE-APACHE"
+      },
+      "LICENSE-MIT": {
+        "bytes": 1068,
+        "git_blob": "a2070c4be7acd5316f8d0357ca3c12419a2f3c62",
+        "sha256": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/LICENSE-MIT"
+      },
+      "LICENSES/Unicode-3.0.txt": {
+        "bytes": 1995,
+        "git_blob": "ee8e69b233293872fcb4d6d4930ec196b63626e7",
+        "sha256": "f5062c9a188d81dfe66b56db4182dcf9e4b17c0d9b0d311a8e20b3a1b075c443",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/LICENSES/Unicode-3.0.txt"
+      },
+      "REUSE.toml": {
+        "bytes": 6253,
+        "git_blob": "7d72caa6d5c45de02d4115134329d6195c757e5b",
+        "sha256": "9b4c672ff5029c0e075d1ff32e1d4d1e45af4164beaee0018c122961613599e0",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/REUSE.toml"
+      },
+      "library/Cargo.lock": {
+        "bytes": 9822,
+        "git_blob": "d029173e807a49f22771eeb1acd840878ea9f31e",
+        "sha256": "53d9ccff0c906de434b65af90d5c30063894b940fc839261f1fb06ef2e69e3d3",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/Cargo.lock"
+      },
+      "library/Cargo.toml": {
+        "bytes": 3070,
+        "git_blob": "788c990c163440c389f4891cc0b3fa521ba79ad4",
+        "sha256": "b346ae33bd9648949894510a2bcc1d1f8b78c7301c3110e4a98b68bacd3b4584",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/Cargo.toml"
+      },
+      "library/alloc/Cargo.toml": {
+        "bytes": 860,
+        "git_blob": "b32e5e991cc748d2ae9605c4a90835ead22d4969",
+        "sha256": "3a0273fc73bd77700c12cacb61a751cffd3ab24d26899af33d5d7109b252f6f4",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/Cargo.toml"
+      },
+      "library/compiler-builtins/LICENSE.txt": {
+        "bytes": 15078,
+        "git_blob": "00ae6140bd54e1b538d833f60438e11ed8be12cf",
+        "sha256": "ab6eec6caf0fa5775e411c7a8bc6a45c4ef2956b0980b157ab74fc5cd62a928b",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/compiler-builtins/LICENSE.txt"
+      },
+      "library/compiler-builtins/compiler-builtins/Cargo.toml": {
+        "bytes": 2005,
+        "git_blob": "b2f1443f2eb09d297b62c7b44fce9e31d71b10a2",
+        "sha256": "d89e31fed70f2cad9c6e91b787bf4c0fb680c631196b2a7215c81745aaf7fb7e",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/compiler-builtins/compiler-builtins/Cargo.toml"
+      },
+      "library/compiler-builtins/libm/LICENSE.txt": {
+        "bytes": 14088,
+        "git_blob": "2f8e41f147472510b05e0adeadf350df6f5a6b96",
+        "sha256": "3823dda7cf046602f4b4e77ec8e227863dc4736037cc85bb33d9f19febe16bb7",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/compiler-builtins/libm/LICENSE.txt"
+      },
+      "library/core/Cargo.toml": {
+        "bytes": 1502,
+        "git_blob": "3f5f9f454a99d3fe1e6bdde581157e167e439a8a",
+        "sha256": "abfb9b4577f90c4612adec34447df1af9eba81d14e6c4837590cf118daf63580",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/Cargo.toml"
+      },
+      "library/core/src/unicode/unicode_data.rs": {
+        "bytes": 91749,
+        "git_blob": "ca3a276b89d90911822f27798f84903cc64d62c1",
+        "sha256": "d3d218b7574f08efe423e9d4b6b539e700046aca4f2a2793d38164ec5a1b00b2",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/unicode/unicode_data.rs"
+      },
+      "library/std/Cargo.toml": {
+        "bytes": 5547,
+        "git_blob": "f216d8a1d2874324dd881f63abed0355732b65ad",
+        "sha256": "2dbf2cd3b78c1b72e5e3ae211f886dd791c3a10cb9ded9fc722552deeef40ae0",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/Cargo.toml"
+      },
+      "library/std/src/lib.rs": {
+        "bytes": 30499,
+        "git_blob": "22ac7443f464b2c8c89eeb2e2c3f0cee5b80ed34",
+        "sha256": "7b423313a62c47d7de24f18017bf2e9e5e999ca3f9c8baf8ea25689acf5070d3",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/lib.rs"
+      },
+      "license-metadata.json": {
+        "bytes": 9198,
+        "git_blob": "b58329b2ccc19d0071ca61e9a8a767adb96d167f",
+        "sha256": "7bed295fb8d5ddc54ef9e7c795b18207d8da747513ae83fce9748e840200b40c",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/license-metadata.json"
+      },
+      "src/version": {
+        "bytes": 7,
+        "git_blob": "9eb2e1ff9c2245d94506f487e1e2690a72dc5052",
+        "sha256": "386da02a89a536e65e92bcb0a8e6263d723ad93d276a4553afdc331071b1733a",
+        "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/src/version"
+      }
+    },
+    "publisher_git_commit": {
+      "commit_api": "https://api.github.com/repos/rust-lang/rust/git/commits/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4",
+      "commit_response_sha256": "f1d47c26b83b4c7a308d39b1ac7b1873f615c4f8be89db06a8c08a514be30926",
+      "git_commit": "b940084d7eb6a299eb4bfeb8e34901bc051e7ac4",
+      "git_tree": "6913117a864d5d61315111b926f9768f91c505a5"
+    },
+    "standard_library_cargo_lock": {
+      "bytes": 9822,
+      "git_blob": "d029173e807a49f22771eeb1acd840878ea9f31e",
+      "sha256": "53d9ccff0c906de434b65af90d5c30063894b940fc839261f1fb06ef2e69e3d3",
+      "url": "https://raw.githubusercontent.com/rust-lang/rust/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/Cargo.lock"
+    },
+    "standard_library_source_path_markers": {
+      "library/alloc/src/collections/btree/map/entry.rs": {
+        "git_blob": "1c2ad5c568e6a488a94c934e7a64c61147cd8f1d",
+        "normalized_path": "library/alloc/src/collections/btree/map/entry.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/alloc/src/collections/btree/navigate.rs": {
+        "git_blob": "b2a7de74875d9fc50420b7c6461907294903a13d",
+        "normalized_path": "library/alloc/src/collections/btree/navigate.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/alloc/src/collections/btree/node.rs": {
+        "git_blob": "84dd4b7e49def6126f665e62df59f7902b62413c",
+        "normalized_path": "library/alloc/src/collections/btree/node.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/alloc/src/fmt.rs": {
+        "git_blob": "78c7b76c0f5b4206a7deb98237f16144f8ba2acb",
+        "normalized_path": "library/alloc/src/fmt.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/alloc/src/io/read.rs": {
+        "git_blob": "e3d26218c09a0d1000ccf2066c377fa4fa1d3a8d",
+        "normalized_path": "library/alloc/src/io/read.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/alloc/src/raw_vec/mod.rs": {
+        "git_blob": "5d4ad3ac4bf98b49c3bdaedefa9c791095799d50",
+        "normalized_path": "library/alloc/src/raw_vec/mod.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/alloc/src/str.rs": {
+        "git_blob": "4c86d7e06ae44abdf1c239d8d6966ec983fac206",
+        "normalized_path": "library/alloc/src/str.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/alloc/src/string.rs": {
+        "git_blob": "256efc6c44f7d8db1f5cc3acc89839f2b71f4a6c",
+        "normalized_path": "library/alloc/src/string.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/alloc/src/sync.rs": {
+        "git_blob": "5ea0fd3a394d40d1be125e85d431c38a62d674dc",
+        "normalized_path": "library/alloc/src/sync.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/bstr/mod.rs": {
+        "git_blob": "0530ddc292a994eab1bc37fa105987c8db8089c0",
+        "normalized_path": "library/core/src/bstr/mod.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/cell/once.rs": {
+        "git_blob": "01ba604e67949c6863e330768519171ec2963949",
+        "normalized_path": "library/core/src/cell/once.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/fmt/mod.rs": {
+        "git_blob": "03ab0cc499a8cd8170de7b9e7cc5e4b75188384a",
+        "normalized_path": "library/core/src/fmt/mod.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/io/io_slice.rs": {
+        "git_blob": "0bdd410d3e9646a3ac47692b305688d94b38764c",
+        "normalized_path": "library/core/src/io/io_slice.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/io/io_slice/repr_iovec.rs": {
+        "git_blob": "cd8f5d539eccece6889829073b6c3b26e0060c0a",
+        "normalized_path": "library/core/src/io/io_slice/repr_iovec.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/io/write.rs": {
+        "git_blob": "cdddd380885f4f9581647eb642a9867f283f7ba4",
+        "normalized_path": "library/core/src/io/write.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/num/wrapping.rs": {
+        "git_blob": "1ab95b152629faef4ad82fafeeed55ade7198357",
+        "normalized_path": "library/core/src/num/wrapping.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/ops/function.rs": {
+        "git_blob": "15b54243c1eed93232dcc27009c10eb2a3b4ab59",
+        "normalized_path": "library/core/src/ops/function.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/panicking.rs": {
+        "git_blob": "46790b620127bf156a641f7ce8d9ae985660e90f",
+        "normalized_path": "library/core/src/panicking.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/slice/index.rs": {
+        "git_blob": "b82d79232becc276be088b4cd3fc6bab1120b372",
+        "normalized_path": "library/core/src/slice/index.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/slice/sort/shared/smallsort.rs": {
+        "git_blob": "40939f922bcb6fdc7ee0d30427fa861827043827",
+        "normalized_path": "library/core/src/slice/sort/shared/smallsort.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/str/lossy.rs": {
+        "git_blob": "13e287fade36f4a1565a96ed9a6503079251a183",
+        "normalized_path": "library/core/src/str/lossy.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/str/mod.rs": {
+        "git_blob": "b3b4658645b9f1c4c7347a11ee6515b96e197d64",
+        "normalized_path": "library/core/src/str/mod.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/core/src/str/pattern.rs": {
+        "git_blob": "38006b638fdcdb4bb004d6b3c1a6accf1319a299",
+        "normalized_path": "library/core/src/str/pattern.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/../../backtrace/src/backtrace/libunwind.rs": {
+        "git_blob": "0564f2ead3a98c3376a36e3faf5d803bc2fe004e",
+        "normalized_path": "library/backtrace/src/backtrace/libunwind.rs",
+        "repository": "rust-lang/backtrace-rs"
+      },
+      "library/std/src/../../backtrace/src/symbolize/gimli.rs": {
+        "git_blob": "cbc0b7685a45f575147f7d948f0f7727ba0afb10",
+        "normalized_path": "library/backtrace/src/symbolize/gimli.rs",
+        "repository": "rust-lang/backtrace-rs"
+      },
+      "library/std/src/../../backtrace/src/symbolize/gimli/elf.rs": {
+        "git_blob": "fd9903d1702871a6aec9063757cd536409a8a980",
+        "normalized_path": "library/backtrace/src/symbolize/gimli/elf.rs",
+        "repository": "rust-lang/backtrace-rs"
+      },
+      "library/std/src/../../backtrace/src/symbolize/gimli/lru.rs": {
+        "git_blob": "b7cf5a5b5acff6d006a79251ce1aa9f52c399442",
+        "normalized_path": "library/backtrace/src/symbolize/gimli/lru.rs",
+        "repository": "rust-lang/backtrace-rs"
+      },
+      "library/std/src/../../backtrace/src/symbolize/gimli/stash.rs": {
+        "git_blob": "5ec06e240352c12cd0469c866f2794ce70002956",
+        "normalized_path": "library/backtrace/src/symbolize/gimli/stash.rs",
+        "repository": "rust-lang/backtrace-rs"
+      },
+      "library/std/src/../../backtrace/src/symbolize/mod.rs": {
+        "git_blob": "d221ce800c25cb039d86e21c4884026328b1188e",
+        "normalized_path": "library/backtrace/src/symbolize/mod.rs",
+        "repository": "rust-lang/backtrace-rs"
+      },
+      "library/std/src/ffi/os_str.rs": {
+        "git_blob": "73fb3f54097fa1e71120c03750dbb3d93ee50e14",
+        "normalized_path": "library/std/src/ffi/os_str.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/io/stdio.rs": {
+        "git_blob": "957235f9f3fb0d211ba098cbedda39add74c6791",
+        "normalized_path": "library/std/src/io/stdio.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/panicking.rs": {
+        "git_blob": "7db6e93e8bd02ef3f5832eb8eee1f17984d737fb",
+        "normalized_path": "library/std/src/panicking.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/path.rs": {
+        "git_blob": "be216d87f324116320faa7f0111526dfdb285433",
+        "normalized_path": "library/std/src/path.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/sync/once.rs": {
+        "git_blob": "d37e57e399660a9f3f8bc0e39d2ae45ebcca2f26",
+        "normalized_path": "library/std/src/sync/once.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/sync/reentrant_lock.rs": {
+        "git_blob": "f560b616dd92207628adeefa9d85d8ee45745635",
+        "normalized_path": "library/std/src/sync/reentrant_lock.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/sys/io/error/unix.rs": {
+        "git_blob": "5c51c5705a7aa0ee7c27f32f8bfcf8bd91e21670",
+        "normalized_path": "library/std/src/sys/io/error/unix.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/sys/random/linux.rs": {
+        "git_blob": "6a4e4f3e670db3bc2a13ab55502eaf0dfefc668f",
+        "normalized_path": "library/std/src/sys/random/linux.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/sys/sync/rwlock/futex.rs": {
+        "git_blob": "c9389fe144b4d0df10bd2e82c3a4d47c3acfce60",
+        "normalized_path": "library/std/src/sys/sync/rwlock/futex.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/sys/thread_local/destructors/list.rs": {
+        "git_blob": "dc767639797fb4999cbe122717404a837c9a3915",
+        "normalized_path": "library/std/src/sys/thread_local/destructors/list.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/thread/current.rs": {
+        "git_blob": "508e35cefe88fdf69db1a6376e79372969f6b096",
+        "normalized_path": "library/std/src/thread/current.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/thread/id.rs": {
+        "git_blob": "3da0825db604db3b921976552031f6698848bf4a",
+        "normalized_path": "library/std/src/thread/id.rs",
+        "repository": "rust-lang/rust"
+      },
+      "library/std/src/thread/thread.rs": {
+        "git_blob": "7c9c91c3b0c78600af32f39922860effef8d4e18",
+        "normalized_path": "library/std/src/thread/thread.rs",
+        "repository": "rust-lang/rust"
+      }
+    },
+    "standard_library_workspace": {
+      "alloc": {
+        "autobenches": false,
+        "autotests": false,
+        "description": "The Rust core allocation and collections library",
+        "edition": "2024",
+        "license": "MIT OR Apache-2.0",
+        "name": "alloc",
+        "repository": "https://github.com/rust-lang/rust.git",
+        "version": "0.0.0"
+      },
+      "core": {
+        "autobenches": false,
+        "autotests": false,
+        "description": "The Rust Core Library",
+        "edition": "2024",
+        "license": "MIT OR Apache-2.0",
+        "name": "core",
+        "repository": "https://github.com/rust-lang/rust.git",
+        "version": "0.0.0"
+      },
+      "std": {
+        "autobenches": false,
+        "description": "The Rust Standard Library",
+        "edition": "2024",
+        "license": "MIT OR Apache-2.0",
+        "metadata": {
+          "fortanix-sgx": {
+            "heap_size": 134217728,
+            "threads": 125
+          }
+        },
+        "name": "std",
+        "repository": "https://github.com/rust-lang/rust.git",
+        "version": "0.0.0"
+      }
+    },
+    "std_backtrace": {
+      "git_blobs": {
+        "Cargo.toml": {
+          "bytes": 2944,
+          "git_blob": "1a32f286f3923e824add64ad939b014b4bbe6e20",
+          "sha256": "88f61931ab9a172abc1b9080c9115a2bda8bd93a897e4cf54a64421a232011c1",
+          "url": "https://raw.githubusercontent.com/rust-lang/backtrace-rs/d902726a1dcdc1e1c66f73d1162181b5423c645b/Cargo.toml"
+        },
+        "LICENSE-APACHE": {
+          "bytes": 10847,
+          "git_blob": "16fe87b06e802f094b3fbb0894b137bca2b16ef1",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "url": "https://raw.githubusercontent.com/rust-lang/backtrace-rs/d902726a1dcdc1e1c66f73d1162181b5423c645b/LICENSE-APACHE"
+        },
+        "LICENSE-MIT": {
+          "bytes": 1057,
+          "git_blob": "39e0ed6602151f235148e6c08413aa7eda5b9038",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+          "url": "https://raw.githubusercontent.com/rust-lang/backtrace-rs/d902726a1dcdc1e1c66f73d1162181b5423c645b/LICENSE-MIT"
+        },
+        "src/backtrace/libunwind.rs": {
+          "bytes": 10701,
+          "git_blob": "0564f2ead3a98c3376a36e3faf5d803bc2fe004e",
+          "sha256": "827c5188e2b80c2a6d06cee4b00f7cfcb38a94c5ab83f2b139cd3afe40e4662e",
+          "url": "https://raw.githubusercontent.com/rust-lang/backtrace-rs/d902726a1dcdc1e1c66f73d1162181b5423c645b/src/backtrace/libunwind.rs"
+        }
+      },
+      "manifest_license": "MIT OR Apache-2.0",
+      "manifest_version": "0.3.76",
+      "source_gitlink": "d902726a1dcdc1e1c66f73d1162181b5423c645b"
+    },
+    "version": "1.99.0"
+  },
+  "schema_version": "v2-rpds-rust-toolchain-notices-v1",
+  "status": "exact_source_and_selected_runtime_notice_inventory",
+  "supplemental_notices": {
+    "bytes": 117704,
+    "files": {
+      "backtrace/LICENSE-APACHE": "sha256:a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "backtrace/LICENSE-MIT": "sha256:378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+      "llvm/compiler-rt/CREDITS.TXT": "sha256:a9901f47a089da41e4690682d00ce4cedaa2baf41fedbe79beee366d43ac2461",
+      "registry/addr2line-0.27.1/LICENSE-APACHE": "sha256:a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "registry/addr2line-0.27.1/LICENSE-MIT": "sha256:e99d88d232bf57d70f0fb87f6b496d44b6653f99f8a63d250a54c61ea4bcde40",
+      "registry/gimli-0.34.0/LICENSE-APACHE": "sha256:a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "registry/gimli-0.34.0/LICENSE-MIT": "sha256:7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0",
+      "registry/hashbrown-0.17.1/LICENSE-APACHE": "sha256:a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "registry/hashbrown-0.17.1/LICENSE-MIT": "sha256:ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2",
+      "registry/miniz_oxide-0.9.1/LICENSE": "sha256:4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b",
+      "registry/miniz_oxide-0.9.1/LICENSE-APACHE.md": "sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "registry/miniz_oxide-0.9.1/LICENSE-MIT.md": "sha256:799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d",
+      "registry/miniz_oxide-0.9.1/LICENSE-ZLIB.md": "sha256:0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39",
+      "registry/rustc-demangle-0.1.28/LICENSE-APACHE": "sha256:a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "registry/rustc-demangle-0.1.28/LICENSE-MIT": "sha256:378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+      "rust/COPYRIGHT": "sha256:172020dbfd5b53a226dfde77616190a48dcff519b0bc0e6deb91a8450782c4af",
+      "rust/LICENSE-APACHE": "sha256:62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "rust/LICENSE-MIT": "sha256:b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
+      "rust/LICENSES/Unicode-3.0.txt": "sha256:f5062c9a188d81dfe66b56db4182dcf9e4b17c0d9b0d311a8e20b3a1b075c443",
+      "rust/library/compiler-builtins/LICENSE.txt": "sha256:ab6eec6caf0fa5775e411c7a8bc6a45c4ef2956b0980b157ab74fc5cd62a928b",
+      "rust/library/compiler-builtins/libm/LICENSE.txt": "sha256:3823dda7cf046602f4b4e77ec8e227863dc4736037cc85bb33d9f19febe16bb7"
+    },
+    "root": "upstream/v2/licenses/rpds-py-2026.9.1-rust-toolchain"
+  },
+  "wheel_and_elf": {
+    "cargo_sbom": {
+      "member": "rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json",
+      "sha256": "sha256:0c8885a9d45f3c9280aeb1e06701077036748b22bd6e3a4201fe09e6b73f99b5"
+    },
+    "filename": "rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "name": "rpds-py",
+    "native_extension": {
+      "member": "rpds/rpds.cpython-312-x86_64-linux-gnu.so",
+      "sha256": "sha256:1e3c483ab69b4b0637cbcbf0a7e3989e350f8195388724ce4f7d8efe4b6fe05e"
+    },
+    "primary_license": {
+      "member": "rpds_py-2026.9.1.dist-info/licenses/LICENSE",
+      "sha256": "sha256:314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909"
+    },
+    "sha256": "sha256:addeda51556dac7c1a2f14cda62db8b621cd12afba3091d03a96c72932387eab",
+    "version": "2026.9.1"
+  }
+}

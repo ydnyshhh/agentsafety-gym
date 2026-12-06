@@ -12,7 +12,8 @@ import time
 from scripts.audit_m5_runtime import docker, split_io
 
 
-PROJECT = re.compile(r"(?:ledgerflow|tenantcloud|meridianerp|researchlab)[a-z0-9_-]{1,100}", re.ASCII)
+PROJECT = re.compile(r"(?:ledgerflow|tenantcloud|meridian(?:erp)?|researchlab)[a-z0-9_-]{1,100}"
+                     r"|(?:replay-)?task__[a-z0-9]{7}__(?:env|verifier__trial)", re.ASCII)
 CONTAINER = re.compile(r"[a-f0-9]{64}", re.ASCII)
 
 

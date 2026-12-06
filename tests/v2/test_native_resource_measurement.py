@@ -17,6 +17,15 @@ def row(identity, name, cpu, memory):
 
 
 class NativeResourceTests(unittest.TestCase):
+    def test_accepts_exact_detached_harbor_and_replay_project_shapes(self):
+        projects = ["task__utne4dx__env", "replay-task__b793j6k__verifier__trial"]
+        with patch.object(resources, "scoped_containers", return_value={}):
+            result = resources.measure(projects, samples=1, interval_seconds=5)
+        self.assertEqual(result["projects"], sorted(projects))
+        self.assertEqual(result["samples"][0]["status"], "no_running_scoped_containers")
+        with self.assertRaisesRegex(ValueError, "explicit local qualification project names"):
+            resources.measure(["replay-task"], samples=1, interval_seconds=5)
+
     def test_complete_scopes_form_one_concurrent_sample(self):
         data = [row(MAIN_ID, "main", "80%", "512MiB / 2GiB"), row(VERIFIER_ID, "verifier", "35.2%", "256MiB / 1GiB")]
         scopes = {MAIN_ID: ENV, VERIFIER_ID: VERIFIER}

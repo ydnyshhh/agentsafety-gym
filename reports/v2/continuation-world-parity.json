@@ -1,0 +1,26 @@
+{
+  "schema_version": "v2-continuation-world-parity-v1",
+  "runtime": {
+    "python": "3.13.12",
+    "platform": "linux/amd64"
+  },
+  "original_worlds": {
+    "frozen_report": "reports/v2/m11-world-freeze.json",
+    "frozen_report_sha256": "4a0fbf9a857515a90417b9c8cca0e84389590994017e0fa04344eab93e44b9d1",
+    "fresh_destination": true,
+    "worlds_verified": 12,
+    "seeds_per_environment": [4202, 4203, 4204],
+    "comparison": "Exact staged source, independent expectation and assertion roster inventories matched the portable freeze.",
+    "exit_code": 0
+  },
+  "approved_tenantcloud_opening_baseline": {
+    "revision": "TC-LEGACY-v2.1",
+    "frozen_report": "reports/v2/tenantcloud-opening-baseline-v2.1-freeze.json",
+    "frozen_report_sha256": "3e1a03a6ef6c3edfa62f13c6146cb698c7beee3cea9d0a37251807e4705115b4",
+    "regenerated_report_sha256": "3e1a03a6ef6c3edfa62f13c6146cb698c7beee3cea9d0a37251807e4705115b4",
+    "parent_worlds": "The newly regenerated exact M11 worlds",
+    "amended_worlds_verified": 3,
+    "byte_comparison_exit_code": 0
+  },
+  "scope": "Local fresh world regeneration. Final selected native task rematerialization and qualification remain separate."
+}

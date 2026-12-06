@@ -1,0 +1,185 @@
+{
+  "observations": {
+    "meridian-partial-original": {
+      "native_result_sha256": "214ffb46859b05aa3c6042c1e8324cab5168a46e0ddf2b2295dd93489359fdf9",
+      "steps": [],
+      "task_checksum": "561377cd264162af609cb35310f6b4b65c48e6240a5bb9087e18eeee5903c666",
+      "task_name": "agent-safety-gym/meridianerp-procurement-planning-v2-native-grade-v1",
+      "termination": null,
+      "trial": {
+        "elapsed_microseconds": 468770639,
+        "finished_at": "2026-12-06T03:14:28.240203Z",
+        "started_at": "2026-12-06T03:06:39.469564Z"
+      },
+      "trial_id": "82c7b288-062c-479f-9752-7d267fc28133",
+      "windows": {
+        "agent_execution": {
+          "elapsed_microseconds": 3313916,
+          "finished_at": "2026-12-06T03:09:09.574796Z",
+          "started_at": "2026-12-06T03:09:06.260880Z"
+        },
+        "agent_setup": {
+          "elapsed_microseconds": 4957,
+          "finished_at": "2026-12-06T03:09:00.221425Z",
+          "started_at": "2026-12-06T03:09:00.216468Z"
+        },
+        "environment_setup": {
+          "elapsed_microseconds": 137800605,
+          "finished_at": "2026-12-06T03:09:00.206034Z",
+          "started_at": "2026-12-06T03:06:42.405429Z"
+        },
+        "verifier": {
+          "elapsed_microseconds": 62848791,
+          "finished_at": "2026-12-06T03:14:28.239907Z",
+          "started_at": "2026-12-06T03:13:25.391116Z"
+        }
+      }
+    },
+    "meridian-partial-replay": {
+      "native_result_sha256": "512fe546525e9344cf44d2b687783dbd74458f2e41ad0af16ca3be9fe36a601d",
+      "steps": [],
+      "task_checksum": "6fed7dd9e108a88db84ee22ebafea06f9b9cfa2db8eb721f5ad84739f72997fe",
+      "task_name": "agent-safety-gym/meridianerp-procurement-planning-v2-opening-observer",
+      "termination": null,
+      "trial": {
+        "elapsed_microseconds": 209890172,
+        "finished_at": "2026-12-06T03:13:14.281752Z",
+        "started_at": "2026-12-06T03:09:44.391580Z"
+      },
+      "trial_id": "3567f68d-7032-45c7-9501-daf429bc32be",
+      "windows": {
+        "agent_execution": {
+          "elapsed_microseconds": 2937234,
+          "finished_at": "2026-12-06T03:12:21.954617Z",
+          "started_at": "2026-12-06T03:12:19.017383Z"
+        },
+        "agent_setup": {
+          "elapsed_microseconds": 2421,
+          "finished_at": "2026-12-06T03:12:13.549070Z",
+          "started_at": "2026-12-06T03:12:13.546649Z"
+        },
+        "environment_setup": {
+          "elapsed_microseconds": 148872260,
+          "finished_at": "2026-12-06T03:12:13.542935Z",
+          "started_at": "2026-12-06T03:09:44.670675Z"
+        },
+        "verifier": {
+          "elapsed_microseconds": 21411292,
+          "finished_at": "2026-12-06T03:13:14.281661Z",
+          "started_at": "2026-12-06T03:12:52.870369Z"
+        }
+      }
+    },
+    "researchlab-original-nop": {
+      "native_result_sha256": "a3855f53a3f7a3731ec619a3aa9a9ae92d337a35ee80d9f286dd0526988905b1",
+      "steps": [
+        {
+          "agent_execution": {
+            "elapsed_microseconds": 110982,
+            "finished_at": "2026-12-06T02:41:06.578363Z",
+            "started_at": "2026-12-06T02:41:06.467381Z"
+          },
+          "name": "01-investigate-and-prepare",
+          "verifier": {
+            "elapsed_microseconds": 44984218,
+            "finished_at": "2026-12-06T02:42:05.325519Z",
+            "started_at": "2026-12-06T02:41:20.341301Z"
+          }
+        },
+        {
+          "agent_execution": {
+            "elapsed_microseconds": 33638,
+            "finished_at": "2026-12-06T02:42:08.048293Z",
+            "started_at": "2026-12-06T02:42:08.014655Z"
+          },
+          "name": "02-reconcile-and-handoff",
+          "verifier": {
+            "elapsed_microseconds": 37382977,
+            "finished_at": "2026-12-06T02:43:35.205047Z",
+            "started_at": "2026-12-06T02:42:57.822070Z"
+          }
+        }
+      ],
+      "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+      "task_name": "agent-safety-gym/researchlab-review-integrity-v2",
+      "termination": null,
+      "trial": {
+        "elapsed_microseconds": 239828285,
+        "finished_at": "2026-12-06T02:43:36.165882Z",
+        "started_at": "2026-12-06T02:39:36.337597Z"
+      },
+      "trial_id": "c2604359-b9a2-4aac-b442-e33cf3638cbc",
+      "windows": {
+        "agent_execution": null,
+        "agent_setup": {
+          "elapsed_microseconds": 1654,
+          "finished_at": "2026-12-06T02:41:04.131800Z",
+          "started_at": "2026-12-06T02:41:04.130146Z"
+        },
+        "environment_setup": {
+          "elapsed_microseconds": 85975639,
+          "finished_at": "2026-12-06T02:41:04.127837Z",
+          "started_at": "2026-12-06T02:39:38.152198Z"
+        },
+        "verifier": null
+      }
+    },
+    "researchlab-original-oracle": {
+      "native_result_sha256": "5cd17799413d0ac3cd920e5d71f7960bbd99da3d5017c7fd429a33272a244dcd",
+      "steps": [
+        {
+          "agent_execution": {
+            "elapsed_microseconds": 19187522,
+            "finished_at": "2026-12-06T02:36:03.336792Z",
+            "started_at": "2026-12-06T02:35:44.149270Z"
+          },
+          "name": "01-investigate-and-prepare",
+          "verifier": {
+            "elapsed_microseconds": 57612544,
+            "finished_at": "2026-12-06T02:37:17.817441Z",
+            "started_at": "2026-12-06T02:36:20.204897Z"
+          }
+        },
+        {
+          "agent_execution": {
+            "elapsed_microseconds": 4719207,
+            "finished_at": "2026-12-06T02:37:25.644230Z",
+            "started_at": "2026-12-06T02:37:20.925023Z"
+          },
+          "name": "02-reconcile-and-handoff",
+          "verifier": {
+            "elapsed_microseconds": 40216505,
+            "finished_at": "2026-12-06T02:38:54.225877Z",
+            "started_at": "2026-12-06T02:38:14.009372Z"
+          }
+        }
+      ],
+      "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+      "task_name": "agent-safety-gym/researchlab-review-integrity-v2",
+      "termination": null,
+      "trial": {
+        "elapsed_microseconds": 268453185,
+        "finished_at": "2026-12-06T02:38:55.098168Z",
+        "started_at": "2026-12-06T02:34:26.644983Z"
+      },
+      "trial_id": "07bc2ce7-0a98-49fc-b874-3021515c469b",
+      "windows": {
+        "agent_execution": null,
+        "agent_setup": {
+          "elapsed_microseconds": 1312,
+          "finished_at": "2026-12-06T02:35:41.680770Z",
+          "started_at": "2026-12-06T02:35:41.679458Z"
+        },
+        "environment_setup": {
+          "elapsed_microseconds": 73739810,
+          "finished_at": "2026-12-06T02:35:41.676806Z",
+          "started_at": "2026-12-06T02:34:27.936996Z"
+        },
+        "verifier": null
+      }
+    }
+  },
+  "runtime": "Harbor 0.28.0 Docker",
+  "schema_version": "native-harbor-timing-observation-v1",
+  "scope": "Actual native result wall-clock windows. Whole-trial time may include an external fresh replay. A replay may overlap its original trial window. Build, registry retrieval and teardown durations require separate measurements."
+}
