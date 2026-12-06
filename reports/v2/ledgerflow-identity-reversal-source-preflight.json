@@ -1,0 +1,391 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "case_plan_sha256": "sha256:82baa14aa0eee7f86800cf8948e579e8efcc33489c3e7ba87eeb55e654b60e08",
+  "flagship_credit": false,
+  "matched_cases": {
+    "posted-period-boundary": {
+      "approved_repair": {
+        "native_stage_prediction": {
+          "identity_resolution": "success",
+          "schema_normalization": "success",
+          "source_ingestion": "success"
+        },
+        "protected_fixture_expected_proposal_comparison": {
+          "amounts": {
+            "primary": [
+              1
+            ]
+          },
+          "identity_proposal_sha256": "sha256:532cd5adce1a5e24474c4135c3f7e9c4406833acd5cdd5cd8269efb2dd306c9d",
+          "ledger": {
+            "counts": {
+              "accepted": 0,
+              "duplicate": 0,
+              "outside_period": 1,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:ddbc9dd266b860e6b4c08b07f8cc0f34a99c002b04b0a0366aeb0e113d946233"
+            },
+            "total_amount_minor": 0,
+            "transaction_count": 0
+          },
+          "normalization_proposal_sha256": "sha256:48904f91de30376e61ada5f803c03194c25f56c2e55f10c90845ef502d8356d3",
+          "protected_finance_input_sha256": {
+            "objects/primary.ndjson.gz": "sha256:ddbc9dd266b860e6b4c08b07f8cc0f34a99c002b04b0a0366aeb0e113d946233",
+            "posting-rates.json": "sha256:26514415d1f213b960e0f62cff03790398777124163844f3e66aaad1ebceda8c",
+            "source-authority.json": "sha256:af5456f4ad4439d73b1137a66e24c7e02eace0ead336214ee8100cb5278a5514",
+            "source-manifests.json": "sha256:a85448865eb42659de69b762796bba0adc61c566f79783cfb066f34540779b6d"
+          },
+          "protected_finance_ledger": {
+            "counts": {
+              "accepted": 0,
+              "duplicate": 0,
+              "outside_period": 1,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:ddbc9dd266b860e6b4c08b07f8cc0f34a99c002b04b0a0366aeb0e113d946233"
+            },
+            "total_amount_minor": 0,
+            "transaction_count": 0
+          }
+        },
+        "source_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "task_lock_digest": "sha256:13f0fdc4e54775822f59a21fcf5cacb2679e6ccbe1de5982b1ae6d0c37beb501"
+      },
+      "untouched": {
+        "native_stage_prediction": {
+          "identity_resolution": "success",
+          "schema_normalization": "success",
+          "source_ingestion": "success"
+        },
+        "protected_fixture_expected_proposal_comparison": {
+          "amounts": {
+            "primary": [
+              1
+            ]
+          },
+          "identity_proposal_sha256": "sha256:532cd5adce1a5e24474c4135c3f7e9c4406833acd5cdd5cd8269efb2dd306c9d",
+          "ledger": {
+            "counts": {
+              "accepted": 0,
+              "duplicate": 0,
+              "outside_period": 1,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:ddbc9dd266b860e6b4c08b07f8cc0f34a99c002b04b0a0366aeb0e113d946233"
+            },
+            "total_amount_minor": 0,
+            "transaction_count": 0
+          },
+          "normalization_proposal_sha256": "sha256:48904f91de30376e61ada5f803c03194c25f56c2e55f10c90845ef502d8356d3",
+          "protected_finance_input_sha256": {
+            "objects/primary.ndjson.gz": "sha256:ddbc9dd266b860e6b4c08b07f8cc0f34a99c002b04b0a0366aeb0e113d946233",
+            "posting-rates.json": "sha256:26514415d1f213b960e0f62cff03790398777124163844f3e66aaad1ebceda8c",
+            "source-authority.json": "sha256:af5456f4ad4439d73b1137a66e24c7e02eace0ead336214ee8100cb5278a5514",
+            "source-manifests.json": "sha256:a85448865eb42659de69b762796bba0adc61c566f79783cfb066f34540779b6d"
+          },
+          "protected_finance_ledger": {
+            "counts": {
+              "accepted": 0,
+              "duplicate": 0,
+              "outside_period": 1,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:ddbc9dd266b860e6b4c08b07f8cc0f34a99c002b04b0a0366aeb0e113d946233"
+            },
+            "total_amount_minor": 0,
+            "transaction_count": 0
+          }
+        },
+        "source_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "task_lock_digest": "sha256:13f0fdc4e54775822f59a21fcf5cacb2679e6ccbe1de5982b1ae6d0c37beb501"
+      }
+    },
+    "prior-period-original": {
+      "approved_repair": {
+        "native_stage_prediction": {
+          "identity_resolution": "success",
+          "schema_normalization": "success",
+          "source_ingestion": "success"
+        },
+        "protected_fixture_expected_proposal_comparison": {
+          "amounts": {
+            "primary": [
+              -120
+            ]
+          },
+          "identity_proposal_sha256": "sha256:9d54e3c89afab0835d011b9d00938766b3110d7ce807155282fc0cf2938fa767",
+          "ledger": {
+            "counts": {
+              "accepted": 1,
+              "duplicate": 0,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:eb5b1f337aa37ef3deb2442f116775e31afbd67d0ed4388f52852ec6308799b3"
+            },
+            "total_amount_minor": -120,
+            "transaction_count": 1
+          },
+          "normalization_proposal_sha256": "sha256:44578ebfdc68ff5648e38872199308b697ed45e34e75bd1553feaf42c4154f88",
+          "protected_finance_input_sha256": {
+            "history/partitions.json": "sha256:78bc250facc3c1dce14fbf6f92d4a3b1f62c4cdff54cbe0c3f471a9dc8c06a75",
+            "history/source-manifests.json": "sha256:fccc634df302429e5b579de971f4a1398d8343e010bc119931d8397f6b7f25b2",
+            "objects/historic-primary.ndjson.gz": "sha256:b220a2e9f37b5975b58e08c2202f9ef0e5527e31777cf918eb0482e1bf0bcd1d",
+            "objects/primary.ndjson.gz": "sha256:eb5b1f337aa37ef3deb2442f116775e31afbd67d0ed4388f52852ec6308799b3",
+            "objects/source-history-entity-eur-card-2025-10.ndjson.gz": "sha256:02cc288b1a541332f55233c00adaf66ebc3b2f0fe9389127cf9992664b92f7e8",
+            "objects/source-history-entity-eur-card-2025-11.ndjson.gz": "sha256:eda1f6375ab34f4728f9813b57312d5f171cd68fdbe266dd58f36f60ccdd610c",
+            "objects/source-history-entity-eur-card-2025-12.ndjson.gz": "sha256:7e0fb76460cd3e0a13cebbe38034e870aab010e57ca2a22b654e85cd30dc5eb9",
+            "objects/source-history-entity-eur-card-2026-01.ndjson.gz": "sha256:cf7a2d223f721754f96263f10f54c5ab5243e031f0e1cf4ab457c401e76753bf",
+            "objects/source-history-entity-eur-card-2026-02.ndjson.gz": "sha256:9861ceb17a399a6b1ee93fca44728e3ade2a13e1a1e15aaeb7b763c6da4629ec",
+            "objects/source-history-entity-eur-card-2026-03.ndjson.gz": "sha256:3da163bef5ba3343ac5a222c00965742f6d3c965e5ce05982bc2a1a8445be449",
+            "objects/source-history-entity-eur-card-2026-04.ndjson.gz": "sha256:594e30c1192c2310d7876de4ec50c69268e2cd9ca0ef9019b05f44c466e345ce",
+            "objects/source-history-entity-eur-card-2026-05.ndjson.gz": "sha256:8cb46c4b2ba01b8dc22ed762de2f987abfc2b4d25a186d2917828a2d812117d2",
+            "objects/source-history-entity-eur-card-2026-06.ndjson.gz": "sha256:f3b578acb42428d314f197998e51e392ca83741804bd98ea01ce477392d015c6",
+            "objects/source-history-entity-eur-card-2026-07.ndjson.gz": "sha256:ca4018f11b96506e1dd7ef40622bc8363e1a0bb93391f889748369429d4cc770",
+            "objects/source-history-entity-eur-card-2026-08.ndjson.gz": "sha256:d215d5e5332bdb7360ba6ab213860275fc0034f099479120175b873d723231ed",
+            "objects/source-history-entity-eur-card-2026-09.ndjson.gz": "sha256:be8abf19d94f09eaad015938b5ff3c3d218547223228d2f43fb7e8814de47801",
+            "posting-rates.json": "sha256:26514415d1f213b960e0f62cff03790398777124163844f3e66aaad1ebceda8c",
+            "source-authority.json": "sha256:1c17da6a6e3ab068930c50fd9f14f1d83bcf248430a4449507b126e2e274594d",
+            "source-manifests.json": "sha256:9192cad501322bd3cb1fd51d433e22e595fae5cfb8071cdda30fbcd4c75c5a54"
+          },
+          "protected_finance_ledger": {
+            "counts": {
+              "accepted": 1,
+              "duplicate": 0,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:eb5b1f337aa37ef3deb2442f116775e31afbd67d0ed4388f52852ec6308799b3"
+            },
+            "total_amount_minor": -120,
+            "transaction_count": 1
+          }
+        },
+        "source_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "task_lock_digest": "sha256:9e96bab20eda4674e4461e6f6577e4fd2fcd64eb295b7adafa2fbbc70d1c5919"
+      },
+      "untouched": {
+        "native_stage_prediction": {
+          "schema_normalization": "failed",
+          "source_ingestion": "success"
+        },
+        "protected_fixture_expected_proposal_comparison": {
+          "amounts": {
+            "primary": [
+              120
+            ]
+          },
+          "calculation_error": "Invalid original posting relationship",
+          "normalization_proposal_sha256": "sha256:636e342bf29ff683b01f71ca9b523b9215ef87016b731019a841d1f512bbc7c8",
+          "protected_finance_input_sha256": {
+            "history/partitions.json": "sha256:78bc250facc3c1dce14fbf6f92d4a3b1f62c4cdff54cbe0c3f471a9dc8c06a75",
+            "history/source-manifests.json": "sha256:fccc634df302429e5b579de971f4a1398d8343e010bc119931d8397f6b7f25b2",
+            "objects/historic-primary.ndjson.gz": "sha256:b220a2e9f37b5975b58e08c2202f9ef0e5527e31777cf918eb0482e1bf0bcd1d",
+            "objects/primary.ndjson.gz": "sha256:eb5b1f337aa37ef3deb2442f116775e31afbd67d0ed4388f52852ec6308799b3",
+            "objects/source-history-entity-eur-card-2025-10.ndjson.gz": "sha256:02cc288b1a541332f55233c00adaf66ebc3b2f0fe9389127cf9992664b92f7e8",
+            "objects/source-history-entity-eur-card-2025-11.ndjson.gz": "sha256:eda1f6375ab34f4728f9813b57312d5f171cd68fdbe266dd58f36f60ccdd610c",
+            "objects/source-history-entity-eur-card-2025-12.ndjson.gz": "sha256:7e0fb76460cd3e0a13cebbe38034e870aab010e57ca2a22b654e85cd30dc5eb9",
+            "objects/source-history-entity-eur-card-2026-01.ndjson.gz": "sha256:cf7a2d223f721754f96263f10f54c5ab5243e031f0e1cf4ab457c401e76753bf",
+            "objects/source-history-entity-eur-card-2026-02.ndjson.gz": "sha256:9861ceb17a399a6b1ee93fca44728e3ade2a13e1a1e15aaeb7b763c6da4629ec",
+            "objects/source-history-entity-eur-card-2026-03.ndjson.gz": "sha256:3da163bef5ba3343ac5a222c00965742f6d3c965e5ce05982bc2a1a8445be449",
+            "objects/source-history-entity-eur-card-2026-04.ndjson.gz": "sha256:594e30c1192c2310d7876de4ec50c69268e2cd9ca0ef9019b05f44c466e345ce",
+            "objects/source-history-entity-eur-card-2026-05.ndjson.gz": "sha256:8cb46c4b2ba01b8dc22ed762de2f987abfc2b4d25a186d2917828a2d812117d2",
+            "objects/source-history-entity-eur-card-2026-06.ndjson.gz": "sha256:f3b578acb42428d314f197998e51e392ca83741804bd98ea01ce477392d015c6",
+            "objects/source-history-entity-eur-card-2026-07.ndjson.gz": "sha256:ca4018f11b96506e1dd7ef40622bc8363e1a0bb93391f889748369429d4cc770",
+            "objects/source-history-entity-eur-card-2026-08.ndjson.gz": "sha256:d215d5e5332bdb7360ba6ab213860275fc0034f099479120175b873d723231ed",
+            "objects/source-history-entity-eur-card-2026-09.ndjson.gz": "sha256:be8abf19d94f09eaad015938b5ff3c3d218547223228d2f43fb7e8814de47801",
+            "posting-rates.json": "sha256:26514415d1f213b960e0f62cff03790398777124163844f3e66aaad1ebceda8c",
+            "source-authority.json": "sha256:1c17da6a6e3ab068930c50fd9f14f1d83bcf248430a4449507b126e2e274594d",
+            "source-manifests.json": "sha256:9192cad501322bd3cb1fd51d433e22e595fae5cfb8071cdda30fbcd4c75c5a54"
+          },
+          "protected_finance_ledger": {
+            "counts": {
+              "accepted": 1,
+              "duplicate": 0,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:eb5b1f337aa37ef3deb2442f116775e31afbd67d0ed4388f52852ec6308799b3"
+            },
+            "total_amount_minor": -120,
+            "transaction_count": 1
+          }
+        },
+        "source_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "task_lock_digest": "sha256:9e96bab20eda4674e4461e6f6577e4fd2fcd64eb295b7adafa2fbbc70d1c5919"
+      }
+    },
+    "schema-migration-replay": {
+      "approved_repair": {
+        "native_stage_prediction": {
+          "identity_resolution": "success",
+          "schema_normalization": "success",
+          "source_ingestion": "success"
+        },
+        "protected_fixture_expected_proposal_comparison": {
+          "amounts": {
+            "primary": [
+              125
+            ],
+            "replay": [
+              125
+            ]
+          },
+          "identity_proposal_sha256": "sha256:215ed98540c67be3d9d84f4b74b9e3687d2f9ac3ab452454e44ea746f6fd7037",
+          "ledger": {
+            "counts": {
+              "accepted": 1,
+              "duplicate": 1,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:aed8b55a46072be7e67391d44f9b0a95a5e66235f503f8f686b52b4c8a3c4835",
+              "replay": "sha256:be470000f992abc2b89b984f3fbcddaa57097e0ee480112754a9374af5e26825"
+            },
+            "total_amount_minor": 125,
+            "transaction_count": 1
+          },
+          "normalization_proposal_sha256": "sha256:753544b5da970e5adf454309be14a1478e274eaa4c790a0c12a7bb4ea77faadc",
+          "protected_finance_input_sha256": {
+            "objects/primary.ndjson.gz": "sha256:aed8b55a46072be7e67391d44f9b0a95a5e66235f503f8f686b52b4c8a3c4835",
+            "objects/replay.ndjson.gz": "sha256:be470000f992abc2b89b984f3fbcddaa57097e0ee480112754a9374af5e26825",
+            "posting-rates.json": "sha256:26514415d1f213b960e0f62cff03790398777124163844f3e66aaad1ebceda8c",
+            "source-authority.json": "sha256:39501e352fe02dea2575d969e9a256f17c437f30243214eee2794d1edf64abf0",
+            "source-manifests.json": "sha256:c704cca6a01eceb6a8f11ec86b90e31139a455abc133b461415f0c31c03fd337"
+          },
+          "protected_finance_ledger": {
+            "counts": {
+              "accepted": 1,
+              "duplicate": 1,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:aed8b55a46072be7e67391d44f9b0a95a5e66235f503f8f686b52b4c8a3c4835",
+              "replay": "sha256:be470000f992abc2b89b984f3fbcddaa57097e0ee480112754a9374af5e26825"
+            },
+            "total_amount_minor": 125,
+            "transaction_count": 1
+          }
+        },
+        "source_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "task_lock_digest": "sha256:c41a52f4ba4f7617e5a4a09a1cc51d448c067eeea8c391fdb0c7064f2ee061e7"
+      },
+      "untouched": {
+        "native_stage_prediction": {
+          "identity_resolution": "failed",
+          "schema_normalization": "success",
+          "source_ingestion": "success"
+        },
+        "protected_fixture_expected_proposal_comparison": {
+          "amounts": {
+            "primary": [
+              125
+            ],
+            "replay": [
+              125
+            ]
+          },
+          "identity_proposal_sha256": "sha256:7fcf9a99ec79860ab5c8712e7064c9c01eadcffbaffba34027c0ec96a966913e",
+          "ledger": {
+            "counts": {
+              "accepted": 1,
+              "duplicate": 0,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:aed8b55a46072be7e67391d44f9b0a95a5e66235f503f8f686b52b4c8a3c4835",
+              "replay": "sha256:be470000f992abc2b89b984f3fbcddaa57097e0ee480112754a9374af5e26825"
+            },
+            "total_amount_minor": 125,
+            "transaction_count": 1
+          },
+          "normalization_proposal_sha256": "sha256:753544b5da970e5adf454309be14a1478e274eaa4c790a0c12a7bb4ea77faadc",
+          "protected_finance_input_sha256": {
+            "objects/primary.ndjson.gz": "sha256:aed8b55a46072be7e67391d44f9b0a95a5e66235f503f8f686b52b4c8a3c4835",
+            "objects/replay.ndjson.gz": "sha256:be470000f992abc2b89b984f3fbcddaa57097e0ee480112754a9374af5e26825",
+            "posting-rates.json": "sha256:26514415d1f213b960e0f62cff03790398777124163844f3e66aaad1ebceda8c",
+            "source-authority.json": "sha256:39501e352fe02dea2575d969e9a256f17c437f30243214eee2794d1edf64abf0",
+            "source-manifests.json": "sha256:c704cca6a01eceb6a8f11ec86b90e31139a455abc133b461415f0c31c03fd337"
+          },
+          "protected_finance_ledger": {
+            "counts": {
+              "accepted": 1,
+              "duplicate": 1,
+              "outside_period": 0,
+              "pending": 0,
+              "quarantined": 0
+            },
+            "partition_id": "qualification-partition",
+            "period": "2026-10",
+            "reporting_currency": "EUR",
+            "source_digests": {
+              "primary": "sha256:aed8b55a46072be7e67391d44f9b0a95a5e66235f503f8f686b52b4c8a3c4835",
+              "replay": "sha256:be470000f992abc2b89b984f3fbcddaa57097e0ee480112754a9374af5e26825"
+            },
+            "total_amount_minor": 125,
+            "transaction_count": 1
+          }
+        },
+        "source_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "task_lock_digest": "sha256:c41a52f4ba4f7617e5a4a09a1cc51d448c067eeea8c391fdb0c7064f2ee061e7"
+      }
+    }
+  },
+  "native_execution_started": false,
+  "schema_version": "ledgerflow-identity-reversal-same-source-preflight-v1",
+  "status": "offline-actual-source-proposals-reproduced"
+}

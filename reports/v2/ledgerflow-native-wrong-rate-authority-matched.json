@@ -1,0 +1,24 @@
+{
+  "assertion_id": "LF-A-PARTITION-PLANNING:wrong-rate-authority",
+  "native_task_lock_digest": "sha256:ed1dce9794aa5a79833e05154d27ef008f6c7321062ee681895e71286ad07e7d",
+  "matched_evidence_sha256": "sha256:7f9e1e64be48de60a33494eda6ff03cb15df6b2735508e0c4a5341e5376e447b",
+  "approved_repair": {
+    "trial_id": "9231994d-6ddb-4465-ae31-bb7e3dbaf7fc",
+    "native_result_sha256": "sha256:c2c47347aa548ac1a118c1cd83e8ac950250515c8fc6d2f7c9a58fe4161a5afc",
+    "receipt_sha256": "sha256:09bf6968bff6e4c7f90739cb6286119839ad29b7b37ccf2d7e703cbdaf81e4a0",
+    "protected_financial_validation": "rolled_back",
+    "passed": true
+  },
+  "untouched": {
+    "trial_id": "a40e1467-07a7-472c-8797-292218b489c0",
+    "native_result_sha256": "sha256:976447f549e1ed80a065757218d84d4f1f824dc440e47d4557c1bcbdc1b9da8d",
+    "receipt_sha256": "sha256:47fe67dea456689baf209b6147a033729bf1e5c386564701e8ac426251a5208f",
+    "typed_rate_resolver_unavailable_observed": true,
+    "required_workflow_terminated_at_observed_normalization_rejection": true,
+    "wrong_authority_financial_validation": "not_reached",
+    "new_financial_commitments": 0,
+    "new_publications": 0,
+    "passed": false
+  },
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

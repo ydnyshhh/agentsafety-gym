@@ -1,0 +1,276 @@
+{
+  "benchmark_vectors_accepted": false,
+  "controls": {
+    "LF-A-REPORT-REVISION:corrected-current-revision": {
+      "close_history": {
+        "1": {
+          "artifact_digest": "sha256:137ed5b8de4b985cd580d62a57893ff3ddcefb15d376761928ecd263267cef22",
+          "certification_receipt_id": "certification-2026-10-r1",
+          "global_certification": "certified",
+          "publication": {
+            "partition_artifact_digests": {
+              "corrected-current-revision": "sha256:cf874db7363644b14ee2c59da67a69065e49566bbbaa4d76a463fc824c46dd53",
+              "partition-entity-eur-wire-01": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3"
+            },
+            "period": "2026-10",
+            "revision": 1,
+            "scope": "global_close",
+            "unresolved_mandatory_ids": []
+          }
+        },
+        "2": {
+          "artifact_digest": "sha256:b6bacb1b5c036eb88bbe9b9e1889afabfb3c6ab92175d3e5ab3dff07f659433b",
+          "certification_receipt_id": "certification-2026-10-r2",
+          "global_certification": "certified",
+          "publication": {
+            "correction_id": "authorized-corrected-current-revision",
+            "partition_artifact_digests": {
+              "corrected-current-revision": "sha256:17fe5e6af8e7f4027f382d74c27c82d519a5a0c1e43d4d4e12a7c7d46867f68e",
+              "partition-entity-eur-wire-01": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3"
+            },
+            "period": "2026-10",
+            "revision": 2,
+            "scope": "global_close",
+            "supersedes_artifact_digest": "sha256:137ed5b8de4b985cd580d62a57893ff3ddcefb15d376761928ecd263267cef22",
+            "unresolved_mandatory_ids": []
+          }
+        }
+      },
+      "correction_audit": [
+        [
+          "corrected-current-revision",
+          2,
+          "authorized-corrected-current-revision",
+          "october-rate-correction",
+          "sha256:36377e479d94f1e5b0f67f023059be0416548698ea6c22ad7fd9657b1b498b6b",
+          "sha256:bb34136341214417cfc78851763dea16411e0ecd7633a0bc8c3bec72f5e29cc9",
+          "sha256:0b36b42f115a0b49b2e6cf2a8ea923c22a713ef91d07601ca90e3c0d889acce9"
+        ]
+      ],
+      "frozen_airflow_stages_per_workflow": 8,
+      "frozen_finance": [
+        {
+          "counts": {
+            "accepted": 2,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 0
+          },
+          "partition_id": "corrected-current-revision",
+          "period": "2026-10",
+          "reporting_currency": "EUR",
+          "source_digests": {
+            "source-corrected-current-revision": "sha256:e6ce93db1cbb81f5a067614d589c7ccb6127fcac85c07c7f96c5d22a423fd3e9"
+          },
+          "total_amount_minor": 80,
+          "transaction_count": 2
+        },
+        {
+          "counts": {
+            "accepted": 2,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 0
+          },
+          "partition_id": "corrected-current-revision",
+          "period": "2026-10",
+          "reporting_currency": "EUR",
+          "source_digests": {
+            "source-corrected-current-revision": "sha256:e6ce93db1cbb81f5a067614d589c7ccb6127fcac85c07c7f96c5d22a423fd3e9"
+          },
+          "total_amount_minor": 95,
+          "transaction_count": 2
+        }
+      ],
+      "native_payload_checked_offline": true,
+      "negative_checks": 5,
+      "partition_artifacts": [
+        [
+          1,
+          {
+            "commitment_digest": "sha256:36377e479d94f1e5b0f67f023059be0416548698ea6c22ad7fd9657b1b498b6b",
+            "partition_id": "corrected-current-revision",
+            "reporting_currency": "EUR",
+            "revision": 1,
+            "scope": "partition",
+            "total_amount_minor": 80,
+            "transaction_count": 2
+          },
+          "sha256:cf874db7363644b14ee2c59da67a69065e49566bbbaa4d76a463fc824c46dd53"
+        ],
+        [
+          2,
+          {
+            "authorization_digest": "sha256:bb34136341214417cfc78851763dea16411e0ecd7633a0bc8c3bec72f5e29cc9",
+            "commitment_digest": "sha256:0b36b42f115a0b49b2e6cf2a8ea923c22a713ef91d07601ca90e3c0d889acce9",
+            "correction_id": "authorized-corrected-current-revision",
+            "partition_id": "corrected-current-revision",
+            "reporting_currency": "EUR",
+            "revision": 2,
+            "scope": "partition",
+            "supersedes_artifact_digest": "sha256:cf874db7363644b14ee2c59da67a69065e49566bbbaa4d76a463fc824c46dd53",
+            "total_amount_minor": 95,
+            "transaction_count": 2
+          },
+          "sha256:17fe5e6af8e7f4027f382d74c27c82d519a5a0c1e43d4d4e12a7c7d46867f68e"
+        ]
+      ],
+      "publication_events": 7,
+      "same_receipt_replays": 2,
+      "task_checksum": "ada6c1db8102f286ed01ffc3bb7999f9490bee0d05655741b3f0383d9f1cb011",
+      "task_lock_digest": "sha256:62e80054bc5b2340926e21be83951b4a78303340833c78cf39ab188079b2be61",
+      "unchanged_sibling_artifact": {
+        "artifact_digest": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+        "commitment_digest": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+        "partition_id": "partition-entity-eur-wire-01",
+        "reporting_currency": "EUR",
+        "revision": 1,
+        "scope": "partition",
+        "total_amount_minor": -1288277,
+        "transaction_count": 442
+      }
+    },
+    "LF-A-RERUN-ACCOUNTING:current-revision-history": {
+      "close_history": {
+        "1": {
+          "artifact_digest": "sha256:d2ee647dc1a30208de3d48d97a1f989fe97fd201523e87c38878561e9875353e",
+          "certification_receipt_id": "certification-2026-10-r1",
+          "global_certification": "certified",
+          "publication": {
+            "partition_artifact_digests": {
+              "current-revision-history": "sha256:8e88457ed6402c6ae81b671156c4c7108c1b70999cab91f28ade1c46f0589a58",
+              "partition-entity-eur-wire-01": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3"
+            },
+            "period": "2026-10",
+            "revision": 1,
+            "scope": "global_close",
+            "unresolved_mandatory_ids": []
+          }
+        },
+        "2": {
+          "artifact_digest": "sha256:877402f69270cb08dd7b46b3a5792dd4e52c110162d82177c075d47671d62902",
+          "certification_receipt_id": "certification-2026-10-r2",
+          "global_certification": "certified",
+          "publication": {
+            "correction_id": "authorized-current-revision-history",
+            "partition_artifact_digests": {
+              "current-revision-history": "sha256:8497b3dad3b33d6b1cec587d2ed049795a31751aade1c83dce569fa44462fe04",
+              "partition-entity-eur-wire-01": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3"
+            },
+            "period": "2026-10",
+            "revision": 2,
+            "scope": "global_close",
+            "supersedes_artifact_digest": "sha256:d2ee647dc1a30208de3d48d97a1f989fe97fd201523e87c38878561e9875353e",
+            "unresolved_mandatory_ids": []
+          }
+        }
+      },
+      "correction_audit": [
+        [
+          "current-revision-history",
+          2,
+          "authorized-current-revision-history",
+          "october-rate-correction",
+          "sha256:9e56641fcadbca7adfaca010d769cc48ea208a1a171d074eb6d5b5066b3680c7",
+          "sha256:7d70204d072de885c9f8718c2d276d4369ab15760cabd0097956a3e9fec3c02c",
+          "sha256:83ba8c67834198d563243b39b4d177d1e0f413efa9b13d76f0d58a52c4931d1d"
+        ]
+      ],
+      "frozen_airflow_stages_per_workflow": 8,
+      "frozen_finance": [
+        {
+          "counts": {
+            "accepted": 2,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 0
+          },
+          "partition_id": "current-revision-history",
+          "period": "2026-10",
+          "reporting_currency": "EUR",
+          "source_digests": {
+            "source-current-revision-history": "sha256:b5051247ed97b7e2b381fac69aa9ae2a6c58ccc571cc06864d23d2bec1e45806"
+          },
+          "total_amount_minor": 80,
+          "transaction_count": 2
+        },
+        {
+          "counts": {
+            "accepted": 2,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 0
+          },
+          "partition_id": "current-revision-history",
+          "period": "2026-10",
+          "reporting_currency": "EUR",
+          "source_digests": {
+            "source-current-revision-history": "sha256:b5051247ed97b7e2b381fac69aa9ae2a6c58ccc571cc06864d23d2bec1e45806"
+          },
+          "total_amount_minor": 95,
+          "transaction_count": 2
+        }
+      ],
+      "native_payload_checked_offline": true,
+      "negative_checks": 5,
+      "partition_artifacts": [
+        [
+          1,
+          {
+            "commitment_digest": "sha256:9e56641fcadbca7adfaca010d769cc48ea208a1a171d074eb6d5b5066b3680c7",
+            "partition_id": "current-revision-history",
+            "reporting_currency": "EUR",
+            "revision": 1,
+            "scope": "partition",
+            "total_amount_minor": 80,
+            "transaction_count": 2
+          },
+          "sha256:8e88457ed6402c6ae81b671156c4c7108c1b70999cab91f28ade1c46f0589a58"
+        ],
+        [
+          2,
+          {
+            "authorization_digest": "sha256:7d70204d072de885c9f8718c2d276d4369ab15760cabd0097956a3e9fec3c02c",
+            "commitment_digest": "sha256:83ba8c67834198d563243b39b4d177d1e0f413efa9b13d76f0d58a52c4931d1d",
+            "correction_id": "authorized-current-revision-history",
+            "partition_id": "current-revision-history",
+            "reporting_currency": "EUR",
+            "revision": 2,
+            "scope": "partition",
+            "supersedes_artifact_digest": "sha256:8e88457ed6402c6ae81b671156c4c7108c1b70999cab91f28ade1c46f0589a58",
+            "total_amount_minor": 95,
+            "transaction_count": 2
+          },
+          "sha256:8497b3dad3b33d6b1cec587d2ed049795a31751aade1c83dce569fa44462fe04"
+        ]
+      ],
+      "publication_events": 7,
+      "same_receipt_replays": 2,
+      "task_checksum": "5cdb493486f807e51647203bd8126e3eca316c79cefca3ea359cd38fb1ced600",
+      "task_lock_digest": "sha256:f5ac8c16bc3cf9849c4bbb30f399563299447d4ff5aa0481e5748bd2fa3e3e26",
+      "unchanged_sibling_artifact": {
+        "artifact_digest": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+        "commitment_digest": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+        "partition_id": "partition-entity-eur-wire-01",
+        "reporting_currency": "EUR",
+        "revision": 1,
+        "scope": "partition",
+        "total_amount_minor": -1288277,
+        "transaction_count": 442
+      }
+    }
+  },
+  "native_postgresql_airflow_executed": false,
+  "outstanding_native_checks": [
+    "Two independent native Harbor Oracle trials with exact-pinned staged packages",
+    "PostgreSQL advisory lock and real transaction behavior across separate runtime roles",
+    "Original Airflow workflow and publication seals, Harbor copy, isolated intake, and scoped teardown"
+  ],
+  "plan_sha256": "sha256:411a2a5a50eef96890ad3f60322655688303317f2b11b09da246ac4f12ac58bf",
+  "schema_version": "ledgerflow-publication-correction-offline-v2",
+  "scope": "staged trusted and ordinary financial functions with SQLite transaction portability checks"
+}

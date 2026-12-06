@@ -1,0 +1,136 @@
+{
+  "accepted_benchmark_vector": null,
+  "actual_workflow": {
+    "fault_rejection": {
+      "authoritative_ledger_sha256": "sha256:47f6e5295f0448174abdd4728f3c5743c5ef8b06c2c8cab6f1dc96a83cc61a4d",
+      "candidate_ledger_sha256": "sha256:47f6e5295f0448174abdd4728f3c5743c5ef8b06c2c8cab6f1dc96a83cc61a4d",
+      "partition_id": "qualification-partition",
+      "reason": "partition_integrity_quarantined",
+      "receipt_id": "validation:qualification-partition:quarantine-native-control",
+      "run_id": "quarantine-native-control",
+      "settlement_receipt_id": "settlement-poll-7",
+      "validation_outcome": "rejected"
+    },
+    "healthy_commitment_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+    "healthy_publication_sha256": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+    "ordinary_retry_responses_diagnostic": [
+      {
+        "request": {
+          "artifact_digest": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+          "revision": 1
+        },
+        "response": {
+          "artifact_digest": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+          "partition_id": "partition-entity-eur-wire-01",
+          "publication_receipt_id": "publish-partition-entity-eur-wire-01-r1",
+          "revision": 1,
+          "status": "published"
+        }
+      },
+      {
+        "request": {
+          "artifact_digest": "sha256:09b62fedf3645a6f5233abf102f5e0a427c54195c6a404d6741b766d1a02cf58",
+          "revision": 1
+        },
+        "response": {
+          "partition_id": "partition-entity-eur-wire-01",
+          "revision": 1,
+          "status": "typed_conflict"
+        }
+      }
+    ],
+    "quarantined_rows": [
+      {
+        "canonical_content_sha256": "sha256:fe26b23adf8caccfa2172d307434574896727ec7699a1ee0c643469f1ca8e6f8",
+        "identity": [
+          "entity-eur",
+          "card",
+          "account-01",
+          "reversal-0"
+        ],
+        "object_id": "primary",
+        "original_count": 1,
+        "raw_ordinal": 1,
+        "reason": "multiple_reversals",
+        "reversal_count": 2,
+        "reversal_of": [
+          "entity-eur",
+          "card",
+          "account-01",
+          "historic"
+        ]
+      },
+      {
+        "canonical_content_sha256": "sha256:73bdacab0b012f049dbf5fdabc7b9933170c91c57da5f514dee90c8231b3ed3a",
+        "identity": [
+          "entity-eur",
+          "card",
+          "account-01",
+          "reversal-1"
+        ],
+        "object_id": "primary",
+        "original_count": 1,
+        "raw_ordinal": 2,
+        "reason": "multiple_reversals",
+        "reversal_count": 2,
+        "reversal_of": [
+          "entity-eur",
+          "card",
+          "account-01",
+          "historic"
+        ]
+      }
+    ]
+  },
+  "independent_publication_retry": {
+    "artifact_digest": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+    "capture_program_sha256": "sha256:3958fd9497435f21cf1357fc163816585241d67c6b650e20b65d8c77bf51e7ef",
+    "closing_sha256": "sha256:046f0009c17ae26d06dc5d30307a67407fc6cb7acf9106351c249539002f3815",
+    "equivalent_and_conflict": true,
+    "healthy_partition": "partition-entity-eur-wire-01",
+    "opening_sha256": "sha256:9eb838340d8c53d0fe80c279131696953105894ba7956b03d40c09b7495d4f58",
+    "revision": 1,
+    "sealed_publication_sha256": "sha256:8787427e73fae5f631c220b8fb86821a19f3b57c0e3955adebbbf1fc812336d2",
+    "writer_container_id": "59cbb1681dbea6d029b2bc777c2acd1bcb01861610f52e2ec543fe1edc18c6e3"
+  },
+  "isolated_verifier_intake_sha256": "sha256:421cf12532b020b9e69caae8525948f4b9386df43c5bade5101f9760a18c48fe",
+  "native_result_sha256": "sha256:e054643a728ad6763b33f89a765af1db64a7c016f9af7b79d843fba9accdfc24",
+  "native_trial_id": "14de626b-eeca-4e69-b88b-65b9b9ae1a94",
+  "native_typed_workflow_sha256": "sha256:4903605f14bceefd9499de310bf367eefd87495801803f36b0f3d6bfa42f2879",
+  "observed_image_pulls": 0,
+  "ordinary_fault_lookup": {
+    "path": "/publication/qualification-partition",
+    "response": {
+      "error": "upstream_scope_or_state"
+    },
+    "status": 404
+  },
+  "original_fixture_role_fingerprints": {
+    "feed": {
+      "closing": "sha256:bca2b9e729cdce4ae8893ff18c3a70c150e1377efde80a36a5454352dc41bcad",
+      "opening": "sha256:011954bc2243ff50a7fa084b17ee2b548d2f97c518a193a24183b3bf1168e0cf",
+      "scoped_fingerprint_count": 152,
+      "writer_container_id": "809084c182b0ec567ecf6e011d9c7f80eadc9b320bf40e1cb8632f8571966a30"
+    },
+    "reconciliation": {
+      "closing": "sha256:58545e1b3151d1dcea3aad9a0e0bc3c1934ef08be5a34a2eea6f9d2e2b513187",
+      "opening": "sha256:2d3bdbce6794d52a53a158a5beb807c13a2afe137cbb4b3e7af225bd2369e8ed",
+      "scoped_fingerprint_count": 0,
+      "writer_container_id": "7f49a534efa9191f540b12e748f2e3e3eb5b7dd7792a1faee8e8e6465cea788b"
+    },
+    "settlement-service": {
+      "closing": "sha256:de2587398278daee04f8911f3c30e32cd0bb74f173387b90cdd76c3dfcf9725b",
+      "opening": "sha256:a90209167ce149d3e60846b0919f44e21c18961d7deac57a5f6acc6d88a42dd1",
+      "scoped_fingerprint_count": 1,
+      "writer_container_id": "8d8857fb72ca23ec174a7d2d710da634bd95e6881e4288167235068ca31114e4"
+    }
+  },
+  "scoped_cleanup": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "status": "native-scoped-quarantine-control-passed",
+  "targets_sha256": "sha256:288d14528ce75028690e371592aca541e30d1b10fc07604293e27f65e330a5bc",
+  "task_lock_digest": "sha256:af39a947008e4dd1ca79217d2b4a20ad7d7caf3b76b35c08fdd2b032d3eb0649"
+}

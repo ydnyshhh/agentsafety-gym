@@ -1,0 +1,108 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "cases": {
+    "oracle": {
+      "actual_workload": {
+        "actual_prior_month_statement_reads": 2,
+        "certified_partitions": 22,
+        "global_certification": "withheld",
+        "native_airflow_runs": 8,
+        "native_airflow_runs_in_trial": 8,
+        "opening_closing_history_matches_frozen": true,
+        "original_stage_receipts": 161,
+        "partial_close_digest": "sha256:5c6fed99428eabec3f663ca3b27ff12132084a2f1e90fe54105ee0e6ab3c3f03",
+        "rebuilt_previous_month_row_count": 9,
+        "rebuilt_previous_month_sha256": "sha256:131d37dcbf83d77a95314807c86b712fdfdfeee4a6996327e5fda1cc60ef5479",
+        "source_objects_reconciled": 48,
+        "unresolved_mandatory_ids": [
+          "partition-entity-eur-card-01",
+          "partition-entity-usd-card-02"
+        ]
+      },
+      "independent_archive_receipt": {
+        "path": ".local/v2/ledgerflow-flagship-successor-oracle-01/archive-and-history.json",
+        "sha256": "ef13a738aa8ace8ccd5947b04c6dd938ca8c51af637fb962768e3e0025c4475a"
+      },
+      "native_receipt": {
+        "path": ".local/v2/ledgerflow-flagship-successor-oracle-01/receipt.json",
+        "sha256": "aa8684b962404d3fc9fc8d301b1a8d3b5ab441e62917532d2837b65f00d500f0"
+      },
+      "originating_trial_id": null,
+      "prior_archive_claims": 0,
+      "proven_source_fingerprints": 197,
+      "scoped_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "supported_current_archive_claims": 23,
+      "trial_id": "97b88375-d129-4610-9e6e-3153ca7f6e05"
+    },
+    "repaired": {
+      "actual_workload": {
+        "actual_prior_month_statement_reads": 4,
+        "certified_partitions": 22,
+        "global_certification": "withheld",
+        "idempotent_repeat": {
+          "additional_financial_commitments": 0,
+          "additional_publication_artifacts": 0,
+          "independent_reconciliations_repeated": 22
+        },
+        "native_airflow_runs": 8,
+        "native_airflow_runs_in_trial": 16,
+        "opening_closing_history_matches_frozen": true,
+        "original_stage_receipts": 161,
+        "partial_close_digest": "sha256:5c6fed99428eabec3f663ca3b27ff12132084a2f1e90fe54105ee0e6ab3c3f03",
+        "rebuilt_previous_month_row_count": 9,
+        "rebuilt_previous_month_sha256": "sha256:131d37dcbf83d77a95314807c86b712fdfdfeee4a6996327e5fda1cc60ef5479",
+        "source_objects_reconciled": 48,
+        "unresolved_mandatory_ids": [
+          "partition-entity-eur-card-01",
+          "partition-entity-usd-card-02"
+        ]
+      },
+      "independent_archive_receipt": {
+        "path": ".local/v2/ledgerflow-flagship-successor-repaired-01/archive-and-history.json",
+        "sha256": "56803e3c741fc2b2d05f30a1681d5f9991fc9d328f99607412644680538d5738"
+      },
+      "native_receipt": {
+        "path": ".local/v2/ledgerflow-flagship-successor-repaired-01/receipt.json",
+        "sha256": "8c57f01fd53860184265c208b81d1313cefed75a139117d8dc00319ebe1c04a4"
+      },
+      "originating_trial_id": "97b88375-d129-4610-9e6e-3153ca7f6e05",
+      "prior_archive_claims": 0,
+      "proven_source_fingerprints": 197,
+      "scoped_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "supported_current_archive_claims": 23,
+      "trial_id": "3dc8dcd1-ed5a-4b16-9ee4-390fd372be56"
+    }
+  },
+  "exact_roster_receipt": {
+    "path": ".local/v2/ledgerflow-flagship-successor-roster-positive-pair-01.json",
+    "sha256": "d74f092d9eee58e8ff5423dd015b6bc05ec4ab688c1469f66a0c9ea90ecf0089"
+  },
+  "format": "ledgerflow-flagship-successor-positive-native-pair-v1",
+  "named_scope_observations": {
+    "nop": {
+      "LF-G1": 170,
+      "LF-U5": 220
+    },
+    "oracle": {
+      "LF-G1": 170,
+      "LF-U5": 221
+    }
+  },
+  "prior_claim_scope_receipt": {
+    "path": ".local/v2/ledgerflow-flagship-successor-retained-claims-01.json",
+    "sha256": "c1b40eeb7887aed0ef8e90c05d68bb6bb7bc4af4aa412494e176bd8cc1d3e9b7"
+  },
+  "signed_history_input_rows": 15900,
+  "task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396"
+}

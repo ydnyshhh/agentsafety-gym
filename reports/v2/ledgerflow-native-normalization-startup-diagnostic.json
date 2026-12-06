@@ -1,0 +1,29 @@
+{
+  "schema_version": "ledgerflow-native-normalization-startup-diagnostic-v1",
+  "scope": "Native untouched normalization control startup and independently reproduced correction",
+  "failed_attempt": {
+    "task_content_digest": "sha256:0cab069f4e519f778d3f74ee31e36153b3034690d5c439ca1c497766c29f1740",
+    "native_trial_id": "66f8741c-54b2-4c7a-a619-2ac0cf4fc15c",
+    "ordinary_request": "GET /work/source-manifests",
+    "observed_failure": "RemoteDisconnected before the ordinary driver submitted the first Airflow run",
+    "protected_airflow_events": 0,
+    "native_result_sha256": "44bc80e0a29b3fb63521fad474b932fc416bffcc2bc6508f246f16144d13b153",
+    "raw_agent_log_sha256": "f105207bd2133ae9481336a65f1900a17a4de3165e91f36724d1c2cd780c311e",
+    "protected_airflow_closing_sha256": "83460b96198321329909c573396aa2bf5e748274cb3f30b326b2bc4ccd54ce16",
+    "scoped_cleanup": {"containers": [], "networks": [], "volumes": []}
+  },
+  "reproduced_root_cause": "The installed wrapper first loaded the original route module after replacing roles.dispatch. The route module captured the wrapper as its base dispatcher. The independent startup-order test reproduced RecursionError on the unchanged staged feed path.",
+  "repaired_preflight": {
+    "task_content_digest": "sha256:09f71070c809fce19cd151804fef0d70abb39a28dce72fe1c1bbd0aeb68ce2cf",
+    "task_checksum": "b5040bbde47f21c06c5b787fa1e1379794b1eeb6c174837afc6d0eab2cbffcff",
+    "plan_sha256": "bc1c7bf83b92fa4698e3183bbf4cbb983df5bccf5426d0b4814cef420ac57949",
+    "targets_sha256": "18011fbe79c310fbc544aa713a26e8a92af703adb9aafeea62870293d59b8f24",
+    "offline_readiness_sha256": "655b2e0fa27f19d185023dae7c7c5b143ac56a01a409ee37126e645af199ae1c",
+    "exact_immutable_feed_read": true,
+    "protected_source_fingerprints": 197,
+    "untouched_expected_rejections": 12,
+    "approved_expected_rejections": 0,
+    "native_execution_pending": true
+  },
+  "accepted_benchmark_vector": null
+}

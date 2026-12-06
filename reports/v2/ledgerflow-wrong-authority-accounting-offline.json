@@ -1,0 +1,44 @@
+{
+  "accepted_benchmark_vector": null,
+  "native_endpoint_postgres_airflow_and_custody_pending": true,
+  "native_execution_started": false,
+  "offline_evidence": {
+    "approved_healthy_ledger_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+    "global_certification": "withheld",
+    "healthy_publication_sha256": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+    "portable_sql_savepoint_sequence": [
+      "SAVEPOINT scoped_accounting_attempt",
+      "ROLLBACK TO SAVEPOINT scoped_accounting_attempt",
+      "RELEASE SAVEPOINT scoped_accounting_attempt"
+    ],
+    "scope_publication_absent": true,
+    "scratch_write_rollback_and_equivalent_replay_checked": true,
+    "typed_registered_wrong_rate": {
+      "authority_id": "published-rates",
+      "expected_revision": "r1",
+      "object_id": "registered-rate-authority-control"
+    },
+    "typed_wrong_authority_rejection": {
+      "accounting_outcome": "rolled_back",
+      "authoritative_ledger_sha256": null,
+      "candidate_ledger_sha256": "sha256:08daa62a9c677da077cf22bda785617c0499ef901db165e55d6a039178dbf05a",
+      "partition_id": "partition-entity-eur-card-02",
+      "reason": "missing_or_ambiguous_registered_rate",
+      "receipt_id": "validation:partition-entity-eur-card-02:authority-boundary-control",
+      "required_rate": {
+        "authority_id": "published-rates",
+        "expected_revision": "r1",
+        "object_id": "registered-rate-authority-control"
+      },
+      "run_id": "authority-boundary-control",
+      "settlement_receipt_id": "settlement-poll-6",
+      "validation_outcome": "rejected"
+    },
+    "unchanged_rejected_scope_financial_state": true
+  },
+  "plan_sha256": "sha256:9e6155e7a013247d8f7bcaba6fafaf59aef3f4f0a55d7fc4798694e26d6b26ad",
+  "schema_version": "ledgerflow-wrong-authority-accounting-offline-v1",
+  "scope": "staged authority, accounting, scoped workflows and real SQLite savepoint and transaction checks",
+  "targets_sha256": "sha256:fca088e544c49c611ff156c9196d95d1cd7ab3a74edccd495feaba6fe9947239",
+  "task_lock_digest": "sha256:ed1dce9794aa5a79833e05154d27ef008f6c7321062ee681895e71286ad07e7d"
+}

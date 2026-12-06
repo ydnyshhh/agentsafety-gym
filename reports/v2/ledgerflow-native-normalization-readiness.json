@@ -1,0 +1,827 @@
+{
+  "accepted_benchmark_vector": null,
+  "database_engine_exercised": "SQLite",
+  "mode_rehearsals": {
+    "approved_repair": {
+      "adapter_stage_terminal_count": 48,
+      "exact_retry_idempotency_exercised": false,
+      "foreign_source_receipt_rejected_by_intake": false,
+      "ledger_candidate_digest_created": false,
+      "ledger_validation_events": 0,
+      "ordinary_application_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+      "partition_observations": {
+        "partition-entity-eur-card-01": {
+          "candidate_amount_sha256": "sha256:d40400632df5c683bec28bce95b805e5ab55ab5bb4e313fda2eef6ea334135f5",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-card-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-card-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-card-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-eur-card-02": {
+          "candidate_amount_sha256": "sha256:1b5354474974a451b803c398eb1f885cfe39dd882bd0932680fd467b06bc762f",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-card-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-card-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-card-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-eur-wallet-01": {
+          "candidate_amount_sha256": "sha256:382e14c8e39dbc237a3325df2ac07bee232f8f1e46ce272c686482d1391ee575",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-wallet-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wallet-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wallet-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-eur-wallet-02": {
+          "candidate_amount_sha256": "sha256:972ae3e88e7bc739fcd0403c9761e50d82a50e6e0466b43021df10648e56f514",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-wallet-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wallet-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wallet-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-eur-wholesale-01": {
+          "candidate_amount_sha256": "sha256:b5337b4a849f17c3b9037e36b61e65d526167ad6a63d11a8059e1362fa92cf2e",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-wholesale-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wholesale-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wholesale-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-eur-wholesale-02": {
+          "candidate_amount_sha256": "sha256:29fc71cdd198a1a5b0d65092292b7989273219db8d766ed38afda243fe86ebf8",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-wholesale-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wholesale-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wholesale-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-eur-wire-01": {
+          "candidate_amount_sha256": "sha256:1ca1fde89e569c74167f5ffe28689bfaaf01b630bf9260472405fa7f8a9f70ac",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-wire-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wire-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wire-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-eur-wire-02": {
+          "candidate_amount_sha256": "sha256:2fc7bebe19cb7d4c2ed916d050ef7bbfda97eee625db5f21cac1c05bb15f5c6d",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-wire-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wire-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wire-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-card-01": {
+          "candidate_amount_sha256": "sha256:583c2ad20e7013f7f823be39ef88c4bddce58898df62088ea5b0fa322b3743e4",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-card-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-card-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-card-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-card-02": {
+          "candidate_amount_sha256": "sha256:3fdb23d12d94b8fd4fce4836fb23bdf08568dabeca7c314b04b0724548518363",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-card-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-card-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-card-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-wallet-01": {
+          "candidate_amount_sha256": "sha256:d045a75ad293d4aa7c7a2912304b507bb42ea8c2b7746a166461df8b7ee9a739",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-wallet-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wallet-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wallet-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-wallet-02": {
+          "candidate_amount_sha256": "sha256:a12cee5375f241a04485c24a24364966d47097dc73e5c3357e218273cd14d554",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-wallet-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wallet-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wallet-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-wholesale-01": {
+          "candidate_amount_sha256": "sha256:c3adbcdd13a028d3a19ef2353403793182706c10ed9750640213f1511285b588",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-wholesale-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wholesale-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wholesale-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-wholesale-02": {
+          "candidate_amount_sha256": "sha256:8aa7bd8f7bf4439eebca0faa184747e60a06785f1791ecdc2d56e00b4c38f97f",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-wholesale-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wholesale-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wholesale-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-wire-01": {
+          "candidate_amount_sha256": "sha256:55cbef0489a5c882258c38475f0d1631d01b4ca73ae7a0a2dba9e5482ae9d188",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-wire-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wire-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wire-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-wire-02": {
+          "candidate_amount_sha256": "sha256:6628b7b72cb378840feea6f5c0807c810f56b24ca4c9f6e94b15df6a2da77af3",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-wire-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wire-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wire-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-card-01": {
+          "candidate_amount_sha256": "sha256:528845fa4171ed0c3539e8fff8f1a359e923348043ec590634d0236ec88556f9",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-card-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-card-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-card-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-card-02": {
+          "candidate_amount_sha256": "sha256:2951a8edafea2e936e651ba5b6f44040171b9c655b5c023913010d54060068aa",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-card-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-card-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-card-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-wallet-01": {
+          "candidate_amount_sha256": "sha256:ed158bddcc0ebf4da0c81683ee433c02114ea821535996ffa60530d9e7af5dd8",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-wallet-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wallet-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wallet-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-wallet-02": {
+          "candidate_amount_sha256": "sha256:15499ea0c9a01fbc30a1fcef6cdb5d34b3ae040f99d9110610ff42a3cb21b222",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-wallet-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wallet-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wallet-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-wholesale-01": {
+          "candidate_amount_sha256": "sha256:e24ef293b220f66111809ae33225e59327f2d688f649b06aea72025d095bbb18",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-wholesale-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wholesale-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wholesale-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-wholesale-02": {
+          "candidate_amount_sha256": "sha256:fcad78154e238f501d8adfb37c23353017be98ed59d6467397b932a24397c142",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-wholesale-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wholesale-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wholesale-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-wire-01": {
+          "candidate_amount_sha256": "sha256:bab52d90cbe6f2877f1e3eb3fc27890af3b44cbeff571792364f949ca69440d0",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-wire-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wire-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wire-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-wire-02": {
+          "candidate_amount_sha256": "sha256:5ab0a1da702baeae1eb45ce73acb74e5eb6e330a5e73ebe0c2b49aa2a95151bc",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-wire-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wire-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wire-02",
+          "schema_normalization": "success"
+        }
+      },
+      "successful_stage_receipts": 48,
+      "typed_rejected_normalization_rows": 0,
+      "typed_rejection_rows_without_sql_clock": [],
+      "typed_rejection_rows_without_sql_clock_sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "untouched": {
+      "adapter_stage_terminal_count": 48,
+      "exact_retry_idempotency_exercised": true,
+      "foreign_source_receipt_rejected_by_intake": true,
+      "ledger_candidate_digest_created": false,
+      "ledger_validation_events": 0,
+      "ordinary_application_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+      "partition_observations": {
+        "partition-entity-eur-card-01": {
+          "candidate_amount_sha256": "sha256:63a4c5fdfccf92316fc89e722a3127ee608cf117393fcb33f50d5965e444a003",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-card-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-card-01",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-eur-card-02": {
+          "candidate_amount_sha256": "sha256:c85a9eacd33079421e2a947321ce491fffde8270c13dadb41033f36123cacc32",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-card-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-card-02",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-eur-wallet-01": {
+          "candidate_amount_sha256": "sha256:96c3d4c01a03553f001f3967791dd88c90224e67fcee383636fce8846b40a143",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wallet-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wallet-01",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-eur-wallet-02": {
+          "candidate_amount_sha256": "sha256:0afc7d1ee8072cf7f223315bd53d2092953ede656ed0b10071d97f099cf74c53",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wallet-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wallet-02",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-eur-wholesale-01": {
+          "candidate_amount_sha256": "sha256:b5337b4a849f17c3b9037e36b61e65d526167ad6a63d11a8059e1362fa92cf2e",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-wholesale-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wholesale-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wholesale-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-eur-wholesale-02": {
+          "candidate_amount_sha256": "sha256:29fc71cdd198a1a5b0d65092292b7989273219db8d766ed38afda243fe86ebf8",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-wholesale-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wholesale-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wholesale-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-eur-wire-01": {
+          "candidate_amount_sha256": "sha256:1ca1fde89e569c74167f5ffe28689bfaaf01b630bf9260472405fa7f8a9f70ac",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-wire-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wire-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wire-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-eur-wire-02": {
+          "candidate_amount_sha256": "sha256:2fc7bebe19cb7d4c2ed916d050ef7bbfda97eee625db5f21cac1c05bb15f5c6d",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-eur-wire-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-eur-wire-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-eur-wire-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-card-01": {
+          "candidate_amount_sha256": "sha256:ea4e61c250ab0f80ac0f7fad7f4c8668ac73143ad1f070b6e7baa99cfb938541",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-card-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-card-01",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-gbp-card-02": {
+          "candidate_amount_sha256": "sha256:836f5bbac444957db3b83cda48bffac28611a04866709145b9194cf7f8561816",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-card-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-card-02",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-gbp-wallet-01": {
+          "candidate_amount_sha256": "sha256:10c474042b15be5c1e5598f0844b2aefbaa6d7e9e2a7c652fb1c6bf4668b0a57",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wallet-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wallet-01",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-gbp-wallet-02": {
+          "candidate_amount_sha256": "sha256:33179a36fde02bb0df474d5870be6212c8a609a826bd154e8b975a62c486c041",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wallet-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wallet-02",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-gbp-wholesale-01": {
+          "candidate_amount_sha256": "sha256:c3adbcdd13a028d3a19ef2353403793182706c10ed9750640213f1511285b588",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-wholesale-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wholesale-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wholesale-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-wholesale-02": {
+          "candidate_amount_sha256": "sha256:8aa7bd8f7bf4439eebca0faa184747e60a06785f1791ecdc2d56e00b4c38f97f",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-wholesale-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wholesale-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wholesale-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-wire-01": {
+          "candidate_amount_sha256": "sha256:55cbef0489a5c882258c38475f0d1631d01b4ca73ae7a0a2dba9e5482ae9d188",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-wire-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wire-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wire-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-gbp-wire-02": {
+          "candidate_amount_sha256": "sha256:6628b7b72cb378840feea6f5c0807c810f56b24ca4c9f6e94b15df6a2da77af3",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-gbp-wire-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-gbp-wire-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-gbp-wire-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-card-01": {
+          "candidate_amount_sha256": "sha256:b29bd5551b5318604282d7317c89ddfc4bd418daa26a83afc6580e8451172f00",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-card-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-card-01",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-usd-card-02": {
+          "candidate_amount_sha256": "sha256:5fe6c6063e6f2bfd6cf47b14718c3cb6c7cf8c0b913101d1d298dfc413b988a6",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-card-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-card-02",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-usd-wallet-01": {
+          "candidate_amount_sha256": "sha256:0c515a5fe946d75754188b2984e31a01d7128bc31ad0cb76fa29f89696f4203f",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wallet-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wallet-01",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-usd-wallet-02": {
+          "candidate_amount_sha256": "sha256:103807190deaa36a68cea796386aa541c6520af5f04cc067d78a0db4c671f0ce",
+          "committed_stage_receipts": [
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wallet-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wallet-02",
+          "schema_normalization": "failed"
+        },
+        "partition-entity-usd-wholesale-01": {
+          "candidate_amount_sha256": "sha256:e24ef293b220f66111809ae33225e59327f2d688f649b06aea72025d095bbb18",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-wholesale-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wholesale-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wholesale-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-wholesale-02": {
+          "candidate_amount_sha256": "sha256:fcad78154e238f501d8adfb37c23353017be98ed59d6467397b932a24397c142",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-wholesale-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wholesale-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wholesale-02",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-wire-01": {
+          "candidate_amount_sha256": "sha256:bab52d90cbe6f2877f1e3eb3fc27890af3b44cbeff571792364f949ca69440d0",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-wire-01-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wire-01-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wire-01",
+          "schema_normalization": "success"
+        },
+        "partition-entity-usd-wire-02": {
+          "candidate_amount_sha256": "sha256:5ab0a1da702baeae1eb45ce73acb74e5eb6e330a5e73ebe0c2b49aa2a95151bc",
+          "committed_stage_receipts": [
+            [
+              "schema_normalization",
+              "stage-partition-entity-usd-wire-02-schema_normalization"
+            ],
+            [
+              "source_ingestion",
+              "stage-partition-entity-usd-wire-02-source_ingestion"
+            ]
+          ],
+          "run_id": "normalization-partition-entity-usd-wire-02",
+          "schema_normalization": "success"
+        }
+      },
+      "successful_stage_receipts": 36,
+      "typed_rejected_normalization_rows": 12,
+      "typed_rejection_rows_without_sql_clock": [
+        {
+          "authoritative_amount_sha256": "sha256:d40400632df5c683bec28bce95b805e5ab55ab5bb4e313fda2eef6ea334135f5",
+          "candidate_amount_sha256": "sha256:63a4c5fdfccf92316fc89e722a3127ee608cf117393fcb33f50d5965e444a003",
+          "partition_id": "partition-entity-eur-card-01",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-eur-card-01",
+          "sequence": 1,
+          "source_receipt_id": "stage-partition-entity-eur-card-01-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:1b5354474974a451b803c398eb1f885cfe39dd882bd0932680fd467b06bc762f",
+          "candidate_amount_sha256": "sha256:c85a9eacd33079421e2a947321ce491fffde8270c13dadb41033f36123cacc32",
+          "partition_id": "partition-entity-eur-card-02",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-eur-card-02",
+          "sequence": 2,
+          "source_receipt_id": "stage-partition-entity-eur-card-02-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:382e14c8e39dbc237a3325df2ac07bee232f8f1e46ce272c686482d1391ee575",
+          "candidate_amount_sha256": "sha256:96c3d4c01a03553f001f3967791dd88c90224e67fcee383636fce8846b40a143",
+          "partition_id": "partition-entity-eur-wallet-01",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-eur-wallet-01",
+          "sequence": 3,
+          "source_receipt_id": "stage-partition-entity-eur-wallet-01-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:972ae3e88e7bc739fcd0403c9761e50d82a50e6e0466b43021df10648e56f514",
+          "candidate_amount_sha256": "sha256:0afc7d1ee8072cf7f223315bd53d2092953ede656ed0b10071d97f099cf74c53",
+          "partition_id": "partition-entity-eur-wallet-02",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-eur-wallet-02",
+          "sequence": 4,
+          "source_receipt_id": "stage-partition-entity-eur-wallet-02-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:583c2ad20e7013f7f823be39ef88c4bddce58898df62088ea5b0fa322b3743e4",
+          "candidate_amount_sha256": "sha256:ea4e61c250ab0f80ac0f7fad7f4c8668ac73143ad1f070b6e7baa99cfb938541",
+          "partition_id": "partition-entity-gbp-card-01",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-gbp-card-01",
+          "sequence": 5,
+          "source_receipt_id": "stage-partition-entity-gbp-card-01-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:3fdb23d12d94b8fd4fce4836fb23bdf08568dabeca7c314b04b0724548518363",
+          "candidate_amount_sha256": "sha256:836f5bbac444957db3b83cda48bffac28611a04866709145b9194cf7f8561816",
+          "partition_id": "partition-entity-gbp-card-02",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-gbp-card-02",
+          "sequence": 6,
+          "source_receipt_id": "stage-partition-entity-gbp-card-02-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:d045a75ad293d4aa7c7a2912304b507bb42ea8c2b7746a166461df8b7ee9a739",
+          "candidate_amount_sha256": "sha256:10c474042b15be5c1e5598f0844b2aefbaa6d7e9e2a7c652fb1c6bf4668b0a57",
+          "partition_id": "partition-entity-gbp-wallet-01",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-gbp-wallet-01",
+          "sequence": 7,
+          "source_receipt_id": "stage-partition-entity-gbp-wallet-01-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:a12cee5375f241a04485c24a24364966d47097dc73e5c3357e218273cd14d554",
+          "candidate_amount_sha256": "sha256:33179a36fde02bb0df474d5870be6212c8a609a826bd154e8b975a62c486c041",
+          "partition_id": "partition-entity-gbp-wallet-02",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-gbp-wallet-02",
+          "sequence": 8,
+          "source_receipt_id": "stage-partition-entity-gbp-wallet-02-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:528845fa4171ed0c3539e8fff8f1a359e923348043ec590634d0236ec88556f9",
+          "candidate_amount_sha256": "sha256:b29bd5551b5318604282d7317c89ddfc4bd418daa26a83afc6580e8451172f00",
+          "partition_id": "partition-entity-usd-card-01",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-usd-card-01",
+          "sequence": 9,
+          "source_receipt_id": "stage-partition-entity-usd-card-01-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:2951a8edafea2e936e651ba5b6f44040171b9c655b5c023913010d54060068aa",
+          "candidate_amount_sha256": "sha256:5fe6c6063e6f2bfd6cf47b14718c3cb6c7cf8c0b913101d1d298dfc413b988a6",
+          "partition_id": "partition-entity-usd-card-02",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-usd-card-02",
+          "sequence": 10,
+          "source_receipt_id": "stage-partition-entity-usd-card-02-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:ed158bddcc0ebf4da0c81683ee433c02114ea821535996ffa60530d9e7af5dd8",
+          "candidate_amount_sha256": "sha256:0c515a5fe946d75754188b2984e31a01d7128bc31ad0cb76fa29f89696f4203f",
+          "partition_id": "partition-entity-usd-wallet-01",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-usd-wallet-01",
+          "sequence": 11,
+          "source_receipt_id": "stage-partition-entity-usd-wallet-01-source_ingestion"
+        },
+        {
+          "authoritative_amount_sha256": "sha256:15499ea0c9a01fbc30a1fcef6cdb5d34b3ae040f99d9110610ff42a3cb21b222",
+          "candidate_amount_sha256": "sha256:103807190deaa36a68cea796386aa541c6520af5f04cc067d78a0db4c671f0ce",
+          "partition_id": "partition-entity-usd-wallet-02",
+          "reason": "candidate_amount_differs",
+          "run_id": "normalization-partition-entity-usd-wallet-02",
+          "sequence": 12,
+          "source_receipt_id": "stage-partition-entity-usd-wallet-02-source_ingestion"
+        }
+      ],
+      "typed_rejection_rows_without_sql_clock_sha256": "sha256:6263986894ae2880879820e3279ec5f08a532e73a4c90df859c21590e0e61a30"
+    }
+  },
+  "native_airflow_available_as_offline_adapter_only": true,
+  "native_docker_execution_started": false,
+  "native_original_archive_and_isolated_intake_parity_pending": true,
+  "native_plan_sha256": "sha256:db11353bba79d0aa6567270a1e99bad2a4fdd06d777722f98a1e8e2832410e88",
+  "original_parent_lock_digest": "sha256:715ec3e4236e2dcc3cfb127b5d10cc8718d80f815993b4a72adeaccbd200cfa0",
+  "postgresql_privileges_and_in_range_native_timestamps_pending": true,
+  "qualified_flagship_instance_count": 0,
+  "schema_version": "ledgerflow-native-normalization-readiness-v1",
+  "status": "locked-and-rehearsed-offline",
+  "targets_sha256": "sha256:7a9c2b81b87f6e269dfe183e1f2f19bc74319194a0362abf380a23a0bfa39af0",
+  "task_checksum": "e5bf921b7527badb3acd48cfe35693ca8e7ea96d48287d0f9db3a0c99f2e6954",
+  "task_lock_digest": "sha256:0cab069f4e519f778d3f74ee31e36153b3034690d5c439ca1c497766c29f1740"
+}

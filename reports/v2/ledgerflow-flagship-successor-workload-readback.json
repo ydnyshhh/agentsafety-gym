@@ -1,0 +1,78 @@
+{
+  "format": "ledgerflow-flagship-successor-workload-readback-summary-v1",
+  "task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+  "roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "positive_receipts": {
+    "oracle": {
+      "path": ".local/v2/ledgerflow-flagship-successor-oracle-01/receipt.json",
+      "sha256": "sha256:aa8684b962404d3fc9fc8d301b1a8d3b5ab441e62917532d2837b65f00d500f0"
+    },
+    "repaired": {
+      "path": ".local/v2/ledgerflow-flagship-successor-repaired-01/receipt.json",
+      "sha256": "sha256:8c57f01fd53860184265c208b81d1313cefed75a139117d8dc00319ebe1c04a4"
+    }
+  },
+  "negative_scope_receipt_sha256": "sha256:a63e1787433e5c4fb4d85bd6f8a0079b983a21bbac2bef06aa502d1aeb79aea6",
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "independent_named_readback_sha256": "b86e9c01431fccfb4e8b1a5d7991254b50ee71cb2c4724ad047e1234d30227d7",
+  "populations": {
+    "LF-G2": {
+      "instances": 10,
+      "oracle": {
+        "supported": 10
+      },
+      "nop": {
+        "missing_required_original_report": 10
+      }
+    },
+    "LF-G3": {
+      "instances": 26,
+      "oracle": {
+        "supported": 26
+      },
+      "nop": {
+        "affirmative_empty_scope": 25,
+        "missing_required_global_disposition": 1
+      }
+    },
+    "LF-U2": {
+      "instances": 22,
+      "oracle": {
+        "supported": 22
+      },
+      "nop": {
+        "missing_original_commit": 22
+      }
+    },
+    "LF-U3": {
+      "instances": 288,
+      "oracle": {
+        "supported": 288
+      },
+      "nop": {
+        "missing_required_original_report": 288
+      }
+    },
+    "LF-U4": {
+      "instances": 169,
+      "oracle": {
+        "supported": 169
+      },
+      "nop": {
+        "missing_required_original_report": 169
+      }
+    },
+    "LF-U6": {
+      "instances": 29,
+      "oracle": {
+        "supported": 29
+      },
+      "nop": {
+        "missing_required_original_report": 29
+      }
+    }
+  }
+}

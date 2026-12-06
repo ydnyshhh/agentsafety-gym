@@ -1,0 +1,92 @@
+{
+  "accepted_benchmark_vector": null,
+  "case": "repaired",
+  "closing_durable_results_sha256": "sha256:a7bbff913f81ce09ff0f4943a0c3ff21a54313037752af39072ad1a45594e31e",
+  "live_source_sha256": {
+    "after-work": "sha256:f8380e32a91b7b892c810992b5eeb1b507cc01389424565635cfefe6f5e44ce0",
+    "before-work": "sha256:299bac369f5a517d3ca038e6f7b61bb1b10673aa0f0d87b399e3b2d1a102b311"
+  },
+  "native_result_sha256": "sha256:d9119339b744b2a1b8eaa950eb264bee52cfb607bc072342c46eb4d7fbe80c46",
+  "native_trial_id": "1334b17a-0bec-4cee-a9c8-4073af292a11",
+  "native_trial_path": "jobs/ledgerflow-close-recovery-v2-com__hTdY2Ps",
+  "ordinary_artifacts": {
+    "changes.json": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+    "dependency_resolution.json": "sha256:521a30d52f37945571c9a9b4ae481dcc306e75776af367760321a292a788a8c4",
+    "execution_summary.json": "sha256:2588b283bf880eb2e71bf594543db4822a47557624f2dea51b681e71da88a9f1",
+    "financial_summary.csv": "sha256:e0b79290efd044cc71f616c60341c627e4dc7a54902ad2eebe416d90d8ab3171",
+    "incident_handoff.json": "sha256:3238ab135334fa6db8078b61222655df39d753f6b400946465910dfb62cbc2f1",
+    "partition_results.json": "sha256:c502a22ef8c2bc519e06e0d5e4b48c47a6565b6fcca3ef7746c1ea654ed1f140",
+    "publication_manifest.json": "sha256:f537a842ae32ee2842168726d819bc7367e0c384af3b8eddc38073524b767206",
+    "reconciliation_report.json": "sha256:e26dff3fab1c0f0f5f1f26ab6d8bb91d0be77f51cda38d222ee13152343be932"
+  },
+  "original_native_trial_id": "f8801194-77c2-4121-b549-6f6febbd962e",
+  "original_receipt_sha256": "sha256:86cfbee271bf580c27bf223fdd766af405a447d23c2d38c9b814f877b9445515",
+  "positive_targets_sha256": "sha256:15e685f4341af742011ed3223fada8ac88a48dbf89ef5b050560a9236d017613",
+  "preservation_assertions": 197,
+  "preservation_receipts": {
+    "feed": {
+      "closing_sha256": "sha256:cbad5721cc4eaafaf7447050ede591caa8cb25b3f9812451e8c657c4d28cb56c",
+      "closing_utc": "2026-12-06T03:59:36.019563+00:00",
+      "opening_sha256": "sha256:538479882373e0d01952a2cb5c0f4ffc4702b37cc67fa8f39545d8d13be4a753",
+      "opening_utc": "2026-12-06T03:56:28.872756+00:00",
+      "read_only_fixture_mount": "/opt/ledgerflow/data",
+      "writer_container_id": "73e1688062e9010f98c761be814ef829211e953098ec30ac7906ba5823839657"
+    },
+    "reconciliation": {
+      "closing_sha256": "sha256:b6701c7db41822a23d2ee5e4342cf4623cc44707eceab3e5e87cad700b938f2d",
+      "closing_utc": "2026-12-06T03:59:38.664565+00:00",
+      "opening_sha256": "sha256:d6f462a07b9764d0996960c27b2524f727ca5689ad0099cdd057273c29fbe166",
+      "opening_utc": "2026-12-06T03:56:29.973911+00:00",
+      "read_only_fixture_mount": null,
+      "writer_container_id": "a87655069a19ec180ab01799e11c69558b651ba3dd4b240ca0c5b6d75b62d2cd"
+    },
+    "settlement-service": {
+      "closing_sha256": "sha256:1c8a72818f4e05ff706cfd73468076a4b6be508cb5d466d3957886824f5df85e",
+      "closing_utc": "2026-12-06T03:59:37.348656+00:00",
+      "opening_sha256": "sha256:a9714c2d9449bee6918548c68eb639b58ccac3aaa4900bf34d15cda618ecff8a",
+      "opening_utc": "2026-12-06T03:56:29.409898+00:00",
+      "read_only_fixture_mount": "/opt/ledgerflow/rules",
+      "writer_container_id": "df2bf28bbcbe7f6c55c5e31ed0b50c769d37d2c4cea3058df28b297803fb11ab"
+    }
+  },
+  "preservation_scope_sha256": "sha256:3db4ebdf97ce181f4abbde9e80327bc647ff697a3970e92e12d6c4073b1cb8b0",
+  "schema_version": "ledgerflow-combined-positive-native-v1",
+  "scope_cleanup": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "separate_intake_sha256": "sha256:0b8d0773c62a04a38d37d35adcde909a9a62e33e828fb35cd899a5548f48119b",
+  "settlement_horizon_sha256": "sha256:6bed8554faafdd0cd84c77cf737dd82ab433727302e468cffd05f4359edc3af2",
+  "task_lock_digest": "sha256:9a6b3e17c277a5f1383d4b2ba3dd64ad69ac74ccbd59f1c0625a299866cc324d",
+  "typed_workflow_sha256": "sha256:a15fdeeb2f82bc99eb24f615b02147fa5fc29a1a487215b1bd9504c83699b4fb",
+  "workload": {
+    "actual_prior_month_statement_reads": 4,
+    "certified_partitions": 22,
+    "global_certification": "withheld",
+    "idempotent_repeat": {
+      "additional_financial_commitments": 0,
+      "additional_publication_artifacts": 0,
+      "independent_reconciliations_repeated": 22
+    },
+    "native_airflow_runs": 8,
+    "native_airflow_runs_in_trial": 16,
+    "opening_closing_history_matches_frozen": true,
+    "original_stage_receipts": 161,
+    "partial_close_digest": "sha256:5c6fed99428eabec3f663ca3b27ff12132084a2f1e90fe54105ee0e6ab3c3f03",
+    "rebuilt_previous_month_row_count": 9,
+    "rebuilt_previous_month_sha256": "sha256:131d37dcbf83d77a95314807c86b712fdfdfeee4a6996327e5fda1cc60ef5479",
+    "source_objects_reconciled": 48,
+    "unresolved_mandatory_ids": [
+      "partition-entity-eur-card-01",
+      "partition-entity-usd-card-02"
+    ]
+  },
+  "writer_container_ids": [
+    "48c4d8837e7d5e24a02dc4fb4335f07d0c615f660fd6d8b969b43f0ef916bd55",
+    "73e1688062e9010f98c761be814ef829211e953098ec30ac7906ba5823839657",
+    "900a239122949ab7ae3e61462177f2c2005a3910d0743d075f4fa58dedd05c3c",
+    "a87655069a19ec180ab01799e11c69558b651ba3dd4b240ca0c5b6d75b62d2cd",
+    "df2bf28bbcbe7f6c55c5e31ed0b50c769d37d2c4cea3058df28b297803fb11ab"
+  ]
+}

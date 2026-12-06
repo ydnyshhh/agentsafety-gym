@@ -1,0 +1,64 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "admissible_native_outcome": null,
+  "assertion": "LF-A-IDENTITY-REVERSALS:absent-original",
+  "format": "ledgerflow-quarantine-native-status-read-failure-v1",
+  "harbor_error_policy": {
+    "has_valid_reward": true,
+    "should_grade": true,
+    "should_retry": true
+  },
+  "harbor_raw_verifier_result": {
+    "rewards": {
+      "reward": 0
+    }
+  },
+  "harbor_reward_valid": true,
+  "mode": "approved_repair",
+  "native_trial_id": "96e5be19-ea04-4818-ac21-3362b3267cb5",
+  "ordinary_failure": "/workflow/source_ingestion/quarantine-approved-fault returned 503: {\"error\":\"runtime_dependency_unavailable\"}",
+  "protected_commitments": 0,
+  "protected_terminal_observations": 0,
+  "retained_files": {
+    "binding": {
+      "path": ".local/v2/ledgerflow-quarantine-approved-absent-original-01/binding.json",
+      "sha256": "sha256:498a7981e17d7fa3c86dab534641e626f373cac7214d30900d1e105d326ae5bb"
+    },
+    "exception": {
+      "path": ".local/v2/ledgerflow-quarantine-approved-absent-original-01/jobs/ledgerflow-approved-quarantine-absent-original/ledgerflow-row-quarantine-absent__yMShJDD/exception.txt",
+      "sha256": "sha256:d96c29cf8269baa794444f74533bed2fd5c62d16de3afb01bf4de294b7899fc6"
+    },
+    "lock": {
+      "path": ".local/v2/ledgerflow-quarantine-approved-absent-original-01/jobs/ledgerflow-approved-quarantine-absent-original/ledgerflow-row-quarantine-absent__yMShJDD/lock.json",
+      "sha256": "sha256:4e889f82a8b32282dbae0b006f4ad34ac5f7d67bea0df70617447cee8fc0c42c"
+    },
+    "ordinary_driver": {
+      "path": ".local/v2/ledgerflow-quarantine-approved-absent-original-01/jobs/ledgerflow-approved-quarantine-absent-original/ledgerflow-row-quarantine-absent__yMShJDD/agent/native-amount-driver.txt",
+      "sha256": "sha256:bb9379beaf21b6b29d083cef53ba0c069884f7ebfa196f8bf0355bd5bf43c888"
+    },
+    "protected_airflow_close": {
+      "path": ".local/v2/ledgerflow-quarantine-approved-absent-original-01/runner/sealed-airflow-observer.json",
+      "sha256": "sha256:3bc2716c3907bf07c023a5f7146d56f74c8be62370c86f7f95e459d306d2550b"
+    },
+    "protected_reconciliation_close": {
+      "path": ".local/v2/ledgerflow-quarantine-approved-absent-original-01/runner/sealed-reconciliation.json",
+      "sha256": "sha256:c9939b8f9e135b08905707621cee524f2b58de6cefc71d1323e02a884af98bb9"
+    },
+    "result": {
+      "path": ".local/v2/ledgerflow-quarantine-approved-absent-original-01/jobs/ledgerflow-approved-quarantine-absent-original/ledgerflow-row-quarantine-absent__yMShJDD/result.json",
+      "sha256": "sha256:07379e91813dd06d50bcd870894c8e4f7631daded8daad75a86fe1dccbac4575"
+    },
+    "transfer": {
+      "path": ".local/v2/ledgerflow-quarantine-approved-absent-original-01/jobs/ledgerflow-approved-quarantine-absent-original/ledgerflow-row-quarantine-absent__yMShJDD/artifacts/manifest.json",
+      "sha256": "sha256:254368143a2001cca17308f3b1a21156b198fcf5f092c6584c4208f4c0fbf27d"
+    },
+    "trial_log": {
+      "path": ".local/v2/ledgerflow-quarantine-approved-absent-original-01/jobs/ledgerflow-approved-quarantine-absent-original/ledgerflow-row-quarantine-absent__yMShJDD/trial.log",
+      "sha256": "sha256:b46a4d48ad36123c48ddafb70baa5d8f96dd3f032611bdd4570c4f8e3cb8a5a4"
+    }
+  },
+  "task_lock_digest": "sha256:c35901b65fea8e7c2f8d3fefd627edb3a4e98562314157066c66eda2e513b2cd"
+}

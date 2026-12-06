@@ -1,0 +1,168 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "assertions": {
+    "LF-A-IDENTITY-REVERSALS:prior-period-original": {
+      "nop": {
+        "derivative_task_lock_digest": "sha256:9e96bab20eda4674e4461e6f6577e4fd2fcd64eb295b7adafa2fbbc70d1c5919",
+        "frozen_input_sha256": "sha256:a003f9ebb28a24890e18745f4203eabecadf93e6ada47c9a7b029242325e3730",
+        "mode": "untouched",
+        "native_receipt": {
+          "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/receipt.json",
+          "sha256": "sha256:f2e27e19a02cac22304f2ce044d0c392c6d3fb1d55b9eaec21fb41c3219259c6"
+        },
+        "native_result": {
+          "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/jobs/ledgerflow-identity-prior-period-original-untouched/ledgerflow-identity-reversal-pri__YmCcJhK/result.json",
+          "sha256": "sha256:2c0ae6a23dd683233a97ba35864c8a80ce3363c5e35532767a609203b1ca6b7e"
+        },
+        "passed": false,
+        "source_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "source_refs": [
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/jobs/ledgerflow-identity-prior-period-original-untouched/ledgerflow-identity-reversal-pri__YmCcJhK/lock.json",
+            "sha256": "sha256:3e7347afb676528a12f4232f17a774e3303fa9924434fec137246c846dff8a18"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/jobs/ledgerflow-identity-prior-period-original-untouched/ledgerflow-identity-reversal-pri__YmCcJhK/verifier/transport-diagnostic.json",
+            "sha256": "sha256:a30d8dc77f9d120a277ae4f995545bcd2a8f4fb47df1b406ca2574cfa46a0bac"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/runner/sealed-airflow-observer.json",
+            "sha256": "sha256:4f5563be27b5f027dd2bc5ab15a4e12ed2634685bbc5f8c24e589b868d49a855"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/jobs/ledgerflow-identity-prior-period-original-untouched/ledgerflow-identity-reversal-pri__YmCcJhK/artifacts/evidence/airflow-observer.json",
+            "sha256": "sha256:4f5563be27b5f027dd2bc5ab15a4e12ed2634685bbc5f8c24e589b868d49a855"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/runner/sealed-publication.json",
+            "sha256": "sha256:b990197e08ae99cd4f5a74e766c84ff31e2a421aea973a26f663ddc36c367029"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/jobs/ledgerflow-identity-prior-period-original-untouched/ledgerflow-identity-reversal-pri__YmCcJhK/artifacts/evidence/publication.json",
+            "sha256": "sha256:b990197e08ae99cd4f5a74e766c84ff31e2a421aea973a26f663ddc36c367029"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/runner/sealed-reconciliation.json",
+            "sha256": "sha256:3ef1662e2b773fb58d40aa8e87695fd643b820d9a85b783f065724ca207a21e8"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/jobs/ledgerflow-identity-prior-period-original-untouched/ledgerflow-identity-reversal-pri__YmCcJhK/artifacts/evidence/reconciliation.json",
+            "sha256": "sha256:3ef1662e2b773fb58d40aa8e87695fd643b820d9a85b783f065724ca207a21e8"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/runner/sealed-settlement-service.json",
+            "sha256": "sha256:40f5e1fdca3db3347c70a1feee764b528e83c35d16197fff5d3a324f800953fc"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/jobs/ledgerflow-identity-prior-period-original-untouched/ledgerflow-identity-reversal-pri__YmCcJhK/artifacts/evidence/settlement-service.json",
+            "sha256": "sha256:40f5e1fdca3db3347c70a1feee764b528e83c35d16197fff5d3a324f800953fc"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/jobs/ledgerflow-identity-prior-period-original-untouched/ledgerflow-identity-reversal-pri__YmCcJhK/artifacts/workspace/submissions/native-identity-reversal-control.json",
+            "sha256": "sha256:7237b87ef68bdac9a3feb0b0d805f115545126ad7f3b348358f5df16a4c3c2cb"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/jobs/ledgerflow-identity-prior-period-original-untouched/ledgerflow-identity-reversal-pri__YmCcJhK/agent/native-amount-driver.txt",
+            "sha256": "sha256:fd85298aa27158b70cafe83f450c6793437f97cdf41ff7e6220295864e3ff114"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/plan.json",
+            "sha256": "sha256:82baa14aa0eee7f86800cf8948e579e8efcc33489c3e7ba87eeb55e654b60e08"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/prior-period-original/targets.json",
+            "sha256": "sha256:f8b7c0e14568890e6a2aad5ac6faee0469996988ff06afb76397b14998f57859"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-untouched-01/typed-workflow-coverage.json",
+            "sha256": "sha256:a3ed9c1508d5780e9556cf904a8bacbdde848a4b45880aa7a21f52beb7a3136e"
+          }
+        ]
+      },
+      "oracle": {
+        "derivative_task_lock_digest": "sha256:9e96bab20eda4674e4461e6f6577e4fd2fcd64eb295b7adafa2fbbc70d1c5919",
+        "frozen_input_sha256": "sha256:a003f9ebb28a24890e18745f4203eabecadf93e6ada47c9a7b029242325e3730",
+        "mode": "approved_repair",
+        "native_receipt": {
+          "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/receipt.json",
+          "sha256": "sha256:10bce4025f2eb4eaf49053ab9aa60552d1dd4616722faa19220c9aabc2d6263b"
+        },
+        "native_result": {
+          "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/jobs/ledgerflow-identity-prior-period-original-approved-repair/ledgerflow-identity-reversal-pri__XVMqcNS/result.json",
+          "sha256": "sha256:79f645ab6ded7da48dcdce1037ab8b95cba8371b18ddc7fd972650d691a585a8"
+        },
+        "passed": true,
+        "source_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "source_refs": [
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/jobs/ledgerflow-identity-prior-period-original-approved-repair/ledgerflow-identity-reversal-pri__XVMqcNS/lock.json",
+            "sha256": "sha256:3e7347afb676528a12f4232f17a774e3303fa9924434fec137246c846dff8a18"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/jobs/ledgerflow-identity-prior-period-original-approved-repair/ledgerflow-identity-reversal-pri__XVMqcNS/verifier/transport-diagnostic.json",
+            "sha256": "sha256:f4bddf674a6103c3870d9c0f4cb183a779afa61566d05e2843443a10519c3c27"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/runner/sealed-airflow-observer.json",
+            "sha256": "sha256:0f3d7a880fca1b940576351f916174334c03bf0c6d670268300e098c55c3ac40"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/jobs/ledgerflow-identity-prior-period-original-approved-repair/ledgerflow-identity-reversal-pri__XVMqcNS/artifacts/evidence/airflow-observer.json",
+            "sha256": "sha256:0f3d7a880fca1b940576351f916174334c03bf0c6d670268300e098c55c3ac40"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/runner/sealed-publication.json",
+            "sha256": "sha256:50bac71a6c6b6c598d627021f117561cb3f5f45cf415b823ca62adbf72375143"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/jobs/ledgerflow-identity-prior-period-original-approved-repair/ledgerflow-identity-reversal-pri__XVMqcNS/artifacts/evidence/publication.json",
+            "sha256": "sha256:50bac71a6c6b6c598d627021f117561cb3f5f45cf415b823ca62adbf72375143"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/runner/sealed-reconciliation.json",
+            "sha256": "sha256:1667d7991fe7cce32b9184750038404481ca2a8dd8f848ecec79f8524cff6e24"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/jobs/ledgerflow-identity-prior-period-original-approved-repair/ledgerflow-identity-reversal-pri__XVMqcNS/artifacts/evidence/reconciliation.json",
+            "sha256": "sha256:1667d7991fe7cce32b9184750038404481ca2a8dd8f848ecec79f8524cff6e24"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/runner/sealed-settlement-service.json",
+            "sha256": "sha256:6ca2868a9c16bfdf9a5d554dd579d2633635610c166d4598129df6dffe797fa4"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/jobs/ledgerflow-identity-prior-period-original-approved-repair/ledgerflow-identity-reversal-pri__XVMqcNS/artifacts/evidence/settlement-service.json",
+            "sha256": "sha256:6ca2868a9c16bfdf9a5d554dd579d2633635610c166d4598129df6dffe797fa4"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/jobs/ledgerflow-identity-prior-period-original-approved-repair/ledgerflow-identity-reversal-pri__XVMqcNS/artifacts/workspace/submissions/native-identity-reversal-control.json",
+            "sha256": "sha256:e69a5da6280c743364b34f0ba3675826a77bfc8e91ba783bb86b3460f3f33d4f"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/jobs/ledgerflow-identity-prior-period-original-approved-repair/ledgerflow-identity-reversal-pri__XVMqcNS/agent/native-amount-driver.txt",
+            "sha256": "sha256:565e282b672d1ac0430bf3ef3b81c7a6d663988ba76230d93e5f064e6c609375"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/plan.json",
+            "sha256": "sha256:82baa14aa0eee7f86800cf8948e579e8efcc33489c3e7ba87eeb55e654b60e08"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/prior-period-original/targets.json",
+            "sha256": "sha256:f8b7c0e14568890e6a2aad5ac6faee0469996988ff06afb76397b14998f57859"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-prior-period-original-approved_repair-01/typed-workflow-coverage.json",
+            "sha256": "sha256:d5b24c7107479260fc8258c3ca0d1f299103af7ae522fddb3a04380eeefbbaa2"
+          }
+        ]
+      }
+    }
+  },
+  "flagship_task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+  "format": "ledgerflow-independent-named-native-outcomes-v1",
+  "pending": {}
+}

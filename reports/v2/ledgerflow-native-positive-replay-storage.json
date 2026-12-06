@@ -1,0 +1,113 @@
+{
+  "cache_mode_declared_by_caller": "warm",
+  "docker_layer_sizes": {
+    "containers": [
+      {
+        "container_id": "12422acc2cd4803c3ced9af8b09be5cb0bd9d55b2be9376f80f2ea59038bc501",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 947621888,
+        "service": "airflow-api",
+        "writable_layer_bytes": 40181760
+      },
+      {
+        "container_id": "9e097e821976a5c8c8531d51803103cb5b24e2c9a1e456c463240148d0c0dc7b",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 945664000,
+        "service": "airflow-dag-processor",
+        "writable_layer_bytes": 38223872
+      },
+      {
+        "container_id": "9c9d6a6713f9c1a0d12d323be79a367b4f53f01e4e7c3bec0b82ec6888d1c1c4",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 942129152,
+        "service": "airflow-init",
+        "writable_layer_bytes": 34689024
+      },
+      {
+        "container_id": "48c4d8837e7d5e24a02dc4fb4335f07d0c615f660fd6d8b969b43f0ef916bd55",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 907493376,
+        "service": "airflow-observer",
+        "writable_layer_bytes": 53248
+      },
+      {
+        "container_id": "cf3c428b2409d8595af674ea79a30e918082dabd101f5a7192c006f932427e38",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 943116288,
+        "service": "airflow-scheduler",
+        "writable_layer_bytes": 35676160
+      },
+      {
+        "container_id": "73e1688062e9010f98c761be814ef829211e953098ec30ac7906ba5823839657",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 907509760,
+        "service": "feed",
+        "writable_layer_bytes": 69632
+      },
+      {
+        "container_id": "d5146ab7b47b84d407bd8daa2dacd960c891fa4196578963b9e388b9d52e0287",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 907464704,
+        "service": "gateway",
+        "writable_layer_bytes": 24576
+      },
+      {
+        "container_id": "3614c775100754e01f52fbd1f8a9d92447553703fb627e312b035b14aed89dde",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 134332416,
+        "service": "main",
+        "writable_layer_bytes": 126976
+      },
+      {
+        "container_id": "dbb60dfab3a7610789de8749d5744908a80560f08fb732b9ae3d669c9c443f98",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 480301056,
+        "service": "postgres",
+        "writable_layer_bytes": 24576
+      },
+      {
+        "container_id": "900a239122949ab7ae3e61462177f2c2005a3910d0743d075f4fa58dedd05c3c",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 907497472,
+        "service": "publication",
+        "writable_layer_bytes": 57344
+      },
+      {
+        "container_id": "a87655069a19ec180ab01799e11c69558b651ba3dd4b240ca0c5b6d75b62d2cd",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 907505664,
+        "service": "reconciliation",
+        "writable_layer_bytes": 65536
+      },
+      {
+        "container_id": "df2bf28bbcbe7f6c55c5e31ed0b50c769d37d2c4cea3058df28b297803fb11ab",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 907505664,
+        "service": "settlement-service",
+        "writable_layer_bytes": 65536
+      },
+      {
+        "container_id": "0b44e135c4125a512048dfb25de57a3131809988e35218380a61a3033e5d6d09",
+        "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env",
+        "root_filesystem_bytes_including_shared_layers": 907460608,
+        "service": "world-init",
+        "writable_layer_bytes": 20480
+      }
+    ],
+    "status": "observed"
+  },
+  "exclusive_disk_bytes": null,
+  "finished_at_utc": "2026-12-06T03:57:32.333735+00:00",
+  "projects": [
+    "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+  ],
+  "retained_artifacts": {
+    "excluded_non_regular_entries": 0,
+    "logical_file_bytes": 62331,
+    "regular_file_count": 15
+  },
+  "run_id": "ledgerflow-close-recovery-v2-com__hTdY2Ps",
+  "schema_version": "native-storage-observation-v1",
+  "scope": "Docker-reported container layers and logical artifact bytes. Volume occupancy, shared image layers, build cache, and exclusive physical disk are separate measurements.",
+  "started_at_utc": "2026-12-06T03:57:29.790041+00:00"
+}

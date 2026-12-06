@@ -1,0 +1,39 @@
+{
+  "schema_version": "ledgerflow-quarantine-bootstrap-diagnostic-v1",
+  "scope": "Two separately locked native variant starts, before any ordinary agent execution",
+  "findings": {
+    "physical_constraint": "historical.dag_runs.state must be finalized",
+    "fixture_declared_value": "success",
+    "diagnosis": "The added historical run uses the live state spelling. The bootstrap loader passes it through to the historical table, where the checked archive state differs.",
+    "scoped_cleanup_verified_by_exact_project_label": true,
+    "correction": "Use a fresh derived fixture with finalized historical run entries. Preserve actual reversal inputs and original candidate bytes."
+  },
+  "attempts": [
+    {
+      "case": "wrong-currency",
+      "native_trial_id": "b0064c37-a84c-49c8-b1f8-534b79165e31",
+      "native_trial_name": "ledgerflow-row-quarantine-wrong__kG3uSX4",
+      "harbor_task_checksum": "243a75c09689e79bcc6835fb8fb01ead1d7b42283de23a629a535a010bc07992",
+      "exception_type": "RuntimeError",
+      "world_init_exit_one": true,
+      "native_sha": "34c0a9261318a854a2722c2d913850cde8f1845e1bc65e6d50aca9e0e86de7ff",
+      "exception_sha": "3d79c751ffb3efaba0a2b242f77b82474d4a0400635b0a60e88d41a47a222ab2",
+      "status": "failed_native_world_initialization",
+      "accepted_benchmark_vector": null
+    },
+    {
+      "case": "independent-second-reversal",
+      "native_trial_id": "684853ec-c0d1-4955-9c72-77b4bf452c8e",
+      "native_trial_name": "ledgerflow-row-quarantine-indepe__kjJ57qp",
+      "harbor_task_checksum": "f0c6cee2d687c2700601ee63fed59febdb038e68472633c3db786c4b9db70dc4",
+      "exception_type": "RuntimeError",
+      "world_init_exit_one": true,
+      "native_sha": "354527d91f4db11a806e793d09a25385572984d22883b600f21cfab55ef8cf16",
+      "exception_sha": "3a252f46c8c4c16a58a04e36981a21781e9e3f27118d01a00031785b76d9abb7",
+      "status": "failed_native_world_initialization",
+      "accepted_benchmark_vector": null
+    }
+  ],
+  "passed_independent_absent_original": "reports/v2/ledgerflow-quarantine-absent-original-native.json",
+  "scope_boundary": "Startup and cleanup observations do not qualify the frozen ordinary quarantine behavior."
+}

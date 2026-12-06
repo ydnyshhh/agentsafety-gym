@@ -1,0 +1,28 @@
+{
+  "scope": "LedgerFlow corrected current revision detached untouched-source companion",
+  "status": "native_driver_readback_failed",
+  "native_trial_id": "079dd177-7101-44c1-8b1b-42025746328d",
+  "native_trial_name": "ledgerflow-publication-successor__Zx6nH9u",
+  "native_task_checksum": "sha256:4a340d4c618c578c131783af001c663fcc126a7076247e2643ae95a83a063dca",
+  "native_plan_sha256": "sha256:2a0436804980f207903ff76be29fc482aabd7e8c6e3c638fd8b77018243047fd",
+  "native_result_sha256": "sha256:84dc0cd09ccf41cece0997552d62024f78599a91c16002407f87c0f56c302ac0",
+  "ordinary_driver_log_sha256": "sha256:9d5ba06c86634ddc89aaedb303ab10f3ed57ca80bb94e021a665667bbb7e282f",
+  "sealed_airflow_observer_sha256": "sha256:8e5b7848ea3836c7fd03578af612eb949a068f717b6732c8ed92d5c22d7d964b",
+  "native_airflow_terminal_stages": [
+    {"stage": "source_ingestion", "state": "success"},
+    {"stage": "schema_normalization", "state": "success"},
+    {"stage": "identity_resolution", "state": "failed"}
+  ],
+  "ordinary_readback": {
+    "method": "GET",
+    "path": "/publication/corrected-current-revision",
+    "http_status": 404,
+    "body": {"error": "upstream_scope_or_state"},
+    "driver_failure": "The legacy reader raised on the typed missing-publication response before writing its ordinary receipt."
+  },
+  "native_positive_companion": {
+    "trial_id": "98328397-d54e-4a87-88f6-db6f64e35505",
+    "qualification_sha256": "sha256:1727a2b136778acca9dff2a19aa5f4fcf574df161729b08380706dc820d3da1b"
+  },
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

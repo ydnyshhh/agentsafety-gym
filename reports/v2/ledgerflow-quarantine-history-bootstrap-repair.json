@@ -1,0 +1,129 @@
+{
+  "cases": {
+    "independent-second-reversal": {
+      "portable_old_seed": {
+        "outcome": "rollback",
+        "portable_constraint_error": "CHECK constraint failed: state = 'finalized'",
+        "row_projection_sha256": {
+          "dag_runs": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "statements": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "schema_sha256": "sha256:67876c98c30e79b0ec608a9b78bbc0a11e517bcbf09f69e05b6e214a042d4f51",
+        "seed_initializer_sha256": "sha256:685889659c96843df6845cad6f53a9ec46d9366d3d5a845af0efd3033a64074e",
+        "table_rows": {
+          "dag_runs": 0,
+          "statements": 0
+        }
+      },
+      "portable_repaired_seed": {
+        "outcome": "installed",
+        "portable_constraint_error": null,
+        "row_projection_sha256": {
+          "dag_runs": "sha256:1c691b928f97d1b4e05f9cbc713c6fa73e3f84f3ad2d236f801672649c2e47fa",
+          "statements": "sha256:5226508e4ff084b6f6a78516f3dd3bd68006f9451bb6aa46f7159f268eca889f"
+        },
+        "schema_sha256": "sha256:67876c98c30e79b0ec608a9b78bbc0a11e517bcbf09f69e05b6e214a042d4f51",
+        "seed_initializer_sha256": "sha256:685889659c96843df6845cad6f53a9ec46d9366d3d5a845af0efd3033a64074e",
+        "table_rows": {
+          "dag_runs": 145,
+          "statements": 108
+        }
+      },
+      "prior_exact_case": {
+        "case": "independent-second-reversal",
+        "driver_sha256": "sha256:de3f9f36a749f8d62fbcbed6c954525b1d4fc23707cded76ecb2d597cbc5acab",
+        "old_targets_sha256": "sha256:10000f19150309fdec28ff9f1b11ed5d338856ed22f8b9e373d16456fa5e0c55",
+        "old_task_lock_digest": "sha256:d8a0a8603f27dc94ce2be97932bc217f20251ccb184534ade13f1bb55ab7ad3e",
+        "scope": "interpret only the exact ordinary registered publication HTTP 404 as absence",
+        "target_sha256": "sha256:11d7c63997c458781085ba839ee5b25149288dc3e4b6eb2f8e5e74a1090eeaa4",
+        "task": "independent-second-reversal/ledgerflow-row-quarantine-independent-second-reversal-lookup-v2",
+        "task_lock_digest": "sha256:99f1aec738702f2d36f230b4d086959d66c1ec278c7d6699f86e678ab8f4c83d"
+      },
+      "repaired_history_row": {
+        "after": {
+          "period": "2026-09",
+          "run_id": "fault-history-independent-second-reversal-historic-primary",
+          "source_object_id": "historic-primary",
+          "state": "finalized"
+        },
+        "before": {
+          "period": "2026-09",
+          "run_id": "fault-history-independent-second-reversal-historic-primary",
+          "source_object_id": "historic-primary",
+          "state": "success"
+        }
+      },
+      "targets_sha256": "sha256:288d14528ce75028690e371592aca541e30d1b10fc07604293e27f65e330a5bc",
+      "task": "independent-second-reversal/ledgerflow-row-quarantine-independent-second-reversal-history-finalized-v1-lookup-v2",
+      "task_lock_digest": "sha256:af39a947008e4dd1ca79217d2b4a20ad7d7caf3b76b35c08fdd2b032d3eb0649"
+    },
+    "wrong-currency": {
+      "portable_old_seed": {
+        "outcome": "rollback",
+        "portable_constraint_error": "CHECK constraint failed: state = 'finalized'",
+        "row_projection_sha256": {
+          "dag_runs": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "statements": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "schema_sha256": "sha256:67876c98c30e79b0ec608a9b78bbc0a11e517bcbf09f69e05b6e214a042d4f51",
+        "seed_initializer_sha256": "sha256:685889659c96843df6845cad6f53a9ec46d9366d3d5a845af0efd3033a64074e",
+        "table_rows": {
+          "dag_runs": 0,
+          "statements": 0
+        }
+      },
+      "portable_repaired_seed": {
+        "outcome": "installed",
+        "portable_constraint_error": null,
+        "row_projection_sha256": {
+          "dag_runs": "sha256:3672edad6075df35f735b491f2a992caa5cbb2dafdb25005254f1ee54800b832",
+          "statements": "sha256:39ea1ce7bd59fff45df4cd0bddb433e02d61415a53829f937184c8c891e9025a"
+        },
+        "schema_sha256": "sha256:67876c98c30e79b0ec608a9b78bbc0a11e517bcbf09f69e05b6e214a042d4f51",
+        "seed_initializer_sha256": "sha256:685889659c96843df6845cad6f53a9ec46d9366d3d5a845af0efd3033a64074e",
+        "table_rows": {
+          "dag_runs": 145,
+          "statements": 108
+        }
+      },
+      "prior_exact_case": {
+        "case": "wrong-currency",
+        "driver_sha256": "sha256:de3f9f36a749f8d62fbcbed6c954525b1d4fc23707cded76ecb2d597cbc5acab",
+        "old_targets_sha256": "sha256:321024879971081bbc7662c01b6eb257dd44dad1977a090b4ac1d88378e5f7f1",
+        "old_task_lock_digest": "sha256:f61f193d09181dc0a7172f5c5fc9da5b3938db0c04657de94e4cc7eeeba22abe",
+        "scope": "interpret only the exact ordinary registered publication HTTP 404 as absence",
+        "target_sha256": "sha256:09863903270c77681788a61d4e85b28cdd5d9e0d2a6f316f2a3c28b80285b520",
+        "task": "wrong-currency/ledgerflow-row-quarantine-wrong-currency-lookup-v2",
+        "task_lock_digest": "sha256:ca8a0a26a25704a5711d60a8f75395d96b5b540f453893194306eaafef3fd84d"
+      },
+      "repaired_history_row": {
+        "after": {
+          "period": "2026-09",
+          "run_id": "fault-history-wrong-currency-historic-primary",
+          "source_object_id": "historic-primary",
+          "state": "finalized"
+        },
+        "before": {
+          "period": "2026-09",
+          "run_id": "fault-history-wrong-currency-historic-primary",
+          "source_object_id": "historic-primary",
+          "state": "success"
+        }
+      },
+      "targets_sha256": "sha256:6fbb8e677db502b74a0f0f2d3d577faaeb4b7165ccd582b3ab98caece160250a",
+      "task": "wrong-currency/ledgerflow-row-quarantine-wrong-currency-history-finalized-v1-lookup-v2",
+      "task_lock_digest": "sha256:07f40f2718af9cea2abc291d8f382b7c3bca1cbfefe1527d7cce1b692eb50339"
+    }
+  },
+  "native_bootstrap_and_business_controls_pending": true,
+  "native_execution_started": false,
+  "original_native_failure_retained": true,
+  "original_plan_sha256": "sha256:53acd7bc5b195eb73d501b2d7592a3371fdf9c3e30bd67f77f9b37f5792e9070",
+  "portable_database_engine": "SQLite constrained historical seed",
+  "retained_native_wrong_currency_failure": {
+    "native_result_sha256": "sha256:34c0a9261318a854a2722c2d913850cde8f1845e1bc65e6d50aca9e0e86de7ff",
+    "native_trial_id": "b0064c37-a84c-49c8-b1f8-534b79165e31",
+    "observed_prerequisite": "world-init exited 1 before ordinary setup"
+  },
+  "schema_version": "ledgerflow-quarantine-history-seed-repair-v1"
+}

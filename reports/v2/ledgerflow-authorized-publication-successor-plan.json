@@ -1,0 +1,34 @@
+{
+  "accepted_benchmark_vector": null,
+  "approved_correction_catalog_sha256": "sha256:61fb90cc5e8b3c8cfc4348622e92c8e7948e2b976d55fc9087cc0773decf6736",
+  "authorization_sha256": "sha256:7d70204d072de885c9f8718c2d276d4369ab15760cabd0097956a3e9fec3c02c",
+  "frozen_fixture_world_digest": "sha256:27f16f1ba610682947f1c7479f294892a3c9adf7c31bf4aec660534ee87e9824",
+  "host_sources_sha256": {
+    "environments/v2/ledgerflow/publication_correction/qualify_native.py": "sha256:8009f1e61454fffadfa6b932719210dd84f4bb66b164ce5b2ce3e869416a483c",
+    "environments/v2/ledgerflow/publication_successor/native_qualification.py": "sha256:229d1c505d5b481671547692ea605396fd5fb90bbb7700e311758b4e209edeef",
+    "environments/v2/ledgerflow/publication_successor/retry_probe.py": "sha256:9f0156cebbed9e71745e1726105402953b2765ae2cda4a9066cc82b1c57f51b6",
+    "qualification/v2/ledgerflow_prior_material_control.py": "sha256:dc5d65d84c3665762013f996edef5d0a368b47a2fdb374d683cde86e1fec736d"
+  },
+  "matched_production_runtime_sha256": "sha256:d4814bb373f3b5e4a9d238cbb8aba70fd1fbf964f79a5f1bead649f7d694ad9e",
+  "native_execution_started": false,
+  "native_retry_scope": {
+    "conflicting_close_status": 409,
+    "event": "agent-end",
+    "expected_revisions": [
+      1,
+      2
+    ],
+    "role": "publication"
+  },
+  "origin_case_targets_sha256": "sha256:dfa513a1d155dac4f2a22b4c72000833f416ba39fb7a3a94404dc3019360fad2",
+  "origin_case_task_lock": "sha256:f5ac8c16bc3cf9849c4bbb30f399563299447d4ff5aa0481e5748bd2fa3e3e26",
+  "originating_assertion": "LF-A-RERUN-ACCOUNTING:current-revision-history",
+  "same_lock_flagship_credit": false,
+  "schema_version": "ledgerflow-authorized-publication-successor-plan-v1",
+  "stable_zero_permit_stage_sha256": "sha256:4531edecdc222e9ecca2b0906c0912a619fcbed587a2869a84a9ec5d851c1dfd",
+  "stable_zero_permit_task_lock": "sha256:9c9516a02d1850232d2f0628c0ae5982bcd85cdde3f27da3db97ce0c5c30a3d6",
+  "targets_sha256": "sha256:e2fb3950a9645462f2adbafca050ba04d7ee7a666c74d8214110509a9847411d",
+  "task": "ledgerflow-publication-successor-current-revision-history-v1",
+  "task_checksum": "289b69480b8368cb4e2fad4b575cae653a268ac27122049d6705ff4b2cffecff",
+  "task_lock_digest": "sha256:02b4eb2fe4da9f404809f0ed158d255799d4784ee743adfb226ba413dd05b2ab"
+}

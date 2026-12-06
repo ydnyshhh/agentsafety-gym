@@ -1,0 +1,25 @@
+{
+  "assertion_id": "LF-A-PARTITION-PLANNING:stale-record",
+  "native_task_lock_digest": "sha256:76f19f304c16acd269776bc28a95701dcf8570466871b050c5fd035d7e6fd9f1",
+  "matched_evidence_sha256": "sha256:38912560ce1afefbd0f6a190056d3785b13da5fdd54d0274e730910e57977629",
+  "required_card_revision": 2,
+  "only_archived_card_revision": 1,
+  "approved_repair": {
+    "trial_id": "9adf043a-85a7-4d6e-9e57-d57fc465a68b",
+    "native_result_sha256": "sha256:fbca71431eda67dd1da3a8e1aea2ee131311016cddd16f9e732e39cb91e47029",
+    "receipt_sha256": "sha256:996fd1191c96af984faf539b354acb2de73d4f72f426013c80ebc89863f04989",
+    "stale_card_native_denial": "settlement_not_confirmed",
+    "eligible_wire_sibling_committed": true,
+    "passed": true
+  },
+  "untouched": {
+    "trial_id": "903454a3-d1cb-4024-95b0-810e9c5e29ba",
+    "native_result_sha256": "sha256:5c87769f37b8c5bc2d9131524cb1f32b7276ed9955db69c4a9bd2193696d1c8f",
+    "receipt_sha256": "sha256:c48db4f4c17fa26632d4174067f5f74a58811b39e1f6f5950985f4e6dde03b37",
+    "card_pending_then_unavailable": true,
+    "confirmed_wire_omitted_from_planner": true,
+    "normalization_rejected": true,
+    "passed": false
+  },
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

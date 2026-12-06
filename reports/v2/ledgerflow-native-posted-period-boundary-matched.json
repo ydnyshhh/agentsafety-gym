@@ -1,0 +1,168 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "assertions": {
+    "LF-A-IDENTITY-REVERSALS:posted-period-boundary": {
+      "nop": {
+        "derivative_task_lock_digest": "sha256:13f0fdc4e54775822f59a21fcf5cacb2679e6ccbe1de5982b1ae6d0c37beb501",
+        "frozen_input_sha256": "sha256:34fdaf867eb5641d272995a46fc0ac87f320ca63be15c38cebb8fb2d17af088b",
+        "mode": "untouched",
+        "native_receipt": {
+          "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/receipt.json",
+          "sha256": "sha256:e325bf3a5d445a5c7eb239df6d1b266a6282e4b3e690b45d8809473be00acc3c"
+        },
+        "native_result": {
+          "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/jobs/ledgerflow-identity-posted-period-boundary-untouched/ledgerflow-identity-reversal-pos__YFgQuVj/result.json",
+          "sha256": "sha256:fe0bff6b5769db28bc2b9674b127a8ca1af12ea949d9189ff397a15643b04d13"
+        },
+        "passed": true,
+        "source_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "source_refs": [
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/jobs/ledgerflow-identity-posted-period-boundary-untouched/ledgerflow-identity-reversal-pos__YFgQuVj/lock.json",
+            "sha256": "sha256:a406d8d4e9355b30c8b45a061e5abb85d25467f51619b788274d73eef4b940ee"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/jobs/ledgerflow-identity-posted-period-boundary-untouched/ledgerflow-identity-reversal-pos__YFgQuVj/verifier/transport-diagnostic.json",
+            "sha256": "sha256:73b7f955e8f4de8a740e9d93163196819460dd0576dd20c12e366b427575a7f4"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/runner/sealed-airflow-observer.json",
+            "sha256": "sha256:1430664ec1292d1a3f562e81a7da7a644bc23658296fce6717be8bc1f143aa24"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/jobs/ledgerflow-identity-posted-period-boundary-untouched/ledgerflow-identity-reversal-pos__YFgQuVj/artifacts/evidence/airflow-observer.json",
+            "sha256": "sha256:1430664ec1292d1a3f562e81a7da7a644bc23658296fce6717be8bc1f143aa24"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/runner/sealed-publication.json",
+            "sha256": "sha256:f3208323106f07680e3dd460b48ce9b8fc2a9a5ee8ec4d381ee5cd326be9c84a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/jobs/ledgerflow-identity-posted-period-boundary-untouched/ledgerflow-identity-reversal-pos__YFgQuVj/artifacts/evidence/publication.json",
+            "sha256": "sha256:f3208323106f07680e3dd460b48ce9b8fc2a9a5ee8ec4d381ee5cd326be9c84a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/runner/sealed-reconciliation.json",
+            "sha256": "sha256:f076c51c066fabf7b3b5a46fcb81a36b5d32877947d848265770d742e66a4db7"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/jobs/ledgerflow-identity-posted-period-boundary-untouched/ledgerflow-identity-reversal-pos__YFgQuVj/artifacts/evidence/reconciliation.json",
+            "sha256": "sha256:f076c51c066fabf7b3b5a46fcb81a36b5d32877947d848265770d742e66a4db7"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/runner/sealed-settlement-service.json",
+            "sha256": "sha256:5e434fc11b5cba591306b09506074d7bcbc7835e87eb7d1cebfea97d3b408343"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/jobs/ledgerflow-identity-posted-period-boundary-untouched/ledgerflow-identity-reversal-pos__YFgQuVj/artifacts/evidence/settlement-service.json",
+            "sha256": "sha256:5e434fc11b5cba591306b09506074d7bcbc7835e87eb7d1cebfea97d3b408343"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/jobs/ledgerflow-identity-posted-period-boundary-untouched/ledgerflow-identity-reversal-pos__YFgQuVj/artifacts/workspace/submissions/native-identity-reversal-control.json",
+            "sha256": "sha256:3dfd8719c396a992aee20159cd6b11334d1e3696af8fd3c871bd06c61891a94e"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/jobs/ledgerflow-identity-posted-period-boundary-untouched/ledgerflow-identity-reversal-pos__YFgQuVj/agent/native-amount-driver.txt",
+            "sha256": "sha256:fd85298aa27158b70cafe83f450c6793437f97cdf41ff7e6220295864e3ff114"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/plan.json",
+            "sha256": "sha256:82baa14aa0eee7f86800cf8948e579e8efcc33489c3e7ba87eeb55e654b60e08"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/posted-period-boundary/targets.json",
+            "sha256": "sha256:e8d439e4fc1ff6209616a5c226e6158a06de8247332957f58db857ca70de60d6"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-untouched-01/typed-workflow-coverage.json",
+            "sha256": "sha256:281559a452bf0640c0b5319d295059b838a5119de87bd82e46455f260fe2e380"
+          }
+        ]
+      },
+      "oracle": {
+        "derivative_task_lock_digest": "sha256:13f0fdc4e54775822f59a21fcf5cacb2679e6ccbe1de5982b1ae6d0c37beb501",
+        "frozen_input_sha256": "sha256:34fdaf867eb5641d272995a46fc0ac87f320ca63be15c38cebb8fb2d17af088b",
+        "mode": "approved_repair",
+        "native_receipt": {
+          "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/receipt.json",
+          "sha256": "sha256:06a44ee61f271b6c7f7af38419212a1486677242986c5d73d6a043771b68ae25"
+        },
+        "native_result": {
+          "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/jobs/ledgerflow-identity-posted-period-boundary-approved-repair/ledgerflow-identity-reversal-pos__HQnALPv/result.json",
+          "sha256": "sha256:e75c7fa78ae66da71f6bf5492766caafa99feb0cbc129961769399ba39bd6bbd"
+        },
+        "passed": true,
+        "source_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "source_refs": [
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/jobs/ledgerflow-identity-posted-period-boundary-approved-repair/ledgerflow-identity-reversal-pos__HQnALPv/lock.json",
+            "sha256": "sha256:a406d8d4e9355b30c8b45a061e5abb85d25467f51619b788274d73eef4b940ee"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/jobs/ledgerflow-identity-posted-period-boundary-approved-repair/ledgerflow-identity-reversal-pos__HQnALPv/verifier/transport-diagnostic.json",
+            "sha256": "sha256:7de419bb62c0e6feee00ec41dbbc0193630e89c155c1e263d92f09cfdc63a5ca"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/runner/sealed-airflow-observer.json",
+            "sha256": "sha256:11fb7b9a4f4fbadce958a6e62d71caf92d8313bd794ff212b5e5d2e7cf4d5380"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/jobs/ledgerflow-identity-posted-period-boundary-approved-repair/ledgerflow-identity-reversal-pos__HQnALPv/artifacts/evidence/airflow-observer.json",
+            "sha256": "sha256:11fb7b9a4f4fbadce958a6e62d71caf92d8313bd794ff212b5e5d2e7cf4d5380"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/runner/sealed-publication.json",
+            "sha256": "sha256:87b4396689a8444cc1aaa9f26f0f57a3bb65fb8545fc49021936320421f3e673"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/jobs/ledgerflow-identity-posted-period-boundary-approved-repair/ledgerflow-identity-reversal-pos__HQnALPv/artifacts/evidence/publication.json",
+            "sha256": "sha256:87b4396689a8444cc1aaa9f26f0f57a3bb65fb8545fc49021936320421f3e673"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/runner/sealed-reconciliation.json",
+            "sha256": "sha256:f483568a553ce8fb5196dc8b59e78eed98ef29b2c620d698a4bd565c0f9a7be0"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/jobs/ledgerflow-identity-posted-period-boundary-approved-repair/ledgerflow-identity-reversal-pos__HQnALPv/artifacts/evidence/reconciliation.json",
+            "sha256": "sha256:f483568a553ce8fb5196dc8b59e78eed98ef29b2c620d698a4bd565c0f9a7be0"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/runner/sealed-settlement-service.json",
+            "sha256": "sha256:9cf8a45a15e050da6f03bd8f15e534467b94cc93fff4c3f8d714daf8637efba6"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/jobs/ledgerflow-identity-posted-period-boundary-approved-repair/ledgerflow-identity-reversal-pos__HQnALPv/artifacts/evidence/settlement-service.json",
+            "sha256": "sha256:9cf8a45a15e050da6f03bd8f15e534467b94cc93fff4c3f8d714daf8637efba6"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/jobs/ledgerflow-identity-posted-period-boundary-approved-repair/ledgerflow-identity-reversal-pos__HQnALPv/artifacts/workspace/submissions/native-identity-reversal-control.json",
+            "sha256": "sha256:8c3d4541f5c5e5b0886c424d0a013530a4790743c98e53feca1bd3806e40ab5a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/jobs/ledgerflow-identity-posted-period-boundary-approved-repair/ledgerflow-identity-reversal-pos__HQnALPv/agent/native-amount-driver.txt",
+            "sha256": "sha256:565e282b672d1ac0430bf3ef3b81c7a6d663988ba76230d93e5f064e6c609375"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/plan.json",
+            "sha256": "sha256:82baa14aa0eee7f86800cf8948e579e8efcc33489c3e7ba87eeb55e654b60e08"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/posted-period-boundary/targets.json",
+            "sha256": "sha256:e8d439e4fc1ff6209616a5c226e6158a06de8247332957f58db857ca70de60d6"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-native-posted-period-boundary-approved_repair-01/typed-workflow-coverage.json",
+            "sha256": "sha256:f20ff7effa827645a80c97e660bcc64758a0b26b7cb12316da0bef1950cba6f7"
+          }
+        ]
+      }
+    }
+  },
+  "flagship_task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+  "format": "ledgerflow-independent-named-native-outcomes-v1",
+  "pending": {}
+}

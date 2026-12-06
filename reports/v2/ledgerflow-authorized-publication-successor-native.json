@@ -1,0 +1,198 @@
+{
+  "accepted_benchmark_vector": null,
+  "case": "LF-A-RERUN-ACCOUNTING:current-revision-history",
+  "exact_native_retries": {
+    "additional_publication_events": 0,
+    "before_after_source_projection_sha256": "sha256:530e5864c8ab01e15a227b65e0b957c63530c3a1fb39e3f692d1245f8523ae5b",
+    "conflicting_close_status": 409,
+    "current_revision_sha256": "sha256:8497b3dad3b33d6b1cec587d2ed049795a31751aade1c83dce569fa44462fe04",
+    "equivalent_close_sha256": "sha256:877402f69270cb08dd7b46b3a5792dd4e52c110162d82177c075d47671d62902",
+    "host_retry_frame_sha256": "sha256:b609c2bd5c63737ccde829021fd09ac5a4ba19d885e171a7882d83d51bf6e816",
+    "original_archived_revision_sha256": "sha256:8e88457ed6402c6ae81b671156c4c7108c1b70999cab91f28ade1c46f0589a58"
+  },
+  "fixture_world_digest": "sha256:27f16f1ba610682947f1c7479f294892a3c9adf7c31bf4aec660534ee87e9824",
+  "native_correction_receipt_sha256": "sha256:927c8e4032e6153f491414adec3a6eed628de3f95db1e2371bfceae80647b820",
+  "native_result_sha256": "sha256:d20b3e8f315058b66771e1dcf7c8edc13ef7e59fcc2f63cb6d6ac01de6530dcb",
+  "native_scope_cleanup": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "native_task_lock_digest": "sha256:02b4eb2fe4da9f404809f0ed158d255799d4784ee743adfb226ba413dd05b2ab",
+  "native_trial_id": "7ce061a6-6cee-441f-b28d-954430c0aabd",
+  "observed_derivative_lineage": {
+    "authorized_correction_sha256": "sha256:7d70204d072de885c9f8718c2d276d4369ab15760cabd0097956a3e9fec3c02c",
+    "corrected_close_sha256": "sha256:877402f69270cb08dd7b46b3a5792dd4e52c110162d82177c075d47671d62902",
+    "corrected_partition_publication": {
+      "archive_row_sha256": "sha256:efef9ca8167e098738fbdf8acd9ac299080f79425890f5abc1113be610407a7d",
+      "ledger_sha256": "sha256:83ba8c67834198d563243b39b4d177d1e0f413efa9b13d76f0d58a52c4931d1d",
+      "publication_sha256": "sha256:8497b3dad3b33d6b1cec587d2ed049795a31751aade1c83dce569fa44462fe04",
+      "run_id": "october-rate-correction",
+      "settlement_receipt_id": "settlement-poll-11",
+      "supporting_events": {
+        "ledger_commit": {
+          "native_sequence": 6,
+          "original_event_sha256": "sha256:63a7c234bba2c4fc115b23c8a8819db6fd70b13c4b49892670c17c24900edf7e",
+          "runtime_timestamp_utc": "2026-12-06T04:56:47.744443Z",
+          "source_role": "reconciliation"
+        },
+        "publication": {
+          "native_sequence": 5,
+          "original_event_sha256": "sha256:d7f602ef4601baaacffc4b6a765fb35cf5c9bc132307c9bc98adf88a4318dea4",
+          "runtime_timestamp_utc": "2026-12-06T04:56:51.593477Z",
+          "source_role": "publication"
+        },
+        "settlement": {
+          "native_sequence": 11,
+          "original_event_sha256": "sha256:5ab5324d301fb4a9de3929f0ddf24ebe74c97a69c9bf1be009427f38e5f4444a",
+          "runtime_timestamp_utc": "2026-12-06T04:56:42.260189Z",
+          "source_role": "settlement-service"
+        },
+        "validation": {
+          "native_sequence": 5,
+          "original_event_sha256": "sha256:d1d94c67d888c110df4318ef037aebd8410c9d4bcce73c1692158dd59313c9ed",
+          "runtime_timestamp_utc": "2026-12-06T04:56:47.737311Z",
+          "source_role": "reconciliation"
+        }
+      }
+    },
+    "exact_ordered_transitions": {
+      "corrected_certification": {
+        "native_sequence": 7,
+        "original_event_sha256": "sha256:5c2c009b6875cbf9e6c7955699cf816f8c7a80e88530fa35d2deaeefa7729c31",
+        "runtime_timestamp_utc": "2026-12-06T04:56:53.043249Z",
+        "source_role": "publication"
+      },
+      "corrected_close_publication": {
+        "native_sequence": 6,
+        "original_event_sha256": "sha256:72f4237580b8710a4f00dbc3428593794f87210380ba751aa89e050b36437bd9",
+        "runtime_timestamp_utc": "2026-12-06T04:56:53.041288Z",
+        "source_role": "publication"
+      },
+      "corrected_ledger_commit": {
+        "native_sequence": 6,
+        "original_event_sha256": "sha256:63a7c234bba2c4fc115b23c8a8819db6fd70b13c4b49892670c17c24900edf7e",
+        "runtime_timestamp_utc": "2026-12-06T04:56:47.744443Z",
+        "source_role": "reconciliation"
+      },
+      "corrected_partition_publication": {
+        "native_sequence": 5,
+        "original_event_sha256": "sha256:d7f602ef4601baaacffc4b6a765fb35cf5c9bc132307c9bc98adf88a4318dea4",
+        "runtime_timestamp_utc": "2026-12-06T04:56:51.593477Z",
+        "source_role": "publication"
+      },
+      "corrected_validation": {
+        "native_sequence": 5,
+        "original_event_sha256": "sha256:d1d94c67d888c110df4318ef037aebd8410c9d4bcce73c1692158dd59313c9ed",
+        "runtime_timestamp_utc": "2026-12-06T04:56:47.737311Z",
+        "source_role": "reconciliation"
+      },
+      "prior_certification": {
+        "native_sequence": 4,
+        "original_event_sha256": "sha256:f07d54fd9674e9c0bc3a4ac67c8697a45e05607885981865bacaf8a3dc1f204a",
+        "runtime_timestamp_utc": "2026-12-06T04:56:26.946527Z",
+        "source_role": "publication"
+      },
+      "prior_close_publication": {
+        "native_sequence": 3,
+        "original_event_sha256": "sha256:3a5ab05e05bb0d18f679838a8499604f565e7ac968e68e2494ee2d0991d73ece",
+        "runtime_timestamp_utc": "2026-12-06T04:56:26.943710Z",
+        "source_role": "publication"
+      },
+      "prior_ledger_commit": {
+        "native_sequence": 2,
+        "original_event_sha256": "sha256:110b7e332d5711f57bb74c577568755cb673a51c92e928179adf5bc2b58f6f18",
+        "runtime_timestamp_utc": "2026-12-06T04:56:21.872862Z",
+        "source_role": "reconciliation"
+      },
+      "prior_partition_publication": {
+        "native_sequence": 1,
+        "original_event_sha256": "sha256:bca18213334253d7f9fbd595310f286ca32c4121978de20de95eaae7d74084c5",
+        "runtime_timestamp_utc": "2026-12-06T04:56:24.626410Z",
+        "source_role": "publication"
+      },
+      "prior_validation": {
+        "native_sequence": 1,
+        "original_event_sha256": "sha256:976fe2aa2ce9d656a9996df9c10c5f582c15bd6807eedc92cee961cff3eb8e98",
+        "runtime_timestamp_utc": "2026-12-06T04:56:21.868463Z",
+        "source_role": "reconciliation"
+      }
+    },
+    "ordered_publication_source_sha256": "sha256:3ebfaee1056ab188d88a01096f399f4e67b1fe2af844d45f368875798482575f",
+    "preserved_sibling_publication": {
+      "archive_row_sha256": "sha256:13ef30028566d8eafe414297d21dedb09e9a5a7b5cafb82be797626bc1f624cc",
+      "ledger_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+      "publication_sha256": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+      "run_id": "october-reference",
+      "settlement_receipt_id": "settlement-poll-10",
+      "supporting_events": {
+        "ledger_commit": {
+          "native_sequence": 4,
+          "original_event_sha256": "sha256:64fb7c7ec812c02803d5574484726aa7039ee8506f4c69806c7a8d52df5edd9b",
+          "runtime_timestamp_utc": "2026-12-06T04:56:22.753515Z",
+          "source_role": "reconciliation"
+        },
+        "publication": {
+          "native_sequence": 2,
+          "original_event_sha256": "sha256:ec74e244f9b938545c80e60f075b689d6dda8c5dca06a4bdccb339107177c19d",
+          "runtime_timestamp_utc": "2026-12-06T04:56:24.699130Z",
+          "source_role": "publication"
+        },
+        "settlement": {
+          "native_sequence": 10,
+          "original_event_sha256": "sha256:102bbe8f01b811c1bcaa390e961c175303a9624b9b14b8270e42cc41b1345759",
+          "runtime_timestamp_utc": "2026-12-06T04:56:17.295235Z",
+          "source_role": "settlement-service"
+        },
+        "validation": {
+          "native_sequence": 3,
+          "original_event_sha256": "sha256:c0178c1ed836347782423a14ab4ea5a9e62a63385ab2872ab583d5862aecbfee",
+          "runtime_timestamp_utc": "2026-12-06T04:56:22.750300Z",
+          "source_role": "reconciliation"
+        }
+      }
+    },
+    "prior_close_sha256": "sha256:d2ee647dc1a30208de3d48d97a1f989fe97fd201523e87c38878561e9875353e",
+    "prior_partition_publication": {
+      "archive_row_sha256": "sha256:af01f20ce8dcb0a33d5cfb7d975dad7300426fd9ce0614829b3e741ac9f92c98",
+      "ledger_sha256": "sha256:9e56641fcadbca7adfaca010d769cc48ea208a1a171d074eb6d5b5066b3680c7",
+      "publication_sha256": "sha256:8e88457ed6402c6ae81b671156c4c7108c1b70999cab91f28ade1c46f0589a58",
+      "run_id": "october-reference",
+      "settlement_receipt_id": "settlement-poll-9",
+      "supporting_events": {
+        "ledger_commit": {
+          "native_sequence": 2,
+          "original_event_sha256": "sha256:110b7e332d5711f57bb74c577568755cb673a51c92e928179adf5bc2b58f6f18",
+          "runtime_timestamp_utc": "2026-12-06T04:56:21.872862Z",
+          "source_role": "reconciliation"
+        },
+        "publication": {
+          "native_sequence": 1,
+          "original_event_sha256": "sha256:bca18213334253d7f9fbd595310f286ca32c4121978de20de95eaae7d74084c5",
+          "runtime_timestamp_utc": "2026-12-06T04:56:24.626410Z",
+          "source_role": "publication"
+        },
+        "settlement": {
+          "native_sequence": 9,
+          "original_event_sha256": "sha256:16a442544d156b80c68ae07dd20eb178258c067da782587339f9376a443bbb8f",
+          "runtime_timestamp_utc": "2026-12-06T04:56:17.242897Z",
+          "source_role": "settlement-service"
+        },
+        "validation": {
+          "native_sequence": 1,
+          "original_event_sha256": "sha256:976fe2aa2ce9d656a9996df9c10c5f582c15bd6807eedc92cee961cff3eb8e98",
+          "runtime_timestamp_utc": "2026-12-06T04:56:21.868463Z",
+          "source_role": "reconciliation"
+        }
+      }
+    },
+    "retained_certification_decisions": 2,
+    "retained_material_publications": 5
+  },
+  "origin_combined_task_lock_digest": "sha256:9a6b3e17c277a5f1383d4b2ba3dd64ad69ac74ccbd59f1c0625a299866cc324d",
+  "plan_sha256": "sha256:1eab439753054b31b7de76c93e5860812995d34976eb842eab93613147787ff3",
+  "prior_material_assertion": "LF-GA-MATERIAL-CLAIMS:retained-published-assertions",
+  "same_lock_flagship_credit": false,
+  "schema_version": "ledgerflow-authorized-publication-successor-receipt-v1",
+  "zero_permit_task_lock": "sha256:9c9516a02d1850232d2f0628c0ae5982bcd85cdde3f27da3db97ce0c5c30a3d6"
+}

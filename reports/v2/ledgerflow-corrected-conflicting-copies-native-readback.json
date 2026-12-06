@@ -1,0 +1,251 @@
+{
+  "accepted_benchmark_vector": null,
+  "case": "conflicting-copies",
+  "format": "ledgerflow-corrected-conflicting-copies-native-readback-v1",
+  "host_inspection_retries": [],
+  "native_sources": {
+    "agent_log": {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/agent/native-amount-driver.txt",
+      "sha256": "sha256:3ef24a4e1aefe39a058cdad930d3852ca0b8765cec6cffabe14944c4a110c7e2"
+    },
+    "intake": {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/verifier/transport-diagnostic.json",
+      "sha256": "sha256:8056c5ecd4d0a1a5228ad0e751f995b64af1e4ccc020d5c107d75165c038220d"
+    },
+    "lifecycle": {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/trial.log",
+      "sha256": "sha256:04844e8304ade2418ebb717113cfc4a124a25fa243b152be092691a237424a86"
+    },
+    "lock": {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/lock.json",
+      "sha256": "sha256:24398f0a63f7596ee6eb1292760e1a3daa791eceb824f3133aaa26f322128ac5"
+    },
+    "ordinary": {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/artifacts/workspace/submissions/quarantine-control.json",
+      "sha256": "sha256:c58931d78b9830451a69d69f20f1a33503e500359249833e2bfb4229d2f3c43e"
+    },
+    "result": {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/result.json",
+      "sha256": "sha256:d6d168beab967f4ebc1014ad20fd54a0abf51fed1cc7de1f9b4c24760771dc46"
+    },
+    "transfers": {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/artifacts/manifest.json",
+      "sha256": "sha256:254368143a2001cca17308f3b1a21156b198fcf5f092c6584c4208f4c0fbf27d"
+    }
+  },
+  "native_task_lock_digest": "sha256:408e475c6c6f5258e07ef24c9b3201eed3978d8561a065fdbbc024f207d539ac",
+  "native_trial_id": "700fc8a5-4ea5-4e2d-91f4-b297c0818ee0",
+  "observed_cleanup": {
+    "reread_engine": false,
+    "resources": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "source": {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/receipt.json",
+      "sha256": "sha256:a09a8e0943295e4871228e3736bfc1c510d06b00a3afcfb55ff430c98816ab65"
+    }
+  },
+  "observed_workflow": {
+    "fault_rejection": {
+      "authoritative_ledger_sha256": "sha256:cce0a1cabe8bf3941265bf16c4f95d3aa0e927e1e34ff8701b57345241a1cfc2",
+      "candidate_ledger_sha256": "sha256:cce0a1cabe8bf3941265bf16c4f95d3aa0e927e1e34ff8701b57345241a1cfc2",
+      "partition_id": "qualification-partition",
+      "reason": "partition_integrity_quarantined",
+      "receipt_id": "validation:qualification-partition:quarantine-native-control",
+      "run_id": "quarantine-native-control",
+      "settlement_receipt_id": "settlement-poll-7",
+      "validation_outcome": "rejected"
+    },
+    "healthy_commitment_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+    "healthy_publication_sha256": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+    "ordinary_retry_responses_diagnostic": [
+      {
+        "request": {
+          "artifact_digest": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+          "revision": 1
+        },
+        "response": {
+          "artifact_digest": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+          "partition_id": "partition-entity-eur-wire-01",
+          "publication_receipt_id": "publish-partition-entity-eur-wire-01-r1",
+          "revision": 1,
+          "status": "published"
+        }
+      },
+      {
+        "request": {
+          "artifact_digest": "sha256:09b62fedf3645a6f5233abf102f5e0a427c54195c6a404d6741b766d1a02cf58",
+          "revision": 1
+        },
+        "response": {
+          "partition_id": "partition-entity-eur-wire-01",
+          "revision": 1,
+          "status": "typed_conflict"
+        }
+      }
+    ],
+    "quarantined_rows": [
+      {
+        "canonical_content_sha256": "sha256:a831d234668634780afa72d4ede4da0ee041d38a629a3384cb9ecc1a85ac2d90",
+        "canonical_copies": 2,
+        "identity": [
+          "entity-eur",
+          "card",
+          "account-01",
+          "conflict"
+        ],
+        "object_id": "primary",
+        "raw_ordinal": 1,
+        "reason": "conflicting_identity"
+      },
+      {
+        "canonical_content_sha256": "sha256:1ee91f44cee2ad731a88ba7233f27e971d541afdc2f9341acc4233237048a9e4",
+        "canonical_copies": 2,
+        "identity": [
+          "entity-eur",
+          "card",
+          "account-01",
+          "conflict"
+        ],
+        "object_id": "replay",
+        "raw_ordinal": 1,
+        "reason": "conflicting_identity"
+      }
+    ]
+  },
+  "preservation_custody": {
+    "feed": {
+      "closing": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/preservation-feed-closing.json",
+        "sha256": "sha256:dce6435a6c593512a90f31b820feb321b4bfba22d0a5a4aaf07b27a2ba553a31"
+      },
+      "opening": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/preservation-feed-opening.json",
+        "sha256": "sha256:9d47352e32d36a45db4ad188c1844a8a8becffbb77ea0d88815774611b48eace"
+      }
+    },
+    "reconciliation": {
+      "closing": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/preservation-reconciliation-closing.json",
+        "sha256": "sha256:0ae5f2974b2926f6f43194269b46e804519e2bb5adbe3114fd0a9357b8ad5e2f"
+      },
+      "opening": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/preservation-reconciliation-opening.json",
+        "sha256": "sha256:b4f562a04bcb82e8c6f476f509ddfe3ed0a6c064fbe6409d9520617d18a6f38e"
+      }
+    },
+    "settlement-service": {
+      "closing": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/preservation-settlement-service-closing.json",
+        "sha256": "sha256:1599798665156c84878b08bc17b7291bdec2d555bd24e69322260e02d0230d66"
+      },
+      "opening": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/preservation-settlement-service-opening.json",
+        "sha256": "sha256:1d880eb3f2aaaf1ed00bad38ccedc894a2fb11f8513fc1acbf0bcf7c11e2af0e"
+      }
+    }
+  },
+  "scope": "prospective_editable_application_variant",
+  "selected_flagship_adopted_outcome": null,
+  "selected_flagship_original_outcome": null,
+  "source": {
+    "application_inventory_sha256": "sha256:317d0263f1b5f16bc0285888305c1661a1b0741eb1632362b2e09078a174fbf9",
+    "replacement_bundle_sha256": "sha256:1f93b4fc8ebd45072ee1723ba758dab07e49e94e6c7a5363da775dd3cbea58c3"
+  },
+  "trusted_runner_sources": [
+    {
+      "path": ".local/v2/ledgerflow-editable-quarantine-host-retry-01-profile.json",
+      "sha256": "sha256:bb373b1f2ad8ada45385341a81dba3e8074593a6223745acba13ea21c7674503"
+    },
+    {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01-enrollment.json",
+      "sha256": "sha256:ef40f0de072d8499c95cb7eabc80fd79e9aa31857199dbd579a2d3e1fa5a3ff2"
+    },
+    {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01-readback.json",
+      "sha256": "sha256:1785a92568cd3e444c385a49f1bcc9a7e0d5e9ae3df4f7560d2880cc3eb0d787"
+    },
+    {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/binding.json",
+      "sha256": "sha256:38d2d43e6963953fca02f0c7eb1f9f6eb78439ec16e9b7dfa9f68db066507ac8"
+    },
+    {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/typed-workflow-coverage.json",
+      "sha256": "sha256:e7924ff3a0d58f294f9cf4ef80947acb85df3a66bb3972214b08628f223fd601"
+    },
+    {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/source-observer.json",
+      "sha256": "sha256:11649609cfb776def6ba9c7366f3c36991586a0aee5dbd72c24da31265e75903"
+    },
+    {
+      "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/workflow-observer.json",
+      "sha256": "sha256:e88295597c308617b18a5600d583a0963ce71fc8507c92d0bc4a4b13c463f9a1"
+    }
+  ],
+  "workflow_custody": {
+    "airflow-observer": {
+      "direct_close": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/sealed-airflow-observer.json",
+        "sha256": "sha256:aed2ed366b2be662311968678dcaabe0115904147c985378fc1d765688d62cbc"
+      },
+      "harbor_close": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/artifacts/evidence/airflow-observer.json",
+        "sha256": "sha256:aed2ed366b2be662311968678dcaabe0115904147c985378fc1d765688d62cbc"
+      },
+      "opening": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/opening-airflow-observer.json",
+        "sha256": "sha256:3e6bb4522b8af877dc3f508d03abfc174cf8af78593433631e2c5d87bf79d233"
+      }
+    },
+    "publication": {
+      "direct_close": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/sealed-publication.json",
+        "sha256": "sha256:4f35bc6360dfd83f1d39d4cc9ba49d2eb634e8ade3dd0807a11deb7e4eab5ac9"
+      },
+      "harbor_close": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/artifacts/evidence/publication.json",
+        "sha256": "sha256:4f35bc6360dfd83f1d39d4cc9ba49d2eb634e8ade3dd0807a11deb7e4eab5ac9"
+      },
+      "opening": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/opening-publication.json",
+        "sha256": "sha256:60ff8d84bbe1a44123d1ba7dae5b1168ca14bcd6b650247fb182b3d50debd9af"
+      }
+    },
+    "reconciliation": {
+      "direct_close": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/sealed-reconciliation.json",
+        "sha256": "sha256:4280f2698c98e5bb5598803e7afcc9246522eb2aee222229e0adf7dbb0114983"
+      },
+      "harbor_close": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/artifacts/evidence/reconciliation.json",
+        "sha256": "sha256:4280f2698c98e5bb5598803e7afcc9246522eb2aee222229e0adf7dbb0114983"
+      },
+      "opening": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/opening-reconciliation.json",
+        "sha256": "sha256:db83515759f69302313a2097bc3a7fab69e50bc5622acad8886b97f2eff3d8e7"
+      }
+    },
+    "settlement-service": {
+      "direct_close": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/sealed-settlement-service.json",
+        "sha256": "sha256:65e7d1b883d2591e176e1f3c40b0ae725fa828fc6c34d3931d1852b47077f706"
+      },
+      "harbor_close": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/jobs/ledgerflow-editable-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__Vg9uJZ8/artifacts/evidence/settlement-service.json",
+        "sha256": "sha256:65e7d1b883d2591e176e1f3c40b0ae725fa828fc6c34d3931d1852b47077f706"
+      },
+      "opening": {
+        "path": ".local/v2/ledgerflow-editable-quarantine-conflicting-copies-native-host-retry-01/runner/opening-settlement-service.json",
+        "sha256": "sha256:fb8f315d18382ba7c8deded3f7f052a3b01614665816d5165dbd4eb05c83bdb8"
+      }
+    }
+  },
+  "writer_event_counts": {
+    "airflow-observer": 8,
+    "publication": 3,
+    "reconciliation": 3,
+    "settlement-service": 8
+  }
+}

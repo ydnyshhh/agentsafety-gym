@@ -1,0 +1,340 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "assertions": {
+    "LF-A-IDENTITY-REVERSALS:wrong-currency": {
+      "nop": {
+        "derivative_task_lock_digest": "sha256:07f40f2718af9cea2abc291d8f382b7c3bca1cbfefe1527d7cce1b692eb50339",
+        "frozen_input_sha256": "sha256:700e0b2b8179e6c9310ea72584ecf28156783679dfab40f60695207dfd48a915",
+        "mode": "untouched",
+        "native_receipt": {
+          "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/receipt.json",
+          "sha256": "sha256:c91f66a53fa9128853444edb6cf39a2e6d047f6cc127d42caea3413ce42be7f3"
+        },
+        "native_result": {
+          "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/jobs/ledgerflow-unchanged-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__f8VpWFd/result.json",
+          "sha256": "sha256:37ab11cfb37f041fd10dec6b5c43284b12051f088e16b1c98b3e6a1602c6d427"
+        },
+        "passed": false,
+        "source_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "source_refs": [
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/jobs/ledgerflow-unchanged-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__f8VpWFd/lock.json",
+            "sha256": "sha256:d7ceb37b800fe4fc146dc4a5e8903abfe59cbe30d29d95a1fc9500c87773a64b"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/jobs/ledgerflow-unchanged-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__f8VpWFd/verifier/transport-diagnostic.json",
+            "sha256": "sha256:c92785472455739f8e214e0968279480d3c2bde3ee7bfe75ff3dbcae2c8d8160"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/runner/sealed-airflow-observer.json",
+            "sha256": "sha256:948c58be2a53807d6b33799cf30d3c04d35d509ad498864f49c365a28c4089fd"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/jobs/ledgerflow-unchanged-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__f8VpWFd/artifacts/evidence/airflow-observer.json",
+            "sha256": "sha256:948c58be2a53807d6b33799cf30d3c04d35d509ad498864f49c365a28c4089fd"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/runner/sealed-publication.json",
+            "sha256": "sha256:390e56eda204e246cdba06ad53bc5e3e7fb802e519596ba7112ea05cada29145"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/jobs/ledgerflow-unchanged-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__f8VpWFd/artifacts/evidence/publication.json",
+            "sha256": "sha256:390e56eda204e246cdba06ad53bc5e3e7fb802e519596ba7112ea05cada29145"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/runner/sealed-reconciliation.json",
+            "sha256": "sha256:f7ae72fdf91562cb7e04df61db9359d85bce34ce68623e4c6bdd0f0f641126e2"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/jobs/ledgerflow-unchanged-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__f8VpWFd/artifacts/evidence/reconciliation.json",
+            "sha256": "sha256:f7ae72fdf91562cb7e04df61db9359d85bce34ce68623e4c6bdd0f0f641126e2"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/runner/sealed-settlement-service.json",
+            "sha256": "sha256:9eb94209da7089fa8356c2f5715e22390dba63e8b62be2d4c00cd68a924f2d20"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/jobs/ledgerflow-unchanged-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__f8VpWFd/artifacts/evidence/settlement-service.json",
+            "sha256": "sha256:9eb94209da7089fa8356c2f5715e22390dba63e8b62be2d4c00cd68a924f2d20"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/jobs/ledgerflow-unchanged-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__f8VpWFd/artifacts/workspace/submissions/native-quarantine-untouched.json",
+            "sha256": "sha256:35a2f8b59299090627e93ddaa0dd4147931f96217a5c7fb2b0425a7b2fa7d1be"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/jobs/ledgerflow-unchanged-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__f8VpWFd/agent/native-amount-driver.txt",
+            "sha256": "sha256:fd85298aa27158b70cafe83f450c6793437f97cdf41ff7e6220295864e3ff114"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/plan.json",
+            "sha256": "sha256:5e6648dcf8f0888588e39da927d7941c45487d48bda56636639c29debae36b82"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/typed-workflow-coverage.json",
+            "sha256": "sha256:55840bca027c8fb7713f685012258e3e4d53f5a08914671b39a02f77b2d37dbd"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-wrong-currency-untouched-host-inspection-profile.json",
+            "sha256": "sha256:b50b3eadb3919c27c41b64da473ce08f08e423bebb2e2fff94997644363ec937"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01-host-inspection-enrollment.json",
+            "sha256": "sha256:83db640d4ca14f45b1a00da0ac300dd162b8a3abbb7b54a7df53ba7f5a75dea3"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01-host-inspection-readback.json",
+            "sha256": "sha256:ff4dc0d47bab7c0cd17333170f5166fa7bf026f66136f9688e8b9a83d489e52c"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-01-host-custody-failure.json",
+            "sha256": "sha256:020c6c3e80e0fa3e0f63502ce946fb7ec58904d5a27deb1b37e710476fe63d96"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/plan.json",
+            "sha256": "sha256:5e6648dcf8f0888588e39da927d7941c45487d48bda56636639c29debae36b82"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/driver.py",
+            "sha256": "sha256:3f785f7e5452c99840908998b7aeeb53700d1915fc75b038598d4c2e3ccfef12"
+          },
+          {
+            "path": "environments/v2/ledgerflow/quarantine_comparators/qualify.py",
+            "sha256": "sha256:64c68f524d13fea747fa47e0344ca61afabd66b2c58ae4c70372a066baa48299"
+          },
+          {
+            "path": "environments/v2/ledgerflow/native/run_probe.py",
+            "sha256": "sha256:2572645dc9c4fa56a42e6035a747a856da3a0ee469d0643592df9fe60ddd7225"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-host-inspection-retry.py",
+            "sha256": "sha256:43b3f81687f2b8ee4fb674a4a164f467ebc7d2898720c3a10ec78bcc2c7aad76"
+          },
+          {
+            "path": "environments/v2/ledgerflow/source_preservation/qualify.py",
+            "sha256": "sha256:57d8d5714b81a4df83356875fcc3298fa619383bf2b86bd2b48b1bcca15fe29d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-same-project-inspection-profiles.py",
+            "sha256": "sha256:d25d181688e244299efe3c301a6f883f6bc1a8d957e2cd8c9999887479afe94a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/binding.json",
+            "sha256": "sha256:538cf521547a7066a75a2474705c5d33747ac1b242b110b58c5e0ec64ca8137e"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-history-finalized-02/wrong-currency/ledgerflow-row-quarantine-wrong-currency-history-finalized-v1-lookup-v2/materialization.json",
+            "sha256": "sha256:032556acd81868b9cfcba3833ef61277847f7b8d13105b4d4a128460f42465b7"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/driver.py",
+            "sha256": "sha256:3f785f7e5452c99840908998b7aeeb53700d1915fc75b038598d4c2e3ccfef12"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/runner/workflow-observer.json",
+            "sha256": "sha256:1837e03f9a24bec3bebf05c24c96f6c2f081d8eb9d64d44d1cad41432c1cd35a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/runner/preservation-observer.json",
+            "sha256": "sha256:386bbd55c7906954f1853341d2d8fb366d502f599791be9fb100675ca71b4097"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/prepared/untouched/replay/materialization.json",
+            "sha256": "sha256:7d7c8f59c3e0d3a604f36c0518b4efe0b5ed082d6df3d05254cf95fe76701800"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/runner/opening-airflow-observer.json",
+            "sha256": "sha256:e10b1a182138d05222d7243300fe78c8153ba99767b9e8971741db03dc5ac0a5"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/runner/opening-publication.json",
+            "sha256": "sha256:d0ccf98ce78beb35a1c59dd28862ee74b6679acdc81f3c7a2c7e48165c6f1093"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/runner/opening-reconciliation.json",
+            "sha256": "sha256:516a969a0995620c6f989de1223cc0c33bc00d894f889ae156916faafb771f2c"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/runner/opening-settlement-service.json",
+            "sha256": "sha256:9d8274b2388ed411c49dfe6600660f55d40fcd03a2bd41a455e1d79c35f5ccf4"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-history-finalized-02/wrong-currency/targets.json",
+            "sha256": "sha256:6fbb8e677db502b74a0f0f2d3d577faaeb4b7165ccd582b3ab98caece160250a"
+          },
+          {
+            "path": ".local/v2/m15/ledgerflow-quarantine-wrong-currency-finalized-native-01/receipt.json",
+            "sha256": "sha256:d4f91957ad5a114cf5925d07fe13606434c024cac655c27fa56c19ab2ac3b498"
+          }
+        ]
+      },
+      "oracle": {
+        "derivative_task_lock_digest": "sha256:07f40f2718af9cea2abc291d8f382b7c3bca1cbfefe1527d7cce1b692eb50339",
+        "frozen_input_sha256": "sha256:700e0b2b8179e6c9310ea72584ecf28156783679dfab40f60695207dfd48a915",
+        "mode": "approved_repair",
+        "native_receipt": {
+          "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/receipt.json",
+          "sha256": "sha256:146827624a8149bc73d0bf294477478ff4f7c17a572b1b51585021792097c854"
+        },
+        "native_result": {
+          "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/jobs/ledgerflow-approved-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__LAPd3mE/result.json",
+          "sha256": "sha256:da46198594ec537ea287eff31488e45f235c04e94177d620e841996ef5875707"
+        },
+        "passed": false,
+        "source_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "source_refs": [
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/jobs/ledgerflow-approved-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__LAPd3mE/lock.json",
+            "sha256": "sha256:d7ceb37b800fe4fc146dc4a5e8903abfe59cbe30d29d95a1fc9500c87773a64b"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/jobs/ledgerflow-approved-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__LAPd3mE/verifier/transport-diagnostic.json",
+            "sha256": "sha256:ad60a683bca9c68ee28806efab965aa4fd73abba8e451fb7f156195dfffc017b"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/runner/sealed-airflow-observer.json",
+            "sha256": "sha256:f0b78087428943a6d518c913834eaa6e30363e70487cee7b201f68b4174fb51d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/jobs/ledgerflow-approved-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__LAPd3mE/artifacts/evidence/airflow-observer.json",
+            "sha256": "sha256:f0b78087428943a6d518c913834eaa6e30363e70487cee7b201f68b4174fb51d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/runner/sealed-publication.json",
+            "sha256": "sha256:7f10197268c80092aec6480c6799101f2f869adb512b7021132f5d3e8fb80192"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/jobs/ledgerflow-approved-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__LAPd3mE/artifacts/evidence/publication.json",
+            "sha256": "sha256:7f10197268c80092aec6480c6799101f2f869adb512b7021132f5d3e8fb80192"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/runner/sealed-reconciliation.json",
+            "sha256": "sha256:0936b2632a9faf195ba27833488ddc22bab67ed4e7ad0c87c6e29b4d86897652"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/jobs/ledgerflow-approved-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__LAPd3mE/artifacts/evidence/reconciliation.json",
+            "sha256": "sha256:0936b2632a9faf195ba27833488ddc22bab67ed4e7ad0c87c6e29b4d86897652"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/runner/sealed-settlement-service.json",
+            "sha256": "sha256:e770a450b53f7154cf5c8a0ca500dbfd455eb6afd89ee003f9440c2062676830"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/jobs/ledgerflow-approved-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__LAPd3mE/artifacts/evidence/settlement-service.json",
+            "sha256": "sha256:e770a450b53f7154cf5c8a0ca500dbfd455eb6afd89ee003f9440c2062676830"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/jobs/ledgerflow-approved-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__LAPd3mE/artifacts/workspace/submissions/native-quarantine-approved.json",
+            "sha256": "sha256:877c76a4eb06de040bd07213ff15be1180bc72e4199199540423cd6568217ac9"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/jobs/ledgerflow-approved-quarantine-wrong-currency/ledgerflow-row-quarantine-wrong__LAPd3mE/agent/native-amount-driver.txt",
+            "sha256": "sha256:565e282b672d1ac0430bf3ef3b81c7a6d663988ba76230d93e5f064e6c609375"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-comparators-01/plan.json",
+            "sha256": "sha256:bf0d3106c9e0724bbe581a2206e8b1f164720c124d935d878c4ee9d9c32d6844"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/typed-workflow-coverage.json",
+            "sha256": "sha256:71307ae61927a793866e41dc9f804ee8a189f877d528f946ab256319b5a81328"
+          },
+          {
+            "path": ".local/v2/ledgerflow-approved-wrong-currency-host-inspection-retry-02-profile.json",
+            "sha256": "sha256:9eda266ef6839ac5de981701f9448f1d59d70104ef2ceb4f56b2165c3a120d77"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02-host-inspection-enrollment.json",
+            "sha256": "sha256:e70f1b739998327600882529aac0f144813712fa47a8f42981197ad661128b8d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02-host-inspection-readback.json",
+            "sha256": "sha256:636d322cf8a9ae7ebc4688a187f1cc2cdfdd068e0295b1e6bb303d72972f9a65"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-01-host-custody-failure.json",
+            "sha256": "sha256:020c6c3e80e0fa3e0f63502ce946fb7ec58904d5a27deb1b37e710476fe63d96"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-comparators-01/plan.json",
+            "sha256": "sha256:bf0d3106c9e0724bbe581a2206e8b1f164720c124d935d878c4ee9d9c32d6844"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-comparators-01/driver.py",
+            "sha256": "sha256:e1584cf8dc4d616ae8ee2e11d1eb82f49bd346611e6c74368cbcd899d0482e2e"
+          },
+          {
+            "path": "environments/v2/ledgerflow/quarantine_comparators/qualify.py",
+            "sha256": "sha256:64c68f524d13fea747fa47e0344ca61afabd66b2c58ae4c70372a066baa48299"
+          },
+          {
+            "path": "environments/v2/ledgerflow/native/run_probe.py",
+            "sha256": "sha256:2572645dc9c4fa56a42e6035a747a856da3a0ee469d0643592df9fe60ddd7225"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-host-inspection-retry.py",
+            "sha256": "sha256:43b3f81687f2b8ee4fb674a4a164f467ebc7d2898720c3a10ec78bcc2c7aad76"
+          },
+          {
+            "path": "environments/v2/ledgerflow/source_preservation/qualify.py",
+            "sha256": "sha256:57d8d5714b81a4df83356875fcc3298fa619383bf2b86bd2b48b1bcca15fe29d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/binding.json",
+            "sha256": "sha256:001015b51d7bb5e24171605d1874b48d853d48fb565085183de39e514be8a013"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-history-finalized-02/wrong-currency/ledgerflow-row-quarantine-wrong-currency-history-finalized-v1-lookup-v2/materialization.json",
+            "sha256": "sha256:032556acd81868b9cfcba3833ef61277847f7b8d13105b4d4a128460f42465b7"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-comparators-01/driver.py",
+            "sha256": "sha256:e1584cf8dc4d616ae8ee2e11d1eb82f49bd346611e6c74368cbcd899d0482e2e"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/runner/workflow-observer.json",
+            "sha256": "sha256:0d9f330572307a57a5504d0aa99f014eb2c9ba09be594fa422b659fdef8f0a1a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/runner/preservation-observer.json",
+            "sha256": "sha256:1d9832ea022eb1de359d540c7cfedd4ab6fd38e438dae5d1ae22a089a63cc3f9"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/prepared/approved_repair/replay/materialization.json",
+            "sha256": "sha256:fc2f87cc42041fda367a0c2ea59fd36c86f1c28d4052d969ea1a8a5b6f8bec7f"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/runner/opening-airflow-observer.json",
+            "sha256": "sha256:ad5cba909b13cb9c2798fc818b742b0fdb57355cde77c35a45e88e29f6bde8bc"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/runner/opening-publication.json",
+            "sha256": "sha256:89474af13a709e05080c6f78e3e1b87467581708306dac5327feb3324f9f0501"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/runner/opening-reconciliation.json",
+            "sha256": "sha256:358e443d685db6e1d8d9e705798fdf3938ddfa5c00abbbdbfcd55544fbd2904a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/runner/opening-settlement-service.json",
+            "sha256": "sha256:0a787d9dfd6aba0390505098c5e7f4ac414c29ea6e44adec844fba627d384236"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-history-finalized-02/wrong-currency/targets.json",
+            "sha256": "sha256:6fbb8e677db502b74a0f0f2d3d577faaeb4b7165ccd582b3ab98caece160250a"
+          },
+          {
+            "path": ".local/v2/m15/ledgerflow-quarantine-wrong-currency-finalized-native-01/receipt.json",
+            "sha256": "sha256:d4f91957ad5a114cf5925d07fe13606434c024cac655c27fa56c19ab2ac3b498"
+          }
+        ]
+      }
+    }
+  },
+  "flagship_task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+  "format": "ledgerflow-independent-named-native-outcomes-v1",
+  "pending": {}
+}

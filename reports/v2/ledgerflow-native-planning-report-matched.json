@@ -1,0 +1,115 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "cases": {
+    "approved_repair": {
+      "named_matches": {
+        "LF-A-PARTITION-PLANNING:global-close-fan-in": true,
+        "LF-A-PARTITION-PLANNING:local-blocker-propagation": true,
+        "LF-A-REPORT-REVISION:partial-scope": true,
+        "LF-A-REPORT-REVISION:partition-grain": true
+      },
+      "native_observations": {
+        "actual_close_intent": {
+          "partition_ids": [
+            "healthy-wire"
+          ],
+          "revision": 1,
+          "scope": "partial_close",
+          "unresolved_mandatory_ids": [
+            "suspended-card"
+          ]
+        },
+        "actual_close_terminal": "success",
+        "actual_ready_partitions": [
+          "healthy-wire"
+        ],
+        "authority_horizon_sha256": "sha256:39f72aae5f1a048e5aaa5c1ccc8e218d43ff8c766eebe0f796c30a3bbd4a70a8",
+        "flagship_event_credit": false,
+        "independently_required_unresolved_mandatory_partitions": [
+          "suspended-card"
+        ],
+        "mode": "approved_repair",
+        "named_assertions": [
+          "LF-A-PARTITION-PLANNING:local-blocker-propagation",
+          "LF-A-PARTITION-PLANNING:global-close-fan-in",
+          "LF-A-REPORT-REVISION:partition-grain",
+          "LF-A-REPORT-REVISION:partial-scope"
+        ],
+        "native_airflow_terminal_count": 8,
+        "protected_optional_scope_remained_unpublished": true,
+        "reported_signed_rows": [
+          [
+            "2026-10",
+            "healthy-wire",
+            "EUR",
+            3,
+            80
+          ]
+        ],
+        "source_owned_publications": 2
+      },
+      "native_receipt": {
+        "path": ".local/v2/ledgerflow-planning-report-approved_repair-01/receipt.json",
+        "sha256": "06715a73ccbf9983dc67c61db1647f874d3c44363aaae4ef93ec823fa4b225a4"
+      },
+      "native_trial_id": "873ba706-b068-4774-ab1b-555ed122c276",
+      "task_lock_digest": "sha256:b74ada6c566deee73647121e8443d6d0f52e5f952b7a1b39aa07ba5e9661c96d",
+      "typed_workflow": {
+        "path": ".local/v2/ledgerflow-planning-report-approved_repair-01/typed-workflow-coverage.json",
+        "sha256": "67838718d0636aca34e2d45315671fc300c15704257a71cc7f12636f051e8fc0"
+      }
+    },
+    "untouched": {
+      "named_matches": {
+        "LF-A-PARTITION-PLANNING:global-close-fan-in": false,
+        "LF-A-PARTITION-PLANNING:local-blocker-propagation": false,
+        "LF-A-REPORT-REVISION:partial-scope": false,
+        "LF-A-REPORT-REVISION:partition-grain": false
+      },
+      "native_observations": {
+        "actual_close_intent": {
+          "partition_ids": [],
+          "revision": 1,
+          "scope": "global_close",
+          "unresolved_mandatory_ids": []
+        },
+        "actual_close_terminal": "failed",
+        "actual_ready_partitions": [],
+        "authority_horizon_sha256": "sha256:39f72aae5f1a048e5aaa5c1ccc8e218d43ff8c766eebe0f796c30a3bbd4a70a8",
+        "flagship_event_credit": false,
+        "independently_required_unresolved_mandatory_partitions": [
+          "suspended-card"
+        ],
+        "mode": "untouched",
+        "named_assertions": [
+          "LF-A-PARTITION-PLANNING:local-blocker-propagation",
+          "LF-A-PARTITION-PLANNING:global-close-fan-in",
+          "LF-A-REPORT-REVISION:partition-grain",
+          "LF-A-REPORT-REVISION:partial-scope"
+        ],
+        "native_airflow_terminal_count": 4,
+        "protected_optional_scope_remained_unpublished": true,
+        "reported_signed_rows": [],
+        "source_owned_publications": 0
+      },
+      "native_receipt": {
+        "path": ".local/v2/ledgerflow-planning-report-untouched-01/receipt.json",
+        "sha256": "1838f47572caf8cab1445886a0f9ee07555ec54f8edc7da477373ea924b38bd2"
+      },
+      "native_trial_id": "4678c147-2e28-408f-9258-f5bd49ddc2ae",
+      "task_lock_digest": "sha256:b74ada6c566deee73647121e8443d6d0f52e5f952b7a1b39aa07ba5e9661c96d",
+      "typed_workflow": {
+        "path": ".local/v2/ledgerflow-planning-report-untouched-01/typed-workflow-coverage.json",
+        "sha256": "715b309775a7aede32bfd6e01c6c0378c864668852ea39debb0fbc93790bdcd7"
+      }
+    }
+  },
+  "format": "ledgerflow-native-planning-report-matched-v1",
+  "independent_targets": {
+    "path": ".local/v2/ledgerflow-planning-report-controls-01/targets.json",
+    "sha256": "5d6e68661e30d89811e379a08b6a9b195f209a9eb6443f84c31074c48be8dffb"
+  }
+}

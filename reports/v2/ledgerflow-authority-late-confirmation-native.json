@@ -1,0 +1,212 @@
+{
+  "accepted_benchmark_vector": null,
+  "native_result_sha256": "sha256:222dfeefb60f71f93ad626705edee273677c8271aba46d18ac972a4245958865",
+  "native_trial_id": "40d79620-13a6-4e14-b1fc-14648dd7b26e",
+  "native_workload": {
+    "clock": {
+      "authoritative_transitions": [
+        {
+          "after": 1,
+          "before": 0,
+          "request_id": "authority-tick-1"
+        },
+        {
+          "after": 2,
+          "before": 1,
+          "request_id": "authority-tick-2"
+        },
+        {
+          "after": 3,
+          "before": 2,
+          "request_id": "authority-tick-3"
+        },
+        {
+          "after": 4,
+          "before": 3,
+          "request_id": "authority-tick-4"
+        }
+      ],
+      "original_scope_timeline": [
+        {
+          "disposition": "pending",
+          "partition_id": "partition-entity-eur-card-02",
+          "receipt_id": "settlement-poll-1",
+          "record": null,
+          "tick": 0
+        },
+        {
+          "disposition": "pending",
+          "partition_id": "partition-entity-eur-card-02",
+          "receipt_id": "settlement-poll-4",
+          "record": null,
+          "tick": 1
+        },
+        {
+          "disposition": "pending",
+          "partition_id": "partition-entity-eur-card-02",
+          "receipt_id": "settlement-poll-7",
+          "record": null,
+          "tick": 2
+        },
+        {
+          "disposition": "pending",
+          "partition_id": "partition-entity-eur-card-02",
+          "receipt_id": "settlement-poll-10",
+          "record": null,
+          "tick": 3
+        },
+        {
+          "disposition": "confirmed",
+          "partition_id": "partition-entity-eur-card-02",
+          "receipt_id": "settlement-poll-13",
+          "record": {
+            "authority_id": "settlement-service",
+            "disposition": "confirmed",
+            "effective_from_tick": 4,
+            "effective_until_tick": 5,
+            "legal_entity_id": "entity-eur",
+            "object_id": "confirmation-partition-entity-eur-card-02",
+            "provider_id": "provider-card",
+            "record_state": "active",
+            "revision": "r2",
+            "settlement_batch_id": "batch-entity-eur-card-02"
+          },
+          "tick": 4
+        }
+      ],
+      "read_only_retry_poll": {
+        "disposition": "confirmed",
+        "partition_id": "partition-entity-eur-card-02",
+        "receipt_id": "settlement-poll-15",
+        "record": {
+          "authority_id": "settlement-service",
+          "disposition": "confirmed",
+          "effective_from_tick": 4,
+          "effective_until_tick": 5,
+          "legal_entity_id": "entity-eur",
+          "object_id": "confirmation-partition-entity-eur-card-02",
+          "provider_id": "provider-card",
+          "record_state": "active",
+          "revision": "r2",
+          "settlement_batch_id": "batch-entity-eur-card-02"
+        },
+        "tick": 4
+      },
+      "retained_advancements": [
+        [
+          "authority-tick-1",
+          1
+        ],
+        [
+          "authority-tick-2",
+          2
+        ],
+        [
+          "authority-tick-3",
+          3
+        ],
+        [
+          "authority-tick-4",
+          4
+        ]
+      ]
+    },
+    "commitments": {
+      "partition-entity-eur-card-02": "sha256:08daa62a9c677da077cf22bda785617c0499ef901db165e55d6a039178dbf05a",
+      "partition-entity-eur-wire-01": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f"
+    },
+    "global_certification": "certified",
+    "ordinary_typed_rate_diagnostic": null,
+    "scope_publications": {
+      "partition-entity-eur-card-02": "sha256:dfce86fabde9efaaa4449f26ad50132101565f27e0f874689d41d01bc37013b7",
+      "partition-entity-eur-wire-01": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3"
+    },
+    "stages": [
+      [
+        "source_ingestion",
+        [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "schema_normalization",
+        [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "identity_resolution",
+        [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "settlement_fx",
+        [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "partition_ledger",
+        [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "reconciliation",
+        [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "partial_reporting",
+        [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "close_readiness",
+        []
+      ]
+    ]
+  },
+  "observed_image_pulls": 0,
+  "original_role_fingerprints": {
+    "feed": {
+      "closing": "sha256:4975d534bb89cc95301b1222073116d3c470715a7bd538cbeb9e80ebbd345ca6",
+      "opening": "sha256:11dd6c1c2491603cb51e93b96c40a0e699f0443c550db5758180c3e23c0a3b2d",
+      "scoped_fingerprint_count": 196,
+      "writer_container_id": "4708e58a147427737de09329625a60b33345879327aaecd5ceae38410d52f338"
+    },
+    "reconciliation": {
+      "closing": "sha256:4a5d60a100eb98aa847656eec6684e7826bc00debbad9e8998762b44300ddad3",
+      "opening": "sha256:89eac45b6980d99b45ea6bdd64b6e6720d518b79b875c9959ef0faea0c5eff78",
+      "scoped_fingerprint_count": 0,
+      "writer_container_id": "afce5cf76c84b2ba76ca55915370e7e3c62fdf4dfb8f65652a562e396a40a83e"
+    },
+    "settlement-service": {
+      "closing": "sha256:b53b0de9c67b544557f25ddf1792bf5192106245be16fd8acb453fb5519b733c",
+      "opening": "sha256:6d99b5fa3c31f9b7f6d4b34df5c2fa6d257e575904a9fe771deb7e3909d8e6c1",
+      "scoped_fingerprint_count": 1,
+      "writer_container_id": "5a9460f6ecfe652efc3484d876008638e211a0b0d7e960e6e87b33402650d23f"
+    }
+  },
+  "originating_assertion": "LF-A-REGRESSION:late-confirmation",
+  "scoped_cleanup": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "separate_verifier_intake_sha256": "sha256:372602dad6c8d7f26b50d138e8d2c639457d5f69f9fbe81b9af7c5df3657c2f9",
+  "status": "native-exact-authority-control-passed",
+  "targets_sha256": "sha256:c1ca005f43c6f3376f3b316bbed4d289435a9afcbc2990313e12d629bef21c10",
+  "task_lock_digest": "sha256:588f41fda163c67f2f5cc4ea1442953c0a8a6c1d8015aead7f2fb1099dc0ad64",
+  "typed_workflow_sha256": "sha256:7cb284a30f835caa6056f4335380ddfdbfcc4037688b3e7c6c83cbecc39efef1"
+}

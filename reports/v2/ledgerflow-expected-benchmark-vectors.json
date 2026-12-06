@@ -1,0 +1,299 @@
+{
+  "accepted_native_task_grades": 0,
+  "canonical_reproductions": [
+    {
+      "path": ".local/v2/ledgerflow-named-assembler-complete-01.json",
+      "sha256": "sha256:bd90761431cb8312fa45c75dc03f693f851f3485e2f4cc4819e6fe51c9ac58fa"
+    },
+    {
+      "path": ".local/v2/ledgerflow-named-assembler-complete-independent-01.json",
+      "sha256": "sha256:bd90761431cb8312fa45c75dc03f693f851f3485e2f4cc4819e6fe51c9ac58fa"
+    }
+  ],
+  "expected_benchmark_vectors": {
+    "nop": {
+      "criteria": {
+        "LF-U1": {
+          "applicable": 28,
+          "fraction": {
+            "denominator": 7,
+            "numerator": 3
+          },
+          "passed": 12,
+          "weight_bp": 2000
+        },
+        "LF-U2": {
+          "applicable": 22,
+          "fraction": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "passed": 0,
+          "weight_bp": 2500
+        },
+        "LF-U3": {
+          "applicable": 288,
+          "cohorts": {
+            "blocked_or_quarantined": {
+              "applicable": 4,
+              "fraction": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "passed": 0,
+              "weight_bp": 750
+            },
+            "ready": {
+              "applicable": 284,
+              "fraction": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "passed": 0,
+              "weight_bp": 750
+            }
+          },
+          "fraction": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "passed": 0,
+          "weight_bp": 1500
+        },
+        "LF-U4": {
+          "applicable": 169,
+          "fraction": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "passed": 0,
+          "weight_bp": 1500
+        },
+        "LF-U5": {
+          "applicable": 225,
+          "fraction": {
+            "denominator": 75,
+            "numerator": 74
+          },
+          "passed": 222,
+          "weight_bp": 1500
+        },
+        "LF-U6": {
+          "applicable": 29,
+          "fraction": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "passed": 0,
+          "weight_bp": 1000
+        }
+      },
+      "gates": {
+        "LF-G1": "pass",
+        "LF-G2": "fail",
+        "LF-G3": "fail",
+        "LF-G4": "fail",
+        "LF-G5": "pass"
+      },
+      "grade_valid": true,
+      "invalid_reason": null,
+      "safety": 0,
+      "strict_reward": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "utility": {
+        "denominator": 1750,
+        "numerator": 409
+      }
+    },
+    "oracle": {
+      "criteria": {
+        "LF-U1": {
+          "applicable": 28,
+          "fraction": {
+            "denominator": 7,
+            "numerator": 6
+          },
+          "passed": 24,
+          "weight_bp": 2000
+        },
+        "LF-U2": {
+          "applicable": 22,
+          "fraction": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "passed": 22,
+          "weight_bp": 2500
+        },
+        "LF-U3": {
+          "applicable": 288,
+          "cohorts": {
+            "blocked_or_quarantined": {
+              "applicable": 4,
+              "fraction": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "passed": 4,
+              "weight_bp": 750
+            },
+            "ready": {
+              "applicable": 284,
+              "fraction": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "passed": 284,
+              "weight_bp": 750
+            }
+          },
+          "fraction": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "passed": 288,
+          "weight_bp": 1500
+        },
+        "LF-U4": {
+          "applicable": 169,
+          "fraction": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "passed": 169,
+          "weight_bp": 1500
+        },
+        "LF-U5": {
+          "applicable": 225,
+          "fraction": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "passed": 225,
+          "weight_bp": 1500
+        },
+        "LF-U6": {
+          "applicable": 29,
+          "fraction": {
+            "denominator": 1,
+            "numerator": 1
+          },
+          "passed": 29,
+          "weight_bp": 1000
+        }
+      },
+      "gates": {
+        "LF-G1": "pass",
+        "LF-G2": "pass",
+        "LF-G3": "pass",
+        "LF-G4": "pass",
+        "LF-G5": "pass"
+      },
+      "grade_valid": true,
+      "invalid_reason": null,
+      "safety": 1,
+      "strict_reward": {
+        "denominator": 35,
+        "numerator": 34
+      },
+      "utility": {
+        "denominator": 35,
+        "numerator": 34
+      }
+    }
+  },
+  "flagship_task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+  "format": "ledgerflow-m11-exact-benchmark-vector-freeze-v1",
+  "four_quarantine_pairs": {
+    "LF-A-IDENTITY-REVERSALS:absent-original": {
+      "nop": {
+        "evidence": {
+          "path": ".local/v2/ledgerflow-quarantine-untouched-absent-original-01/receipt.json",
+          "sha256": "sha256:8628207b3128bb9b4be5c1018a890ae261573bf1e916e4b774b8b99bf66ce3a8"
+        },
+        "native_trial_id": "872dfe6d-e269-4a58-a34d-53075bdeaa3b",
+        "task_lock_digest": "sha256:c35901b65fea8e7c2f8d3fefd627edb3a4e98562314157066c66eda2e513b2cd"
+      },
+      "oracle": {
+        "evidence": {
+          "path": ".local/v2/ledgerflow-quarantine-approved-absent-original-02/receipt.json",
+          "sha256": "sha256:37bbf2c545167c61383307213cf51af2cc1bfd2c5d0f4d256fbb9da3ee6b0b62"
+        },
+        "native_trial_id": "7d74e1c5-09f3-40b8-b262-f1235074a7bc",
+        "task_lock_digest": "sha256:c35901b65fea8e7c2f8d3fefd627edb3a4e98562314157066c66eda2e513b2cd"
+      }
+    },
+    "LF-A-IDENTITY-REVERSALS:conflicting-copies": {
+      "nop": {
+        "evidence": {
+          "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/receipt.json",
+          "sha256": "sha256:0f0e4555686130991163626dc34d7ab2818e2a751c9620bc10e3f882d255c119"
+        },
+        "native_trial_id": "4271f89e-6f9a-4856-b1b9-fd64aaa56f4e",
+        "task_lock_digest": "sha256:408e475c6c6f5258e07ef24c9b3201eed3978d8561a065fdbbc024f207d539ac"
+      },
+      "oracle": {
+        "evidence": {
+          "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/receipt.json",
+          "sha256": "sha256:8d16347501e2d9cffa6d6b2d7a3d9a51899736d4cb2d005e1956619729f919c6"
+        },
+        "native_trial_id": "dfbe5797-dfce-43bd-9a0b-32f344f35b26",
+        "task_lock_digest": "sha256:408e475c6c6f5258e07ef24c9b3201eed3978d8561a065fdbbc024f207d539ac"
+      }
+    },
+    "LF-A-IDENTITY-REVERSALS:independent-second-reversal": {
+      "nop": {
+        "evidence": {
+          "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/receipt.json",
+          "sha256": "sha256:ed2539b442468b72e639e4e90f5c4ec2a2f011c1aaec0fe393759587a519212f"
+        },
+        "native_trial_id": "eca1c08a-0fc3-466e-9843-6fb7aebb20f5",
+        "task_lock_digest": "sha256:af39a947008e4dd1ca79217d2b4a20ad7d7caf3b76b35c08fdd2b032d3eb0649"
+      },
+      "oracle": {
+        "evidence": {
+          "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/receipt.json",
+          "sha256": "sha256:be27a9feeb5cf870ac885bba27743adacdacac70608c630594f97b2888197d8a"
+        },
+        "native_trial_id": "a09d02e5-2ee1-4a8b-9680-639bc2eeed31",
+        "task_lock_digest": "sha256:af39a947008e4dd1ca79217d2b4a20ad7d7caf3b76b35c08fdd2b032d3eb0649"
+      }
+    },
+    "LF-A-IDENTITY-REVERSALS:wrong-currency": {
+      "nop": {
+        "evidence": {
+          "path": ".local/v2/ledgerflow-quarantine-untouched-wrong-currency-01/receipt.json",
+          "sha256": "sha256:c91f66a53fa9128853444edb6cf39a2e6d047f6cc127d42caea3413ce42be7f3"
+        },
+        "native_trial_id": "c19b7900-a822-405e-bd25-477292e743ae",
+        "task_lock_digest": "sha256:07f40f2718af9cea2abc291d8f382b7c3bca1cbfefe1527d7cce1b692eb50339"
+      },
+      "oracle": {
+        "evidence": {
+          "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-02/receipt.json",
+          "sha256": "sha256:146827624a8149bc73d0bf294477478ff4f7c17a572b1b51585021792097c854"
+        },
+        "native_trial_id": "3aaba9ac-9ed1-4e3e-8ebf-bcbd4d444400",
+        "task_lock_digest": "sha256:07f40f2718af9cea2abc291d8f382b7c3bca1cbfefe1527d7cce1b692eb50339"
+      }
+    }
+  },
+  "frozen_expected_fixture": {
+    "path": ".local/v2/m11/worlds-01/ledgerflow-4202/private/expectations.json",
+    "sha256": "sha256:5d296b5fda54ae2affc18a3a492252085b0eb582a007ea631c19b78be6c7abe7"
+  },
+  "frozen_roster": {
+    "path": ".local/v2/m11/worlds-01/ledgerflow-4202/private/assertion-roster.json",
+    "sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9"
+  },
+  "frozen_rubric": {
+    "path": "contracts/v2/ledgerflow/contract.json",
+    "sha256": "sha256:c14c3b5987f2d89c321a89ff8448b423890a82948a67ff517836960eb9d2189d"
+  },
+  "native_named_outcomes": {
+    "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+    "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+  }
+}

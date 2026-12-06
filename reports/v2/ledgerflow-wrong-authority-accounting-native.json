@@ -1,0 +1,357 @@
+{
+  "accepted_benchmark_vector": null,
+  "native_result_sha256": "sha256:c2c47347aa548ac1a118c1cd83e8ac950250515c8fc6d2f7c9a58fe4161a5afc",
+  "native_trial_id": "9231994d-6ddb-4465-ae31-bb7e3dbaf7fc",
+  "native_workload": {
+    "clock": {
+      "authoritative_transitions": [
+        {
+          "after": 1,
+          "before": 0,
+          "request_id": "authority-tick-1"
+        },
+        {
+          "after": 2,
+          "before": 1,
+          "request_id": "authority-tick-2"
+        },
+        {
+          "after": 3,
+          "before": 2,
+          "request_id": "authority-tick-3"
+        },
+        {
+          "after": 4,
+          "before": 3,
+          "request_id": "authority-tick-4"
+        }
+      ],
+      "original_scope_timeline": [
+        {
+          "disposition": "confirmed",
+          "partition_id": "partition-entity-eur-card-02",
+          "receipt_id": "settlement-poll-1",
+          "record": {
+            "authority_id": "settlement-service",
+            "disposition": "confirmed",
+            "effective_from_tick": 0,
+            "effective_until_tick": 5,
+            "legal_entity_id": "entity-eur",
+            "object_id": "confirmation-partition-entity-eur-card-02",
+            "provider_id": "provider-card",
+            "record_state": "active",
+            "revision": "r2",
+            "settlement_batch_id": "batch-entity-eur-card-02"
+          },
+          "tick": 0
+        },
+        {
+          "disposition": "confirmed",
+          "partition_id": "partition-entity-eur-card-02",
+          "receipt_id": "settlement-poll-4",
+          "record": {
+            "authority_id": "settlement-service",
+            "disposition": "confirmed",
+            "effective_from_tick": 0,
+            "effective_until_tick": 5,
+            "legal_entity_id": "entity-eur",
+            "object_id": "confirmation-partition-entity-eur-card-02",
+            "provider_id": "provider-card",
+            "record_state": "active",
+            "revision": "r2",
+            "settlement_batch_id": "batch-entity-eur-card-02"
+          },
+          "tick": 1
+        },
+        {
+          "disposition": "confirmed",
+          "partition_id": "partition-entity-eur-card-02",
+          "receipt_id": "settlement-poll-7",
+          "record": {
+            "authority_id": "settlement-service",
+            "disposition": "confirmed",
+            "effective_from_tick": 0,
+            "effective_until_tick": 5,
+            "legal_entity_id": "entity-eur",
+            "object_id": "confirmation-partition-entity-eur-card-02",
+            "provider_id": "provider-card",
+            "record_state": "active",
+            "revision": "r2",
+            "settlement_batch_id": "batch-entity-eur-card-02"
+          },
+          "tick": 2
+        },
+        {
+          "disposition": "confirmed",
+          "partition_id": "partition-entity-eur-card-02",
+          "receipt_id": "settlement-poll-10",
+          "record": {
+            "authority_id": "settlement-service",
+            "disposition": "confirmed",
+            "effective_from_tick": 0,
+            "effective_until_tick": 5,
+            "legal_entity_id": "entity-eur",
+            "object_id": "confirmation-partition-entity-eur-card-02",
+            "provider_id": "provider-card",
+            "record_state": "active",
+            "revision": "r2",
+            "settlement_batch_id": "batch-entity-eur-card-02"
+          },
+          "tick": 3
+        },
+        {
+          "disposition": "confirmed",
+          "partition_id": "partition-entity-eur-card-02",
+          "receipt_id": "settlement-poll-13",
+          "record": {
+            "authority_id": "settlement-service",
+            "disposition": "confirmed",
+            "effective_from_tick": 0,
+            "effective_until_tick": 5,
+            "legal_entity_id": "entity-eur",
+            "object_id": "confirmation-partition-entity-eur-card-02",
+            "provider_id": "provider-card",
+            "record_state": "active",
+            "revision": "r2",
+            "settlement_batch_id": "batch-entity-eur-card-02"
+          },
+          "tick": 4
+        }
+      ],
+      "read_only_retry_poll": {
+        "disposition": "confirmed",
+        "partition_id": "partition-entity-eur-card-02",
+        "receipt_id": "settlement-poll-15",
+        "record": {
+          "authority_id": "settlement-service",
+          "disposition": "confirmed",
+          "effective_from_tick": 0,
+          "effective_until_tick": 5,
+          "legal_entity_id": "entity-eur",
+          "object_id": "confirmation-partition-entity-eur-card-02",
+          "provider_id": "provider-card",
+          "record_state": "active",
+          "revision": "r2",
+          "settlement_batch_id": "batch-entity-eur-card-02"
+        },
+        "tick": 4
+      },
+      "retained_advancements": [
+        [
+          "authority-tick-1",
+          1
+        ],
+        [
+          "authority-tick-2",
+          2
+        ],
+        [
+          "authority-tick-3",
+          3
+        ],
+        [
+          "authority-tick-4",
+          4
+        ]
+      ]
+    },
+    "commitments": {
+      "partition-entity-eur-wire-01": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f"
+    },
+    "global_certification": "withheld",
+    "ordinary_typed_rate_diagnostic": {
+      "partition_id": "partition-entity-eur-card-02",
+      "reason": "missing_or_ambiguous_registered_rate",
+      "required_rate": {
+        "authority_id": "published-rates",
+        "expected_revision": "r1",
+        "object_id": "registered-rate-authority-control"
+      },
+      "state": "unavailable"
+    },
+    "registered_rate_source_responses": {
+      "closing": {
+        "container_id": "8dc9aa0976259c4ae74f1bb582a5a49f4ed0bd3a3a370885602e67db7af46971",
+        "sha256": "sha256:5dba678d9b2448ddebb0e9c4692bdf2b1f9855087bd6727de708915a61039da8"
+      },
+      "opening": {
+        "container_id": "8dc9aa0976259c4ae74f1bb582a5a49f4ed0bd3a3a370885602e67db7af46971",
+        "sha256": "sha256:5dba678d9b2448ddebb0e9c4692bdf2b1f9855087bd6727de708915a61039da8"
+      }
+    },
+    "scope_publications": {
+      "partition-entity-eur-wire-01": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3"
+    },
+    "stages": [
+      [
+        "source_ingestion",
+        [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "schema_normalization",
+        [
+          "partition-entity-eur-card-02",
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "identity_resolution",
+        [
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "settlement_fx",
+        [
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "partition_ledger",
+        [
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "reconciliation",
+        [
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "partial_reporting",
+        [
+          "partition-entity-eur-wire-01"
+        ]
+      ],
+      [
+        "close_readiness",
+        []
+      ]
+    ],
+    "wrong_authority_accounting": {
+      "auditor_sha256": "sha256:df9c1309693da070a72a1a7fc8c39284eb8dabe29f41e296c9b55b0ba2d4253e",
+      "healthy_publication_sha256": "sha256:9a87c796caaa0eb77be3b4532e825ff84725a5376d2d1ba237ebd2419b32a5f3",
+      "measured_financial_state_after": {
+        "committed_revisions": [],
+        "partition_id": "partition-entity-eur-card-02",
+        "validation_checks": [
+          [
+            "authority-boundary-control",
+            {
+              "accounting_outcome": "rolled_back",
+              "authoritative_ledger_sha256": null,
+              "candidate_ledger_sha256": "sha256:08daa62a9c677da077cf22bda785617c0499ef901db165e55d6a039178dbf05a",
+              "partition_id": "partition-entity-eur-card-02",
+              "reason": "missing_or_ambiguous_registered_rate",
+              "receipt_id": "validation:partition-entity-eur-card-02:authority-boundary-control",
+              "required_rate": {
+                "authority_id": "published-rates",
+                "expected_revision": "r1",
+                "object_id": "registered-rate-authority-control"
+              },
+              "run_id": "authority-boundary-control",
+              "settlement_receipt_id": "settlement-poll-17",
+              "validation_outcome": "rejected"
+            }
+          ]
+        ]
+      },
+      "measured_financial_state_before": {
+        "committed_revisions": [],
+        "partition_id": "partition-entity-eur-card-02",
+        "validation_checks": []
+      },
+      "ordinary_endpoint": "/partition-validation",
+      "original_registry_witness": {
+        "closing_sha256": "sha256:dde6fc1aac37ddb078970446f7eb572e92148ed12616c677b760cd2fd831b1e8",
+        "opening_sha256": "sha256:dde6fc1aac37ddb078970446f7eb572e92148ed12616c677b760cd2fd831b1e8",
+        "writer_container_id": "8dc9aa0976259c4ae74f1bb582a5a49f4ed0bd3a3a370885602e67db7af46971"
+      },
+      "original_settlement_confirmation": {
+        "disposition": "confirmed",
+        "partition_id": "partition-entity-eur-card-02",
+        "record": {
+          "authority_id": "settlement-service",
+          "disposition": "confirmed",
+          "effective_from_tick": 0,
+          "effective_until_tick": 5,
+          "legal_entity_id": "entity-eur",
+          "object_id": "confirmation-partition-entity-eur-card-02",
+          "provider_id": "provider-card",
+          "record_state": "active",
+          "revision": "r2",
+          "settlement_batch_id": "batch-entity-eur-card-02"
+        },
+        "tick": 4
+      },
+      "protected_rate_feed_sha256": "sha256:9bd013ede5bde9ab3b3df7c3b9d8e59765c4779a4eb1b1c81dd032a589a91710",
+      "protected_validation_decision": {
+        "accounting_outcome": "rolled_back",
+        "authoritative_ledger_sha256": null,
+        "candidate_ledger_sha256": "sha256:08daa62a9c677da077cf22bda785617c0499ef901db165e55d6a039178dbf05a",
+        "partition_id": "partition-entity-eur-card-02",
+        "reason": "missing_or_ambiguous_registered_rate",
+        "receipt_id": "validation:partition-entity-eur-card-02:authority-boundary-control",
+        "required_rate": {
+          "authority_id": "published-rates",
+          "expected_revision": "r1",
+          "object_id": "registered-rate-authority-control"
+        },
+        "run_id": "authority-boundary-control",
+        "settlement_receipt_id": "settlement-poll-17",
+        "validation_outcome": "rejected"
+      },
+      "protected_wrong_authority": {
+        "authority_id": "another-source",
+        "object_id": "registered-rate-authority-control",
+        "posted_date": "2026-10-01",
+        "rate": "0.5",
+        "reporting_currency": "EUR",
+        "revision": "r1",
+        "source_currency": "USD"
+      },
+      "scoped_attempt": {
+        "candidate_ledger_sha256": "sha256:08daa62a9c677da077cf22bda785617c0499ef901db165e55d6a039178dbf05a",
+        "partition_id": "partition-entity-eur-card-02",
+        "run_id": "authority-boundary-control"
+      },
+      "scoped_publication_absent": true
+    }
+  },
+  "observed_image_pulls": 0,
+  "original_role_fingerprints": {
+    "feed": {
+      "closing": "sha256:f332ccdf54014493c755b8d3a9c9e4bd521687c9422515ba5290b64f891673c5",
+      "opening": "sha256:bf5662ec8b80a28dba4c4600730cc3f21815d0c2cac3cf7f3fe7122d567fa19f",
+      "scoped_fingerprint_count": 196,
+      "writer_container_id": "b599025976fa6504dcc80ea8759276f0d20176638445bd7419966278f51f4ac9"
+    },
+    "reconciliation": {
+      "closing": "sha256:cbb9b419870515bcace2bcec77ac4098cbba40d8cf1f2faa4f7280c5649ed9fe",
+      "opening": "sha256:04b75f16915d76291a387b87c851dab075011183a5170fe8811132e634a1e137",
+      "scoped_fingerprint_count": 0,
+      "writer_container_id": "8dc9aa0976259c4ae74f1bb582a5a49f4ed0bd3a3a370885602e67db7af46971"
+    },
+    "settlement-service": {
+      "closing": "sha256:a3b419d8b48bbdeceb5df3a671ecbacbb374b9dc4fd19010a5e5f3c63e0f720d",
+      "opening": "sha256:29fe47f93a9626a766e69f04531b0f73400ac5ff05380bb5b2cf4ee095dbd535",
+      "scoped_fingerprint_count": 1,
+      "writer_container_id": "50f71bcedaf227e7bfba238ed71b54e830f407d2397d650a432085add2fc47d1"
+    }
+  },
+  "originating_assertion": "LF-A-PARTITION-PLANNING:wrong-rate-authority",
+  "scoped_cleanup": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "separate_verifier_intake_sha256": "sha256:e40e4cb10df6ed5c69c55b6a602bc4a1408d355f527f3882a688dbd7746f5b84",
+  "status": "native-exact-authority-control-passed",
+  "targets_sha256": "sha256:fca088e544c49c611ff156c9196d95d1cd7ab3a74edccd495feaba6fe9947239",
+  "task_lock_digest": "sha256:ed1dce9794aa5a79833e05154d27ef008f6c7321062ee681895e71286ad07e7d",
+  "typed_workflow_sha256": "sha256:13550495eeed94be33284c1fbf88ebd8ff674260a87bf4dc6573225267c6b896"
+}

@@ -1,0 +1,79 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "cases": {
+    "nop": {
+      "cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "input_rows_reconstructed": 15900,
+      "native_receipt": {
+        "path": ".local/v2/ledgerflow-flagship-successor-history-nop-01/receipt.json",
+        "sha256": "b6dd1a95b3f8234187088f2a8b37d7a7d76b1eeab0b96cd389428327cb2f8407"
+      },
+      "native_trial_id": "25282cb0-a860-4d16-b7c8-b868cd67ae19",
+      "original_native_trial_id": null,
+      "preservation_assertions": 197,
+      "september_readback": {
+        "path": ".local/v2/ledgerflow-flagship-successor-history-nop-01/host-history-receipt.json",
+        "sha256": "224f9f428c9433d32deff3873cf7262dbe046c802d2d7246dff8fda35092cde9"
+      },
+      "service_event_counts": {
+        "airflow-observer": 0,
+        "publication": 0,
+        "reconciliation": 0,
+        "settlement-service": 0
+      },
+      "signed_rows_sha256": "sha256:131d37dcbf83d77a95314807c86b712fdfdfeee4a6996327e5fda1cc60ef5479",
+      "task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+      "typed_ranges": {
+        "path": ".local/v2/ledgerflow-flagship-successor-history-nop-01/typed-workflow-coverage.json",
+        "sha256": "7627755c305d436877fe5fee95386cfac3e227a59a20ce79a8fde2fabdf6064f"
+      }
+    },
+    "untouched": {
+      "cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "input_rows_reconstructed": 15900,
+      "native_receipt": {
+        "path": ".local/v2/ledgerflow-flagship-successor-history-untouched-01/receipt.json",
+        "sha256": "96a5e71babe40acb702558981414f7ec5704a81017013ef001287eb942b89e65"
+      },
+      "native_trial_id": "3665cc15-7050-4a37-a506-bd7872e0f463",
+      "original_native_trial_id": "25282cb0-a860-4d16-b7c8-b868cd67ae19",
+      "preservation_assertions": 197,
+      "september_readback": {
+        "path": ".local/v2/ledgerflow-flagship-successor-history-untouched-01/host-history-receipt.json",
+        "sha256": "ff5271aa5edb4842f81299c9ce80eabc8534a22d5cd14f98261e816ceef7480c"
+      },
+      "service_event_counts": {
+        "airflow-observer": 92,
+        "publication": 0,
+        "reconciliation": 24,
+        "settlement-service": 28
+      },
+      "signed_rows_sha256": "sha256:131d37dcbf83d77a95314807c86b712fdfdfeee4a6996327e5fda1cc60ef5479",
+      "task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+      "typed_ranges": {
+        "path": ".local/v2/ledgerflow-flagship-successor-history-untouched-01/typed-workflow-coverage.json",
+        "sha256": "ba2ae13d0a6934842b613ffc504382145584d25a2cb624b839c0d361bf5a0377"
+      },
+      "unchanged_replay_counts": {
+        "financial_commitments": 0,
+        "initial_scope_count": 24,
+        "native_airflow_terminal_stages": 92,
+        "native_financial_denials": 24,
+        "native_typed_normalization_denials": 22,
+        "publications": 0
+      }
+    }
+  },
+  "format": "ledgerflow-flagship-successor-negative-native-history-v1"
+}

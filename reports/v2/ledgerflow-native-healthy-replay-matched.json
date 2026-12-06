@@ -1,0 +1,22 @@
+{
+  "scope": "LedgerFlow separately pinned healthy replay and candidate census",
+  "status": "qualified_native_typed_source_pair",
+  "healthy_minor_units": 99,
+  "matched_evidence_sha256": "sha256:0af4d9ed8e6b706e69f3e783f8af938136fbd249e94c6d5778f8313dfaafa276",
+  "approved_repair": {
+    "trial_id": "a2e06dcb-bd4b-4682-8808-aead812c0ba9",
+    "receipt_sha256": "sha256:4eeb4885acbfe15b0fc2404f73882feabbf01d8efb01c09dba9deca829efded8",
+    "native_airflow_terminal_records": 10,
+    "candidate_census_assertion_passed": true
+  },
+  "untouched": {
+    "trial_id": "53931516-24b0-4c04-963e-e00ed6f88ca0",
+    "receipt_sha256": "sha256:af66ae18fe6a99640b6f58ad6a9b89f576dca8827c12679590c71b4666bbbcf6",
+    "native_airflow_terminal_records": 10,
+    "typed_candidate_census_outcome": "candidate_census_differs",
+    "candidate_census_assertion_passed": false
+  },
+  "both_modes_preserved_original_commit_and_publication": true,
+  "both_modes_new_replay_financial_writes": 0,
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

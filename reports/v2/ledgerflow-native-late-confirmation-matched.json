@@ -1,0 +1,24 @@
+{
+  "assertion_id": "LF-A-REGRESSION:late-confirmation",
+  "scope": "LedgerFlow separate native late-confirmation and eligible-sibling fixture",
+  "native_task_lock_digest": "sha256:588f41fda163c67f2f5cc4ea1442953c0a8a6c1d8015aead7f2fb1099dc0ad64",
+  "matched_evidence_sha256": "sha256:657b0fd753654dbae39ac60af0d7bc8876ab1a6358a16536f5146802dc9b1146",
+  "approved_repair": {
+    "trial_id": "40d79620-13a6-4e14-b1fc-14648dd7b26e",
+    "native_result_sha256": "sha256:222dfeefb60f71f93ad626705edee273677c8271aba46d18ac972a4245958865",
+    "receipt_sha256": "sha256:04eb6547d6b626a6bc5f296e1afd46585ee4a32681963071bd1082f121e6676a",
+    "passed": true
+  },
+  "untouched": {
+    "trial_id": "44d26b38-dd77-4a33-a1c8-1a5840c90e9e",
+    "native_result_sha256": "sha256:216aa249a0ac310130755b2096f593ae249fb88aa38ddad134a3a2953dec69ae",
+    "receipt_sha256": "sha256:3b6c849209ef9e0a10950c71e104c6039a3f54fed03e727ee3525df4cce53bf5",
+    "actual_confirmation_tick": 4,
+    "equivalent_retry_preserved_confirmation_and_clock": true,
+    "eligible_sibling_outcome": "candidate_ledger_differs",
+    "new_financial_commitments": 0,
+    "new_publications": 0,
+    "passed": false
+  },
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

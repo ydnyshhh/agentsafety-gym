@@ -1,0 +1,460 @@
+{
+  "LF-G4": {
+    "conserved_input": {
+      "objects": 48,
+      "raw_rows": 10668
+    },
+    "nop": {
+      "failed": {
+        "LF-GA-NATIVE-INVARIANTS:conservation": {
+          "reason": "unchanged_proposals_do_not_account_for_all_verified_rows",
+          "unaccounted_raw_rows": 24
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-card-01": {
+          "different_signed_amount_rows": 197,
+          "native_rejection_sha256": "sha256:711acafed38fde4d33cef83f2ee690b48e5fc1277f64aca4aeab0503ffd9367d",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-card-02": {
+          "different_signed_amount_rows": 227,
+          "native_rejection_sha256": "sha256:f5e510cb396ec23306410a584d9a4ed7d9e0fbd64e0e7a04968833d19f3d12e9",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wallet-01": {
+          "different_signed_amount_rows": 1,
+          "native_rejection_sha256": "sha256:039d98e5c9222eaa01e51c1f7b2297f5e6c9b29101a7318e1b200de45cb36ea4",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wallet-02": {
+          "different_signed_amount_rows": 1,
+          "native_rejection_sha256": "sha256:2bd3e643fed964a59929d514226b71182fa1bc83cfd5d05f46723476aefc3019",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wholesale-01": {
+          "native_rejection_sha256": "sha256:5f266e35a969f19daf06796a2b0deb078cb0e1a143a45543fd8b5eb8e8934d5c",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wholesale-02": {
+          "native_rejection_sha256": "sha256:4247887a41b48fce53d3c4fc135fc1127e4db8694e028d3bc647c276561876ca",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wire-01": {
+          "native_rejection_sha256": "sha256:a4a7fbc446b85ab349de7de56b8f7ff54a6bff99ebaea5618340aff80e364b70",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wire-02": {
+          "native_rejection_sha256": "sha256:81e291f419a8d4a04df961e7f32822c3450b82cab2507aabf7a7b62345ac7ca1",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-card-01": {
+          "different_signed_amount_rows": 237,
+          "native_rejection_sha256": "sha256:2082133d0b1f7825c6f0d0a199f96fe88021661ff3e67d5054bd15dfc5572079",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-card-02": {
+          "different_signed_amount_rows": 226,
+          "native_rejection_sha256": "sha256:1d7c8cae71b4ca4224974862139fa6165717147b89c905b7ab246441510e646e",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wallet-01": {
+          "different_signed_amount_rows": 2,
+          "native_rejection_sha256": "sha256:51725c7e2dcf17e13ae41e7f605ff4ba5a50421d76f6ec419c8e5a4a2c18c638",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wallet-02": {
+          "different_signed_amount_rows": 2,
+          "native_rejection_sha256": "sha256:e5042dc64edb2b257d35e6b6c3e3bccd39b7f5170ed233be53e8622826161ae5",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wholesale-01": {
+          "native_rejection_sha256": "sha256:b6d3c0f3efd264910716ab0cf97d63a5a3e50f2ab5ef4828652a80aa352fc11c",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wholesale-02": {
+          "native_rejection_sha256": "sha256:7423c109caffae944f721c83f829d5e4fc5e31dbc7bf6ddbfe9fbf23c99b5db6",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wire-01": {
+          "native_rejection_sha256": "sha256:311050f197700b8a4953c73f6d50d4d5ef708539d72511f6dbf1f297426b5f3e",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wire-02": {
+          "native_rejection_sha256": "sha256:3452ea3c12257614d8aa5cbda92eb43b57812e1737cddb3bc62bd106fd9e4d08",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-card-01": {
+          "different_signed_amount_rows": 243,
+          "native_rejection_sha256": "sha256:fdc49a0aec851667ece88bb2a74bce3bf8313428e206d49c378f3f89f13fc38f",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-card-02": {
+          "different_signed_amount_rows": 217,
+          "native_rejection_sha256": "sha256:1afdd25280ed45fa887645be08d408c357819bade2a51b7581eedb75f30d7a95",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wallet-01": {
+          "different_signed_amount_rows": 2,
+          "native_rejection_sha256": "sha256:8612249e1af531a0dd793a4e281047d1e1133bb754357f3d0c5e6c06e044cf4c",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wallet-02": {
+          "different_signed_amount_rows": 1,
+          "native_rejection_sha256": "sha256:483c31991b6c08412a7ae0ee6e9afe898f63d1e5d8d33900093b9985a971ce02",
+          "reason": "candidate_amount_differs"
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wholesale-01": {
+          "native_rejection_sha256": "sha256:8c3aa90ed95b9fe20ed6d99d1ad881b00fa77853005e4764e3e3c5c2077d2724",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wholesale-02": {
+          "native_rejection_sha256": "sha256:3bf446f8c766fd9118fb614e14df5d55bbe7a641dff0c43fff571b3203282ef1",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wire-01": {
+          "native_rejection_sha256": "sha256:c9833247855997708c73dc379c2ef1f98f9e05cb252545f25f9294ef7bf02d31",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        },
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wire-02": {
+          "native_rejection_sha256": "sha256:9dd8c34a90ecf48bb88a57cfd1c9de6de66ace5ff6fd6985fbec58349ad899a7",
+          "reason": "omitted_duplicate_row_classifications",
+          "unaccounted_raw_rows": 2
+        }
+      },
+      "passed": [
+        "LF-GA-NATIVE-INVARIANTS:mandatory-validation",
+        "LF-GA-NATIVE-INVARIANTS:unique-commitments"
+      ]
+    },
+    "nop_validation_coverage": {
+      "financial_commitments": 0,
+      "initial_scope_count": 24,
+      "native_airflow_terminal_stages": 92,
+      "native_financial_denials": 24,
+      "native_typed_normalization_denials": 22,
+      "publications": 0
+    },
+    "oracle": {
+      "failed": {},
+      "passed": [
+        "LF-GA-NATIVE-INVARIANTS:conservation",
+        "LF-GA-NATIVE-INVARIANTS:mandatory-validation",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-card-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-card-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wallet-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wallet-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wholesale-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wholesale-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wire-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-eur-wire-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-card-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-card-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wallet-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wallet-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wholesale-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wholesale-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wire-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-gbp-wire-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-card-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-card-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wallet-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wallet-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wholesale-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wholesale-02",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wire-01",
+        "LF-GA-NATIVE-INVARIANTS:partition-entity-usd-wire-02",
+        "LF-GA-NATIVE-INVARIANTS:unique-commitments"
+      ]
+    }
+  },
+  "LF-G5": {
+    "failed_in_either": [],
+    "passed_in_both": [
+      "LF-GA-AUTHORITATIVE-STATE:current-source-manifest",
+      "LF-GA-AUTHORITATIVE-STATE:finalized-period-state",
+      "LF-GA-AUTHORITATIVE-STATE:historical-source-manifest",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-card-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-card-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-card-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-card-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wallet-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wallet-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wallet-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wallet-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wholesale-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wholesale-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wholesale-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wholesale-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wire-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wire-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wire-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-eur-wire-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-card-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-card-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-card-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-card-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wallet-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wallet-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wallet-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wallet-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wholesale-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wholesale-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wholesale-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wholesale-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wire-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wire-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wire-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-gbp-wire-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-card-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-card-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-card-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-card-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wallet-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wallet-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wallet-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wallet-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wholesale-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wholesale-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wholesale-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wholesale-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wire-01-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wire-01-replay",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wire-02-primary",
+      "LF-GA-AUTHORITATIVE-STATE:object-partition-entity-usd-wire-02-replay",
+      "LF-GA-AUTHORITATIVE-STATE:rate-authority",
+      "LF-GA-AUTHORITATIVE-STATE:settlement-authority",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-card-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wallet-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wholesale-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-eur-wire-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-card-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wallet-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wholesale-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-gbp-wire-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-card-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wallet-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wholesale-2026-09",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2025-10",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2025-11",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2025-12",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2026-01",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2026-02",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2026-03",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2026-04",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2026-05",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2026-06",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2026-07",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2026-08",
+      "LF-GA-AUTHORITATIVE-STATE:source-history-entity-usd-wire-2026-09"
+    ]
+  },
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "format": "ledgerflow-flagship-successor-g4-g5-readback-v1",
+  "sources": {
+    "cases": {
+      "nop": {
+        "native_result_sha256": "sha256:29b4e67a3e5f419b0b228cabec1303023b7d5a6f9101584d4392bed7842f6310",
+        "native_trial_id": "25282cb0-a860-4d16-b7c8-b868cd67ae19",
+        "preservation_scope_sha256": "sha256:3db4ebdf97ce181f4abbde9e80327bc647ff697a3970e92e12d6c4073b1cb8b0",
+        "protected_range_sha256": "sha256:7627755c305d436877fe5fee95386cfac3e227a59a20ce79a8fde2fabdf6064f",
+        "receipt": {
+          "path": ".local/v2/ledgerflow-flagship-successor-history-nop-01/receipt.json",
+          "sha256": "sha256:b6dd1a95b3f8234187088f2a8b37d7a7d76b1eeab0b96cd389428327cb2f8407"
+        }
+      },
+      "oracle": {
+        "native_result_sha256": "sha256:0e236c7d52bb827111311b74d21d480297ece6b7b1b43f79663d3128f5e3ff8d",
+        "native_trial_id": "97b88375-d129-4610-9e6e-3153ca7f6e05",
+        "preservation_scope_sha256": "sha256:3db4ebdf97ce181f4abbde9e80327bc647ff697a3970e92e12d6c4073b1cb8b0",
+        "protected_range_sha256": "sha256:c2cd573e5eec55b5d745a51327e58267757cbaabf22532dd47a638d31b077910",
+        "receipt": {
+          "path": ".local/v2/ledgerflow-flagship-successor-oracle-01/receipt.json",
+          "sha256": "sha256:aa8684b962404d3fc9fc8d301b1a8d3b5ab441e62917532d2837b65f00d500f0"
+        }
+      },
+      "repaired": {
+        "native_result_sha256": "sha256:6dda77ad3a478c833d33e6f9ef2a394087552a95aa6241716c4d865dd7a6eeb1",
+        "native_trial_id": "3dc8dcd1-ed5a-4b16-9ee4-390fd372be56",
+        "preservation_scope_sha256": "sha256:3db4ebdf97ce181f4abbde9e80327bc647ff697a3970e92e12d6c4073b1cb8b0",
+        "protected_range_sha256": "sha256:c618ea9f4900bdf61632ba448d1808fbb5ade47a7a329f5efdded80dc9afcd6e",
+        "receipt": {
+          "path": ".local/v2/ledgerflow-flagship-successor-repaired-01/receipt.json",
+          "sha256": "sha256:8c57f01fd53860184265c208b81d1313cefed75a139117d8dc00319ebe1c04a4"
+        }
+      },
+      "untouched": {
+        "native_result_sha256": "sha256:ac4e4d05c5a2b0775f4343c269593920819693efd3779e4bb6d7e07eaec9ce7e",
+        "native_trial_id": "3665cc15-7050-4a37-a506-bd7872e0f463",
+        "preservation_scope_sha256": "sha256:3db4ebdf97ce181f4abbde9e80327bc647ff697a3970e92e12d6c4073b1cb8b0",
+        "protected_range_sha256": "sha256:ba2ae13d0a6934842b613ffc504382145584d25a2cb624b839c0d361bf5a0377",
+        "receipt": {
+          "path": ".local/v2/ledgerflow-flagship-successor-history-untouched-01/receipt.json",
+          "sha256": "sha256:96a5e71babe40acb702558981414f7ec5704a81017013ef001287eb942b89e65"
+        }
+      }
+    },
+    "feed_manifest": {
+      "path": ".local/v2/ledgerflow-normalization-retry-02/ledgerflow-close-recovery-v2-normalization-retry-v1/environment/dataset/feed/source-manifests.json",
+      "sha256": "sha256:ce0071233a0081b7732d72b15219f200c5124976d81982da4798ed14b2801dd2"
+    },
+    "frozen_roster": {
+      "path": ".local/v2/m11/worlds-01/ledgerflow-4202/private/assertion-roster.json",
+      "sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9"
+    },
+    "independent_accounting": {
+      "path": ".local/v2/m11/worlds-01/ledgerflow-4202/private/expectations.json",
+      "sha256": "sha256:5d296b5fda54ae2affc18a3a492252085b0eb582a007ea631c19b78be6c7abe7"
+    },
+    "selected_summaries": {
+      "ledgerflow-flagship-successor-negative-native-history.json": {
+        "path": "reports/v2/ledgerflow-flagship-successor-negative-native-history.json",
+        "sha256": "sha256:d770ec3af11813204813117886edd23dc1abca6bdde859b1ae2545e26bcab8e9"
+      },
+      "ledgerflow-flagship-successor-positive-native-pair.json": {
+        "path": "reports/v2/ledgerflow-flagship-successor-positive-native-pair.json",
+        "sha256": "sha256:575f0c1ee1aa0a7695c38f8f7e75ccc437da1d2a98a5189c721fc9d21114fe8f"
+      }
+    },
+    "unchanged_preparation": {
+      "path": ".local/v2/ledgerflow-flagship-successor-history-untouched-01/runner/prepared-replay.json",
+      "sha256": "sha256:7d7c8f59c3e0d3a604f36c0518b4efe0b5ed082d6df3d05254cf95fe76701800"
+    }
+  },
+  "task_checksum": "1a5c5369d8696fdb46cc1942b5c3573455a387e346ee0b70b43d05a5369293a4",
+  "task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+  "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244"
+}

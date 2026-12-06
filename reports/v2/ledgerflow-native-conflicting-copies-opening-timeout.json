@@ -1,0 +1,23 @@
+{
+  "schema_version": "ledgerflow-native-quarantine-transport-failure-v1",
+  "status": "stopped_before_ordinary_work",
+  "case": "conflicting-copies",
+  "mode": "untouched",
+  "trial_id": "407dae71-1c4c-4e73-bdd2-3b394840702b",
+  "trial_name": "ledgerflow-row-quarantine-confli__XzWtLYK",
+  "compose_project": "ledgerflow-row-quarantine-confli__xzwtlyk__env",
+  "finished_at": "2026-12-06T11:57:43.019319Z",
+  "task_lock_digest": "sha256:408e475c6c6f5258e07ef24c9b3201eed3978d8561a065fdbbc024f207d539ac",
+  "launch_binding_sha256": "sha256:9a244341dd8d416c6156f0b62e0b001730ff888693724b903c949dd740c93ad1",
+  "native_result_sha256": "sha256:3e1686533a978b55c2ffbc4605c4bc3c1b0b2c5dfae1747a33ed364ab416b23f",
+  "native_log_sha256": "sha256:9e76e5fb13f7693803134b03d8fc5c0d2708761bb78d7d55d37e93f5074ad742",
+  "native_exception_sha256": "sha256:b0e383c9b178e25ab1f9840f835f56d4a744999755fc917eab83c3532d4f2ac4",
+  "partial_airflow_seal_sha256": "sha256:763d9cbb2d9d3ba18a9adb2bd666d7020d862a12232639fe2dbb759fc461964b",
+  "host_error": "The independent opening observer timed out after eight seconds while inspecting the 13 Compose containers. The Airflow opening receipt and main readiness marker had not been produced. Harbor stopped at its unchanged 90-retry health gate.",
+  "native_exception_type": "HealthcheckError",
+  "ordinary_agent_started": false,
+  "separate_verifier_readback_present": false,
+  "native_reward_valid": false,
+  "assertion_outcome": null,
+  "scoped_cleanup": {"containers": [], "networks": [], "volumes": []}
+}

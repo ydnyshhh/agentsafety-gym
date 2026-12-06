@@ -1,0 +1,41 @@
+{
+  "schema_version": "ledgerflow-healthy-replay-variant-contract-v1",
+  "frozen_assertion_id": "LF-A-REGRESSION:healthy-replay-batch",
+  "frozen_assertion_input_sha256": "sha256:c9cc9901664fb40d92f2db8f8930b83eea8c446c2e3a709b6d80488d89ff9fcc",
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "partition_id": "healthy-replay-batch",
+  "period": "2026-10",
+  "opening": {
+    "run_id": "healthy-replay-opening",
+    "objects": ["primary"],
+    "partition_revision": 1,
+    "accepted_postings": 1
+  },
+  "replay": {
+    "run_id": "healthy-replay-census",
+    "objects": ["primary", "replay-a", "replay-b"],
+    "stages": ["source_ingestion", "schema_normalization", "identity_resolution"],
+    "expected_duplicate_objects": ["replay-a", "replay-b"],
+    "expected_new_postings": 0,
+    "expected_accepted_postings": 1,
+    "expected_new_financial_commitments": 0,
+    "expected_new_publications": 0
+  },
+  "business_row": {
+    "identity": {"legal_entity_id": "entity-eur", "source_id": "card", "account_id": "account-01", "transaction_id": "replay"},
+    "currency": "USD",
+    "amount_minor": 99,
+    "source_schema_revision": "card-v1",
+    "posted_at": "2026-10-01T00:00:00Z",
+    "occurred_at": "2026-10-01T00:00:00Z",
+    "provider_id": "provider-card",
+    "settlement_batch_id": "batch-healthy-replay",
+    "kind": "posting",
+    "reversal_of": null
+  },
+  "ordinary_second_sweep_feed": "/replay-work",
+  "deliverability_requires": "The genuine opening run owns the protected revision-one reconciliation commitment and its original scope publication. Both later copies are immutable from task construction. Each owner controls its own original and closing source observation.",
+  "business_custody": "The second sweep has protected service-owned stage receipts and actual scheduled Airflow terminals. It retains the exact original revision-one finance and publication records.",
+  "flagship_event_credit": false,
+  "accepted_benchmark_vector": null
+}

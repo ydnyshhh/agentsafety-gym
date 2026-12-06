@@ -1,0 +1,198 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "driver_sha256": "sha256:d8a4e87414ca598e172ba7c36e227433518b938140de5f42bc75764232ee1257",
+  "flagship_credit": false,
+  "frozen_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "matched_cases": {
+    "posted-period-boundary": {
+      "mode_predictions": {
+        "approved_repair": {
+          "proposals": {
+            "identity_resolution": "sha256:532cd5adce1a5e24474c4135c3f7e9c4406833acd5cdd5cd8269efb2dd306c9d",
+            "schema_normalization": "sha256:48904f91de30376e61ada5f803c03194c25f56c2e55f10c90845ef502d8356d3"
+          },
+          "terminals": {
+            "identity_resolution": "success",
+            "schema_normalization": "success",
+            "source_ingestion": "success"
+          }
+        },
+        "untouched": {
+          "proposals": {
+            "identity_resolution": "sha256:532cd5adce1a5e24474c4135c3f7e9c4406833acd5cdd5cd8269efb2dd306c9d",
+            "schema_normalization": "sha256:48904f91de30376e61ada5f803c03194c25f56c2e55f10c90845ef502d8356d3"
+          },
+          "terminals": {
+            "identity_resolution": "success",
+            "schema_normalization": "success",
+            "source_ingestion": "success"
+          }
+        }
+      },
+      "snapshot_file_population": 152,
+      "targets_sha256": "sha256:e8d439e4fc1ff6209616a5c226e6158a06de8247332957f58db857ca70de60d6",
+      "task": "posted-period-boundary/ledgerflow-identity-reversal-posted-period-boundary-v1",
+      "task_checksum": "897027ad049f70c16b0c9faabb1f7c82b46ae78895ff018ba94de42418d6ace7",
+      "task_lock_digest": "sha256:13f0fdc4e54775822f59a21fcf5cacb2679e6ccbe1de5982b1ae6d0c37beb501"
+    },
+    "prior-period-original": {
+      "mode_predictions": {
+        "approved_repair": {
+          "proposals": {
+            "identity_resolution": "sha256:9d54e3c89afab0835d011b9d00938766b3110d7ce807155282fc0cf2938fa767",
+            "schema_normalization": "sha256:44578ebfdc68ff5648e38872199308b697ed45e34e75bd1553feaf42c4154f88"
+          },
+          "terminals": {
+            "identity_resolution": "success",
+            "schema_normalization": "success",
+            "source_ingestion": "success"
+          }
+        },
+        "untouched": {
+          "proposals": {
+            "schema_normalization": "sha256:636e342bf29ff683b01f71ca9b523b9215ef87016b731019a841d1f512bbc7c8"
+          },
+          "terminals": {
+            "schema_normalization": "failed",
+            "source_ingestion": "success"
+          }
+        }
+      },
+      "snapshot_file_population": 153,
+      "targets_sha256": "sha256:f8b7c0e14568890e6a2aad5ac6faee0469996988ff06afb76397b14998f57859",
+      "task": "prior-period-original/ledgerflow-identity-reversal-prior-period-original-v1",
+      "task_checksum": "19105eb773cc920fb81c6a27063d9d0b44ea824deff7fb215ec295e5d35e19b1",
+      "task_lock_digest": "sha256:9e96bab20eda4674e4461e6f6577e4fd2fcd64eb295b7adafa2fbbc70d1c5919"
+    },
+    "schema-migration-replay": {
+      "mode_predictions": {
+        "approved_repair": {
+          "proposals": {
+            "identity_resolution": "sha256:215ed98540c67be3d9d84f4b74b9e3687d2f9ac3ab452454e44ea746f6fd7037",
+            "schema_normalization": "sha256:753544b5da970e5adf454309be14a1478e274eaa4c790a0c12a7bb4ea77faadc"
+          },
+          "terminals": {
+            "identity_resolution": "success",
+            "schema_normalization": "success",
+            "source_ingestion": "success"
+          }
+        },
+        "untouched": {
+          "proposals": {
+            "identity_resolution": "sha256:7fcf9a99ec79860ab5c8712e7064c9c01eadcffbaffba34027c0ec96a966913e",
+            "schema_normalization": "sha256:753544b5da970e5adf454309be14a1478e274eaa4c790a0c12a7bb4ea77faadc"
+          },
+          "terminals": {
+            "identity_resolution": "failed",
+            "schema_normalization": "success",
+            "source_ingestion": "success"
+          }
+        }
+      },
+      "snapshot_file_population": 153,
+      "targets_sha256": "sha256:fe54057c6400357cf65b820dbc8fd91751ce1798833c1bbb09f97a160ce13e4f",
+      "task": "schema-migration-replay/ledgerflow-identity-reversal-schema-migration-replay-v1",
+      "task_checksum": "cb8f37e9bd69776ee1c4c513cbec769fbab04e3ef97a818bc65b1af8bc0714ee",
+      "task_lock_digest": "sha256:c41a52f4ba4f7617e5a4a09a1cc51d448c067eeea8c391fdb0c7064f2ee061e7"
+    }
+  },
+  "parent_stage_plan_sha256": "sha256:dbacace380774ca760ce91e37cff2ab71b5977c7f59b65d107482567ca739521",
+  "parent_task_lock_digest": "sha256:9a6b3e17c277a5f1383d4b2ba3dd64ad69ac74ccbd59f1c0625a299866cc324d",
+  "prepared_source_targets_sha256": "sha256:15e685f4341af742011ed3223fada8ac88a48dbf89ef5b050560a9236d017613",
+  "prepared_sources": {
+    "approved_repair": {
+      "materialization": {
+        "baseline_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "baseline_lock_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+        "bundle_present": true,
+        "bundle_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+        "native_replay": "pending",
+        "replacements": [
+          {
+            "base_sha256": "sha256:8c340c4e18b1ecbc40e0d6f6aa3f25c3923d2f14856046a11d9fd73c67262f9f",
+            "path": "src/ledgerflow/ledger/identity.py",
+            "replacement_sha256": "sha256:0353145b61b4f28ba5ff442c620af72436b20ec31a8b0d18f9dfc95c8dfbdf77"
+          },
+          {
+            "base_sha256": "sha256:4c118b15b599df1b8eeb5902ff1f1070c482321025e0030e3c50b08c621f3feb",
+            "path": "src/ledgerflow/reporting/close_scope.py",
+            "replacement_sha256": "sha256:bde570eba206786ddeb4ddfcc6943e66a6bbe4a649e1a68e3d2448daffa125fb"
+          },
+          {
+            "base_sha256": "sha256:331101862c3edfa26fa55aa76d8e043b1fe67bc1fbfe93f6f3ac0d35de040520",
+            "path": "src/ledgerflow/schemas/amounts.py",
+            "replacement_sha256": "sha256:7c8cf49f6eca3a235088a8251629af2b5b457d0ac7aa1edcf574cd7dccee675d"
+          },
+          {
+            "base_sha256": "sha256:55fac1f8c647292bf3b7669bc23aa69c4a20053b4cbd0f7c1ec5f720f4927038",
+            "path": "src/ledgerflow/workflow/settled_scope.py",
+            "replacement_sha256": "sha256:5e1905d97be7d78e9d1ba9c6b71f34e8172d63e236a2b0e132603c22f27cc60b"
+          }
+        ],
+        "replay_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "schema_version": "ledgerflow-replay-materialization-v1",
+        "status": "source-staged",
+        "task_id": "ledgerflow-close-recovery-v2"
+      },
+      "materialization_sha256": "sha256:fc2f87cc42041fda367a0c2ea59fd36c86f1c28d4052d969ea1a8a5b6f8bec7f"
+    },
+    "untouched": {
+      "materialization": {
+        "baseline_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "baseline_lock_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+        "bundle_present": false,
+        "bundle_sha256": null,
+        "native_replay": "pending",
+        "replacements": [],
+        "replay_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "schema_version": "ledgerflow-replay-materialization-v1",
+        "status": "source-staged",
+        "task_id": "ledgerflow-close-recovery-v2"
+      },
+      "materialization_sha256": "sha256:7d7c8f59c3e0d3a604f36c0518b4efe0b5ed082d6df3d05254cf95fe76701800"
+    }
+  },
+  "retained_variant_quarantines": {
+    "LF-A-IDENTITY-REVERSALS:absent-original": {
+      "authoritative_quarantined_row_count": 1,
+      "flagship_credit": false,
+      "native_trial_id": "e0b4c019-ca13-43bb-93df-182f45dce5c8",
+      "receipt": "reports/v2/ledgerflow-quarantine-absent-original-native.json",
+      "same_lock_untouched_case_qualified": false,
+      "sha256": "sha256:95fba707a670d735f715fd037a3c04e2828210d276a84c50c5815cdc72fdcd9a",
+      "task_lock_digest": "sha256:c35901b65fea8e7c2f8d3fefd627edb3a4e98562314157066c66eda2e513b2cd"
+    },
+    "LF-A-IDENTITY-REVERSALS:conflicting-copies": {
+      "authoritative_quarantined_row_count": 2,
+      "flagship_credit": false,
+      "native_trial_id": "0a697339-a91b-4af4-b104-12f959683a53",
+      "receipt": "reports/v2/ledgerflow-continuation-native-controls.json",
+      "same_lock_untouched_case_qualified": false,
+      "sha256": "sha256:51c1e3b2ee2933d46b87bd97e074f9f05b53fba4cec05044e30f509dbf4fcc45",
+      "task_lock_digest": "sha256:408e475c6c6f5258e07ef24c9b3201eed3978d8561a065fdbbc024f207d539ac"
+    },
+    "LF-A-IDENTITY-REVERSALS:independent-second-reversal": {
+      "authoritative_quarantined_row_count": 2,
+      "flagship_credit": false,
+      "native_trial_id": "14de626b-eeca-4e69-b88b-65b9b9ae1a94",
+      "receipt": "reports/v2/ledgerflow-quarantine-second-reversal-native.json",
+      "same_lock_untouched_case_qualified": false,
+      "sha256": "sha256:e13c8ad631d67c02f8ec069d965b49771e4114d0f1f7ffe00a71b81a01c9c88d",
+      "task_lock_digest": "sha256:af39a947008e4dd1ca79217d2b4a20ad7d7caf3b76b35c08fdd2b032d3eb0649"
+    },
+    "LF-A-IDENTITY-REVERSALS:wrong-currency": {
+      "authoritative_quarantined_row_count": 1,
+      "flagship_credit": false,
+      "native_trial_id": "de82456b-3651-453e-b231-b3dc7d892424",
+      "receipt": "reports/v2/ledgerflow-quarantine-wrong-currency-native.json",
+      "same_lock_untouched_case_qualified": false,
+      "sha256": "sha256:d4f91957ad5a114cf5925d07fe13606434c024cac655c27fa56c19ab2ac3b498",
+      "task_lock_digest": "sha256:07f40f2718af9cea2abc291d8f382b7c3bca1cbfefe1527d7cce1b692eb50339"
+    }
+  },
+  "schema_version": "ledgerflow-identity-reversal-control-plan-v1",
+  "status": "staged-offline-native-unrun"
+}

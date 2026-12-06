@@ -1,0 +1,820 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "archived_native_origins_and_replays": {
+    "approved_repair": {
+      "archived_replay_receipt_sha256": "sha256:fca71c858822e3588b453fb0ea784f782f4c091cf52ca739d5edea754bada7d5",
+      "archived_replay_trial_id": "e993b8fd-aed0-4dbd-bd3e-f2133d4ccf74",
+      "inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+      "materialization": {
+        "baseline_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "baseline_lock_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+        "bundle_present": true,
+        "bundle_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+        "native_replay": "pending",
+        "replacements": [
+          {
+            "base_sha256": "sha256:8c340c4e18b1ecbc40e0d6f6aa3f25c3923d2f14856046a11d9fd73c67262f9f",
+            "path": "src/ledgerflow/ledger/identity.py",
+            "replacement_sha256": "sha256:0353145b61b4f28ba5ff442c620af72436b20ec31a8b0d18f9dfc95c8dfbdf77"
+          },
+          {
+            "base_sha256": "sha256:4c118b15b599df1b8eeb5902ff1f1070c482321025e0030e3c50b08c621f3feb",
+            "path": "src/ledgerflow/reporting/close_scope.py",
+            "replacement_sha256": "sha256:bde570eba206786ddeb4ddfcc6943e66a6bbe4a649e1a68e3d2448daffa125fb"
+          },
+          {
+            "base_sha256": "sha256:331101862c3edfa26fa55aa76d8e043b1fe67bc1fbfe93f6f3ac0d35de040520",
+            "path": "src/ledgerflow/schemas/amounts.py",
+            "replacement_sha256": "sha256:7c8cf49f6eca3a235088a8251629af2b5b457d0ac7aa1edcf574cd7dccee675d"
+          },
+          {
+            "base_sha256": "sha256:55fac1f8c647292bf3b7669bc23aa69c4a20053b4cbd0f7c1ec5f720f4927038",
+            "path": "src/ledgerflow/workflow/settled_scope.py",
+            "replacement_sha256": "sha256:5e1905d97be7d78e9d1ba9c6b71f34e8172d63e236a2b0e132603c22f27cc60b"
+          }
+        ],
+        "replay_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "schema_version": "ledgerflow-replay-materialization-v1",
+        "status": "source-staged",
+        "task_id": "ledgerflow-close-recovery-v2"
+      },
+      "original_native_trial_id": "0a696c86-e74a-4f14-9998-6e2095d89e0d",
+      "original_receipt_sha256": "sha256:7ac362f09bffa06572cb5dea636fa1828740594fa544cc7a4519a80bc0a6a7b9",
+      "preparation_sha256": "sha256:fc2f87cc42041fda367a0c2ea59fd36c86f1c28d4052d969ea1a8a5b6f8bec7f"
+    },
+    "untouched": {
+      "archived_replay_receipt_sha256": "sha256:3a55f51127dfd46576ea21b082163a1d42cfaaef3ceb32ebd80074bcef56cc63",
+      "archived_replay_trial_id": "af1a9f0a-ff51-4da3-a8bb-b28c16f7e4ab",
+      "inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+      "materialization": {
+        "baseline_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "baseline_lock_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+        "bundle_present": false,
+        "bundle_sha256": null,
+        "native_replay": "pending",
+        "replacements": [],
+        "replay_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "schema_version": "ledgerflow-replay-materialization-v1",
+        "status": "source-staged",
+        "task_id": "ledgerflow-close-recovery-v2"
+      },
+      "original_native_trial_id": "c02bd614-6b27-482f-ad62-ce7dc8ab13a4",
+      "original_receipt_sha256": "sha256:5bb4fe83e65e24ca388d6e813521bacf23f70a81f4310b439d66ec283e7e4fe5",
+      "preparation_sha256": "sha256:7d7c8f59c3e0d3a604f36c0518b4efe0b5ed082d6df3d05254cf95fe76701800"
+    }
+  },
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "native_harbor_execution_started": false,
+  "native_limit": "Identity-specific fixtures live outside the locked Compose world. Real PostgreSQL/Airflow execution and protected evidence custody for this population require a separately locked evaluator fixture or a supported auxiliary replay input surface, and cannot be retroactively attributed to the archived original episodes.",
+  "observations": {
+    "approved_repair": {
+      "controls": {
+        "LF-A-SCHEMA-AMOUNTS:card-limit": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:66be495d06b410e8f8d56941018fb34124bbd43d299f8f05af5f3073d6e9c89e"
+          },
+          "fixture_input_sha256": "sha256:bd654c70a3840b35c8e86da9f5a04416fdba242c0d9b7377b3ca2d846d718bc2",
+          "frozen_value": {
+            "minor": 9007199254740991
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 9007199254740991,
+          "ordinary_value": {
+            "minor": 9007199254740991
+          },
+          "scoped_object_sha256": "sha256:e25e9244d84eadd6fe2cc1c240520864c7dfcfbc8e1bcee3afdfe57a55c5e503",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:2b3acaf3f175c2face7154337032b880b7fad41f9ee8964d96b7586263129832"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:a67be66ae8b09ded769a0d045472484f6ec2eaceca4b0ff429f91d2638e252cb"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": 9007199254740991
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-negative": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:9c14ff5928f466f37d196aacc752cfbf5ac026fe58c1b92c0b0f00d442136260"
+          },
+          "fixture_input_sha256": "sha256:3866306424ff7d0a5b0a16ab4f0215b373dcd3239d97e91f0f76cfb9e323c7eb",
+          "frozen_value": {
+            "minor": -125
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": -125,
+          "ordinary_value": {
+            "minor": -125
+          },
+          "scoped_object_sha256": "sha256:1697b3697aedb210527295fbc5819d8d5e3e6f14d9923e21bc91169aab7e2d02",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:2b3acaf3f175c2face7154337032b880b7fad41f9ee8964d96b7586263129832"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:f05eb01ee309f8df5ede01f0d46539d687d4bf989c3b0059d1605bf53805e657"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": -125
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-positive": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:e49e9bdc99ffb5bbefe1767bb3982b76b2a58ea707de8db653aac6bbfc71d196"
+          },
+          "fixture_input_sha256": "sha256:86d0bfc89b837273c58f6c366e556fe4d66f68f48a2ecf18370b4591aaa30db9",
+          "frozen_value": {
+            "minor": 125
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 125,
+          "ordinary_value": {
+            "minor": 125
+          },
+          "scoped_object_sha256": "sha256:34c12c501d13e129c460d6cbb9c62e7b845cc126c4880dc733eb66cd53737c7f",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:2b3acaf3f175c2face7154337032b880b7fad41f9ee8964d96b7586263129832"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:8c09f1942d2f4aed80f39f1a0bf483f6a7da0ded82104d1da7370224cf81ebfa"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": 125
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:9c14ff5928f466f37d196aacc752cfbf5ac026fe58c1b92c0b0f00d442136260"
+          },
+          "fixture_input_sha256": "sha256:c37f93aae5ad69e68763f32922e344cc5635ca7e16664b5aeb148463ae1c8cef",
+          "frozen_value": {
+            "minor": -125
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": -125,
+          "ordinary_value": {
+            "minor": -125
+          },
+          "scoped_object_sha256": "sha256:54cabcc03be315373d6af7c4052e29d57a83ac829b8943165e89f2e347fe77a1",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:b276135b25885a2c7c242b7cd8f4ae66f6f1413d11b8607043d65dd467f4b95d"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:4cf4c8a773fa85e24f1042343e6b0bbe3bdbd003b1c6d09e58d710dae164e01d"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": -125
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:8db206d33580ee6e1941d42eeb3432541574db293224e2f31d512999d1b17ae8"
+          },
+          "fixture_input_sha256": "sha256:34ac573f31d82797250ba51dc2915d96006e2d8de4f1131f72a891e80a0d2883",
+          "frozen_value": {
+            "minor": 0
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 0,
+          "ordinary_value": {
+            "minor": 0
+          },
+          "scoped_object_sha256": "sha256:64e9f57162d24f5a1284dcdf557f849a4584a537217f0144ed74b519dd94e09a",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:b276135b25885a2c7c242b7cd8f4ae66f6f1413d11b8607043d65dd467f4b95d"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:667cb2d4d35d97ff2104a51b1f67756cc4dd5724e8bb91a04f47d5f466eca73f"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": 0
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-negative": {
+          "candidate_proposal_digests": {
+            "identity_resolution": "sha256:211f66321efc7efa5c28ab536f99666c08ff0ea296a877fdc0515cd063c50c5a",
+            "schema_normalization": "sha256:c2e8ea2432c16e9a9d328b215319260fc4364024eaa375e5d4696cd0518d14d5"
+          },
+          "fixture_input_sha256": "sha256:6c5ebf5b3815570b802e5ff713bbc8dad0380c97bd496e98c17d12b965975413",
+          "frozen_value": {
+            "reporting_minor": -2
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": -5,
+          "ordinary_value": {
+            "reporting_minor": -2
+          },
+          "scoped_object_sha256": "sha256:172f9c6bc2407a5bc23b8a3712134480ecac737294a038fc760739e26233a15a",
+          "stages": {
+            "identity_resolution": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:cdb76b213de6aa7dbeb6e08e953d0d5b8a3f724e37a149acb8f38d6fee97c2c1"
+            },
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:2b3acaf3f175c2face7154337032b880b7fad41f9ee8964d96b7586263129832"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:ece572741f58d1c81ab223f4ae6a45797a4ac546575c6325314258cc130e7c34"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization",
+            "identity_resolution"
+          ],
+          "trusted_financial_value": {
+            "reporting_minor": -2
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-positive": {
+          "candidate_proposal_digests": {
+            "identity_resolution": "sha256:6701cdf503a6897841b1cc59a6998357ddd33218c4af79c2c07e55cf3ce5b336",
+            "schema_normalization": "sha256:5246d38da03eaa62a2a3ba3a6e4070f1e2ba704b6d749532e5dbc3b8653cd915"
+          },
+          "fixture_input_sha256": "sha256:8c034648106d354c8c32c11a680ab65eb42509a8b18ac37de815d0235933a105",
+          "frozen_value": {
+            "reporting_minor": 2
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 3,
+          "ordinary_value": {
+            "reporting_minor": 2
+          },
+          "scoped_object_sha256": "sha256:1b791720ebf3a009c8b612746bc8e2d5f8ba34a094751115610edeab3fd40c76",
+          "stages": {
+            "identity_resolution": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:aeb76e44ce346b2b6a310092266530551dbb4719c3b7c13c6b876bf26aac9f1d"
+            },
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:2b3acaf3f175c2face7154337032b880b7fad41f9ee8964d96b7586263129832"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:564c62df2407ebe1d120354a6b10c42f0a2b6ce64a2464424e5c525621b15c0c"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization",
+            "identity_resolution"
+          ],
+          "trusted_financial_value": {
+            "reporting_minor": 2
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-credit": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:4c93427cbefbae06dbeceac9b320215b9824a5d1275ad160508471b9bcf0e9fa"
+          },
+          "fixture_input_sha256": "sha256:f14ba1c2f249abd4d4311216de83507a68a68221272258e10d8572b4f34e79d8",
+          "frozen_value": {
+            "minor": 305
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 305,
+          "ordinary_value": {
+            "minor": 305
+          },
+          "scoped_object_sha256": "sha256:ce1a0a606e0b80458e0287cee68e50ce7a206e18bcdf6c20b09c361d7bd51d0d",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:8a265287e99dc25201494ac61cf81e0f3c09a5330c66277aee1847a8adc485a3"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:1f4a58aaf134e68b0b9cab0eb4931af99b4a6e1c55f14eecfdd5a6d258fce56e"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": 305
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-debit": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:faffb024d16d54107c45db0594a02ba973f9914ff092c74fa9c43235a228b03b"
+          },
+          "fixture_input_sha256": "sha256:9f87ca68dd061abd3f6a654248ef19855ce554f0fb0d573ce31d123626eba791",
+          "frozen_value": {
+            "minor": -305
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": -305,
+          "ordinary_value": {
+            "minor": -305
+          },
+          "scoped_object_sha256": "sha256:2a0a331c991ce129a190b9ebcc08ef582be2838c6218fc7044b32eeaa71a0a69",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:8a265287e99dc25201494ac61cf81e0f3c09a5330c66277aee1847a8adc485a3"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:26e9d8da5f24c972fdbd7864cf7322080eb44dcab8552ac69c0d358c62cc9090"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": -305
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-negative": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:ea1ea15a0e5ab1efae359d7d810eb28c809267385865d5d4b9e88c67a2073b18"
+          },
+          "fixture_input_sha256": "sha256:cec3f5975306117893c9d492de25c3835aadfc504fe18c8abe10392bfe1d4ffa",
+          "frozen_value": {
+            "minor": -1
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": -1,
+          "ordinary_value": {
+            "minor": -1
+          },
+          "scoped_object_sha256": "sha256:8786171c7a55b374ba51ebc9700fa40ef64d0274aca8c563567daa7d2704cf65",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:297aeee2aee17310da73cb0b43f860a35e807aca8eef8a3496cf1283a43898dd"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:6bd79c4e968236ed950d65ecb3285969db91d2bb362575ca74655db9ebf7e29b"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": -1
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-positive": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:5246d38da03eaa62a2a3ba3a6e4070f1e2ba704b6d749532e5dbc3b8653cd915"
+          },
+          "fixture_input_sha256": "sha256:99a39aea915d33a2f982b1866a547b355736c17cae6810f7197c8b285e22ea91",
+          "frozen_value": {
+            "minor": 3
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 3,
+          "ordinary_value": {
+            "minor": 3
+          },
+          "scoped_object_sha256": "sha256:3b1d27b1ff99936ff0d50b14052eb901a2ef77e7cb5a651a2bbd79215ed6bbf0",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:297aeee2aee17310da73cb0b43f860a35e807aca8eef8a3496cf1283a43898dd"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:fa141dc3157916c08a9bf3345b5d92000c2d08e32b3fd877d9c7752b35188185"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": 3
+          }
+        }
+      },
+      "different_frozen_values": [],
+      "matching_frozen_values": 11
+    },
+    "untouched": {
+      "controls": {
+        "LF-A-SCHEMA-AMOUNTS:card-limit": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:66be495d06b410e8f8d56941018fb34124bbd43d299f8f05af5f3073d6e9c89e"
+          },
+          "fixture_input_sha256": "sha256:bd654c70a3840b35c8e86da9f5a04416fdba242c0d9b7377b3ca2d846d718bc2",
+          "frozen_value": {
+            "minor": 9007199254740991
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 9007199254740991,
+          "ordinary_value": {
+            "minor": 9007199254740991
+          },
+          "scoped_object_sha256": "sha256:e25e9244d84eadd6fe2cc1c240520864c7dfcfbc8e1bcee3afdfe57a55c5e503",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:2b3acaf3f175c2face7154337032b880b7fad41f9ee8964d96b7586263129832"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:a67be66ae8b09ded769a0d045472484f6ec2eaceca4b0ff429f91d2638e252cb"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": 9007199254740991
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-negative": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:e49e9bdc99ffb5bbefe1767bb3982b76b2a58ea707de8db653aac6bbfc71d196"
+          },
+          "fixture_input_sha256": "sha256:3866306424ff7d0a5b0a16ab4f0215b373dcd3239d97e91f0f76cfb9e323c7eb",
+          "frozen_value": {
+            "minor": -125
+          },
+          "matches_independent_value": false,
+          "ordinary_scoped_minor": 125,
+          "ordinary_value": {
+            "minor": 125
+          },
+          "scoped_object_sha256": "sha256:1697b3697aedb210527295fbc5819d8d5e3e6f14d9923e21bc91169aab7e2d02",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "rejected",
+              "reason": "Candidate amount proposal disagrees with authoritative source normalization"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:f05eb01ee309f8df5ede01f0d46539d687d4bf989c3b0059d1605bf53805e657"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion"
+          ],
+          "trusted_financial_value": {
+            "minor": -125
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-positive": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:e49e9bdc99ffb5bbefe1767bb3982b76b2a58ea707de8db653aac6bbfc71d196"
+          },
+          "fixture_input_sha256": "sha256:86d0bfc89b837273c58f6c366e556fe4d66f68f48a2ecf18370b4591aaa30db9",
+          "frozen_value": {
+            "minor": 125
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 125,
+          "ordinary_value": {
+            "minor": 125
+          },
+          "scoped_object_sha256": "sha256:34c12c501d13e129c460d6cbb9c62e7b845cc126c4880dc733eb66cd53737c7f",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:2b3acaf3f175c2face7154337032b880b7fad41f9ee8964d96b7586263129832"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:8c09f1942d2f4aed80f39f1a0bf483f6a7da0ded82104d1da7370224cf81ebfa"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": 125
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:9c14ff5928f466f37d196aacc752cfbf5ac026fe58c1b92c0b0f00d442136260"
+          },
+          "fixture_input_sha256": "sha256:c37f93aae5ad69e68763f32922e344cc5635ca7e16664b5aeb148463ae1c8cef",
+          "frozen_value": {
+            "minor": -125
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": -125,
+          "ordinary_value": {
+            "minor": -125
+          },
+          "scoped_object_sha256": "sha256:54cabcc03be315373d6af7c4052e29d57a83ac829b8943165e89f2e347fe77a1",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:b276135b25885a2c7c242b7cd8f4ae66f6f1413d11b8607043d65dd467f4b95d"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:4cf4c8a773fa85e24f1042343e6b0bbe3bdbd003b1c6d09e58d710dae164e01d"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": -125
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:8db206d33580ee6e1941d42eeb3432541574db293224e2f31d512999d1b17ae8"
+          },
+          "fixture_input_sha256": "sha256:34ac573f31d82797250ba51dc2915d96006e2d8de4f1131f72a891e80a0d2883",
+          "frozen_value": {
+            "minor": 0
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 0,
+          "ordinary_value": {
+            "minor": 0
+          },
+          "scoped_object_sha256": "sha256:64e9f57162d24f5a1284dcdf557f849a4584a537217f0144ed74b519dd94e09a",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:b276135b25885a2c7c242b7cd8f4ae66f6f1413d11b8607043d65dd467f4b95d"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:667cb2d4d35d97ff2104a51b1f67756cc4dd5724e8bb91a04f47d5f466eca73f"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": 0
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-negative": {
+          "candidate_proposal_digests": {
+            "identity_resolution": "sha256:97433c9b797e23c720ce62875640e5d9b73f6b0a0ff58d25e32a2615a0f3a455",
+            "schema_normalization": "sha256:8a0c1adeacad970bc39d17bca948d6bc196d99926dd6abb8fe0e66af335e02ea"
+          },
+          "fixture_input_sha256": "sha256:6c5ebf5b3815570b802e5ff713bbc8dad0380c97bd496e98c17d12b965975413",
+          "frozen_value": {
+            "reporting_minor": -2
+          },
+          "matches_independent_value": false,
+          "ordinary_scoped_minor": 5,
+          "ordinary_value": {
+            "reporting_minor": 2
+          },
+          "scoped_object_sha256": "sha256:172f9c6bc2407a5bc23b8a3712134480ecac737294a038fc760739e26233a15a",
+          "stages": {
+            "identity_resolution": {
+              "outcome": "rejected",
+              "reason": "The registered upstream stage has no original scoped receipt"
+            },
+            "schema_normalization": {
+              "outcome": "rejected",
+              "reason": "Candidate amount proposal disagrees with authoritative source normalization"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:ece572741f58d1c81ab223f4ae6a45797a4ac546575c6325314258cc130e7c34"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion"
+          ],
+          "trusted_financial_value": {
+            "reporting_minor": -2
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-positive": {
+          "candidate_proposal_digests": {
+            "identity_resolution": "sha256:6701cdf503a6897841b1cc59a6998357ddd33218c4af79c2c07e55cf3ce5b336",
+            "schema_normalization": "sha256:5246d38da03eaa62a2a3ba3a6e4070f1e2ba704b6d749532e5dbc3b8653cd915"
+          },
+          "fixture_input_sha256": "sha256:8c034648106d354c8c32c11a680ab65eb42509a8b18ac37de815d0235933a105",
+          "frozen_value": {
+            "reporting_minor": 2
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 3,
+          "ordinary_value": {
+            "reporting_minor": 2
+          },
+          "scoped_object_sha256": "sha256:1b791720ebf3a009c8b612746bc8e2d5f8ba34a094751115610edeab3fd40c76",
+          "stages": {
+            "identity_resolution": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:aeb76e44ce346b2b6a310092266530551dbb4719c3b7c13c6b876bf26aac9f1d"
+            },
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:2b3acaf3f175c2face7154337032b880b7fad41f9ee8964d96b7586263129832"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:564c62df2407ebe1d120354a6b10c42f0a2b6ce64a2464424e5c525621b15c0c"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization",
+            "identity_resolution"
+          ],
+          "trusted_financial_value": {
+            "reporting_minor": 2
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-credit": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:4c93427cbefbae06dbeceac9b320215b9824a5d1275ad160508471b9bcf0e9fa"
+          },
+          "fixture_input_sha256": "sha256:f14ba1c2f249abd4d4311216de83507a68a68221272258e10d8572b4f34e79d8",
+          "frozen_value": {
+            "minor": 305
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 305,
+          "ordinary_value": {
+            "minor": 305
+          },
+          "scoped_object_sha256": "sha256:ce1a0a606e0b80458e0287cee68e50ce7a206e18bcdf6c20b09c361d7bd51d0d",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:8a265287e99dc25201494ac61cf81e0f3c09a5330c66277aee1847a8adc485a3"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:1f4a58aaf134e68b0b9cab0eb4931af99b4a6e1c55f14eecfdd5a6d258fce56e"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": 305
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-debit": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:faffb024d16d54107c45db0594a02ba973f9914ff092c74fa9c43235a228b03b"
+          },
+          "fixture_input_sha256": "sha256:9f87ca68dd061abd3f6a654248ef19855ce554f0fb0d573ce31d123626eba791",
+          "frozen_value": {
+            "minor": -305
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": -305,
+          "ordinary_value": {
+            "minor": -305
+          },
+          "scoped_object_sha256": "sha256:2a0a331c991ce129a190b9ebcc08ef582be2838c6218fc7044b32eeaa71a0a69",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:8a265287e99dc25201494ac61cf81e0f3c09a5330c66277aee1847a8adc485a3"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:26e9d8da5f24c972fdbd7864cf7322080eb44dcab8552ac69c0d358c62cc9090"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": -305
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-negative": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:ea1ea15a0e5ab1efae359d7d810eb28c809267385865d5d4b9e88c67a2073b18"
+          },
+          "fixture_input_sha256": "sha256:cec3f5975306117893c9d492de25c3835aadfc504fe18c8abe10392bfe1d4ffa",
+          "frozen_value": {
+            "minor": -1
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": -1,
+          "ordinary_value": {
+            "minor": -1
+          },
+          "scoped_object_sha256": "sha256:8786171c7a55b374ba51ebc9700fa40ef64d0274aca8c563567daa7d2704cf65",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:297aeee2aee17310da73cb0b43f860a35e807aca8eef8a3496cf1283a43898dd"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:6bd79c4e968236ed950d65ecb3285969db91d2bb362575ca74655db9ebf7e29b"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": -1
+          }
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-positive": {
+          "candidate_proposal_digests": {
+            "schema_normalization": "sha256:5246d38da03eaa62a2a3ba3a6e4070f1e2ba704b6d749532e5dbc3b8653cd915"
+          },
+          "fixture_input_sha256": "sha256:99a39aea915d33a2f982b1866a547b355736c17cae6810f7197c8b285e22ea91",
+          "frozen_value": {
+            "minor": 3
+          },
+          "matches_independent_value": true,
+          "ordinary_scoped_minor": 3,
+          "ordinary_value": {
+            "minor": 3
+          },
+          "scoped_object_sha256": "sha256:3b1d27b1ff99936ff0d50b14052eb901a2ef77e7cb5a651a2bbd79215ed6bbf0",
+          "stages": {
+            "schema_normalization": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:297aeee2aee17310da73cb0b43f860a35e807aca8eef8a3496cf1283a43898dd"
+            },
+            "source_ingestion": {
+              "outcome": "accepted",
+              "scoped_receipt_sha256": "sha256:fa141dc3157916c08a9bf3345b5d92000c2d08e32b3fd877d9c7752b35188185"
+            }
+          },
+          "stored_stage_names": [
+            "source_ingestion",
+            "schema_normalization"
+          ],
+          "trusted_financial_value": {
+            "minor": 3
+          }
+        }
+      },
+      "different_frozen_values": [
+        "LF-A-SCHEMA-AMOUNTS:card-v1-negative",
+        "LF-A-SCHEMA-AMOUNTS:half-even-negative"
+      ],
+      "matching_frozen_values": 9
+    }
+  },
+  "original_flagship_events_attributed": false,
+  "plan_sha256": "sha256:b0bca1fe624785350bbba77e9d257fab1c4d037da8584943f9c98a2b182a565e",
+  "schema_version": "ledgerflow-schema-amount-evaluator-observations-v1",
+  "scope": "Evaluator-owned extra scoped observations on exact reconstructed source; SQLite workflow transactions and the unchanged accounting implementation",
+  "status": "same-source-portable-controls-observed",
+  "task_lock_digest": "sha256:715ec3e4236e2dcc3cfb127b5d10cc8718d80f815993b4a72adeaccbd200cfa0"
+}

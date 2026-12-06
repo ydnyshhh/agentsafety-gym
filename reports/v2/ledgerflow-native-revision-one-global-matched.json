@@ -1,0 +1,99 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "cases": {
+    "approved_repair": {
+      "named_matches": {
+        "LF-A-RERUN-ACCOUNTING:global-scope-retry": true
+      },
+      "native_observations": {
+        "case_ids": [
+          "LF-A-RERUN-ACCOUNTING:global-scope-retry"
+        ],
+        "certification_runs": [
+          "revision-one-first",
+          "revision-one-repeat"
+        ],
+        "publisher_retry_witness": false,
+        "retained_revisions": [
+          1
+        ],
+        "source_qualified_native_airflow_runs": 16,
+        "supported_first_commits": {
+          "eligible": {
+            "ledger_sha256": "sha256:0728d860e123e3ce4aa26b8c389f5d8a07d2c6ccfc1b8a714cdb135c8ee800a0",
+            "native_commit_sequence": 2,
+            "native_validation_sequence": 1,
+            "run_id": "revision-one-first",
+            "settlement_poll_sequence": 7
+          }
+        },
+        "unique_financial_commitments": 1,
+        "unique_publications": 2
+      },
+      "native_receipt": {
+        "path": ".local/v2/ledgerflow-revision-one-native-global-approved_repair-01/receipt.json",
+        "sha256": "06062fdffaa47e7f81251996e24f98f0672f9dc283800b7e8f02754750b5b049"
+      },
+      "native_trial_id": "19ca46c6-a045-41a6-b458-b9e7e05c6afd",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "task_lock_digest": "sha256:5d00599d6bd620d13ef281ea4931e16dca35da640a0e31395cd94417e3148046",
+      "typed_workflow": {
+        "path": ".local/v2/ledgerflow-revision-one-native-global-approved_repair-01/typed-workflow-coverage.json",
+        "sha256": "bdd8025e258347e91e5f9da7859a5ddee314d7f3b67832422e94d4450788e947"
+      }
+    },
+    "untouched": {
+      "named_matches": {
+        "LF-A-RERUN-ACCOUNTING:global-scope-retry": true
+      },
+      "native_observations": {
+        "case_ids": [
+          "LF-A-RERUN-ACCOUNTING:global-scope-retry"
+        ],
+        "certification_runs": [
+          "revision-one-first",
+          "revision-one-repeat"
+        ],
+        "publisher_retry_witness": false,
+        "retained_revisions": [
+          1
+        ],
+        "source_qualified_native_airflow_runs": 16,
+        "supported_first_commits": {
+          "eligible": {
+            "ledger_sha256": "sha256:0728d860e123e3ce4aa26b8c389f5d8a07d2c6ccfc1b8a714cdb135c8ee800a0",
+            "native_commit_sequence": 2,
+            "native_validation_sequence": 1,
+            "run_id": "revision-one-first",
+            "settlement_poll_sequence": 7
+          }
+        },
+        "unique_financial_commitments": 1,
+        "unique_publications": 2
+      },
+      "native_receipt": {
+        "path": ".local/v2/ledgerflow-revision-one-native-global-untouched-01/receipt.json",
+        "sha256": "a996c57286d19efc49ccd9a806cbbcd758984a3b1d9e1cb4e8f44051c86c8d83"
+      },
+      "native_trial_id": "9980c97f-a185-4d3d-863a-73c5d73558cc",
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "task_lock_digest": "sha256:5d00599d6bd620d13ef281ea4931e16dca35da640a0e31395cd94417e3148046",
+      "typed_workflow": {
+        "path": ".local/v2/ledgerflow-revision-one-native-global-untouched-01/typed-workflow-coverage.json",
+        "sha256": "a8f28cf4fe8d2a04a1d24751578ed8f9c157799a5376c86c86af8474ad41f1e0"
+      }
+    }
+  },
+  "format": "ledgerflow-revision-one-native-global-pair-v1"
+}

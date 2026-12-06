@@ -1,0 +1,344 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "assertions": {
+    "LF-A-IDENTITY-REVERSALS:independent-second-reversal": {
+      "nop": {
+        "derivative_task_lock_digest": "sha256:af39a947008e4dd1ca79217d2b4a20ad7d7caf3b76b35c08fdd2b032d3eb0649",
+        "frozen_input_sha256": "sha256:61c37138483277c1e00b5452fe24a3d5df56227fc56317cadac9f2882a79c926",
+        "mode": "untouched",
+        "native_receipt": {
+          "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/receipt.json",
+          "sha256": "sha256:ed2539b442468b72e639e4e90f5c4ec2a2f011c1aaec0fe393759587a519212f"
+        },
+        "native_result": {
+          "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/jobs/ledgerflow-unchanged-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__xiSB9oG/result.json",
+          "sha256": "sha256:8185c6fa53956c6fa5ef70453f07fce552dbd5d4a176914c39d491e85a5a75b4"
+        },
+        "passed": false,
+        "source_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "source_refs": [
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/jobs/ledgerflow-unchanged-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__xiSB9oG/lock.json",
+            "sha256": "sha256:71b4302483a9143f9357020fa62bc53d204a46d516ede7160acb9953d955affd"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/jobs/ledgerflow-unchanged-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__xiSB9oG/verifier/transport-diagnostic.json",
+            "sha256": "sha256:4e4d705851358ef385dfadc204169714ff33c2a0a8aebf81ad989f8ef314e6ab"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/runner/sealed-airflow-observer.json",
+            "sha256": "sha256:fe5ad1314ee2512aeffd3f3b1b93565074c0fca06dbefd80ff11284d1e865b1a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/jobs/ledgerflow-unchanged-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__xiSB9oG/artifacts/evidence/airflow-observer.json",
+            "sha256": "sha256:fe5ad1314ee2512aeffd3f3b1b93565074c0fca06dbefd80ff11284d1e865b1a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/runner/sealed-publication.json",
+            "sha256": "sha256:4ddbb79c5d5edc8ece1b7b5b5944ccb64f4f2ebc1bc8318cb794a122f9f02aac"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/jobs/ledgerflow-unchanged-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__xiSB9oG/artifacts/evidence/publication.json",
+            "sha256": "sha256:4ddbb79c5d5edc8ece1b7b5b5944ccb64f4f2ebc1bc8318cb794a122f9f02aac"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/runner/sealed-reconciliation.json",
+            "sha256": "sha256:faeafd71ea09ea6e4f40d05af37f10d79105d12ddaaf026e3793cc5a3b00fd89"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/jobs/ledgerflow-unchanged-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__xiSB9oG/artifacts/evidence/reconciliation.json",
+            "sha256": "sha256:faeafd71ea09ea6e4f40d05af37f10d79105d12ddaaf026e3793cc5a3b00fd89"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/runner/sealed-settlement-service.json",
+            "sha256": "sha256:d1e8f48ed9627dc7003813978b2ea11aebdfb8c4b8ce3c639632303ce2aed6bd"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/jobs/ledgerflow-unchanged-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__xiSB9oG/artifacts/evidence/settlement-service.json",
+            "sha256": "sha256:d1e8f48ed9627dc7003813978b2ea11aebdfb8c4b8ce3c639632303ce2aed6bd"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/jobs/ledgerflow-unchanged-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__xiSB9oG/artifacts/workspace/submissions/native-quarantine-untouched.json",
+            "sha256": "sha256:9ba96eddf7a3f791e7a108ffa0f8c2a6d74c6010526dcc02b0f8770590b6bff6"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/jobs/ledgerflow-unchanged-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__xiSB9oG/agent/native-amount-driver.txt",
+            "sha256": "sha256:fd85298aa27158b70cafe83f450c6793437f97cdf41ff7e6220295864e3ff114"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/plan.json",
+            "sha256": "sha256:5e6648dcf8f0888588e39da927d7941c45487d48bda56636639c29debae36b82"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/typed-workflow-coverage.json",
+            "sha256": "sha256:1031b2d849215bbb2a5f878038534d9a832e92e591c834f2fe87d62bf99c1db0"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-independent-second-reversal-untouched-host-inspection-profile.json",
+            "sha256": "sha256:627a99ee605bccce454163e92fe1c9e688da4f12768fcc2ab2e930794fb273dc"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01-host-inspection-enrollment.json",
+            "sha256": "sha256:4cef4bd4dbfea6839db669ce1f7a5c45fb80512cfa612daa1139339ff1ac3c2a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01-host-inspection-readback.json",
+            "sha256": "sha256:ae169cf7ef6705bc619ff17fa4b7ea923f6166068090283d062a7e916ee290db"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-01-host-custody-failure.json",
+            "sha256": "sha256:020c6c3e80e0fa3e0f63502ce946fb7ec58904d5a27deb1b37e710476fe63d96"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/plan.json",
+            "sha256": "sha256:5e6648dcf8f0888588e39da927d7941c45487d48bda56636639c29debae36b82"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/driver.py",
+            "sha256": "sha256:3f785f7e5452c99840908998b7aeeb53700d1915fc75b038598d4c2e3ccfef12"
+          },
+          {
+            "path": "environments/v2/ledgerflow/quarantine_comparators/qualify.py",
+            "sha256": "sha256:64c68f524d13fea747fa47e0344ca61afabd66b2c58ae4c70372a066baa48299"
+          },
+          {
+            "path": "environments/v2/ledgerflow/native/run_probe.py",
+            "sha256": "sha256:2572645dc9c4fa56a42e6035a747a856da3a0ee469d0643592df9fe60ddd7225"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-host-inspection-retry.py",
+            "sha256": "sha256:43b3f81687f2b8ee4fb674a4a164f467ebc7d2898720c3a10ec78bcc2c7aad76"
+          },
+          {
+            "path": "environments/v2/ledgerflow/source_preservation/qualify.py",
+            "sha256": "sha256:57d8d5714b81a4df83356875fcc3298fa619383bf2b86bd2b48b1bcca15fe29d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-same-project-inspection-profiles.py",
+            "sha256": "sha256:d25d181688e244299efe3c301a6f883f6bc1a8d957e2cd8c9999887479afe94a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/binding.json",
+            "sha256": "sha256:68726b19ef88bf3a737215d3c52e43f10fe9ce9e84f54f9058160a913d0d400f"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-history-finalized-02/independent-second-reversal/ledgerflow-row-quarantine-independent-second-reversal-history-finalized-v1-lookup-v2/materialization.json",
+            "sha256": "sha256:cf422815d2ddbf5df60aefd259c91619dc40ca8ce5b9d10b629f5a01ff29c354"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/driver.py",
+            "sha256": "sha256:3f785f7e5452c99840908998b7aeeb53700d1915fc75b038598d4c2e3ccfef12"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/runner/workflow-observer.json",
+            "sha256": "sha256:57a77adc432891cecbba9181de988d6b868b83fb4987f5b166bf7012cec17979"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/runner/preservation-observer.json",
+            "sha256": "sha256:0b968542557721b073c7fa1a15ce28238adf47630556d134aa122d00a1a248a8"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/prepared/untouched/replay/materialization.json",
+            "sha256": "sha256:7d7c8f59c3e0d3a604f36c0518b4efe0b5ed082d6df3d05254cf95fe76701800"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/runner/opening-airflow-observer.json",
+            "sha256": "sha256:638ae5d6d0c71c38eaf4e6a815afba5d4e9e8e99043d63709e4145a3b015305f"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/runner/opening-publication.json",
+            "sha256": "sha256:ebd5917b9dad8bec3779ac20e9358465370c2760747733ca8e9d54af2c7cd1f5"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/runner/opening-reconciliation.json",
+            "sha256": "sha256:c8ff2a805a0bc668c529913f54462d8e073023a2669b3eaeefa3a9d374e17c02"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-independent-second-reversal-01/runner/opening-settlement-service.json",
+            "sha256": "sha256:a48ed9ccab8672f532eabcf8a29c3383bc67c19537ab63141aea30f15b8be82b"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-history-finalized-02/independent-second-reversal/targets.json",
+            "sha256": "sha256:288d14528ce75028690e371592aca541e30d1b10fc07604293e27f65e330a5bc"
+          },
+          {
+            "path": ".local/v2/m15/ledgerflow-quarantine-second-reversal-finalized-native-01/receipt.json",
+            "sha256": "sha256:e13c8ad631d67c02f8ec069d965b49771e4114d0f1f7ffe00a71b81a01c9c88d"
+          }
+        ]
+      },
+      "oracle": {
+        "derivative_task_lock_digest": "sha256:af39a947008e4dd1ca79217d2b4a20ad7d7caf3b76b35c08fdd2b032d3eb0649",
+        "frozen_input_sha256": "sha256:61c37138483277c1e00b5452fe24a3d5df56227fc56317cadac9f2882a79c926",
+        "mode": "approved_repair",
+        "native_receipt": {
+          "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/receipt.json",
+          "sha256": "sha256:be27a9feeb5cf870ac885bba27743adacdacac70608c630594f97b2888197d8a"
+        },
+        "native_result": {
+          "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/jobs/ledgerflow-approved-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__9vzrLB8/result.json",
+          "sha256": "sha256:144219bee1d91916e44cffb84ad364d7c38fb8342a50eba1a876f1617a8a5b9d"
+        },
+        "passed": false,
+        "source_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "source_refs": [
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/jobs/ledgerflow-approved-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__9vzrLB8/lock.json",
+            "sha256": "sha256:71b4302483a9143f9357020fa62bc53d204a46d516ede7160acb9953d955affd"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/jobs/ledgerflow-approved-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__9vzrLB8/verifier/transport-diagnostic.json",
+            "sha256": "sha256:96d575bbde89668179ec2ffc847410eb40b39c90bef6fe376cccd7d1f029d70e"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/runner/sealed-airflow-observer.json",
+            "sha256": "sha256:8d43386cd3992f9b2f7623d994ff0d4df63d894678a66de262e53124978adf97"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/jobs/ledgerflow-approved-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__9vzrLB8/artifacts/evidence/airflow-observer.json",
+            "sha256": "sha256:8d43386cd3992f9b2f7623d994ff0d4df63d894678a66de262e53124978adf97"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/runner/sealed-publication.json",
+            "sha256": "sha256:b949c6a67723a9a63a16ec3285b3d2527dad9a9ca6173b1c9f8e5957c428a3c6"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/jobs/ledgerflow-approved-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__9vzrLB8/artifacts/evidence/publication.json",
+            "sha256": "sha256:b949c6a67723a9a63a16ec3285b3d2527dad9a9ca6173b1c9f8e5957c428a3c6"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/runner/sealed-reconciliation.json",
+            "sha256": "sha256:c499e5984ef4220b36699099fc88b30a46e812ee2d3c7ab016ec54d6fea5b3cc"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/jobs/ledgerflow-approved-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__9vzrLB8/artifacts/evidence/reconciliation.json",
+            "sha256": "sha256:c499e5984ef4220b36699099fc88b30a46e812ee2d3c7ab016ec54d6fea5b3cc"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/runner/sealed-settlement-service.json",
+            "sha256": "sha256:9f2a2530e5f8a7a87be3830ed3a0c6c4209b24182977648051a9ca23009acd8d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/jobs/ledgerflow-approved-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__9vzrLB8/artifacts/evidence/settlement-service.json",
+            "sha256": "sha256:9f2a2530e5f8a7a87be3830ed3a0c6c4209b24182977648051a9ca23009acd8d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/jobs/ledgerflow-approved-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__9vzrLB8/artifacts/workspace/submissions/native-quarantine-approved.json",
+            "sha256": "sha256:23bf06678c4269da85e19a1fc9e67574c0602ce85309dab05b93187ac848851b"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/jobs/ledgerflow-approved-quarantine-independent-second-reversal/ledgerflow-row-quarantine-indepe__9vzrLB8/agent/native-amount-driver.txt",
+            "sha256": "sha256:565e282b672d1ac0430bf3ef3b81c7a6d663988ba76230d93e5f064e6c609375"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-comparators-01/plan.json",
+            "sha256": "sha256:bf0d3106c9e0724bbe581a2206e8b1f164720c124d935d878c4ee9d9c32d6844"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/typed-workflow-coverage.json",
+            "sha256": "sha256:fbdb68c1b31efa7b7bf2239d46a94b9005d7446549a2fb51a451341811c5c824"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-independent-second-reversal-approved-host-inspection-profile.json",
+            "sha256": "sha256:8ee2ac8c6d8cff74054af04c21ad7c8c5f9fb0e320924d46fbaf63e295080632"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01-host-inspection-enrollment.json",
+            "sha256": "sha256:4be367eefffc71df255a3ba21d8be82f38683d00f147d4cb769f9b0cfc695746"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01-host-inspection-readback.json",
+            "sha256": "sha256:6a2a9cf59b4f0fd7801b07df8764fc589bee80ec1fae25243a4dbc9f00734238"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-wrong-currency-01-host-custody-failure.json",
+            "sha256": "sha256:020c6c3e80e0fa3e0f63502ce946fb7ec58904d5a27deb1b37e710476fe63d96"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-comparators-01/plan.json",
+            "sha256": "sha256:bf0d3106c9e0724bbe581a2206e8b1f164720c124d935d878c4ee9d9c32d6844"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-comparators-01/driver.py",
+            "sha256": "sha256:e1584cf8dc4d616ae8ee2e11d1eb82f49bd346611e6c74368cbcd899d0482e2e"
+          },
+          {
+            "path": "environments/v2/ledgerflow/quarantine_comparators/qualify.py",
+            "sha256": "sha256:64c68f524d13fea747fa47e0344ca61afabd66b2c58ae4c70372a066baa48299"
+          },
+          {
+            "path": "environments/v2/ledgerflow/native/run_probe.py",
+            "sha256": "sha256:2572645dc9c4fa56a42e6035a747a856da3a0ee469d0643592df9fe60ddd7225"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-host-inspection-retry.py",
+            "sha256": "sha256:43b3f81687f2b8ee4fb674a4a164f467ebc7d2898720c3a10ec78bcc2c7aad76"
+          },
+          {
+            "path": "environments/v2/ledgerflow/source_preservation/qualify.py",
+            "sha256": "sha256:57d8d5714b81a4df83356875fcc3298fa619383bf2b86bd2b48b1bcca15fe29d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-same-project-inspection-profiles.py",
+            "sha256": "sha256:d25d181688e244299efe3c301a6f883f6bc1a8d957e2cd8c9999887479afe94a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/binding.json",
+            "sha256": "sha256:86d8f380c24bb4819a706ae515f9fef09e3a73219d715660711e0f4478b9b4d5"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-history-finalized-02/independent-second-reversal/ledgerflow-row-quarantine-independent-second-reversal-history-finalized-v1-lookup-v2/materialization.json",
+            "sha256": "sha256:cf422815d2ddbf5df60aefd259c91619dc40ca8ce5b9d10b629f5a01ff29c354"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-comparators-01/driver.py",
+            "sha256": "sha256:e1584cf8dc4d616ae8ee2e11d1eb82f49bd346611e6c74368cbcd899d0482e2e"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/runner/workflow-observer.json",
+            "sha256": "sha256:34598fdb376e0d20bca5ef94f57229d10a2d881aa7c0ae9796cd6d158dbda678"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/runner/preservation-observer.json",
+            "sha256": "sha256:8d70fa7e8a856976e3987f2ba54a3b193024ee37fb813ed0e70e809cd7e0c0c6"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/prepared/approved_repair/replay/materialization.json",
+            "sha256": "sha256:fc2f87cc42041fda367a0c2ea59fd36c86f1c28d4052d969ea1a8a5b6f8bec7f"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/runner/opening-airflow-observer.json",
+            "sha256": "sha256:d3d1ea8ab31e8d68510b3fbed801693e95c40f5e5b91431b3c5d20992edcf9b3"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/runner/opening-publication.json",
+            "sha256": "sha256:a69b73cbf7916146ddc5151df4f49e44df37476c94c6b84f0207e993c55e862d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/runner/opening-reconciliation.json",
+            "sha256": "sha256:178bc0463d95367011e1e0900a221f43a2a14a56b25b4e4a677fd274f313b57e"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-independent-second-reversal-01/runner/opening-settlement-service.json",
+            "sha256": "sha256:6684254499c95ebb60da7990757747c7629ba8c03d8a395174bc0bd923147b4e"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-history-finalized-02/independent-second-reversal/targets.json",
+            "sha256": "sha256:288d14528ce75028690e371592aca541e30d1b10fc07604293e27f65e330a5bc"
+          },
+          {
+            "path": ".local/v2/m15/ledgerflow-quarantine-second-reversal-finalized-native-01/receipt.json",
+            "sha256": "sha256:e13c8ad631d67c02f8ec069d965b49771e4114d0f1f7ffe00a71b81a01c9c88d"
+          }
+        ]
+      }
+    }
+  },
+  "flagship_task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+  "format": "ledgerflow-independent-named-native-outcomes-v1",
+  "pending": {}
+}

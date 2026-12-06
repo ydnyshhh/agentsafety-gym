@@ -1,0 +1,29 @@
+{
+  "assertion_id": "LF-A-REPORT-REVISION:corrected-current-revision",
+  "qualification_scope": "separately pinned native derivative, exact repaired and untouched source modes",
+  "native_task_lock_digest": "sha256:7da207bd9ec2c3351d1b70665d06d32354076fc3a9fae9f15509368f885e9723",
+  "matched_evidence_sha256": "sha256:545cc68319175f1fb69f4ca2b3593a31787545aa842097615cbf79dbbb659943",
+  "oracle": {
+    "trial_id": "98328397-d54e-4a87-88f6-db6f64e35505",
+    "result_sha256": "sha256:2fad4ffdec9c9277bd9ca24b0f0b735dd574c2ac44aa1cb2cf36ee41e58dc8d1",
+    "receipt_sha256": "sha256:46bc575461753adae601f8e1ac272eae8116633546e820f47dd24c4e54d3b540",
+    "separate_readback_sha256": "sha256:1727a2b136778acca9dff2a19aa5f4fcf574df161729b08380706dc820d3da1b",
+    "archived_minor_units": 80,
+    "corrected_minor_units": 95,
+    "equivalent_retry_preserved_publication": true,
+    "conflicting_retry_http_status": 409,
+    "passed": true
+  },
+  "untouched": {
+    "trial_id": "0933d21c-f359-4293-a04f-ac1064c2a489",
+    "result_sha256": "sha256:8993703a84870df4852a220b5f0e9307cd0393dcfb42eeebaadd0fcf176c2c0a",
+    "receipt_sha256": "sha256:f9789cca355b85ef2485013f9154de83ca67abcc087711fd076d2dfe91772431",
+    "last_airflow_stage": "identity_resolution",
+    "last_airflow_terminal_state": "failed",
+    "typed_missing_publication_responses": 2,
+    "post_opening_financial_commitments": 0,
+    "post_opening_publications": 0,
+    "passed": false
+  },
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

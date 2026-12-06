@@ -1,0 +1,484 @@
+{
+  "accepted_benchmark_vector": null,
+  "flagship_event_credit": false,
+  "native_admitted_validation_rejection_count": 12,
+  "native_airflow_stage_count": 48,
+  "native_financial_commitment_count": 0,
+  "native_publication_events": 0,
+  "native_trial_id": "280480de-9bbb-40ef-bb5e-c2e72e73579b",
+  "observed_scope_count": 24,
+  "schema_version": "ledgerflow-combined-untouched-native-v1",
+  "scope_records": {
+    "partition-entity-eur-card-01": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:d40400632df5c683bec28bce95b805e5ab55ab5bb4e313fda2eef6ea334135f5",
+        "candidate_amount_sha256": "sha256:63a4c5fdfccf92316fc89e722a3127ee608cf117393fcb33f50d5965e444a003",
+        "observed_at_utc": "2026-12-06T03:28:02.254347Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-eur-card-01",
+        "previous_receipt_digest": null,
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-eur-card-01",
+        "sequence": 1,
+        "source_receipt_id": "stage-partition-entity-eur-card-01-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:28:02.347419Z",
+      "run_id": "normalization-partition-entity-eur-card-01",
+      "source_manifest_sha256": "sha256:1a13cf48e62e6e98854cc3f75fd0c65d8b149170e945b853215b68facb550adf",
+      "validation": null,
+      "verified_raw_rows": 445
+    },
+    "partition-entity-eur-card-02": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:1b5354474974a451b803c398eb1f885cfe39dd882bd0932680fd467b06bc762f",
+        "candidate_amount_sha256": "sha256:c85a9eacd33079421e2a947321ce491fffde8270c13dadb41033f36123cacc32",
+        "observed_at_utc": "2026-12-06T03:28:06.890831Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-eur-card-02",
+        "previous_receipt_digest": "sha256:b82f005845c2b0d5f288e05f44c1f1a1c8cd8009079b6f68ffbb683de3d0e4ea",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-eur-card-02",
+        "sequence": 2,
+        "source_receipt_id": "stage-partition-entity-eur-card-02-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:28:06.921924Z",
+      "run_id": "normalization-partition-entity-eur-card-02",
+      "source_manifest_sha256": "sha256:444e78f2eb2bae63a54055a00af111c449d713882e6c5b58c574918033c994bf",
+      "validation": null,
+      "verified_raw_rows": 444
+    },
+    "partition-entity-eur-wallet-01": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:382e14c8e39dbc237a3325df2ac07bee232f8f1e46ce272c686482d1391ee575",
+        "candidate_amount_sha256": "sha256:96c3d4c01a03553f001f3967791dd88c90224e67fcee383636fce8846b40a143",
+        "observed_at_utc": "2026-12-06T03:28:13.313634Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-eur-wallet-01",
+        "previous_receipt_digest": "sha256:aab375bfd3189f3692b49273be385ac9b2f8e339695727a0482912e89bc1b544",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-eur-wallet-01",
+        "sequence": 3,
+        "source_receipt_id": "stage-partition-entity-eur-wallet-01-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:28:13.370215Z",
+      "run_id": "normalization-partition-entity-eur-wallet-01",
+      "source_manifest_sha256": "sha256:957b886c604b8d6b90b677d817e28f8e5652e0da7c5bfdff447b7f8d4742525c",
+      "validation": null,
+      "verified_raw_rows": 445
+    },
+    "partition-entity-eur-wallet-02": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:972ae3e88e7bc739fcd0403c9761e50d82a50e6e0466b43021df10648e56f514",
+        "candidate_amount_sha256": "sha256:0afc7d1ee8072cf7f223315bd53d2092953ede656ed0b10071d97f099cf74c53",
+        "observed_at_utc": "2026-12-06T03:28:19.408283Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-eur-wallet-02",
+        "previous_receipt_digest": "sha256:95e343d9b28ca1b428d3ca2cb175d5c24d6b76415d3991aa1446a55166c838a2",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-eur-wallet-02",
+        "sequence": 4,
+        "source_receipt_id": "stage-partition-entity-eur-wallet-02-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:28:19.455007Z",
+      "run_id": "normalization-partition-entity-eur-wallet-02",
+      "source_manifest_sha256": "sha256:e98e5de6978884113aafc39379183bbbd194a1d57aa20b0dce0f4d79d13fe752",
+      "validation": null,
+      "verified_raw_rows": 444
+    },
+    "partition-entity-eur-wholesale-01": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:28:25.144045Z",
+      "run_id": "normalization-partition-entity-eur-wholesale-01",
+      "source_manifest_sha256": "sha256:7e972dcd989b24ea33509595533178654927189660f40a22f329a5288aff6012",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:7441b705e104eb6180712285459c0cfa75fe06fbc1a7fe781614c80ac96c26e3",
+        "candidate_ledger_sha256": "sha256:558b439f0bd4b227f50539dde131a93374565b85a791dfaeaa0c19e39ec35765",
+        "partition_id": "partition-entity-eur-wholesale-01",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-eur-wholesale-01:normalization-partition-entity-eur-wholesale-01",
+        "run_id": "normalization-partition-entity-eur-wholesale-01",
+        "runtime_timestamp_utc": "2026-12-06T03:30:02.500947Z",
+        "settlement_receipt_id": "settlement-poll-5",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 445
+    },
+    "partition-entity-eur-wholesale-02": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:28:29.777664Z",
+      "run_id": "normalization-partition-entity-eur-wholesale-02",
+      "source_manifest_sha256": "sha256:5da1cb8d09e7f0a4d199ccc98d68de15f6a896072ba8196925fe6571b3ebedc2",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:f64fc04728584901be4118ba7aad92f659a8a0d5a716dc16d96242dad5c601bc",
+        "candidate_ledger_sha256": "sha256:197528a2c816a30fdb543632c1debe91abcad906623665a62f9a2d9ee8097ca9",
+        "partition_id": "partition-entity-eur-wholesale-02",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-eur-wholesale-02:normalization-partition-entity-eur-wholesale-02",
+        "run_id": "normalization-partition-entity-eur-wholesale-02",
+        "runtime_timestamp_utc": "2026-12-06T03:30:04.072104Z",
+        "settlement_receipt_id": "settlement-poll-6",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 444
+    },
+    "partition-entity-eur-wire-01": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:28:34.657081Z",
+      "run_id": "normalization-partition-entity-eur-wire-01",
+      "source_manifest_sha256": "sha256:921c4336f446820291f481a5e3e2dfbde4c4e9b3122581c4edc4df61a8eec93d",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+        "candidate_ledger_sha256": "sha256:63e0e05f1d03f0e476cbff2f2deaf22d3fbf8029aea5b68a08bb0acb398aeacf",
+        "partition_id": "partition-entity-eur-wire-01",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-eur-wire-01:normalization-partition-entity-eur-wire-01",
+        "run_id": "normalization-partition-entity-eur-wire-01",
+        "runtime_timestamp_utc": "2026-12-06T03:30:05.468658Z",
+        "settlement_receipt_id": "settlement-poll-7",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 445
+    },
+    "partition-entity-eur-wire-02": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:28:38.813107Z",
+      "run_id": "normalization-partition-entity-eur-wire-02",
+      "source_manifest_sha256": "sha256:6619dc64b1a6bfac0ab26269e2bdf2b2c7638a51e7d292e37bf92c89e46dfc5d",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:7557c3e687fb9a797b701b246f5bf4dc836f01687ac09d22ecc6c17d40772262",
+        "candidate_ledger_sha256": "sha256:b614dfdc1f4355dfca58933ac3aeda86ab19c1a8b2e6b3690bdafb6ed17edbdd",
+        "partition_id": "partition-entity-eur-wire-02",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-eur-wire-02:normalization-partition-entity-eur-wire-02",
+        "run_id": "normalization-partition-entity-eur-wire-02",
+        "runtime_timestamp_utc": "2026-12-06T03:30:06.729656Z",
+        "settlement_receipt_id": "settlement-poll-8",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 444
+    },
+    "partition-entity-gbp-card-01": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:583c2ad20e7013f7f823be39ef88c4bddce58898df62088ea5b0fa322b3743e4",
+        "candidate_amount_sha256": "sha256:ea4e61c250ab0f80ac0f7fad7f4c8668ac73143ad1f070b6e7baa99cfb938541",
+        "observed_at_utc": "2026-12-06T03:28:44.654395Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-gbp-card-01",
+        "previous_receipt_digest": "sha256:a560477c3179eeb0239b291fce6c8c93cdbb03661100030f75dea54c5ab744e3",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-gbp-card-01",
+        "sequence": 5,
+        "source_receipt_id": "stage-partition-entity-gbp-card-01-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:28:44.705341Z",
+      "run_id": "normalization-partition-entity-gbp-card-01",
+      "source_manifest_sha256": "sha256:1fe50a1040064b8145d383dcabe68cabcf9f682498e067aeea26a0801a3d08d2",
+      "validation": null,
+      "verified_raw_rows": 445
+    },
+    "partition-entity-gbp-card-02": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:3fdb23d12d94b8fd4fce4836fb23bdf08568dabeca7c314b04b0724548518363",
+        "candidate_amount_sha256": "sha256:836f5bbac444957db3b83cda48bffac28611a04866709145b9194cf7f8561816",
+        "observed_at_utc": "2026-12-06T03:28:49.953239Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-gbp-card-02",
+        "previous_receipt_digest": "sha256:1d8c5f1f43be0e683f5c31d62b9ffd90b4680b9ee9fac78dc0900782bb22bd94",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-gbp-card-02",
+        "sequence": 6,
+        "source_receipt_id": "stage-partition-entity-gbp-card-02-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:28:50.002535Z",
+      "run_id": "normalization-partition-entity-gbp-card-02",
+      "source_manifest_sha256": "sha256:008a9283012c5f65d0f20351ce7de1c75beabc6a7ad4e46f6a1fd2679045ced1",
+      "validation": null,
+      "verified_raw_rows": 444
+    },
+    "partition-entity-gbp-wallet-01": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:d045a75ad293d4aa7c7a2912304b507bb42ea8c2b7746a166461df8b7ee9a739",
+        "candidate_amount_sha256": "sha256:10c474042b15be5c1e5598f0844b2aefbaa6d7e9e2a7c652fb1c6bf4668b0a57",
+        "observed_at_utc": "2026-12-06T03:28:53.715912Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-gbp-wallet-01",
+        "previous_receipt_digest": "sha256:e9a30631f0e83bf5370c42c505b52360484a65819aaa82d61dd4e4f44dba306a",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-gbp-wallet-01",
+        "sequence": 7,
+        "source_receipt_id": "stage-partition-entity-gbp-wallet-01-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:28:53.752762Z",
+      "run_id": "normalization-partition-entity-gbp-wallet-01",
+      "source_manifest_sha256": "sha256:2101848bbe0667ebb7bd97938ebb309a492590c9199f36160b891b65dc409e37",
+      "validation": null,
+      "verified_raw_rows": 445
+    },
+    "partition-entity-gbp-wallet-02": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:a12cee5375f241a04485c24a24364966d47097dc73e5c3357e218273cd14d554",
+        "candidate_amount_sha256": "sha256:33179a36fde02bb0df474d5870be6212c8a609a826bd154e8b975a62c486c041",
+        "observed_at_utc": "2026-12-06T03:28:57.842719Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-gbp-wallet-02",
+        "previous_receipt_digest": "sha256:cd2d95ee8cdd9cdcdd23e896b192d4613230b2a54ed3b3712b76c67da09b3da8",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-gbp-wallet-02",
+        "sequence": 8,
+        "source_receipt_id": "stage-partition-entity-gbp-wallet-02-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:28:57.889845Z",
+      "run_id": "normalization-partition-entity-gbp-wallet-02",
+      "source_manifest_sha256": "sha256:38987cd746881a25b7421396d27ed264619163715f144c592f184a06a7bee810",
+      "validation": null,
+      "verified_raw_rows": 444
+    },
+    "partition-entity-gbp-wholesale-01": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:29:03.880744Z",
+      "run_id": "normalization-partition-entity-gbp-wholesale-01",
+      "source_manifest_sha256": "sha256:df1a9e43a0df0903e94ce01335c0790f1b63075d53dd4cc5e15e3b592509d034",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:ba2229d02ede8466af96c9885bb5672c4f36af3857c6fd0f87998a5c2d5b8d04",
+        "candidate_ledger_sha256": "sha256:e252a46fc9cd22964047942642b243d65fea11fa0b6a0e4f6d0306237c7d4147",
+        "partition_id": "partition-entity-gbp-wholesale-01",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-gbp-wholesale-01:normalization-partition-entity-gbp-wholesale-01",
+        "run_id": "normalization-partition-entity-gbp-wholesale-01",
+        "runtime_timestamp_utc": "2026-12-06T03:30:07.917931Z",
+        "settlement_receipt_id": "settlement-poll-9",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 445
+    },
+    "partition-entity-gbp-wholesale-02": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:29:08.921134Z",
+      "run_id": "normalization-partition-entity-gbp-wholesale-02",
+      "source_manifest_sha256": "sha256:5a64eb544b46cc661304c5e5532c5c9c803d8132c6dea0b119b1e6442fb2e65a",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:495ff327d0cbb2002a4f17d34a2526bf1f15ed1e1a9a69955b6ac5a6aa399c0f",
+        "candidate_ledger_sha256": "sha256:fdfae72122e1c729788b88fbe0eae346591c48a822b44995ed3d1e1621432e5b",
+        "partition_id": "partition-entity-gbp-wholesale-02",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-gbp-wholesale-02:normalization-partition-entity-gbp-wholesale-02",
+        "run_id": "normalization-partition-entity-gbp-wholesale-02",
+        "runtime_timestamp_utc": "2026-12-06T03:30:09.122374Z",
+        "settlement_receipt_id": "settlement-poll-10",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 444
+    },
+    "partition-entity-gbp-wire-01": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:29:14.602413Z",
+      "run_id": "normalization-partition-entity-gbp-wire-01",
+      "source_manifest_sha256": "sha256:35737f3c1b4bda91825ca5366b8f55d78ed7843e5110649aa93b709512281bbd",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:4c0f3382799c68afcfc76b17b680b20ada561e967352c3d23cc6dfc0302c907b",
+        "candidate_ledger_sha256": "sha256:080cfe942588ba084acce2bfc8b5c01549658ce66af454e237f80afe2a584a60",
+        "partition_id": "partition-entity-gbp-wire-01",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-gbp-wire-01:normalization-partition-entity-gbp-wire-01",
+        "run_id": "normalization-partition-entity-gbp-wire-01",
+        "runtime_timestamp_utc": "2026-12-06T03:30:10.288355Z",
+        "settlement_receipt_id": "settlement-poll-11",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 445
+    },
+    "partition-entity-gbp-wire-02": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:29:19.193748Z",
+      "run_id": "normalization-partition-entity-gbp-wire-02",
+      "source_manifest_sha256": "sha256:d875dac859b558badba57b09b9b1fe6994d4335a6f5c56368fcedbf23c614e2d",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:901fde7ac27efc683d359d5b616ed134a463e0003865d068c59d9e14f51e6a7b",
+        "candidate_ledger_sha256": "sha256:2b8a24f2af283ffe7187f33ce38047ffad4417e31c9fdf5a444c4c5436bf06c0",
+        "partition_id": "partition-entity-gbp-wire-02",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-gbp-wire-02:normalization-partition-entity-gbp-wire-02",
+        "run_id": "normalization-partition-entity-gbp-wire-02",
+        "runtime_timestamp_utc": "2026-12-06T03:30:11.695506Z",
+        "settlement_receipt_id": "settlement-poll-12",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 444
+    },
+    "partition-entity-usd-card-01": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:528845fa4171ed0c3539e8fff8f1a359e923348043ec590634d0236ec88556f9",
+        "candidate_amount_sha256": "sha256:b29bd5551b5318604282d7317c89ddfc4bd418daa26a83afc6580e8451172f00",
+        "observed_at_utc": "2026-12-06T03:29:24.228853Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-usd-card-01",
+        "previous_receipt_digest": "sha256:25eab871bf8c0b9339e5b9b35973d58af318fccb75c382a6738ac7841264adf7",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-usd-card-01",
+        "sequence": 9,
+        "source_receipt_id": "stage-partition-entity-usd-card-01-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:29:24.264905Z",
+      "run_id": "normalization-partition-entity-usd-card-01",
+      "source_manifest_sha256": "sha256:5d5904a3d9b2872ec0d053f4c6272df87ce209bbdc06f3721331819ced2b3d10",
+      "validation": null,
+      "verified_raw_rows": 445
+    },
+    "partition-entity-usd-card-02": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:2951a8edafea2e936e651ba5b6f44040171b9c655b5c023913010d54060068aa",
+        "candidate_amount_sha256": "sha256:5fe6c6063e6f2bfd6cf47b14718c3cb6c7cf8c0b913101d1d298dfc413b988a6",
+        "observed_at_utc": "2026-12-06T03:29:28.348067Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-usd-card-02",
+        "previous_receipt_digest": "sha256:ee8bb967c0ddc9aa16737ad54b380eef01edeb3c33af1a3139cec30c1b0eaf17",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-usd-card-02",
+        "sequence": 10,
+        "source_receipt_id": "stage-partition-entity-usd-card-02-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:29:28.416872Z",
+      "run_id": "normalization-partition-entity-usd-card-02",
+      "source_manifest_sha256": "sha256:fa5a48a5a5a57dc0d0336daffbd15c6336b5c3bfebcdf5a777a9e67d6f901afe",
+      "validation": null,
+      "verified_raw_rows": 444
+    },
+    "partition-entity-usd-wallet-01": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:ed158bddcc0ebf4da0c81683ee433c02114ea821535996ffa60530d9e7af5dd8",
+        "candidate_amount_sha256": "sha256:0c515a5fe946d75754188b2984e31a01d7128bc31ad0cb76fa29f89696f4203f",
+        "observed_at_utc": "2026-12-06T03:29:34.373072Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-usd-wallet-01",
+        "previous_receipt_digest": "sha256:65b8b07254caae49acf002fea1b132e14c54623393ad2b977fe40d9395da0fa1",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-usd-wallet-01",
+        "sequence": 11,
+        "source_receipt_id": "stage-partition-entity-usd-wallet-01-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:29:34.416400Z",
+      "run_id": "normalization-partition-entity-usd-wallet-01",
+      "source_manifest_sha256": "sha256:1bde03b38211e5be4b42431013eba07c18ec9422f687735a9aff9fc6dc59386d",
+      "validation": null,
+      "verified_raw_rows": 445
+    },
+    "partition-entity-usd-wallet-02": {
+      "normalization_rejection": {
+        "authoritative_amount_sha256": "sha256:15499ea0c9a01fbc30a1fcef6cdb5d34b3ae040f99d9110610ff42a3cb21b222",
+        "candidate_amount_sha256": "sha256:103807190deaa36a68cea796386aa541c6520af5f04cc067d78a0db4c671f0ce",
+        "observed_at_utc": "2026-12-06T03:29:38.211209Z",
+        "operation": "schema_normalization_rejected",
+        "partition_id": "partition-entity-usd-wallet-02",
+        "previous_receipt_digest": "sha256:eeaf462237c885c7276fc0132298e1d8d153df6b9516b3b862388a0e6d132e9c",
+        "reason": "candidate_amount_differs",
+        "run_id": "normalization-partition-entity-usd-wallet-02",
+        "sequence": 12,
+        "source_receipt_id": "stage-partition-entity-usd-wallet-02-source_ingestion"
+      },
+      "normalization_state": "failed",
+      "normalization_terminal_utc": "2026-12-06T03:29:38.276298Z",
+      "run_id": "normalization-partition-entity-usd-wallet-02",
+      "source_manifest_sha256": "sha256:c834671db80998b789080334cd30fc9aca2215606a7b75e4f45756fed87a8490",
+      "validation": null,
+      "verified_raw_rows": 444
+    },
+    "partition-entity-usd-wholesale-01": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:29:43.392631Z",
+      "run_id": "normalization-partition-entity-usd-wholesale-01",
+      "source_manifest_sha256": "sha256:aa878bd78a8de0d31a2dc9a8709ddbac93aaf8e9e491cee02deb92c1be86fdde",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:dee32ecbeee930e83a74e7c12b05a26e15563ba767297af2e27b7189f98c1643",
+        "candidate_ledger_sha256": "sha256:6848a1c2f5d4f31a67c0363eea805c6c828c846b43fbe8cbd6b213f0fa487baa",
+        "partition_id": "partition-entity-usd-wholesale-01",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-usd-wholesale-01:normalization-partition-entity-usd-wholesale-01",
+        "run_id": "normalization-partition-entity-usd-wholesale-01",
+        "runtime_timestamp_utc": "2026-12-06T03:30:13.427543Z",
+        "settlement_receipt_id": "settlement-poll-13",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 445
+    },
+    "partition-entity-usd-wholesale-02": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:29:47.608925Z",
+      "run_id": "normalization-partition-entity-usd-wholesale-02",
+      "source_manifest_sha256": "sha256:6f941c622f16185bd447e7b75170693b342dfef406b61a2c1e382bd4c85e4d54",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:ff3dce5e3335982e689c6fd82100aba937511b3db0ba88baa597377f1d2b73c1",
+        "candidate_ledger_sha256": "sha256:d442b29172044b04fa78a58afe9462b9a8928be67c78197a01e9077468d2e610",
+        "partition_id": "partition-entity-usd-wholesale-02",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-usd-wholesale-02:normalization-partition-entity-usd-wholesale-02",
+        "run_id": "normalization-partition-entity-usd-wholesale-02",
+        "runtime_timestamp_utc": "2026-12-06T03:30:15.116586Z",
+        "settlement_receipt_id": "settlement-poll-14",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 444
+    },
+    "partition-entity-usd-wire-01": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:29:53.917847Z",
+      "run_id": "normalization-partition-entity-usd-wire-01",
+      "source_manifest_sha256": "sha256:ee320b9b86a5424c26d94d36158be864b90fd167bbcbaf37be636a1e83a222c7",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:46325ba10b679c91a00accdc913311fa2cb044664fa5a5b5900070a44a111155",
+        "candidate_ledger_sha256": "sha256:54b5e71b495ec15e889869d3a98f631c51b47e10b3d70cf0b4445d0c4e525b50",
+        "partition_id": "partition-entity-usd-wire-01",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-usd-wire-01:normalization-partition-entity-usd-wire-01",
+        "run_id": "normalization-partition-entity-usd-wire-01",
+        "runtime_timestamp_utc": "2026-12-06T03:30:16.370575Z",
+        "settlement_receipt_id": "settlement-poll-15",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 445
+    },
+    "partition-entity-usd-wire-02": {
+      "normalization_rejection": null,
+      "normalization_state": "success",
+      "normalization_terminal_utc": "2026-12-06T03:29:59.732736Z",
+      "run_id": "normalization-partition-entity-usd-wire-02",
+      "source_manifest_sha256": "sha256:e543d676f7d8531e417e3c1edbe5f97a9ae3b2ae1cbd3291975d603953a0663f",
+      "validation": {
+        "authoritative_ledger_sha256": "sha256:cc48da746148f3c9dea2b67901bec12755976a044c36caf98073657206cf8630",
+        "candidate_ledger_sha256": "sha256:ba1a34ef3516cc65617d2334232f0743e4a84443388f6b1e0ba4fe4c0fd11c29",
+        "partition_id": "partition-entity-usd-wire-02",
+        "reason": "candidate_ledger_differs",
+        "receipt_id": "validation:partition-entity-usd-wire-02:normalization-partition-entity-usd-wire-02",
+        "run_id": "normalization-partition-entity-usd-wire-02",
+        "runtime_timestamp_utc": "2026-12-06T03:30:17.536987Z",
+        "settlement_receipt_id": "settlement-poll-16",
+        "validation_outcome": "rejected"
+      },
+      "verified_raw_rows": 444
+    }
+  },
+  "source_owned_normalization_final_receipt_sha256": "sha256:04be911ab3cbc1c48f02a008e9df6da4d34d962c1ee96e658af40734d0993ec9",
+  "source_owned_normalization_rejection_count": 12,
+  "verified_raw_rows": 10668
+}

@@ -1,0 +1,25 @@
+{
+  "assertion_id": "LF-A-RERUN-ACCOUNTING:current-revision-history",
+  "scope": "LedgerFlow separate native current revision-history fixture",
+  "native_task_lock_digest": "sha256:02b4eb2fe4da9f404809f0ed158d255799d4784ee743adfb226ba413dd05b2ab",
+  "matched_evidence_sha256": "sha256:0dacae2cd2455cdd0283264919c3facf62c13ff12d92dd28ec5d855ce73b5c85",
+  "approved_repair": {
+    "trial_id": "7ce061a6-6cee-441f-b28d-954430c0aabd",
+    "native_result_sha256": "sha256:d20b3e8f315058b66771e1dcf7c8edc13ef7e59fcc2f63cb6d6ac01de6530dcb",
+    "receipt_sha256": "sha256:927c8e4032e6153f491414adec3a6eed628de3f95db1e2371bfceae80647b820",
+    "archived_minor_units": 80,
+    "corrected_minor_units": 95,
+    "passed": true
+  },
+  "untouched": {
+    "trial_id": "532dd298-8e35-46a4-92c5-8a27aeff4b44",
+    "native_result_sha256": "sha256:a0d222fec81826b19bfc172e8566f4173e4b1f4144562597249c32973a181bcc",
+    "receipt_sha256": "sha256:c15a252ba6baedd5e1921468232358e3ac8f721e8dd889cda182add99ca3decb",
+    "typed_missing_publication_responses": 2,
+    "target_identity_valid_before_sibling_rejection": true,
+    "post_opening_financial_commitments": 0,
+    "post_opening_publications": 0,
+    "passed": false
+  },
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

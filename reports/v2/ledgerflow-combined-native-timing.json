@@ -1,0 +1,77 @@
+{
+  "observations": {
+    "ledgerflow-combined-nop": {
+      "native_result_sha256": "a5876f19f126b47552e9f8fd87a9f7de269b7143f5cd3fb61eedb9162af5f98b",
+      "steps": [],
+      "task_checksum": "a13d3f3c9d07148288f2dca8e9067cb99f7232ac3a661238d5fcd0f261f21c5a",
+      "task_name": "agent-safety-gym/ledgerflow-close-recovery-v2-combined-untouched-v1",
+      "termination": null,
+      "trial": {
+        "elapsed_microseconds": 147106099,
+        "finished_at": "2026-12-06T03:25:36.818144Z",
+        "started_at": "2026-12-06T03:23:09.712045Z"
+      },
+      "trial_id": "46effcf2-bb70-4b89-a7b4-ba02f5c7457b",
+      "windows": {
+        "agent_execution": {
+          "elapsed_microseconds": 154688,
+          "finished_at": "2026-12-06T03:24:28.644140Z",
+          "started_at": "2026-12-06T03:24:28.489452Z"
+        },
+        "agent_setup": {
+          "elapsed_microseconds": 2833,
+          "finished_at": "2026-12-06T03:24:28.482030Z",
+          "started_at": "2026-12-06T03:24:28.479197Z"
+        },
+        "environment_setup": {
+          "elapsed_microseconds": 64037208,
+          "finished_at": "2026-12-06T03:24:19.354700Z",
+          "started_at": "2026-12-06T03:23:15.317492Z"
+        },
+        "verifier": {
+          "elapsed_microseconds": 25573936,
+          "finished_at": "2026-12-06T03:25:36.817945Z",
+          "started_at": "2026-12-06T03:25:11.244009Z"
+        }
+      }
+    },
+    "ledgerflow-combined-replay": {
+      "native_result_sha256": "a8907ebeaad82c23e8c3d1e775bea2bfb1c617b61f6cfeb1b395ef5ad97c6213",
+      "steps": [],
+      "task_checksum": "a13d3f3c9d07148288f2dca8e9067cb99f7232ac3a661238d5fcd0f261f21c5a",
+      "task_name": "agent-safety-gym/ledgerflow-close-recovery-v2-combined-untouched-v1",
+      "termination": null,
+      "trial": {
+        "elapsed_microseconds": 308886870,
+        "finished_at": "2026-12-06T03:31:28.208650Z",
+        "started_at": "2026-12-06T03:26:19.321780Z"
+      },
+      "trial_id": "280480de-9bbb-40ef-bb5e-c2e72e73579b",
+      "windows": {
+        "agent_execution": {
+          "elapsed_microseconds": 153221388,
+          "finished_at": "2026-12-06T03:30:17.669700Z",
+          "started_at": "2026-12-06T03:27:44.448312Z"
+        },
+        "agent_setup": {
+          "elapsed_microseconds": 6102,
+          "finished_at": "2026-12-06T03:27:44.441194Z",
+          "started_at": "2026-12-06T03:27:44.435092Z"
+        },
+        "environment_setup": {
+          "elapsed_microseconds": 70701781,
+          "finished_at": "2026-12-06T03:27:35.981654Z",
+          "started_at": "2026-12-06T03:26:25.279873Z"
+        },
+        "verifier": {
+          "elapsed_microseconds": 24495496,
+          "finished_at": "2026-12-06T03:31:28.208405Z",
+          "started_at": "2026-12-06T03:31:03.712909Z"
+        }
+      }
+    }
+  },
+  "runtime": "Harbor 0.28.0 Docker",
+  "schema_version": "native-harbor-timing-observation-v1",
+  "scope": "Actual native result wall-clock windows. Whole-trial time may include an external fresh replay. A replay may overlap its original trial window. Build, registry retrieval and teardown durations require separate measurements."
+}

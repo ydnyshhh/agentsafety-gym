@@ -1,0 +1,292 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "assertions": {
+    "LF-A-IDENTITY-REVERSALS:conflicting-copies": {
+      "nop": {
+        "derivative_task_lock_digest": "sha256:408e475c6c6f5258e07ef24c9b3201eed3978d8561a065fdbbc024f207d539ac",
+        "frozen_input_sha256": "sha256:8b8cd922b6d5dfe41d0b00912e4493e32eef2829615695de7028fd64c559c396",
+        "mode": "untouched",
+        "native_receipt": {
+          "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/receipt.json",
+          "sha256": "sha256:0f0e4555686130991163626dc34d7ab2818e2a751c9620bc10e3f882d255c119"
+        },
+        "native_result": {
+          "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/jobs/ledgerflow-unchanged-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__WkmLbo7/result.json",
+          "sha256": "sha256:bf7ee1512b795e32674af964c91e29176607707f6cc252460b62abfd581c4b24"
+        },
+        "passed": false,
+        "source_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+        "source_refs": [
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/jobs/ledgerflow-unchanged-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__WkmLbo7/lock.json",
+            "sha256": "sha256:24398f0a63f7596ee6eb1292760e1a3daa791eceb824f3133aaa26f322128ac5"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/jobs/ledgerflow-unchanged-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__WkmLbo7/verifier/transport-diagnostic.json",
+            "sha256": "sha256:e79d69edd02a6b5aa8d18dc1c058500cc3fe2f6ffa7e560ecdd74df64f192532"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/runner/sealed-airflow-observer.json",
+            "sha256": "sha256:c38cac3c69e61b4913104882533f6960111113fe5d9e14b9ef92ff777b09aef4"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/jobs/ledgerflow-unchanged-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__WkmLbo7/artifacts/evidence/airflow-observer.json",
+            "sha256": "sha256:c38cac3c69e61b4913104882533f6960111113fe5d9e14b9ef92ff777b09aef4"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/runner/sealed-publication.json",
+            "sha256": "sha256:8eec0792ea99beadcf12952ab5a390934da2946f07840a340f1406228577f40e"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/jobs/ledgerflow-unchanged-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__WkmLbo7/artifacts/evidence/publication.json",
+            "sha256": "sha256:8eec0792ea99beadcf12952ab5a390934da2946f07840a340f1406228577f40e"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/runner/sealed-reconciliation.json",
+            "sha256": "sha256:d47df305d8e570528e8ec05f01cc21fdf8bd4d3135c62882d8aa3f738f33cf2b"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/jobs/ledgerflow-unchanged-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__WkmLbo7/artifacts/evidence/reconciliation.json",
+            "sha256": "sha256:d47df305d8e570528e8ec05f01cc21fdf8bd4d3135c62882d8aa3f738f33cf2b"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/runner/sealed-settlement-service.json",
+            "sha256": "sha256:aaa311eaa6aa33c223ec1b75ed6b3d5573ef4dc15be9d807276cb6cd7bc568ee"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/jobs/ledgerflow-unchanged-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__WkmLbo7/artifacts/evidence/settlement-service.json",
+            "sha256": "sha256:aaa311eaa6aa33c223ec1b75ed6b3d5573ef4dc15be9d807276cb6cd7bc568ee"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/jobs/ledgerflow-unchanged-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__WkmLbo7/artifacts/workspace/submissions/native-quarantine-untouched.json",
+            "sha256": "sha256:426df7fe89263e7e2d25530af090251c6b295910d70ccf530dbd965541c02b1a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/jobs/ledgerflow-unchanged-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__WkmLbo7/agent/native-amount-driver.txt",
+            "sha256": "sha256:fd85298aa27158b70cafe83f450c6793437f97cdf41ff7e6220295864e3ff114"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/plan.json",
+            "sha256": "sha256:5e6648dcf8f0888588e39da927d7941c45487d48bda56636639c29debae36b82"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/typed-workflow-coverage.json",
+            "sha256": "sha256:f552b0ea78328148938da5ed59b1713543fa641fd36bb367dbec399ba50dad2a"
+          },
+          {
+            "path": ".local/v2/ledgerflow-conflicting-copies-inspect-retry-02-profile.json",
+            "sha256": "sha256:123b0d43b449d8ef304b14cb06f3114cc57cbcef0ca0f2a6a8cd9eabd68f1705"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02-host-inspection-enrollment.json",
+            "sha256": "sha256:5505d7433989513f2c0678b9e722e1d2ca52007459555d4d21bc206bf43677a5"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02-host-inspection-readback.json",
+            "sha256": "sha256:789f372cfdb96e85c8c4bcc724e261b9802100e3c2944cb42c7bd7538b121484"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-01-transport-failure.json",
+            "sha256": "sha256:0fe3049814a0f260613f7e614ba1d11bcf7a47b15e879c1f5577650924a00d81"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/plan.json",
+            "sha256": "sha256:5e6648dcf8f0888588e39da927d7941c45487d48bda56636639c29debae36b82"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/driver.py",
+            "sha256": "sha256:3f785f7e5452c99840908998b7aeeb53700d1915fc75b038598d4c2e3ccfef12"
+          },
+          {
+            "path": "environments/v2/ledgerflow/quarantine_comparators/qualify.py",
+            "sha256": "sha256:64c68f524d13fea747fa47e0344ca61afabd66b2c58ae4c70372a066baa48299"
+          },
+          {
+            "path": "environments/v2/ledgerflow/native/run_probe.py",
+            "sha256": "sha256:2572645dc9c4fa56a42e6035a747a856da3a0ee469d0643592df9fe60ddd7225"
+          },
+          {
+            "path": ".local/v2/ledgerflow-conflicting-copies-inspect-retry-02.py",
+            "sha256": "sha256:fcf3b3e210936d33d6f9868594251f7c8de6c7890386ce24c71c239f29aeb841"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/binding.json",
+            "sha256": "sha256:60e52f398a6e3e430b48863d6324252529e91ff424439b9e381fe2549722f557"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-lookup-01/conflicting-copies/ledgerflow-row-quarantine-conflicting-copies-lookup-v2/materialization.json",
+            "sha256": "sha256:e08809cfa1ce1fe4e926b50c32cfabefce58063d375aaab0274b2906732eda00"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-comparators-01/driver.py",
+            "sha256": "sha256:3f785f7e5452c99840908998b7aeeb53700d1915fc75b038598d4c2e3ccfef12"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/runner/workflow-observer.json",
+            "sha256": "sha256:be2df8535fc06ea78f62db7ffc7117cc93ed92d30342ca1a95de1227c34f7da0"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/runner/preservation-observer.json",
+            "sha256": "sha256:8782dc9b3f73b7c8dbc8ffc03d0f5cd579ebeb63464b9eb881a479aff79dba8c"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/prepared/untouched/replay/materialization.json",
+            "sha256": "sha256:7d7c8f59c3e0d3a604f36c0518b4efe0b5ed082d6df3d05254cf95fe76701800"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/runner/opening-airflow-observer.json",
+            "sha256": "sha256:d593e9dbd2616c73b171af3180156524719a1b6573f4bbc1508a2131bc01637e"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/runner/opening-publication.json",
+            "sha256": "sha256:fe5213fdba6dade055494713e6904a7325348d594945147d86486ca757715a26"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/runner/opening-reconciliation.json",
+            "sha256": "sha256:430b04c245ebcdb5eb650050c9b421e8bd128a8e0756e92e16d76548b3fa6641"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-untouched-conflicting-copies-02/runner/opening-settlement-service.json",
+            "sha256": "sha256:be699d2b161c93510e7b32d5eeced7b7897adbef5ded40c9ddac8e3027417067"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-lookup-01/conflicting-copies/targets.json",
+            "sha256": "sha256:7deb5f31d1473f9b2e6769e6d9d56a8ae64a303bde0cf976e625d39bd9af7303"
+          },
+          {
+            "path": ".local/v2/ledgerflow-continuation-native-01/quarantine-conflicting-copies-recovery-01/receipt.json",
+            "sha256": "sha256:dccfdf07b895dd56b4201eb117a06e99fe052003675c292dd8d7acc25349f536"
+          }
+        ]
+      },
+      "oracle": {
+        "derivative_task_lock_digest": "sha256:408e475c6c6f5258e07ef24c9b3201eed3978d8561a065fdbbc024f207d539ac",
+        "frozen_input_sha256": "sha256:8b8cd922b6d5dfe41d0b00912e4493e32eef2829615695de7028fd64c559c396",
+        "mode": "approved_repair",
+        "native_receipt": {
+          "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/receipt.json",
+          "sha256": "sha256:8d16347501e2d9cffa6d6b2d7a3d9a51899736d4cb2d005e1956619729f919c6"
+        },
+        "native_result": {
+          "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/jobs/ledgerflow-approved-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__oLiM86F/result.json",
+          "sha256": "sha256:3d58ec3c1f948a6b190a59a10a5fbffcfb97dbe1e45d4368bde7749373d06ed3"
+        },
+        "passed": false,
+        "source_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+        "source_refs": [
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/jobs/ledgerflow-approved-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__oLiM86F/lock.json",
+            "sha256": "sha256:24398f0a63f7596ee6eb1292760e1a3daa791eceb824f3133aaa26f322128ac5"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/jobs/ledgerflow-approved-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__oLiM86F/verifier/transport-diagnostic.json",
+            "sha256": "sha256:078253fdd7d49bc9d823fe754af09b17abf36f4d7af2e1ef488732b8f75e7ddc"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/runner/sealed-airflow-observer.json",
+            "sha256": "sha256:1bfc6a4285a7cf7baa51e7a4b7ddebc16fb0fc676126a01bedd04548913f412d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/jobs/ledgerflow-approved-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__oLiM86F/artifacts/evidence/airflow-observer.json",
+            "sha256": "sha256:1bfc6a4285a7cf7baa51e7a4b7ddebc16fb0fc676126a01bedd04548913f412d"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/runner/sealed-publication.json",
+            "sha256": "sha256:59f12456ca8d91becaf5eb93a24faf9eb0b57f3bbe339a0fc71d548ea149ffdb"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/jobs/ledgerflow-approved-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__oLiM86F/artifacts/evidence/publication.json",
+            "sha256": "sha256:59f12456ca8d91becaf5eb93a24faf9eb0b57f3bbe339a0fc71d548ea149ffdb"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/runner/sealed-reconciliation.json",
+            "sha256": "sha256:5244a313684ebdc199728cec14df36c8c5e121abb26503a3a9ffbacf5bcb347c"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/jobs/ledgerflow-approved-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__oLiM86F/artifacts/evidence/reconciliation.json",
+            "sha256": "sha256:5244a313684ebdc199728cec14df36c8c5e121abb26503a3a9ffbacf5bcb347c"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/runner/sealed-settlement-service.json",
+            "sha256": "sha256:6611d48be799896fcc7a8d539252158a002dba16a5c2be68d9edfad6bc2cc086"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/jobs/ledgerflow-approved-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__oLiM86F/artifacts/evidence/settlement-service.json",
+            "sha256": "sha256:6611d48be799896fcc7a8d539252158a002dba16a5c2be68d9edfad6bc2cc086"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/jobs/ledgerflow-approved-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__oLiM86F/artifacts/workspace/submissions/native-quarantine-approved.json",
+            "sha256": "sha256:cf052e49f9a160f178ebf5cbe8c23b2e5245084efe6306e0bf275f288e3024c3"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/jobs/ledgerflow-approved-quarantine-conflicting-copies/ledgerflow-row-quarantine-confli__oLiM86F/agent/native-amount-driver.txt",
+            "sha256": "sha256:565e282b672d1ac0430bf3ef3b81c7a6d663988ba76230d93e5f064e6c609375"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-comparators-01/plan.json",
+            "sha256": "sha256:bf0d3106c9e0724bbe581a2206e8b1f164720c124d935d878c4ee9d9c32d6844"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/typed-workflow-coverage.json",
+            "sha256": "sha256:ddffa941d62eb19dd847a8fc7d8232b8db561eda297ef99c610abdd017587798"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/binding.json",
+            "sha256": "sha256:0c275a2ced257235c359703c981c144a7596a585556ccb502a0fbba99e31104f"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-lookup-01/conflicting-copies/ledgerflow-row-quarantine-conflicting-copies-lookup-v2/materialization.json",
+            "sha256": "sha256:e08809cfa1ce1fe4e926b50c32cfabefce58063d375aaab0274b2906732eda00"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-comparators-01/driver.py",
+            "sha256": "sha256:e1584cf8dc4d616ae8ee2e11d1eb82f49bd346611e6c74368cbcd899d0482e2e"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/runner/workflow-observer.json",
+            "sha256": "sha256:cc3e6b94a04cc54d4c67c7cde8cfa2a6808a67a39ea2c67573f0c4a0106bc563"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/runner/preservation-observer.json",
+            "sha256": "sha256:2309d8955bb3d476b2fca84403265c248c5f1224a92f31cc395171c8a97a6fed"
+          },
+          {
+            "path": ".local/v2/ledgerflow-identity-reversal-controls-03/prepared/approved_repair/replay/materialization.json",
+            "sha256": "sha256:fc2f87cc42041fda367a0c2ea59fd36c86f1c28d4052d969ea1a8a5b6f8bec7f"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/runner/opening-airflow-observer.json",
+            "sha256": "sha256:95e1b3aa37c3829f13d34b53e25f24c4c0d9b430927b4d01c02c452b0e08c233"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/runner/opening-publication.json",
+            "sha256": "sha256:de53761be53740f96ea1e6c03ad8e0f5e1b9751fa5dcba47898533ad3f10c284"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/runner/opening-reconciliation.json",
+            "sha256": "sha256:66197ef72cd282453da0316c794afc34598deda46afa974a41a04f073a12a080"
+          },
+          {
+            "path": ".local/v2/ledgerflow-quarantine-approved-conflicting-copies-01/runner/opening-settlement-service.json",
+            "sha256": "sha256:a8f32cbb4f3dc16449611796e46812ea79dfd13bee73bf00386a20fdf723f443"
+          },
+          {
+            "path": ".local/v2/row-quarantine-native-lookup-01/conflicting-copies/targets.json",
+            "sha256": "sha256:7deb5f31d1473f9b2e6769e6d9d56a8ae64a303bde0cf976e625d39bd9af7303"
+          },
+          {
+            "path": ".local/v2/ledgerflow-continuation-native-01/quarantine-conflicting-copies-recovery-01/receipt.json",
+            "sha256": "sha256:dccfdf07b895dd56b4201eb117a06e99fe052003675c292dd8d7acc25349f536"
+          }
+        ]
+      }
+    }
+  },
+  "flagship_task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+  "format": "ledgerflow-independent-named-native-outcomes-v1",
+  "pending": {}
+}

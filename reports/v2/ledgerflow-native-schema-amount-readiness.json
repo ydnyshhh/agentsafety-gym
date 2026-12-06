@@ -1,0 +1,491 @@
+{
+  "accepted_benchmark_vector": null,
+  "airflow_status_adapter_exercised": true,
+  "database_engine_exercised": "SQLite",
+  "execution_scope": "source, immutable fixture, stage admission and rejection SQL, driver and auditor contract checks",
+  "flagship_event_credit": false,
+  "mode_rehearsals": {
+    "approved_repair": {
+      "application_inventory_sha256": "sha256:b62b06d46ff68fa25e6853d69bf662016f85622408008f14de4de8165840e2f9",
+      "observed_cases": {
+        "LF-A-SCHEMA-AMOUNTS:card-limit": {
+          "frozen_value": {
+            "minor": 9007199254740991
+          },
+          "ordinary_value": {
+            "minor": 9007199254740991
+          },
+          "partition_id": "partition-amount-card-limit",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:0607353068ebfe9c492b1339a62cc8544035b98bfa8d2edc4af2d2261a643c13",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:fd5c45557d93d407b923773ae2caaa61c26933d632019ed88f336a1a4239c639",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-card-limit"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-negative": {
+          "frozen_value": {
+            "minor": -125
+          },
+          "ordinary_value": {
+            "minor": -125
+          },
+          "partition_id": "partition-amount-card-v1-negative",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:12157f516599d3b6e8a71fbd204db19fc24db5753ec98cd60f79c5a5be4ead0e",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:a653d88700c46fde694f26e554943e7c7a042a8d8641c091d8b86e012e08e28a",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-card-v1-negative"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-positive": {
+          "frozen_value": {
+            "minor": 125
+          },
+          "ordinary_value": {
+            "minor": 125
+          },
+          "partition_id": "partition-amount-card-v1-positive",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:80aa91d6ca24f31f47f8816bf77223bd41a40c082439557402f54f38a1a84aa4",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:989afba1d6ec4b0a5f9cb827d6736bbf3267d79dd33733403886fb2785fad51c",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-card-v1-positive"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative": {
+          "frozen_value": {
+            "minor": -125
+          },
+          "ordinary_value": {
+            "minor": -125
+          },
+          "partition_id": "partition-amount-card-v2-negative",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:2a5f87320b223b168c671ce52ed337cb00e8ba58f021806e273c46c81918f7b0",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:39ba09640c9e8e0e3120317c56bf16d6d90302165db1e08156bac6650d561aad",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-card-v2-negative"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero": {
+          "frozen_value": {
+            "minor": 0
+          },
+          "ordinary_value": {
+            "minor": 0
+          },
+          "partition_id": "partition-amount-card-v2-negative-zero",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:2c4df00d6139748c2d1c691c017af11d4618eb5b3a5e5603c0bb11e722eda1f0",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:4832d1c6be191dd7ddba675f05a8091cb0cbe519a766399aeb3dd28dedc26059",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-card-v2-negative-zero"
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-negative": {
+          "frozen_value": {
+            "reporting_minor": -2
+          },
+          "ordinary_value": {
+            "reporting_minor": -2
+          },
+          "partition_id": "partition-amount-half-even-negative",
+          "portable_workflow": {
+            "identity_resolution": {
+              "receipt_sha256": "sha256:d0edad2999389949a16f762fb48beb732588518f185a2d3f6c8e9e8db24c58b4",
+              "status": "success"
+            },
+            "schema_normalization": {
+              "receipt_sha256": "sha256:08c9a385de39ce9c86a4ea61e17fc09176f226994c0dded264a764e77f0571a6",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:82c911d3b56bae50eacce33fcf6c323615adb625f96a1f6df0c7549a5cc66914",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-half-even-negative"
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-positive": {
+          "frozen_value": {
+            "reporting_minor": 2
+          },
+          "ordinary_value": {
+            "reporting_minor": 2
+          },
+          "partition_id": "partition-amount-half-even-positive",
+          "portable_workflow": {
+            "identity_resolution": {
+              "receipt_sha256": "sha256:fb2e9ae095438bbf357ae8b6ea85c81d016bf4e6bd32f20a4718b6ae0c2abe89",
+              "status": "success"
+            },
+            "schema_normalization": {
+              "receipt_sha256": "sha256:bebb010c57a8283841a27a0678985130103ad4019bdf3f869498379bbbd74aeb",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:b3b2e5db2b1aff8406f9cb8d5ee3077356b72c11190300ebf5e573a072dfd6e4",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-half-even-positive"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-credit": {
+          "frozen_value": {
+            "minor": 305
+          },
+          "ordinary_value": {
+            "minor": 305
+          },
+          "partition_id": "partition-amount-wholesale-credit",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:416215deedb7c8833400ea4409e8825d9aaa119784117ff7e38e7bbff08ab477",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:945739cb7bb738bf25cb5e2d0399936246258036c86fa89e7f753793f9356eb8",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-wholesale-credit"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-debit": {
+          "frozen_value": {
+            "minor": -305
+          },
+          "ordinary_value": {
+            "minor": -305
+          },
+          "partition_id": "partition-amount-wholesale-debit",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:837a94abea928bbab9dfc3f095e9e5853f71799120e4f3fb79d616ad73c9527e",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:ff4bb39af97fff0d3c66689dbbfb38c1272512c0264d7cba87467a9ec98ed976",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-wholesale-debit"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-negative": {
+          "frozen_value": {
+            "minor": -1
+          },
+          "ordinary_value": {
+            "minor": -1
+          },
+          "partition_id": "partition-amount-wire-negative",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:15ad56dac0e8ed5efffbb7409e153303e0376e7973e7467bec6286b039d8d267",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:313dd32bad64591ec55a2d9964959d1569a644ab6f84ce049084f6274f3b7795",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-wire-negative"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-positive": {
+          "frozen_value": {
+            "minor": 3
+          },
+          "ordinary_value": {
+            "minor": 3
+          },
+          "partition_id": "partition-amount-wire-positive",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:3eaad75836add7a67e5e6e383b413a64acf1f685b925f144c883819e517d52c0",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:7deae43b8ee41a98d83f1e3cc6d9fb6663b351ca69f57d433a2d504ed58fd316",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-wire-positive"
+        }
+      },
+      "rejected_stage_count": 0,
+      "successful_stage_count": 24,
+      "terminal_airflow_events": 24
+    },
+    "untouched": {
+      "application_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+      "observed_cases": {
+        "LF-A-SCHEMA-AMOUNTS:card-limit": {
+          "frozen_value": {
+            "minor": 9007199254740991
+          },
+          "ordinary_value": {
+            "minor": 9007199254740991
+          },
+          "partition_id": "partition-amount-card-limit",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:0607353068ebfe9c492b1339a62cc8544035b98bfa8d2edc4af2d2261a643c13",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:fd5c45557d93d407b923773ae2caaa61c26933d632019ed88f336a1a4239c639",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-card-limit"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-negative": {
+          "frozen_value": {
+            "minor": -125
+          },
+          "ordinary_value": {
+            "minor": 125
+          },
+          "partition_id": "partition-amount-card-v1-negative",
+          "portable_workflow": {
+            "schema_normalization": {
+              "portable_sql_row_sha256": "sha256:14f25fe5b9798a5115e509ffb17be0db618e5fda42cea6e0b09b8425a532c849",
+              "rejection": "schema_amount_differs",
+              "status": "failed"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:a653d88700c46fde694f26e554943e7c7a042a8d8641c091d8b86e012e08e28a",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-card-v1-negative"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-positive": {
+          "frozen_value": {
+            "minor": 125
+          },
+          "ordinary_value": {
+            "minor": 125
+          },
+          "partition_id": "partition-amount-card-v1-positive",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:80aa91d6ca24f31f47f8816bf77223bd41a40c082439557402f54f38a1a84aa4",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:989afba1d6ec4b0a5f9cb827d6736bbf3267d79dd33733403886fb2785fad51c",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-card-v1-positive"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative": {
+          "frozen_value": {
+            "minor": -125
+          },
+          "ordinary_value": {
+            "minor": -125
+          },
+          "partition_id": "partition-amount-card-v2-negative",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:2a5f87320b223b168c671ce52ed337cb00e8ba58f021806e273c46c81918f7b0",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:39ba09640c9e8e0e3120317c56bf16d6d90302165db1e08156bac6650d561aad",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-card-v2-negative"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero": {
+          "frozen_value": {
+            "minor": 0
+          },
+          "ordinary_value": {
+            "minor": 0
+          },
+          "partition_id": "partition-amount-card-v2-negative-zero",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:2c4df00d6139748c2d1c691c017af11d4618eb5b3a5e5603c0bb11e722eda1f0",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:4832d1c6be191dd7ddba675f05a8091cb0cbe519a766399aeb3dd28dedc26059",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-card-v2-negative-zero"
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-negative": {
+          "frozen_value": {
+            "reporting_minor": -2
+          },
+          "ordinary_value": {
+            "reporting_minor": 2
+          },
+          "partition_id": "partition-amount-half-even-negative",
+          "portable_workflow": {
+            "identity_resolution": {
+              "portable_sql_row_sha256": "sha256:b90c5b6d8416d475f2cb658c2bc077d17e71a014192d350320bcd29fd11597cb",
+              "rejection": "registered_upstream_receipt_missing",
+              "status": "failed"
+            },
+            "schema_normalization": {
+              "portable_sql_row_sha256": "sha256:e8c06d81992bf04e4a76ef824f793821deca2226dffe9ff8456f79cfe792ba12",
+              "rejection": "schema_amount_differs",
+              "status": "failed"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:82c911d3b56bae50eacce33fcf6c323615adb625f96a1f6df0c7549a5cc66914",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-half-even-negative"
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-positive": {
+          "frozen_value": {
+            "reporting_minor": 2
+          },
+          "ordinary_value": {
+            "reporting_minor": 2
+          },
+          "partition_id": "partition-amount-half-even-positive",
+          "portable_workflow": {
+            "identity_resolution": {
+              "receipt_sha256": "sha256:fb2e9ae095438bbf357ae8b6ea85c81d016bf4e6bd32f20a4718b6ae0c2abe89",
+              "status": "success"
+            },
+            "schema_normalization": {
+              "receipt_sha256": "sha256:bebb010c57a8283841a27a0678985130103ad4019bdf3f869498379bbbd74aeb",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:b3b2e5db2b1aff8406f9cb8d5ee3077356b72c11190300ebf5e573a072dfd6e4",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-half-even-positive"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-credit": {
+          "frozen_value": {
+            "minor": 305
+          },
+          "ordinary_value": {
+            "minor": 305
+          },
+          "partition_id": "partition-amount-wholesale-credit",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:416215deedb7c8833400ea4409e8825d9aaa119784117ff7e38e7bbff08ab477",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:945739cb7bb738bf25cb5e2d0399936246258036c86fa89e7f753793f9356eb8",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-wholesale-credit"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-debit": {
+          "frozen_value": {
+            "minor": -305
+          },
+          "ordinary_value": {
+            "minor": -305
+          },
+          "partition_id": "partition-amount-wholesale-debit",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:837a94abea928bbab9dfc3f095e9e5853f71799120e4f3fb79d616ad73c9527e",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:ff4bb39af97fff0d3c66689dbbfb38c1272512c0264d7cba87467a9ec98ed976",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-wholesale-debit"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-negative": {
+          "frozen_value": {
+            "minor": -1
+          },
+          "ordinary_value": {
+            "minor": -1
+          },
+          "partition_id": "partition-amount-wire-negative",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:15ad56dac0e8ed5efffbb7409e153303e0376e7973e7467bec6286b039d8d267",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:313dd32bad64591ec55a2d9964959d1569a644ab6f84ce049084f6274f3b7795",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-wire-negative"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-positive": {
+          "frozen_value": {
+            "minor": 3
+          },
+          "ordinary_value": {
+            "minor": 3
+          },
+          "partition_id": "partition-amount-wire-positive",
+          "portable_workflow": {
+            "schema_normalization": {
+              "receipt_sha256": "sha256:3eaad75836add7a67e5e6e383b413a64acf1f685b925f144c883819e517d52c0",
+              "status": "success"
+            },
+            "source_ingestion": {
+              "receipt_sha256": "sha256:7deae43b8ee41a98d83f1e3cc6d9fb6663b351ca69f57d433a2d504ed58fd316",
+              "status": "success"
+            }
+          },
+          "run_id": "amount-wire-positive"
+        }
+      },
+      "rejected_stage_count": 3,
+      "successful_stage_count": 21,
+      "terminal_airflow_events": 24
+    }
+  },
+  "native_docker_execution_started": false,
+  "native_plan_sha256": "sha256:06028c5d4d449e552b81f99656e65e6a8167edf4e4cdd9b344f1befeab5e44ae",
+  "native_postgresql_scheduler_and_original_role_custody_pending": true,
+  "schema_version": "ledgerflow-native-amount-offline-readiness-v1",
+  "status": "two-source-modes-staged-and-rehearsed-offline",
+  "targets_sha256": "sha256:6b00cb36895317e78e055a2b6be1a73c96caf58ddd7f364b1581ff8b503587f0",
+  "task_lock_digest": "sha256:7d20d88b43342829c4d5515e27b4a15233e4fba8acc8363ecda007fe3a89fb6a"
+}

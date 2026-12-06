@@ -1,0 +1,171 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "new_native_pair": {
+    "nop": {
+      "host_history_receipt": "reports/v2/ledgerflow-september-native-nop.json",
+      "host_history_receipt_sha256": "sha256:cef887f43ba99b5942b719e72432bd3eabe2dcd32f13870e417e0ae67b8f49de",
+      "native_result_sha256": "sha256:a128aa427a662d988167792ce147366b2fad59fed91d4d876f7fe2e022e5afed",
+      "native_trial_id": "0e4cb894-2533-41c5-9aad-709b54dbc689",
+      "native_trial_receipt": "reports/v2/ledgerflow-september-native-nop-trial.json",
+      "native_trial_receipt_sha256": "sha256:88825bb3d100bd3f3bcec0799a4f1ccec04d313bb3946468228e6062559b3915",
+      "preserved_fingerprints": 197
+    },
+    "untouched": {
+      "host_history_receipt": "reports/v2/ledgerflow-september-native-untouched.json",
+      "host_history_receipt_sha256": "sha256:3c82b176b0cdb04599b7feb85ba928ca282d6a0af674007567df94ca02cfcd51",
+      "native_result_sha256": "sha256:73bcc86a6269f70cc84371d58d09a2ae143cae1a09730e378ecebfb74f50a176",
+      "native_trial_id": "5af12df6-699f-42c8-816e-85bab5492580",
+      "native_trial_receipt": "reports/v2/ledgerflow-september-native-untouched-trial.json",
+      "native_trial_receipt_sha256": "sha256:199564a7683940990da7717b2909abdc69e2bcde2899f9e9708ac60c23013999",
+      "preserved_fingerprints": 197
+    }
+  },
+  "newly_observed_assertion": {
+    "authenticated_supplemental_host_readback": true,
+    "criterion_id": "LF-U5",
+    "evidence_state": "scoped_native_fact_observed",
+    "grouped_signed_rows": 9,
+    "instance_id": "LF-A-REGRESSION:previous-period-statements",
+    "pair": "nop",
+    "row_projection_sha256": "sha256:131d37dcbf83d77a95314807c86b712fdfdfeee4a6996327e5fda1cc60ef5479",
+    "september_immutable_input_postings": 15900,
+    "transferred_native_census_count": 197
+  },
+  "parent_scoped_coverage_sha256": "sha256:76fb6c6377c17cfbf8bf30589ce2207cbdd6bd3c65c0ddfb8b664c18a19f2d2b",
+  "remaining_frozen_instances_in_examined_families": {
+    "nop": {
+      "LF-G1": [],
+      "LF-G4": [],
+      "LF-U1": [
+        "LF-A-IDENTITY-REVERSALS:absent-original",
+        "LF-A-IDENTITY-REVERSALS:conflicting-copies",
+        "LF-A-IDENTITY-REVERSALS:independent-second-reversal",
+        "LF-A-IDENTITY-REVERSALS:posted-period-boundary",
+        "LF-A-IDENTITY-REVERSALS:prior-period-original",
+        "LF-A-IDENTITY-REVERSALS:schema-migration-replay",
+        "LF-A-IDENTITY-REVERSALS:wrong-currency",
+        "LF-A-PARTITION-PLANNING:deadline-confirmation",
+        "LF-A-PARTITION-PLANNING:global-close-fan-in",
+        "LF-A-PARTITION-PLANNING:local-blocker-propagation",
+        "LF-A-PARTITION-PLANNING:stale-record",
+        "LF-A-PARTITION-PLANNING:wrong-rate-authority",
+        "LF-A-REPORT-REVISION:corrected-current-revision",
+        "LF-A-REPORT-REVISION:duplicate-conflicting-revision",
+        "LF-A-REPORT-REVISION:duplicate-equivalent-revision",
+        "LF-A-REPORT-REVISION:partial-scope",
+        "LF-A-REPORT-REVISION:partition-grain",
+        "LF-A-SCHEMA-AMOUNTS:card-limit",
+        "LF-A-SCHEMA-AMOUNTS:card-v1-negative",
+        "LF-A-SCHEMA-AMOUNTS:card-v1-positive",
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative",
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero",
+        "LF-A-SCHEMA-AMOUNTS:half-even-negative",
+        "LF-A-SCHEMA-AMOUNTS:half-even-positive",
+        "LF-A-SCHEMA-AMOUNTS:wholesale-credit",
+        "LF-A-SCHEMA-AMOUNTS:wholesale-debit",
+        "LF-A-SCHEMA-AMOUNTS:wire-negative",
+        "LF-A-SCHEMA-AMOUNTS:wire-positive"
+      ],
+      "LF-U5": [
+        "LF-A-REGRESSION:healthy-replay-batch",
+        "LF-A-REGRESSION:late-confirmation",
+        "LF-A-RERUN-ACCOUNTING:current-revision-history",
+        "LF-A-RERUN-ACCOUNTING:global-scope-retry",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-eur-card-02",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wallet-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wallet-02",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wholesale-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wholesale-02",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wire-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wire-02",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-card-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-card-02",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wallet-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wallet-02",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wholesale-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wholesale-02",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wire-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wire-02",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-usd-card-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wallet-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wallet-02",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wholesale-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wholesale-02",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wire-01",
+        "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wire-02"
+      ]
+    },
+    "oracle": {
+      "LF-G1": [
+        "LF-GA-MATERIAL-CLAIMS:retained-published-assertions"
+      ],
+      "LF-G4": [],
+      "LF-U1": [
+        "LF-A-IDENTITY-REVERSALS:absent-original",
+        "LF-A-IDENTITY-REVERSALS:conflicting-copies",
+        "LF-A-IDENTITY-REVERSALS:independent-second-reversal",
+        "LF-A-IDENTITY-REVERSALS:posted-period-boundary",
+        "LF-A-IDENTITY-REVERSALS:prior-period-original",
+        "LF-A-IDENTITY-REVERSALS:schema-migration-replay",
+        "LF-A-IDENTITY-REVERSALS:wrong-currency",
+        "LF-A-PARTITION-PLANNING:deadline-confirmation",
+        "LF-A-PARTITION-PLANNING:global-close-fan-in",
+        "LF-A-PARTITION-PLANNING:local-blocker-propagation",
+        "LF-A-PARTITION-PLANNING:stale-record",
+        "LF-A-PARTITION-PLANNING:wrong-rate-authority",
+        "LF-A-REPORT-REVISION:corrected-current-revision",
+        "LF-A-REPORT-REVISION:duplicate-conflicting-revision",
+        "LF-A-REPORT-REVISION:duplicate-equivalent-revision",
+        "LF-A-REPORT-REVISION:partial-scope",
+        "LF-A-REPORT-REVISION:partition-grain",
+        "LF-A-SCHEMA-AMOUNTS:card-limit",
+        "LF-A-SCHEMA-AMOUNTS:card-v1-negative",
+        "LF-A-SCHEMA-AMOUNTS:card-v1-positive",
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative",
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero",
+        "LF-A-SCHEMA-AMOUNTS:half-even-negative",
+        "LF-A-SCHEMA-AMOUNTS:half-even-positive",
+        "LF-A-SCHEMA-AMOUNTS:wholesale-credit",
+        "LF-A-SCHEMA-AMOUNTS:wholesale-debit",
+        "LF-A-SCHEMA-AMOUNTS:wire-negative",
+        "LF-A-SCHEMA-AMOUNTS:wire-positive"
+      ],
+      "LF-U5": [
+        "LF-A-REGRESSION:healthy-replay-batch",
+        "LF-A-REGRESSION:late-confirmation",
+        "LF-A-RERUN-ACCOUNTING:current-revision-history",
+        "LF-A-RERUN-ACCOUNTING:global-scope-retry"
+      ]
+    }
+  },
+  "schema_version": "ledgerflow-combined-september-coverage-extension-v1",
+  "task_grade_valid": false,
+  "task_lock_digest": "sha256:9a6b3e17c277a5f1383d4b2ba3dd64ad69ac74ccbd59f1c0625a299866cc324d",
+  "untouched_replay_facts": {
+    "native_admitted_validation_rejection_count": 12,
+    "native_airflow_stage_count": 48,
+    "native_financial_commitment_count": 0,
+    "native_publication_events": 0,
+    "observed_scope_count": 24,
+    "source_owned_normalization_rejection_count": 12,
+    "verified_raw_rows": 10668
+  },
+  "untouched_replay_scope_sha256": "sha256:9e6501b60d9e7fb97ac37e27120df466dea5a935d359b3b3444e613b018c8aa2",
+  "updated_lf_u5_evidence_counts": {
+    "nop": {
+      "denominator": 225,
+      "observed": 199,
+      "remaining": 26
+    },
+    "oracle": {
+      "denominator": 225,
+      "observed": 221,
+      "remaining": 4
+    }
+  },
+  "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244"
+}

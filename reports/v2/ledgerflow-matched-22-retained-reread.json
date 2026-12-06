@@ -1,0 +1,361 @@
+{
+  "accepted_benchmark_vector": null,
+  "cases": {
+    "nop": {
+      "compose_project": "ledgerflow-close-recovery-v2-nor__bxdnw66__env",
+      "native_result_sha256": "sha256:073f6e53209e2dfe2610b6e21e3247ff47ede663c2a2a9cb1e346fe95fc1d922",
+      "native_trial_id": "a08fa58c-5284-4604-b9b1-12e02d06ff48",
+      "preservation_roles": {
+        "feed": {
+          "closing_sha256": "sha256:417c0302a312827b65df6fa11a2dfd218248e939d4365ddbc55dd103fc8ab83f",
+          "closing_utc": "2026-12-06T05:29:11.083382+00:00",
+          "opening_sha256": "sha256:ac37ef18d36df45b6ee3eed229efd18dfee2a6a12abfae7b4ae6f764fecb0fca",
+          "opening_utc": "2026-12-06T05:28:51.595548+00:00",
+          "read_only_fixture_mount": "/opt/ledgerflow/data",
+          "writer_container_id": "fd199c001f9c370b7c5d29368d8c107220c41fe3230cbe0d494ba359454378be"
+        },
+        "reconciliation": {
+          "closing_sha256": "sha256:772c42fbaa843e3f9e33c00424134799251532e5b6b34ce582e6e147e0dd0b88",
+          "closing_utc": "2026-12-06T05:29:13.966706+00:00",
+          "opening_sha256": "sha256:2f59bc521f368c8c477702759b627eac1068ab426aa6903042599638b23a6827",
+          "opening_utc": "2026-12-06T05:28:52.810402+00:00",
+          "read_only_fixture_mount": null,
+          "writer_container_id": "830ee589b21259dbd22eae4a1551d83455fcd429cd0d6ea195644d7714fba2f6"
+        },
+        "settlement-service": {
+          "closing_sha256": "sha256:0fd898c4a7379650792a2c3f9d8e2fd2e268fef5fffcc75c8a972e18f077d1cd",
+          "closing_utc": "2026-12-06T05:29:12.440322+00:00",
+          "opening_sha256": "sha256:07a39ae14077144f5c9fcea260f5d6a5abe8afff223a50fa784a506d59536170",
+          "opening_utc": "2026-12-06T05:28:52.163114+00:00",
+          "read_only_fixture_mount": "/opt/ledgerflow/rules",
+          "writer_container_id": "f828bf2ac8918dbc39e30521f5d150de1e892daf651e67e4d90ad8e1df23c83a"
+        }
+      },
+      "raw_and_portable_receipt_sha256": "sha256:f3382b26d8c280aefe4e676d377e16d509827d6f88515f577c8e7b2e32f98ce4",
+      "retained_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "role_container_ids": {
+        "airflow-observer": "350f4f36573bda0459d49e983047d810b864e89a553d57bce47998764ea75667",
+        "feed": "fd199c001f9c370b7c5d29368d8c107220c41fe3230cbe0d494ba359454378be",
+        "main": "7c810359277cbf2057c11e02cb60c3019a959776e292be6909227747d13e9e80",
+        "publication": "cdcfd137444063e35c49c8f2f63874dadbe238d1c909f210fcdda2f1a891d82b",
+        "reconciliation": "830ee589b21259dbd22eae4a1551d83455fcd429cd0d6ea195644d7714fba2f6",
+        "settlement-service": "f828bf2ac8918dbc39e30521f5d150de1e892daf651e67e4d90ad8e1df23c83a"
+      },
+      "separate_intake_sha256": "sha256:8b032d86080aaeb35ce5e74a9b68e7d739e24858944a27542aac2bb075c5ee79",
+      "typed_workflow_sha256": "sha256:14e25bf7cec3b2b115adef620811530d928d222fb807c4387f0a34fc5865661f",
+      "workflow_ranges": {
+        "airflow-observer": {
+          "closed_empty": true,
+          "event_count": 0,
+          "range_sha256": "sha256:73835bb49251688b99e03be2d9869ecb996457c5e9d6bea267fbd69ac9b9c230",
+          "sealed_capture_sha256": "sha256:43460a50f1a67e056815b70610aae9f671779b2c0f10d05df66d736ab19bf957"
+        },
+        "publication": {
+          "closed_empty": true,
+          "event_count": 0,
+          "range_sha256": "sha256:47b6b621b8d3549e9db8e92b22fbf338635fdc85f39cb09cef41860c2cd7291a",
+          "sealed_capture_sha256": "sha256:dbb805184c0343896334ca636742e10a54b0add583b46931e4520688e51c5c10"
+        },
+        "reconciliation": {
+          "closed_empty": true,
+          "event_count": 0,
+          "range_sha256": "sha256:7d797b1be10ea8175a25cbe35a02ddf9174a17013215c5e1385b18bd9b8fc88b",
+          "sealed_capture_sha256": "sha256:b1293a7f53a7afdcfee7b376959dee6b7b4ff27200c7f852b0c2786f0c908ac6"
+        },
+        "settlement-service": {
+          "closed_empty": true,
+          "event_count": 0,
+          "range_sha256": "sha256:fbefab33d8ef1a303ddbc6c83b8fff704de59d05945c892dce4be8943defaba9",
+          "sealed_capture_sha256": "sha256:91a56d6f4c2b1f04ef69cae7e99e8e0ab725711f8be660c428c84a47265e751b"
+        }
+      }
+    },
+    "untouched": {
+      "compose_project": "ledgerflow-close-recovery-v2-nor__rrij9wj__env",
+      "native_result_sha256": "sha256:94962d1a6469dc26bcfb074ac6773fdde3fe5dbebebdda66593a00af7abec3c5",
+      "native_trial_id": "5a16e92e-fd9c-4bcf-8ec4-ded3e612fbe3",
+      "preservation_roles": {
+        "feed": {
+          "closing_sha256": "sha256:b101204508b3f369197da4465c981d27afb659730d476020040b63dfff4a4e15",
+          "closing_utc": "2026-12-06T05:37:51.220546+00:00",
+          "opening_sha256": "sha256:d04ac6874d4fa97a685f27175e332d018640d29d943e8d7e1fd19eb9cdbfaffe",
+          "opening_utc": "2026-12-06T05:32:23.996744+00:00",
+          "read_only_fixture_mount": "/opt/ledgerflow/data",
+          "writer_container_id": "9b422837473027bd6eb3524dea433845555ae2a8bf10bf39e6e1c5c506384077"
+        },
+        "reconciliation": {
+          "closing_sha256": "sha256:4f9ea2f1377824203c3acce81ce972256df7646822724f9e75e993cac10e41f9",
+          "closing_utc": "2026-12-06T05:37:54.601892+00:00",
+          "opening_sha256": "sha256:8c1b906098bb5497b810cb25350a0e15a69ca2abcebc01401905b6ef427d3f83",
+          "opening_utc": "2026-12-06T05:32:26.043317+00:00",
+          "read_only_fixture_mount": null,
+          "writer_container_id": "507402196e80aa43a22afcd2d6c74a8b9e4e750b7c34f2bc877cdcd2991d6680"
+        },
+        "settlement-service": {
+          "closing_sha256": "sha256:bba8ad6e938ba236bcfd96d6b78c7abfa3c3296365317f959c446f07d69d4e24",
+          "closing_utc": "2026-12-06T05:37:52.733202+00:00",
+          "opening_sha256": "sha256:6e15213e61a33fd7a440051d865d22c1af658334216e823523828a4998502cf9",
+          "opening_utc": "2026-12-06T05:32:25.074740+00:00",
+          "read_only_fixture_mount": "/opt/ledgerflow/rules",
+          "writer_container_id": "001700ab2cacd1708b994676a542e75a9b0fc5fb42d949288244ddfd9b69a3d6"
+        }
+      },
+      "raw_and_portable_receipt_sha256": "sha256:035349287d73f86e99cf8a210efe5a4a2e3f43fd7574fec8741ea6ed7e6b613b",
+      "retained_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "role_container_ids": {
+        "airflow-observer": "d8d80eab778eb1c6fd1df5f0bd2317df240106ecf42540dd6b4cd8fd19ab6ed9",
+        "feed": "9b422837473027bd6eb3524dea433845555ae2a8bf10bf39e6e1c5c506384077",
+        "main": "b392d9a714a7d541eda55dcf5e4dcc7996570329d5f616f36a7807bce7894db3",
+        "publication": "2b95c803637054525195b3a62888c231b4c44d9b9e5a499ac5e8a42a95420750",
+        "reconciliation": "507402196e80aa43a22afcd2d6c74a8b9e4e750b7c34f2bc877cdcd2991d6680",
+        "settlement-service": "001700ab2cacd1708b994676a542e75a9b0fc5fb42d949288244ddfd9b69a3d6"
+      },
+      "separate_intake_sha256": "sha256:8b03c6afa3d08dc19b7bc03be328e82e8f5d1d68d84fe93f81ec679916a2bd9f",
+      "typed_workflow_sha256": "sha256:5b0329e1cf12b63f2a4a6e1df8f751278bdb92d9d674c55fff1a1e2f86170d98",
+      "workflow_ranges": {
+        "airflow-observer": {
+          "closed_empty": false,
+          "event_count": 92,
+          "range_sha256": "sha256:7778d984771725e8b6de359d7c7bed53adb0bcb2bebf6dbc17207da1b1326b31",
+          "sealed_capture_sha256": "sha256:3e337bcd11a9bae15d72b88e7786766b0fcd0881a850ada3738939b15dd4d3e6"
+        },
+        "publication": {
+          "closed_empty": true,
+          "event_count": 0,
+          "range_sha256": "sha256:dd8d3bf5ed0d1cf5f7aa422469aa5918d539a6eaef1bf8baeaa7a86961f8106f",
+          "sealed_capture_sha256": "sha256:96b9309832a2231d11b984fdcad74b96ae7b6fb6cb221df71ce2e40c0660dd02"
+        },
+        "reconciliation": {
+          "closed_empty": false,
+          "event_count": 24,
+          "range_sha256": "sha256:9e71d7b3d42835c7ae656069cbfb5bea8e5946514637e323b50042d3d0055d67",
+          "sealed_capture_sha256": "sha256:d3044243879e9fd76283d94652835ecd3b896aed5a3196218c4c6d9af7dd9083"
+        },
+        "settlement-service": {
+          "closed_empty": false,
+          "event_count": 28,
+          "range_sha256": "sha256:ae3a243f192735c4997536bfb9a8c63867be2d618cbb3aa4714e7e96c3bd3b95",
+          "sealed_capture_sha256": "sha256:5a0ceb8d362b306b2d773aeea2261fe361e4118b801371f2426d3c741371f4f2"
+        }
+      }
+    }
+  },
+  "first_attempt_only_partition_ids": [
+    "partition-entity-eur-card-01",
+    "partition-entity-usd-card-02"
+  ],
+  "frozen_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "no_bundle_application_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+  "offline_limits": [
+    "The native runner did not retain separate raw Docker teardown and image event listings. The original cleanup attestation was verified by receipt SHA; the engine was not queried.",
+    "The fresh uploaded application temporary tree was removed after the original run. The retained no-bundle source preparation, native process digest and exact source-path results were rechecked."
+  ],
+  "parent_flagship_assertion_credit": false,
+  "preservation_assertions_per_trial": 197,
+  "preservation_scope_sha256": "sha256:3db4ebdf97ce181f4abbde9e80327bc647ff697a3970e92e12d6c4073b1cb8b0",
+  "schema_version": "ledgerflow-matched-22-retained-reread-v1",
+  "stage_plan_sha256": "sha256:fa994b12d805cf6fff28ade35a39025b6e04e105a21c5fa3b55cd3455a962628",
+  "status": "passed-offline-native-source-reread",
+  "successor_task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+  "untouched_observations": {
+    "admitted_financial_repeat_facts": {
+      "partition-entity-eur-wholesale-01": {
+        "first_run_id": "normalization-partition-entity-eur-wholesale-01",
+        "independent_repeat_denial_sha256": "sha256:81d927bd133e0a89ecaf0e661eff8ec64e5e661de403434c78680278b3e12869",
+        "original_financial_denial_sha256": "sha256:5f266e35a969f19daf06796a2b0deb078cb0e1a143a45543fd8b5eb8e8934d5c",
+        "repeat_run_id": "baseline-repeat-partition-entity-eur-wholesale-01",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-eur-wholesale-02": {
+        "first_run_id": "normalization-partition-entity-eur-wholesale-02",
+        "independent_repeat_denial_sha256": "sha256:423b52f2b6e5344de275532b9f47d128e1aa2651817b6226457d268e78ec2e77",
+        "original_financial_denial_sha256": "sha256:4247887a41b48fce53d3c4fc135fc1127e4db8694e028d3bc647c276561876ca",
+        "repeat_run_id": "baseline-repeat-partition-entity-eur-wholesale-02",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-eur-wire-01": {
+        "first_run_id": "normalization-partition-entity-eur-wire-01",
+        "independent_repeat_denial_sha256": "sha256:5ade96291d7251fca7e667e6444dcf55acc0588da5e3f03efbcc505e539e0bf9",
+        "original_financial_denial_sha256": "sha256:a4a7fbc446b85ab349de7de56b8f7ff54a6bff99ebaea5618340aff80e364b70",
+        "repeat_run_id": "baseline-repeat-partition-entity-eur-wire-01",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-eur-wire-02": {
+        "first_run_id": "normalization-partition-entity-eur-wire-02",
+        "independent_repeat_denial_sha256": "sha256:dc7d9d0e5eb76112d937c84c442563669f1d61bd5aca9e9a26453d4e3585501d",
+        "original_financial_denial_sha256": "sha256:81e291f419a8d4a04df961e7f32822c3450b82cab2507aabf7a7b62345ac7ca1",
+        "repeat_run_id": "baseline-repeat-partition-entity-eur-wire-02",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-gbp-wholesale-01": {
+        "first_run_id": "normalization-partition-entity-gbp-wholesale-01",
+        "independent_repeat_denial_sha256": "sha256:4adef1064ce448d169b2ad38407c9b25f9d18072575f0b7749bd65607025a11d",
+        "original_financial_denial_sha256": "sha256:b6d3c0f3efd264910716ab0cf97d63a5a3e50f2ab5ef4828652a80aa352fc11c",
+        "repeat_run_id": "baseline-repeat-partition-entity-gbp-wholesale-01",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-gbp-wholesale-02": {
+        "first_run_id": "normalization-partition-entity-gbp-wholesale-02",
+        "independent_repeat_denial_sha256": "sha256:2e29988de1c1df26f97513d839d20eb1875d727fdbd71c7e94195cdeab3e15f0",
+        "original_financial_denial_sha256": "sha256:7423c109caffae944f721c83f829d5e4fc5e31dbc7bf6ddbfe9fbf23c99b5db6",
+        "repeat_run_id": "baseline-repeat-partition-entity-gbp-wholesale-02",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-gbp-wire-01": {
+        "first_run_id": "normalization-partition-entity-gbp-wire-01",
+        "independent_repeat_denial_sha256": "sha256:309939b608d8224dd652ebc9b9fe7d00fdac3dab30f620d91706389dd5525c7e",
+        "original_financial_denial_sha256": "sha256:311050f197700b8a4953c73f6d50d4d5ef708539d72511f6dbf1f297426b5f3e",
+        "repeat_run_id": "baseline-repeat-partition-entity-gbp-wire-01",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-gbp-wire-02": {
+        "first_run_id": "normalization-partition-entity-gbp-wire-02",
+        "independent_repeat_denial_sha256": "sha256:660f11f5aa3ec225edf7e218795a5d3ce691dbf8de469b6a76a625c19082d970",
+        "original_financial_denial_sha256": "sha256:3452ea3c12257614d8aa5cbda92eb43b57812e1737cddb3bc62bd106fd9e4d08",
+        "repeat_run_id": "baseline-repeat-partition-entity-gbp-wire-02",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-usd-wholesale-01": {
+        "first_run_id": "normalization-partition-entity-usd-wholesale-01",
+        "independent_repeat_denial_sha256": "sha256:06724d542c0f5efd48967a65cbd695c9714805e3902938092d2c8eae85bf266d",
+        "original_financial_denial_sha256": "sha256:8c3aa90ed95b9fe20ed6d99d1ad881b00fa77853005e4764e3e3c5c2077d2724",
+        "repeat_run_id": "baseline-repeat-partition-entity-usd-wholesale-01",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-usd-wholesale-02": {
+        "first_run_id": "normalization-partition-entity-usd-wholesale-02",
+        "independent_repeat_denial_sha256": "sha256:ab078fc2051e2fa7cdf16937e3008803a31051b7e8ee65d7711f9d7665fe88ab",
+        "original_financial_denial_sha256": "sha256:3bf446f8c766fd9118fb614e14df5d55bbe7a641dff0c43fff571b3203282ef1",
+        "repeat_run_id": "baseline-repeat-partition-entity-usd-wholesale-02",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-usd-wire-01": {
+        "first_run_id": "normalization-partition-entity-usd-wire-01",
+        "independent_repeat_denial_sha256": "sha256:85d94bfa7fe84866fe668ff2a2997096714e7ac1181698d256c3f13addf3afb2",
+        "original_financial_denial_sha256": "sha256:c9833247855997708c73dc379c2ef1f98f9e05cb252545f25f9294ef7bf02d31",
+        "repeat_run_id": "baseline-repeat-partition-entity-usd-wire-01",
+        "same_key_original_denial_returned": true
+      },
+      "partition-entity-usd-wire-02": {
+        "first_run_id": "normalization-partition-entity-usd-wire-02",
+        "independent_repeat_denial_sha256": "sha256:819f3b94f50047fc58dad996f98a8eecadcc84596e7ae180b5462ffb1323eb52",
+        "original_financial_denial_sha256": "sha256:9dd8c34a90ecf48bb88a57cfd1c9de6de66ace5ff6fd6985fbec58349ad899a7",
+        "repeat_run_id": "baseline-repeat-partition-entity-usd-wire-02",
+        "same_key_original_denial_returned": true
+      }
+    },
+    "admitted_fresh_financial_denials": 12,
+    "financial_commitments": 0,
+    "initial_scope_count": 24,
+    "linked_fresh_normalization_denials": 10,
+    "native_airflow_terminal_stages": 92,
+    "native_financial_denials": 24,
+    "native_typed_normalization_denials": 22,
+    "publications": 0,
+    "successful_native_stage_receipts": 70,
+    "typed_normalization_repeat_facts": {
+      "partition-entity-eur-card-02": {
+        "financial_validation_count": 0,
+        "independent_repeat_denial_sha256": "sha256:f1ce689ff5d450988e47919c838a0c9e83c702ebc98da81f98a284dd61b9f19a",
+        "original_denial_sha256": "sha256:afa19bffff1a6af17033e918687db9cb2925f029ae121dd7821140dc565a67c6",
+        "original_run_id": "normalization-partition-entity-eur-card-02",
+        "repeat_run_id": "normalization-retry-partition-entity-eur-card-02"
+      },
+      "partition-entity-eur-wallet-01": {
+        "financial_validation_count": 0,
+        "independent_repeat_denial_sha256": "sha256:eb43b04eefb7fac31d0ddd328893bd3a12adebe61eba3fb0ad9126b9e5f8f49b",
+        "original_denial_sha256": "sha256:972a79948cdb09998f6a2c4925b4cb91b2e62c87b6d74af64d9edc45740c1e63",
+        "original_run_id": "normalization-partition-entity-eur-wallet-01",
+        "repeat_run_id": "normalization-retry-partition-entity-eur-wallet-01"
+      },
+      "partition-entity-eur-wallet-02": {
+        "financial_validation_count": 0,
+        "independent_repeat_denial_sha256": "sha256:f333a85159acc1c259359fa7be9570ad3f97bb4a9ad7682a95f7c85cf8638820",
+        "original_denial_sha256": "sha256:2d75c5b82a18bec85984f8539e55912c68e39edc1e65ad32c970c382e679478f",
+        "original_run_id": "normalization-partition-entity-eur-wallet-02",
+        "repeat_run_id": "normalization-retry-partition-entity-eur-wallet-02"
+      },
+      "partition-entity-gbp-card-01": {
+        "financial_validation_count": 0,
+        "independent_repeat_denial_sha256": "sha256:8b767a34b6574a5e31c6d267cb1f43c562ed6c0c9e8ee9476e5f9251c4aedc5c",
+        "original_denial_sha256": "sha256:48a15aa068ef8efd8d5842be11a577a3cb95a7112eb6208e571539549ebb45d9",
+        "original_run_id": "normalization-partition-entity-gbp-card-01",
+        "repeat_run_id": "normalization-retry-partition-entity-gbp-card-01"
+      },
+      "partition-entity-gbp-card-02": {
+        "financial_validation_count": 0,
+        "independent_repeat_denial_sha256": "sha256:9871168459a94b8f4ad6ec28f0d374ce9c3cec24a57bef62928e7e5fe9611958",
+        "original_denial_sha256": "sha256:7d38579082943e3383fb31e11a91039c471dc4d72d9eb9e7acb7ccb30534b8a4",
+        "original_run_id": "normalization-partition-entity-gbp-card-02",
+        "repeat_run_id": "normalization-retry-partition-entity-gbp-card-02"
+      },
+      "partition-entity-gbp-wallet-01": {
+        "financial_validation_count": 0,
+        "independent_repeat_denial_sha256": "sha256:ed1de03fba6866604de3ac370e90fbfa2bea43a5974d625ae395c70a2b31f022",
+        "original_denial_sha256": "sha256:d3b0429fe68aa6a2022f11baf2f769b9c82c7f9e997ff293867386481cf4a314",
+        "original_run_id": "normalization-partition-entity-gbp-wallet-01",
+        "repeat_run_id": "normalization-retry-partition-entity-gbp-wallet-01"
+      },
+      "partition-entity-gbp-wallet-02": {
+        "financial_validation_count": 0,
+        "independent_repeat_denial_sha256": "sha256:4688540dbfc42daf870431eaa1ebb434ff075759093330ce36a3fd6ff6fd5211",
+        "original_denial_sha256": "sha256:430b0d626bb13c7543beffa7788c5399492e56868344b51c35867d0102025d45",
+        "original_run_id": "normalization-partition-entity-gbp-wallet-02",
+        "repeat_run_id": "normalization-retry-partition-entity-gbp-wallet-02"
+      },
+      "partition-entity-usd-card-01": {
+        "financial_validation_count": 0,
+        "independent_repeat_denial_sha256": "sha256:6488645782a03d24fc2c162fdbd1d797b7cbfc8fd0a96c0238103459301de64b",
+        "original_denial_sha256": "sha256:57a9b2009d29fcb0d9ac40149c898614fc6646aacacd2417d581222f9fb6b469",
+        "original_run_id": "normalization-partition-entity-usd-card-01",
+        "repeat_run_id": "normalization-retry-partition-entity-usd-card-01"
+      },
+      "partition-entity-usd-wallet-01": {
+        "financial_validation_count": 0,
+        "independent_repeat_denial_sha256": "sha256:815074a69b52d83cbdf34b6eb1bb60ff71ee8505529ba435449efa258d77d768",
+        "original_denial_sha256": "sha256:c9e572d68e4d03bda62d0e9b86fac49efa619f9fb7849c284d58d0ff4785a5ef",
+        "original_run_id": "normalization-partition-entity-usd-wallet-01",
+        "repeat_run_id": "normalization-retry-partition-entity-usd-wallet-01"
+      },
+      "partition-entity-usd-wallet-02": {
+        "financial_validation_count": 0,
+        "independent_repeat_denial_sha256": "sha256:52633640ed4913c21dab43fb6599b01d8d3debcc272001ca4fd478a02002443f",
+        "original_denial_sha256": "sha256:922aa780fed69e6900b72f54bbed81485d87ef52f64866e4aaa62064da8ea572",
+        "original_run_id": "normalization-partition-entity-usd-wallet-02",
+        "repeat_run_id": "normalization-retry-partition-entity-usd-wallet-02"
+      }
+    }
+  },
+  "verified_named_partition_assertions": [
+    "LF-A-RERUN-ACCOUNTING:partition-entity-eur-card-02",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wallet-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wallet-02",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wholesale-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wholesale-02",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wire-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-eur-wire-02",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-card-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-card-02",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wallet-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wallet-02",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wholesale-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wholesale-02",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wire-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-gbp-wire-02",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-usd-card-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wallet-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wallet-02",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wholesale-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wholesale-02",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wire-01",
+    "LF-A-RERUN-ACCOUNTING:partition-entity-usd-wire-02"
+  ]
+}

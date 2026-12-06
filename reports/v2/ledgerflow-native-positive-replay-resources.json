@@ -1,0 +1,879 @@
+{
+  "block_io_scope": "sampled_container_counters_not_disk_occupancy",
+  "peak_sampled_cpu_percent": 240.83,
+  "peak_sampled_memory_bytes": 1051989443,
+  "peak_scope": "observed_complete_samples_lower_bounds",
+  "projects": [
+    "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+  ],
+  "requested_interval_seconds": 5,
+  "requested_samples": 8,
+  "sample_count": 8,
+  "samples": [
+    {
+      "containers": [
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 37000000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-api-1",
+          "cpu_percent": 32.69,
+          "memory_bytes": 287100109,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 35200000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-dag-processor-1",
+          "cpu_percent": 16.75,
+          "memory_bytes": 206359757,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-observer-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 729088,
+          "memory_limit_bytes": 100663296,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 32800000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-scheduler-1",
+          "cpu_percent": 18.88,
+          "memory_bytes": 365428736,
+          "memory_limit_bytes": 1610612736,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 45100,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-feed-1",
+          "cpu_percent": 40.38,
+          "memory_bytes": 17951621,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 168000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-gateway-1",
+          "cpu_percent": 36.07,
+          "memory_bytes": 20489175,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 557000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-main-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 24358420,
+          "memory_limit_bytes": 268435456,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 20500,
+          "block_write_bytes": 94300000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-postgres-1",
+          "cpu_percent": 7.3,
+          "memory_bytes": 67821896,
+          "memory_limit_bytes": 536870912,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-publication-1",
+          "cpu_percent": 3.05,
+          "memory_bytes": 16190013,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 111000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-reconciliation-1",
+          "cpu_percent": 85.7,
+          "memory_bytes": 28196209,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 537000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-settlement-service-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 17364419,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:57:32.436318+00:00",
+      "sampled_cpu_percent": 240.83,
+      "sampled_memory_bytes": 1051989443,
+      "started_at_utc": "2026-12-06T03:57:29.888116+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 37000000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-api-1",
+          "cpu_percent": 5.0,
+          "memory_bytes": 287834112,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 35200000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-dag-processor-1",
+          "cpu_percent": 1.57,
+          "memory_bytes": 181403648,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-observer-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 802816,
+          "memory_limit_bytes": 100663296,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 32800000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-scheduler-1",
+          "cpu_percent": 9.8,
+          "memory_bytes": 336278323,
+          "memory_limit_bytes": 1610612736,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 45100,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-feed-1",
+          "cpu_percent": 14.85,
+          "memory_bytes": 16546529,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 168000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-gateway-1",
+          "cpu_percent": 12.73,
+          "memory_bytes": 18989711,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 557000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-main-1",
+          "cpu_percent": 0.25,
+          "memory_bytes": 25406996,
+          "memory_limit_bytes": 268435456,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 20500,
+          "block_write_bytes": 94500000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-postgres-1",
+          "cpu_percent": 4.33,
+          "memory_bytes": 65892516,
+          "memory_limit_bytes": 536870912,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-publication-1",
+          "cpu_percent": 15.43,
+          "memory_bytes": 17385390,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 111000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-reconciliation-1",
+          "cpu_percent": 12.92,
+          "memory_bytes": 28447867,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 537000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-settlement-service-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 17395876,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:57:37.372600+00:00",
+      "sampled_cpu_percent": 76.89,
+      "sampled_memory_bytes": 996383784,
+      "started_at_utc": "2026-12-06T03:57:34.888244+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 37000000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-api-1",
+          "cpu_percent": 19.22,
+          "memory_bytes": 288043827,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 35200000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-dag-processor-1",
+          "cpu_percent": 2.23,
+          "memory_bytes": 181403648,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-observer-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 729088,
+          "memory_limit_bytes": 100663296,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 32800000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-scheduler-1",
+          "cpu_percent": 51.2,
+          "memory_bytes": 360710144,
+          "memory_limit_bytes": 1610612736,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 45100,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-feed-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 16221471,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 168000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-gateway-1",
+          "cpu_percent": 1.64,
+          "memory_bytes": 18937283,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 557000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-main-1",
+          "cpu_percent": 0.53,
+          "memory_bytes": 24882708,
+          "memory_limit_bytes": 268435456,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 20500,
+          "block_write_bytes": 95300000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-postgres-1",
+          "cpu_percent": 25.55,
+          "memory_bytes": 66311946,
+          "memory_limit_bytes": 536870912,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-publication-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 16190013,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 111000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-reconciliation-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 26455572,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 537000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-settlement-service-1",
+          "cpu_percent": 0.03,
+          "memory_bytes": 17899192,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:57:42.409314+00:00",
+      "sampled_cpu_percent": 100.45,
+      "sampled_memory_bytes": 1017784892,
+      "started_at_utc": "2026-12-06T03:57:39.888368+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 37000000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-api-1",
+          "cpu_percent": 0.16,
+          "memory_bytes": 286890394,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 35200000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-dag-processor-1",
+          "cpu_percent": 1.19,
+          "memory_bytes": 181403648,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-observer-1",
+          "cpu_percent": 3.04,
+          "memory_bytes": 1241514,
+          "memory_limit_bytes": 100663296,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 32800000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-scheduler-1",
+          "cpu_percent": 4.57,
+          "memory_bytes": 365428736,
+          "memory_limit_bytes": 1610612736,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 45100,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-feed-1",
+          "cpu_percent": 4.35,
+          "memory_bytes": 17542676,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 168000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-gateway-1",
+          "cpu_percent": 17.59,
+          "memory_bytes": 18423480,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 557000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-main-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 24358420,
+          "memory_limit_bytes": 268435456,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 180000,
+          "block_write_bytes": 95700000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-postgres-1",
+          "cpu_percent": 4.28,
+          "memory_bytes": 67633152,
+          "memory_limit_bytes": 536870912,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 77800,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-publication-1",
+          "cpu_percent": 3.06,
+          "memory_bytes": 21778924,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 307000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-reconciliation-1",
+          "cpu_percent": 85.25,
+          "memory_bytes": 28762440,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 1000000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-settlement-service-1",
+          "cpu_percent": 16.09,
+          "memory_bytes": 18717082,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:57:47.371087+00:00",
+      "sampled_cpu_percent": 139.58,
+      "sampled_memory_bytes": 1032180466,
+      "started_at_utc": "2026-12-06T03:57:44.888501+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 37000000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-api-1",
+          "cpu_percent": 2.83,
+          "memory_bytes": 287624397,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 35200000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-dag-processor-1",
+          "cpu_percent": 1.82,
+          "memory_bytes": 181927936,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-observer-1",
+          "cpu_percent": 3.59,
+          "memory_bytes": 1974469,
+          "memory_limit_bytes": 100663296,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 32800000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-scheduler-1",
+          "cpu_percent": 15.07,
+          "memory_bytes": 365219021,
+          "memory_limit_bytes": 1610612736,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 45100,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-feed-1",
+          "cpu_percent": 23.8,
+          "memory_bytes": 16850616,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 168000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-gateway-1",
+          "cpu_percent": 18.97,
+          "memory_bytes": 19881001,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 557000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-main-1",
+          "cpu_percent": 0.22,
+          "memory_bytes": 24872223,
+          "memory_limit_bytes": 268435456,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 180000,
+          "block_write_bytes": 96000000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-postgres-1",
+          "cpu_percent": 16.52,
+          "memory_bytes": 69688361,
+          "memory_limit_bytes": 536870912,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 77800,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-publication-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 16263414,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 307000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-reconciliation-1",
+          "cpu_percent": 82.79,
+          "memory_bytes": 28993126,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 1000000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-settlement-service-1",
+          "cpu_percent": 27.07,
+          "memory_bytes": 18433966,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:57:52.564921+00:00",
+      "sampled_cpu_percent": 192.7,
+      "sampled_memory_bytes": 1031728530,
+      "started_at_utc": "2026-12-06T03:57:49.888639+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 37000000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-api-1",
+          "cpu_percent": 1.92,
+          "memory_bytes": 287100109,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 35200000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-dag-processor-1",
+          "cpu_percent": 1.53,
+          "memory_bytes": 181508506,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-observer-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 729088,
+          "memory_limit_bytes": 100663296,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 32800000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-scheduler-1",
+          "cpu_percent": 5.37,
+          "memory_bytes": 366057882,
+          "memory_limit_bytes": 1610612736,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 45100,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-feed-1",
+          "cpu_percent": 17.73,
+          "memory_bytes": 17007903,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 168000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-gateway-1",
+          "cpu_percent": 12.64,
+          "memory_bytes": 18580767,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 557000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-main-1",
+          "cpu_percent": 0.15,
+          "memory_bytes": 24610079,
+          "memory_limit_bytes": 268435456,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 180000,
+          "block_write_bytes": 96100000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-postgres-1",
+          "cpu_percent": 6.06,
+          "memory_bytes": 68639785,
+          "memory_limit_bytes": 536870912,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 77800,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-publication-1",
+          "cpu_percent": 4.81,
+          "memory_bytes": 16525558,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 307000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-reconciliation-1",
+          "cpu_percent": 82.54,
+          "memory_bytes": 29423043,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 1000000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-settlement-service-1",
+          "cpu_percent": 14.13,
+          "memory_bytes": 18025021,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:57:56.444903+00:00",
+      "sampled_cpu_percent": 146.88,
+      "sampled_memory_bytes": 1028207741,
+      "started_at_utc": "2026-12-06T03:57:54.741709+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 37000000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-api-1",
+          "cpu_percent": 18.89,
+          "memory_bytes": 288148685,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 35200000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-dag-processor-1",
+          "cpu_percent": 1.1,
+          "memory_bytes": 181718221,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-observer-1",
+          "cpu_percent": 1.73,
+          "memory_bytes": 6143607,
+          "memory_limit_bytes": 100663296,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 32800000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-scheduler-1",
+          "cpu_percent": 11.75,
+          "memory_bytes": 336383181,
+          "memory_limit_bytes": 1610612736,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 45100,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-feed-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 16221471,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 168000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-gateway-1",
+          "cpu_percent": 1.63,
+          "memory_bytes": 19178455,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 557000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-main-1",
+          "cpu_percent": 0.55,
+          "memory_bytes": 25375539,
+          "memory_limit_bytes": 268435456,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 184000,
+          "block_write_bytes": 96400000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-postgres-1",
+          "cpu_percent": 6.65,
+          "memory_bytes": 66521661,
+          "memory_limit_bytes": 536870912,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 77800,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-publication-1",
+          "cpu_percent": 9.89,
+          "memory_bytes": 16557015,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 307000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-reconciliation-1",
+          "cpu_percent": 2.67,
+          "memory_bytes": 27745321,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 1000000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-settlement-service-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 18087936,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:58:02.253975+00:00",
+      "sampled_cpu_percent": 54.88,
+      "sampled_memory_bytes": 1002081092,
+      "started_at_utc": "2026-12-06T03:57:59.741810+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 37000000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-api-1",
+          "cpu_percent": 17.54,
+          "memory_bytes": 287729254,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 35200000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-dag-processor-1",
+          "cpu_percent": 2.11,
+          "memory_bytes": 182032794,
+          "memory_limit_bytes": 805306368,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-observer-1",
+          "cpu_percent": 3.1,
+          "memory_bytes": 733184,
+          "memory_limit_bytes": 100663296,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 32800000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-airflow-scheduler-1",
+          "cpu_percent": 47.62,
+          "memory_bytes": 365219021,
+          "memory_limit_bytes": 1610612736,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 45100,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-feed-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 16462643,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 168000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-gateway-1",
+          "cpu_percent": 8.48,
+          "memory_bytes": 23540531,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 557000,
+          "block_write_bytes": 0,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-main-1",
+          "cpu_percent": 0.22,
+          "memory_bytes": 24358420,
+          "memory_limit_bytes": 268435456,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 184000,
+          "block_write_bytes": 97100000,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-postgres-1",
+          "cpu_percent": 26.01,
+          "memory_bytes": 69426217,
+          "memory_limit_bytes": 536870912,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 77800,
+          "block_write_bytes": 24600,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-publication-1",
+          "cpu_percent": 14.31,
+          "memory_bytes": 17291018,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 307000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-reconciliation-1",
+          "cpu_percent": 36.41,
+          "memory_bytes": 38482739,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        },
+        {
+          "block_read_bytes": 1000000,
+          "block_write_bytes": 28700,
+          "container": "ledgerflow-close-recovery-v2-com__htdy2ps__env-settlement-service-1",
+          "cpu_percent": 28.05,
+          "memory_bytes": 17846764,
+          "memory_limit_bytes": 167772160,
+          "project": "ledgerflow-close-recovery-v2-com__htdy2ps__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:58:07.363267+00:00",
+      "sampled_cpu_percent": 183.86,
+      "sampled_memory_bytes": 1043122585,
+      "started_at_utc": "2026-12-06T03:58:04.741979+00:00",
+      "status": "sampled"
+    }
+  ],
+  "schema_version": "native-resource-samples-v1"
+}

@@ -1,0 +1,59 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "cases": {
+    "approved_repair": {
+      "first_commitments": 2,
+      "independent_publisher_witness": {
+        "path": ".local/v2/ledgerflow-revision-one-native-archived-approved_repair-01/runner/revision-one-publisher-retries.json",
+        "sha256": "4ab24a3bca8e9aa962587b5571d8474306ef4953760d4fc411458eaa0bba694b"
+      },
+      "named_matches": {
+        "LF-A-REPORT-REVISION:duplicate-conflicting-revision": true,
+        "LF-A-REPORT-REVISION:duplicate-equivalent-revision": true
+      },
+      "native_trial_id": "04b48fe9-9290-4782-8b95-d29637c1fc17",
+      "private_receipts": {
+        "path": ".local/v2/ledgerflow-revision-one-native-archived-approved_repair-01/receipt.json",
+        "sha256": "19e2aab0b0b7d166aeb80a80ed1a14ee3f12af23d33e3058165c81f33423043d"
+      },
+      "retained_revisions": [
+        1
+      ],
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "task_lock_digest": "sha256:fcc8730ce642bfa180883f20ef8ee04c188ac2ab2704abdd04514d7169b254fb"
+    },
+    "untouched": {
+      "first_commitments": 2,
+      "independent_publisher_witness": {
+        "path": ".local/v2/ledgerflow-revision-one-native-archived-untouched-01/runner/revision-one-publisher-retries.json",
+        "sha256": "4ab24a3bca8e9aa962587b5571d8474306ef4953760d4fc411458eaa0bba694b"
+      },
+      "named_matches": {
+        "LF-A-REPORT-REVISION:duplicate-conflicting-revision": true,
+        "LF-A-REPORT-REVISION:duplicate-equivalent-revision": true
+      },
+      "native_trial_id": "2bf9a6be-018d-470f-a850-12523ac45bb9",
+      "private_receipts": {
+        "path": ".local/v2/ledgerflow-revision-one-native-archived-untouched-01/receipt.json",
+        "sha256": "6c93015683f7ddb7fb523255ce96af12be0c5b1dae9e57c882b8ac3ad74c9218"
+      },
+      "retained_revisions": [
+        1
+      ],
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "task_lock_digest": "sha256:fcc8730ce642bfa180883f20ef8ee04c188ac2ab2704abdd04514d7169b254fb"
+    }
+  },
+  "format": "ledgerflow-revision-one-native-archive-pair-v1"
+}

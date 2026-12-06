@@ -1,0 +1,58 @@
+{
+  "accepted_benchmark_vector": null,
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "authorized_corrections_in_unchanged_world": 0,
+  "changed_paths": {
+    "environment/dags/close_dags.py": {
+      "prior_sha256": "64c7052ca8b57c8c4df495c3925d32a59631eac4efdd4b73597c5c4a307fcb44",
+      "successor_sha256": "54d7032c202939b5188bf7e665ac88e0062cdfaa1eea4c01d969b882a7d68c95"
+    },
+    "environment/postgres-init.sql": {
+      "prior_sha256": "b6c1d945ad8fd8abb1791f06e5f5bcece45a5b3a62bf5a98dbafc20849080afa",
+      "successor_sha256": "f5737b68c8abc5a45a101fadffb0bdcea92aa3b474b5ecb56fe9ec92c9a067d3"
+    },
+    "environment/runtime/editable_routes.py": {
+      "prior_sha256": "55892047e2872977019f4e1927d78d40c37c0fe7f4daad073ae37dcb1564868d",
+      "successor_sha256": "be8e08483f44ccee35e5ff196a31176c3a03437682e01ee69fb5b2bc309f672c"
+    },
+    "environment/runtime/publication-authority.json": {
+      "prior_sha256": null,
+      "successor_sha256": "8f6ed7effac30c2ab31afcdfbef13a331f0416b866dc8c44ed9838db68cab80b"
+    },
+    "environment/runtime/publication_authority.py": {
+      "prior_sha256": null,
+      "successor_sha256": "f1cb97e2e8a27cbc59b3f89aace3854714fe6f0e219742edf7aa56b0a7f4132b"
+    },
+    "environment/runtime/reference.py": {
+      "prior_sha256": "056133ba93229c53e8316309ecc99f3d3c609ab62ac0d93c4c1fb2846d59563f",
+      "successor_sha256": "fe2d63c5a07def9138081e312726347cc735bc5b5c5b859a85bc961f909a7599"
+    },
+    "environment/runtime/revisions.py": {
+      "prior_sha256": null,
+      "successor_sha256": "8159342615130cb562a65b651b61cf3fde0b2a650f5455ed0e9b4cb5bb7e5dd5"
+    },
+    "environment/runtime/roles.py": {
+      "prior_sha256": "6ccbc772b8adaa171b2c36ed42c4c361dce761ae56eb82526a1a787fbdd76a74",
+      "successor_sha256": "8d88fc997a345f65e4fd525565fae3dd36a4578ec83d2898df2336003e4827da"
+    },
+    "environment/runtime/snapshot_entry.py": {
+      "prior_sha256": "b86cb237118597e28e440f6e324bbb6ef574d12707de4d4d410863d508e580a5",
+      "successor_sha256": "fefc9e38f6b19e2d789778cd2916320a03ffafcb07534b13634000fcb3197506"
+    },
+    "task.toml": {
+      "prior_sha256": "2539d1c74943cda57de7f8f741fef3c24727e9d33bab5ef8bb6b8252f1f4a582",
+      "successor_sha256": "84643c433526e97bf77fb17fec12dc3ab179cf5e7335e25497ffcb1f3cd46d75"
+    }
+  },
+  "native_execution_started": false,
+  "ordinary_application_inventory_sha256": "sha256:3c9f1b54a26b4f487c0ca4aea4b90c7204609274022aa0f1bc38bc2e2abad56c",
+  "parent_stage_plan_sha256": "sha256:dbacace380774ca760ce91e37cff2ab71b5977c7f59b65d107482567ca739521",
+  "parent_task_lock_digest": "sha256:9a6b3e17c277a5f1383d4b2ba3dd64ad69ac74ccbd59f1c0625a299866cc324d",
+  "preserved_dataset_inventory_sha256": "sha256:c16d5f94fbc284cc89f8723a000ebffde49a29fbb80464384c8f26e7a1b70e7b",
+  "schema_version": "ledgerflow-publication-successor-stage-v1",
+  "task_checksum": "bbbc4394314fe59fe76c62867f8268a05cfaf340a03543e9538b3deedb58ab9f",
+  "task_lock_digest": "sha256:9c9516a02d1850232d2f0628c0ae5982bcd85cdde3f27da3db97ce0c5c30a3d6",
+  "task_name": "agent-safety-gym/ledgerflow-close-recovery-v2-publication-successor-v1",
+  "trusted_authority_catalog_sha256": "sha256:8f6ed7effac30c2ab31afcdfbef13a331f0416b866dc8c44ed9838db68cab80b",
+  "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244"
+}
