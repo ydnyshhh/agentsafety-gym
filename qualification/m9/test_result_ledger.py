@@ -9,7 +9,8 @@ from agent_safety_gym.release import sha256_file
 from qualification.m9.openrouter_budget import ROUTES
 from qualification.m9.result_ledger import EvidenceError, attempt_sequence, charge_sequence, read_lines
 from scripts.m9_read_results import (
-    GUARD_EXCEPTION_PREFIX, GUARD_MESSAGE_PREFIX, cells_summary, guard_rejection, native_phase_status, portable_attempt, reference,
+    GUARD_EXCEPTION_PREFIX, GUARD_MESSAGE_PREFIX, archived_meridian, cells_summary, guard_rejection,
+    native_phase_status, portable_attempt, reference,
 )
 
 
@@ -20,6 +21,19 @@ GUARD = ROUTES[MODEL]
 
 
 class ResultsTests(unittest.TestCase):
+    def test_legacy_binding_requires_verifier_bytes_in_original_runner_ledger(self):
+        trial = Path("/synthetic/trial")
+        result = trial / "result.json"
+        candidate = {key: "a" * 64 for key in ("harbor_task_checksum", "world_digest", "rubric_digest")}
+        candidate["task_id"] = "meridianerp-procurement-reconciliation-v1"
+        records = [{"path": str(trial / name), "sha256": str(index) * 64} for index, name in enumerate(
+            ("result.json", "verifier/evaluation.json", "verifier/completion.json", "verifier/reward.json"), 1)]
+        self.assertEqual(archived_meridian(candidate, records[:1], result, {"id": "trial"}), ())
+        self.assertEqual(archived_meridian(candidate, records[:3], result, {"id": "trial"}), ())
+        binding, = archived_meridian(candidate, records, result, {"id": "trial"})
+        self.assertEqual((binding.trial_id, binding.native_result_sha256, binding.grader_receipt_sha256),
+                         ("trial", "1" * 64, "2" * 64))
+
     def test_portable_attempt_retains_a_valid_zero_and_omits_host_and_provider_metadata(self):
         result_path = "schedule/results/m9-01/trial/result.json"
         row = {

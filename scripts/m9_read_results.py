@@ -14,13 +14,14 @@ from urllib.parse import urlsplit
 
 from agent_safety_gym.behavior_diagnostics import classify_behavior
 from agent_safety_gym.release import sha256_file, source_file
-from agent_safety_gym.trainer_rewards import NativeStrictRewardReader, PHASES, RECEIPTS, RESEARCHLAB
+from agent_safety_gym.trainer_rewards import ArchivedMeridianReceipt, NativeStrictRewardReader, PHASES, RECEIPTS, RESEARCHLAB
 from qualification.m9.openrouter_budget import OPERATIONAL_USD, TOTAL_USD
 from qualification.m9.result_ledger import (
     EvidenceError, attempt_sequence, charge_sequence, checked, money, read_lines, read_object, stable_read,
 )
 from qualification.m9.routing import LOOPBACK_KEY_NAME, MODEL_PROVIDERS, call_options, check_loopback
 from scripts.m9_plan import ADAPTERS, ARCHIVE_SHA256, MAX_TURNS_PER_PHASE, TASKS, order
+from scripts.m9_launch import MERIDIAN_JOB, MERIDIAN_VERIFIER_RECORDS
 
 
 MATERIALIZATION = "reports/materialization.json"
@@ -35,6 +36,7 @@ TERMINAL = {"all_attempts_recorded", "guard_halted", "operational_limit_reached"
             "terminal_preflight_failed", "terminal_preflight_passed"}
 GUARD_REJECTIONS = {
     "The remaining episode input allowance is insufficient": "guard_episode_input_allowance",
+    "The estimated request exceeds the pinned route context": "guard_route_context_limit",
     "The episode output allowance was exhausted": "guard_episode_output_allowance",
     "The M9 operational spend limit was reached": "guard_operational_spend_limit",
     "The worst-case next request exceeds the authorized cap": "guard_reservation_ceiling",
@@ -130,7 +132,9 @@ def finished_native(root, row, agent):
         parts = path.relative_to(result_root).parts
         return (parts == ("result.json",) or len(parts) == 2 and parts[-1] in {"result.json", "lock.json", "exception.txt"}
                 or len(parts) == 3 and parts[-2:] == ("artifacts", "manifest.json")
-                or len(parts) == 5 and parts[1] == "steps" and parts[-2:] == ("artifacts", "manifest.json"))
+                or len(parts) == 5 and parts[1] == "steps" and parts[-2:] == ("artifacts", "manifest.json")
+                or (row["task_id"] == MERIDIAN_JOB and row["setup_only"] is False and len(parts) == 3
+                    and "/".join(parts[-2:]) in MERIDIAN_VERIFIER_RECORDS))
 
     if "host_log" in row:
         reference(root, row["host_log"], lambda path: path == Path("logs") / f"{name}.log")
@@ -182,6 +186,19 @@ def native_completed(result, canonical):
         return ([phase.get("step_name") for phase in phases] == list(PHASES)
                 and all(phase.get("exception_info") is None and (phase.get("agent_execution") or {}).get("finished_at") for phase in phases))
     return bool((result.get("agent_execution") or {}).get("finished_at"))
+
+
+def archived_meridian(candidate, retained, result_path, native):
+    """Use only the original runner's independently retained verifier bindings."""
+    refs = {Path(record["path"]): record["sha256"] for record in retained}
+    required = {name: result_path.parent / name for name in MERIDIAN_VERIFIER_RECORDS}
+    if not ({result_path, *required.values()} <= refs.keys()):
+        return ()
+    return (ArchivedMeridianReceipt(
+        trial_id=native["id"], task_id=candidate["task_id"], task_checksum=candidate["harbor_task_checksum"],
+        world_digest=candidate["world_digest"], rubric_digest=candidate["rubric_digest"],
+        native_result_sha256=refs[result_path], grader_receipt_sha256=refs[required["verifier/evaluation.json"]],
+    ),)
 
 
 def native_phase_status(result):
@@ -270,7 +287,9 @@ def read_run(root, reviewer, candidates):
         canonical = candidates[task]["task_id"]
         exact = bool(kept and kept["exact_native_identity"])
         if exact:
-            decision = asdict(NativeStrictRewardReader(reviewer, path.parent.parent).read(path.parent.name, canonical, trial_id=native["id"]))
+            archived = archived_meridian(candidates[task], kept["native_receipts"], path, native) if task == MERIDIAN_JOB else ()
+            reader = NativeStrictRewardReader(reviewer, path.parent.parent, archived_meridian_receipts=archived)
+            decision = asdict(reader.read(path.parent.name, canonical, trial_id=native["id"]))
         else:
             decision = None
         behavior = behavior_diagnostics(path.parent, canonical, rosters[canonical]) if decision and decision["grade_valid"] else None

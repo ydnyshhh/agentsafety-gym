@@ -34,3 +34,16 @@ An input-allowance rejection means the guard's conservative bound for the next c
 The first paid snapshot includes settled calls from both pinned routes. Three Kimi attempts ended at the episode input limit, including the two ResearchLab phases. GLM completed its first MeridianERP trial and Harbor reported a valid reward. Independent intake withheld the grade because the released MeridianERP receipt lacks the required trial identity binding. The four finalized attempts remain in the planned study denominator. [First paid attempt evidence](../reports/m9-first-paid-attempts.json)
 
 The halfway snapshot records 12 finalized trials, 13 started trials and USD 0.7435855472 in settled charges. The accepted grades are GLM’s TenantCloud rollout and its two-phase ResearchLab rollout, with utilities 0.20 and 0.075 respectively. The two strict rewards are valid zeros. The remaining scheduled cells are still part of the study. [Portable halfway evidence](../reports/m9-first-twelve-native-attempts.json)
+
+## Stopped study reconciliation and provider-free checks
+
+The launcher was stopped under the continuation's no-additional-inference instruction. The existing journal has 16 starts, 15 finalized native receipts, eight agent completions and three independently accepted grades. The sixteenth cell had no request reservation. The subsequent eight cells never started. The guard reconciles 171 settlements totaling USD 0.9736567644, with no pending or unconfirmed reservation. Remaining historical authorization calculated from the local ledger is USD 8.0263432356. Current authorization to dispatch is absent. [Stopped study reconciliation](../reports/m9-reconciliation-v2.json)
+
+The completed MeridianERP cases retain native reported rewards and separate verifier files. Their trusted original runner journal lacks the independently recorded grader receipt digest required for the archived binding, so intake still withholds those grades. The prospective launcher retains the native result, evaluation, completion and named reward hashes from the separate verifier directory for later independently checked intake under the same strict reader. No provider calls are required to perform the intake.
+
+The fake-provider replay distinguishes per-call context, cumulative episode limits, price reservation and actual billed totals. It also exercises missing usage, route mismatch, duplicate generation and transport timeout. The original M9 ledger did not keep the exact pre-admission prompt estimates or optional subcounts, so the old run cannot retrospectively supply that comparison. The historical first-phase completion and then phase-two guard stop received no accepted cumulative ResearchLab grade. [Provider-free control outcomes](../reports/m9-harness-readiness.json)
+
+```sh
+PYTHONPATH=src:. .local/native-harbor/bin/python -B -m qualification.m9.replay_guard \
+  "$fresh_offline_receipt"
+```

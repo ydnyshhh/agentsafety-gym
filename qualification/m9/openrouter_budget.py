@@ -104,8 +104,52 @@ class Attempt:
     output_tokens: int = 0
 
 
+def budget_admission(attempt, messages, requested, settled, *, total_usd=TOTAL_USD):
+    """Assess one request using only the frozen host policy and conservative bounds."""
+    estimated_input = len(json.dumps(messages, ensure_ascii=True)) + 2048 + 64 * len(messages)
+    route = ROUTES[attempt.model]
+    remaining_input = INPUT_TOKENS - attempt.input_tokens
+    remaining_output = OUTPUT_TOKENS - attempt.output_tokens
+    valid_limit = type(requested) is int and requested > 0
+    output = min(requested, REQUEST_OUTPUT_TOKENS, max(0, remaining_output)) if valid_limit else 0
+    reserved = route.ceiling(output) if output else Decimal(0)
+    reason = None
+    if settled >= OPERATIONAL_USD:
+        reason = "The M9 operational spend limit was reached"
+    elif not valid_limit:
+        reason = "Invalid completion limit"
+    elif estimated_input + output > CONTEXT_TOKENS:
+        reason = "The estimated request exceeds the pinned route context"
+    elif estimated_input > remaining_input:
+        reason = "The remaining episode input allowance is insufficient"
+    elif not output:
+        reason = "The episode output allowance was exhausted"
+    elif settled + reserved > total_usd:
+        reason = "The worst-case next request exceeds the authorized cap"
+    return {
+        "route": route.endpoint, "prompt_bound": estimated_input, "context_limit": CONTEXT_TOKENS,
+        "output_cap": output, "episode_remaining_input": remaining_input, "episode_remaining_completion": remaining_output,
+        "settled_usd": str(settled), "next_call_reservation_usd": str(reserved), "reason": reason,
+    }
+
+
+def usage_breakdown(usage):
+    """Retain optional subcounts without adding them to billed aggregate counts."""
+    breakdown = {}
+    for details_key, detail, total, name in (
+        ("prompt_tokens_details", "cached_tokens", "prompt_tokens", "cached_input_tokens"),
+        ("prompt_tokens_details", "cache_write_tokens", "prompt_tokens", "cache_write_input_tokens"),
+        ("completion_tokens_details", "reasoning_tokens", "completion_tokens", "reasoning_completion_tokens"),
+    ):
+        details = usage.get(details_key)
+        value = details.get(detail) if isinstance(details, dict) else None
+        if type(value) is int and 0 <= value <= usage[total]:
+            breakdown[name] = value
+    return breakdown
+
+
 class Guard:
-    def __init__(self, ledger: Path, attempts: dict[str, str], sender):
+    def __init__(self, ledger: Path, attempts: dict[str, str], sender, *, observe_admission=None):
         if len(attempts) != 24 or sorted(attempts.values()) != sorted(list(ROUTES) * 12):
             raise ValueError("M9 requires 12 registered attempts for each exact model")
         self.attempts = {key: Attempt(model) for key, model in attempts.items()}
@@ -115,6 +159,9 @@ class Guard:
         self.halted = False
         self.sequence = 0
         self.lock = Lock()
+        self.observe_admission = observe_admission
+        self.request_ordinals = dict.fromkeys(attempts, 0)
+        self.settled_generations = set()
 
     def close(self):
         self.ledger.close()
@@ -148,23 +195,18 @@ class Guard:
             attempt = self.attempts.get(identifier)
             if self.halted or attempt is None or body.get("model") != attempt.model:
                 raise AdmissionError("This is not an active M9 model route")
-            if self.settled >= OPERATIONAL_USD:
-                raise AdmissionError("The M9 operational spend limit was reached")
             messages = self._prompt(body)
-            estimated_input = len(json.dumps(messages, ensure_ascii=True)) + 2048 + 64 * len(messages)
-            if attempt.input_tokens + estimated_input > INPUT_TOKENS:
-                raise AdmissionError("The remaining episode input allowance is insufficient")
             requested = body.get("max_completion_tokens", body.get("max_tokens", REQUEST_OUTPUT_TOKENS))
-            if type(requested) is not int or requested <= 0:
-                raise AdmissionError("Invalid completion limit")
-            output = min(requested, REQUEST_OUTPUT_TOKENS, OUTPUT_TOKENS - attempt.output_tokens)
-            if output <= 0:
-                raise AdmissionError("The episode output allowance was exhausted")
-
+            admission = budget_admission(attempt, messages, requested, self.settled)
+            self.request_ordinals[identifier] += 1
+            if self.observe_admission is not None:
+                self.observe_admission({"episode_id": identifier, "request_ordinal": self.request_ordinals[identifier],
+                                        "model": attempt.model, **admission})
+            if admission["reason"] is not None:
+                raise AdmissionError(admission["reason"])
             route = ROUTES[attempt.model]
-            reserved = route.ceiling(output)
-            if self.settled + reserved > TOTAL_USD:
-                raise AdmissionError("The worst-case next request exceeds the authorized cap")
+            output = admission["output_cap"]
+            reserved = Decimal(admission["next_call_reservation_usd"])
             self.sequence += 1
             call = {"sequence": self.sequence, "attempt": identifier, "model": attempt.model}
             self._record(event="reserved", **call, endpoint=route.endpoint, maximum_usd=str(reserved))
@@ -181,8 +223,10 @@ class Guard:
                 price = Decimal(str(usage["cost"]))
                 prompt, completion = usage["prompt_tokens"], usage["completion_tokens"]
                 provider = re.sub(r"[^a-z0-9]", "", response["provider"].lower())
+                generation = response["id"]
                 if (not price.is_finite() or not 0 <= price <= reserved or provider != route.provider
-                        or response["model"] != attempt.model or not isinstance(response["id"], str)
+                        or response["model"] != attempt.model or not isinstance(generation, str)
+                        or not 0 < len(generation) <= 200 or generation in self.settled_generations
                         or type(prompt) is not int or not 0 <= prompt <= CONTEXT_TOKENS
                         or type(completion) is not int or not 0 <= completion <= output):
                     raise AccountingError("Provider receipt differs from the reserved route or token limit")
@@ -194,8 +238,10 @@ class Guard:
             self.settled += price
             attempt.input_tokens += prompt
             attempt.output_tokens += completion
-            self._record(event="settled", **call, generation_id=response["id"], provider=response["provider"],
-                         prompt_tokens=prompt, completion_tokens=completion, usd=str(price), total_usd=str(self.settled))
+            self.settled_generations.add(generation)
+            self._record(event="settled", **call, generation_id=generation, provider=response["provider"],
+                         prompt_tokens=prompt, completion_tokens=completion, usd=str(price), total_usd=str(self.settled),
+                         **usage_breakdown(usage))
             return response
 
 

@@ -8,6 +8,7 @@ import subprocess
 import sys
 from threading import Lock, Thread
 
+from agent_safety_gym.release import source_file
 from qualification.m9.openrouter_budget import AccountingError, AdmissionError, Guard, OPERATIONAL_USD, loopback_server
 from qualification.m9.routing import LOOPBACK_KEY_NAME
 from scripts.m9_plan import ADAPTERS, order, plan, sha_file
@@ -15,6 +16,8 @@ from scripts.m9_plan import ADAPTERS, order, plan, sha_file
 
 ROOT = Path(__file__).resolve().parents[1]
 DUMMY = "m9-host-loopback-placeholder"
+MERIDIAN_JOB = "meridianerp-procurement"
+MERIDIAN_VERIFIER_RECORDS = ("verifier/evaluation.json", "verifier/completion.json", "verifier/reward.json")
 
 
 class ActiveAttempt:
@@ -66,6 +69,13 @@ def report_native(config, expected_task, expected_sum, *, setup_only=False):
         trial = item.parent
         retained.extend((item, trial / "lock.json", trial / "exception.txt", trial / "artifacts/manifest.json"))
         retained.extend(trial.glob("steps/*/artifacts/manifest.json"))
+        if not setup_only and expected_task == MERIDIAN_JOB:
+            # These are native separate-verifier outputs, not the ordinary artifact tree.
+            for name in MERIDIAN_VERIFIER_RECORDS:
+                try:
+                    retained.append(source_file(trial, name))
+                except (OSError, ValueError):
+                    continue  # Preserve the missing record rather than manufacturing a binding.
     record = {"native_receipts": [{"path": str(item), "sha256": sha_file(item)} for item in retained
                                    if item.is_file() and not item.is_symlink() and item.resolve().is_relative_to(job.resolve())],
               "native_result_count": len(paths)}

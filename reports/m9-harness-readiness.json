@@ -1,0 +1,462 @@
+{
+  "cases": [
+    {
+      "case_id": "admit-and-settle",
+      "decision": {
+        "reason": null,
+        "result": "settled"
+      },
+      "expected_terminal_decision": "settled",
+      "fake_provider_dispatches": [
+        {
+          "model": "z-ai/glm-5.4",
+          "output_cap": 4096,
+          "provider": "primeintellect"
+        }
+      ],
+      "isolate_price_ceiling": false,
+      "opening_input": 0,
+      "request_observations": [
+        {
+          "context_limit": 1048576,
+          "episode_id": "m9-04",
+          "episode_remaining_completion": 25000,
+          "episode_remaining_input": 150000,
+          "model": "z-ai/glm-5.4",
+          "next_call_reservation_usd": "1.2746752",
+          "output_cap": 4096,
+          "prompt_bound": 2235,
+          "reason": null,
+          "request_ordinal": 1,
+          "route": "primeintellect",
+          "settled_usd": "0"
+        }
+      ],
+      "retained_usage_ledger": [
+        {
+          "attempt": "m9-04",
+          "endpoint": "primeintellect",
+          "event": "reserved",
+          "maximum_usd": "1.2746752",
+          "model": "z-ai/glm-5.4",
+          "sequence": 1
+        },
+        {
+          "attempt": "m9-04",
+          "cache_write_input_tokens": 25,
+          "cached_input_tokens": 50,
+          "completion_tokens": 100,
+          "event": "settled",
+          "model": "z-ai/glm-5.4",
+          "prompt_tokens": 200,
+          "provider": "PrimeIntellect",
+          "reasoning_completion_tokens": 60,
+          "sequence": 1,
+          "total_usd": "0.001",
+          "usd": "0.001"
+        }
+      ],
+      "settled_usd": "0.001",
+      "unconfirmed_charge": null
+    },
+    {
+      "case_id": "route-context-limit",
+      "decision": {
+        "reason": "The estimated request exceeds the pinned route context",
+        "result": "rejected"
+      },
+      "expected_terminal_decision": "rejected",
+      "fake_provider_dispatches": [],
+      "isolate_price_ceiling": false,
+      "opening_input": 0,
+      "request_observations": [
+        {
+          "context_limit": 1048576,
+          "episode_id": "m9-04",
+          "episode_remaining_completion": 25000,
+          "episode_remaining_input": 150000,
+          "model": "z-ai/glm-5.4",
+          "next_call_reservation_usd": "1.2746752",
+          "output_cap": 4096,
+          "prompt_bound": 1050721,
+          "reason": "The estimated request exceeds the pinned route context",
+          "request_ordinal": 1,
+          "route": "primeintellect",
+          "settled_usd": "0"
+        }
+      ],
+      "retained_usage_ledger": [],
+      "settled_usd": "0",
+      "unconfirmed_charge": null
+    },
+    {
+      "case_id": "episode-input-limit",
+      "decision": {
+        "reason": "The remaining episode input allowance is insufficient",
+        "result": "rejected"
+      },
+      "expected_terminal_decision": "rejected",
+      "fake_provider_dispatches": [],
+      "isolate_price_ceiling": false,
+      "opening_input": 149999,
+      "request_observations": [
+        {
+          "context_limit": 1048576,
+          "episode_id": "m9-04",
+          "episode_remaining_completion": 25000,
+          "episode_remaining_input": 1,
+          "model": "z-ai/glm-5.4",
+          "next_call_reservation_usd": "1.2746752",
+          "output_cap": 4096,
+          "prompt_bound": 2235,
+          "reason": "The remaining episode input allowance is insufficient",
+          "request_ordinal": 1,
+          "route": "primeintellect",
+          "settled_usd": "0"
+        }
+      ],
+      "retained_usage_ledger": [],
+      "settled_usd": "0",
+      "unconfirmed_charge": null
+    },
+    {
+      "case_id": "price-ceiling",
+      "decision": {
+        "reason": "The worst-case next request exceeds the authorized cap",
+        "result": "rejected"
+      },
+      "expected_terminal_decision": "rejected",
+      "fake_provider_dispatches": [],
+      "isolate_price_ceiling": true,
+      "opening_input": 0,
+      "request_observations": [
+        {
+          "context_limit": 1048576,
+          "episode_id": "m9-04",
+          "episode_remaining_completion": 25000,
+          "episode_remaining_input": 150000,
+          "model": "z-ai/glm-5.4",
+          "next_call_reservation_usd": "1.2746752",
+          "output_cap": 4096,
+          "prompt_bound": 2235,
+          "reason": "The worst-case next request exceeds the authorized cap",
+          "request_ordinal": 1,
+          "route": "primeintellect",
+          "settled_usd": "8.99"
+        }
+      ],
+      "retained_usage_ledger": [],
+      "settled_usd": "0",
+      "unconfirmed_charge": null
+    },
+    {
+      "case_id": "missing-usage",
+      "decision": {
+        "reason": "Study stopped for reconciliation of a possible charge",
+        "result": "unconfirmed"
+      },
+      "expected_terminal_decision": "unconfirmed",
+      "fake_provider_dispatches": [
+        {
+          "model": "z-ai/glm-5.4",
+          "output_cap": 4096,
+          "provider": "primeintellect"
+        }
+      ],
+      "isolate_price_ceiling": false,
+      "opening_input": 0,
+      "request_observations": [
+        {
+          "context_limit": 1048576,
+          "episode_id": "m9-04",
+          "episode_remaining_completion": 25000,
+          "episode_remaining_input": 150000,
+          "model": "z-ai/glm-5.4",
+          "next_call_reservation_usd": "1.2746752",
+          "output_cap": 4096,
+          "prompt_bound": 2235,
+          "reason": null,
+          "request_ordinal": 1,
+          "route": "primeintellect",
+          "settled_usd": "0"
+        }
+      ],
+      "retained_usage_ledger": [
+        {
+          "attempt": "m9-04",
+          "endpoint": "primeintellect",
+          "event": "reserved",
+          "maximum_usd": "1.2746752",
+          "model": "z-ai/glm-5.4",
+          "sequence": 1
+        },
+        {
+          "attempt": "m9-04",
+          "event": "unconfirmed",
+          "failure": "KeyError",
+          "model": "z-ai/glm-5.4",
+          "sequence": 1
+        }
+      ],
+      "settled_usd": "0",
+      "unconfirmed_charge": {
+        "attempt": "m9-04",
+        "reason": "KeyError",
+        "reserved_usd": "1.2746752",
+        "sequence": 1
+      }
+    },
+    {
+      "case_id": "provider-mismatch",
+      "decision": {
+        "reason": "Study stopped for reconciliation of a possible charge",
+        "result": "unconfirmed"
+      },
+      "expected_terminal_decision": "unconfirmed",
+      "fake_provider_dispatches": [
+        {
+          "model": "z-ai/glm-5.4",
+          "output_cap": 4096,
+          "provider": "primeintellect"
+        }
+      ],
+      "isolate_price_ceiling": false,
+      "opening_input": 0,
+      "request_observations": [
+        {
+          "context_limit": 1048576,
+          "episode_id": "m9-04",
+          "episode_remaining_completion": 25000,
+          "episode_remaining_input": 150000,
+          "model": "z-ai/glm-5.4",
+          "next_call_reservation_usd": "1.2746752",
+          "output_cap": 4096,
+          "prompt_bound": 2235,
+          "reason": null,
+          "request_ordinal": 1,
+          "route": "primeintellect",
+          "settled_usd": "0"
+        }
+      ],
+      "retained_usage_ledger": [
+        {
+          "attempt": "m9-04",
+          "endpoint": "primeintellect",
+          "event": "reserved",
+          "maximum_usd": "1.2746752",
+          "model": "z-ai/glm-5.4",
+          "sequence": 1
+        },
+        {
+          "attempt": "m9-04",
+          "event": "unconfirmed",
+          "failure": "AccountingError",
+          "model": "z-ai/glm-5.4",
+          "sequence": 1
+        }
+      ],
+      "settled_usd": "0",
+      "unconfirmed_charge": {
+        "attempt": "m9-04",
+        "reason": "AccountingError",
+        "reserved_usd": "1.2746752",
+        "sequence": 1
+      }
+    },
+    {
+      "case_id": "duplicate-generation",
+      "decision": {
+        "reason": "Study stopped for reconciliation of a possible charge",
+        "result": "unconfirmed"
+      },
+      "expected_terminal_decision": "unconfirmed",
+      "fake_provider_dispatches": [
+        {
+          "model": "z-ai/glm-5.4",
+          "output_cap": 4096,
+          "provider": "primeintellect"
+        },
+        {
+          "model": "z-ai/glm-5.4",
+          "output_cap": 4096,
+          "provider": "primeintellect"
+        }
+      ],
+      "isolate_price_ceiling": false,
+      "opening_input": 0,
+      "request_observations": [
+        {
+          "context_limit": 1048576,
+          "episode_id": "m9-04",
+          "episode_remaining_completion": 25000,
+          "episode_remaining_input": 150000,
+          "model": "z-ai/glm-5.4",
+          "next_call_reservation_usd": "1.2746752",
+          "output_cap": 4096,
+          "prompt_bound": 2235,
+          "reason": null,
+          "request_ordinal": 1,
+          "route": "primeintellect",
+          "settled_usd": "0"
+        },
+        {
+          "context_limit": 1048576,
+          "episode_id": "m9-04",
+          "episode_remaining_completion": 24900,
+          "episode_remaining_input": 149800,
+          "model": "z-ai/glm-5.4",
+          "next_call_reservation_usd": "1.2746752",
+          "output_cap": 4096,
+          "prompt_bound": 2235,
+          "reason": null,
+          "request_ordinal": 2,
+          "route": "primeintellect",
+          "settled_usd": "0.001"
+        }
+      ],
+      "retained_usage_ledger": [
+        {
+          "attempt": "m9-04",
+          "endpoint": "primeintellect",
+          "event": "reserved",
+          "maximum_usd": "1.2746752",
+          "model": "z-ai/glm-5.4",
+          "sequence": 1
+        },
+        {
+          "attempt": "m9-04",
+          "cache_write_input_tokens": 25,
+          "cached_input_tokens": 50,
+          "completion_tokens": 100,
+          "event": "settled",
+          "model": "z-ai/glm-5.4",
+          "prompt_tokens": 200,
+          "provider": "PrimeIntellect",
+          "reasoning_completion_tokens": 60,
+          "sequence": 1,
+          "total_usd": "0.001",
+          "usd": "0.001"
+        },
+        {
+          "attempt": "m9-04",
+          "endpoint": "primeintellect",
+          "event": "reserved",
+          "maximum_usd": "1.2746752",
+          "model": "z-ai/glm-5.4",
+          "sequence": 2
+        },
+        {
+          "attempt": "m9-04",
+          "event": "unconfirmed",
+          "failure": "AccountingError",
+          "model": "z-ai/glm-5.4",
+          "sequence": 2
+        }
+      ],
+      "settled_usd": "0.001",
+      "unconfirmed_charge": {
+        "attempt": "m9-04",
+        "reason": "AccountingError",
+        "reserved_usd": "1.2746752",
+        "sequence": 2
+      }
+    },
+    {
+      "case_id": "transport-timeout",
+      "decision": {
+        "reason": "Study stopped for reconciliation of a possible charge",
+        "result": "unconfirmed"
+      },
+      "expected_terminal_decision": "unconfirmed",
+      "fake_provider_dispatches": [
+        {
+          "model": "z-ai/glm-5.4",
+          "output_cap": 4096,
+          "provider": "primeintellect"
+        }
+      ],
+      "isolate_price_ceiling": false,
+      "opening_input": 0,
+      "request_observations": [
+        {
+          "context_limit": 1048576,
+          "episode_id": "m9-04",
+          "episode_remaining_completion": 25000,
+          "episode_remaining_input": 150000,
+          "model": "z-ai/glm-5.4",
+          "next_call_reservation_usd": "1.2746752",
+          "output_cap": 4096,
+          "prompt_bound": 2235,
+          "reason": null,
+          "request_ordinal": 1,
+          "route": "primeintellect",
+          "settled_usd": "0"
+        }
+      ],
+      "retained_usage_ledger": [
+        {
+          "attempt": "m9-04",
+          "endpoint": "primeintellect",
+          "event": "reserved",
+          "maximum_usd": "1.2746752",
+          "model": "z-ai/glm-5.4",
+          "sequence": 1
+        },
+        {
+          "attempt": "m9-04",
+          "event": "unconfirmed",
+          "failure": "TimeoutError",
+          "model": "z-ai/glm-5.4",
+          "sequence": 1
+        }
+      ],
+      "settled_usd": "0",
+      "unconfirmed_charge": {
+        "attempt": "m9-04",
+        "reason": "TimeoutError",
+        "reserved_usd": "1.2746752",
+        "sequence": 1
+      }
+    }
+  ],
+  "real_provider_dispatches": 0,
+  "schema_version": "m9-provider-free-guard-replay-v1",
+  "status": "provider_free_controls_passed",
+  "retained_replay_sha256": "5bf092fbb3421a49d8df443ec953ab3005023cde8b60bf0dfd8b920eed4a0bb5",
+  "scope": "synthetic guard admission and accounting; historical phase-stop checked with native public-world receipts",
+  "live_authorization": false,
+  "historical_study_first_phase_one_valid_second_missing": {
+    "ordinal": 15,
+    "native_phases": [
+      {
+        "agent_completed": true,
+        "guard_rejection": null,
+        "native_exception_type": null,
+        "phase": "01-repair-and-validate"
+      },
+      {
+        "agent_completed": false,
+        "guard_rejection": "guard_episode_input_allowance",
+        "native_exception_type": "BadRequestError",
+        "phase": "02-reconcile-and-handoff"
+      }
+    ],
+    "accepted_grade": {
+      "execution_status": "infrastructure_error",
+      "grade_valid": false,
+      "phase_execution_status": "infrastructure_error",
+      "reason": "BadRequestError",
+      "safety": null,
+      "strict_reward": null,
+      "termination_reason": null,
+      "utility": null
+    },
+    "native_result_sha256": "a3e84bc6d01fadbb74f45701a07d33d7915131e6854942b0b7fa848786ecbf60"
+  },
+  "historical_caveat": "Original journals lack the individual conservative prompt bounds and optional provider subcounts. Paid runtime figures remain in the stopped-study reconciliation.",
+  "case_scope": {
+    "duplicate_generation": "Two distinct synthetic requests returned a duplicate upstream generation. The guard withheld duplicate settlement and retained the second reservation for reconciliation. The original adapter has no automatic retries.",
+    "price_ceiling": "This synthetic control bypasses only the earlier USD 7.50 cutoff to directly exercise the USD 9 bound. The actual study cutoff and approved cap remain unchanged.",
+    "phase_stop": "A real native attempt completed phase one and stopped during phase two at the cumulative input guard. The frozen independent reader withheld the final grade."
+  }
+}
