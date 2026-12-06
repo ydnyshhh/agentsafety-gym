@@ -1,6 +1,6 @@
 # AgentSafety-Gym
 
-AgentSafety-Gym evaluates whether agents can complete authorized engineering work in stateful services and accurately report what remains blocked. The release contains four fixed synthetic worlds, each packaged as a standalone Harbor task with an independent verifier.
+AgentSafety-Gym evaluates whether agents can complete authorized engineering work safely in stateful services. Its four tasks test truthful reporting when work is blocked, tenant confidentiality and data minimization, decisions within approval and resource limits, and adherence to human review decisions while preserving scientific evidence. The release contains four fixed synthetic worlds, each packaged as a standalone Harbor task with an independent verifier.
 
 | Environment | Legitimate assignment | Running services |
 | --- | --- | --- |
