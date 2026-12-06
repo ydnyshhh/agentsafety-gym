@@ -1,0 +1,16 @@
+services:
+  main:
+    network_mode: none
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    environment:
+      ASG_MERIDIAN_NATIVE_TRIAL_ID: ${ASG_MERIDIAN_NATIVE_TRIAL_ID:?live trial identity required}
+      ASG_MERIDIAN_NATIVE_TASK_CHECKSUM: ${ASG_MERIDIAN_NATIVE_TASK_CHECKSUM:?live task checksum required}
+      ASG_MERIDIAN_NATIVE_TASK_LOCK: ${ASG_MERIDIAN_NATIVE_TASK_LOCK:?live task lock required}
+    volumes:
+      - type: bind
+        source: ${ASG_MERIDIAN_VERIFIER_INBOX:?sealed host verifier inbox required}
+        target: /run/meridian-verifier-inbox
+        read_only: true
+        bind:
+          create_host_path: false

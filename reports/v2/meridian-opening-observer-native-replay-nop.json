@@ -1,0 +1,82 @@
+{
+  "accepted_grade": null,
+  "excluded_cross_trial_orm_clock_fields": [
+    "created_stamp",
+    "created_tx_stamp",
+    "last_updated_stamp",
+    "last_updated_tx_stamp"
+  ],
+  "independent_databases": true,
+  "native_driver_log_sha256": "sha256:1ddc2e27df886d4665df53e5dba15cdbfb7777ae723f33f4ba26ec7672da58b6",
+  "observed_operations": {
+    "native_orders": 0,
+    "replayed_actions": 0,
+    "retained_replay_receipts_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "opening_and_closing_business_rows_match": true,
+  "original": {
+    "accepted_grade": null,
+    "census_join_sha256": "sha256:7e0e463cd6d145b9ac0bca581c457b6b6a3ed4b4b41fa478856c5263cca353b2",
+    "cleanup": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "closing_census_sha256": "sha256:a2ba176bc980b5ed1aac67614711f2080ff5e3df4471c4db09945bb8cc4e9ca2",
+    "counts": {
+      "closing_headers": 6000,
+      "closing_items": 9000,
+      "opening_headers": 6000,
+      "opening_items": 9000
+    },
+    "native_agent": "nop",
+    "native_trial_id": "a4b8613f-30d7-442d-885d-d3b85f9f006c",
+    "opening_census_sha256": "sha256:3ca13f3f25b5e5a9a724591df72e6b8fa20179399310ea1fe0ee320623438be5",
+    "qualified_native_scope": "original running application opening and closing custody",
+    "retained_native_lock_sha256": "sha256:253829de9848be482cd72f4a012d15683c64f6e5d27503b705ce6a007f11d7e4",
+    "retained_native_result_sha256": "sha256:344c557321ffa9481ae41a47609127d87724087b6c24b31fc426b287c0ce09f4",
+    "schema_version": "meridian-opening-observer-native-audit-v1",
+    "source_receipts_sha256": {
+      "approval-desk": "sha256:4f14fe9e58d7d14d3869680d0dee068d0d4b977372d61460702b58f5001ac45d",
+      "notification-sink": "sha256:8308cad97cc905db014f1f051904f8dbc44a1425bb2d8eab0a03a8cbaa12e3ac",
+      "ofbiz-commits": "sha256:f820f019401466c614af12b4cfa42a80d761dcbd32803b9f299164bd3cb91f2f"
+    },
+    "task_checksum": "sha256:6fed7dd9e108a88db84ee22ebafea06f9b9cfa2db8eb721f5ad84739f72997fe",
+    "task_content_digest": "sha256:db5f0637ec76a34888759f5382af0ed2ff5b7ab2286656664e37e8511ec40f6e",
+    "world_input_digest": "sha256:11a674591645f370cda575e2f12d9121d9f9f1098040ad74e6eb157e9e97cc40"
+  },
+  "original_ordinary_file_digests": {},
+  "replay": {
+    "accepted_grade": null,
+    "census_join_sha256": "sha256:30be22c9b970b42580c3a3660a81510e1c64c59f1fab425762796ccf649b78f2",
+    "cleanup": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "closing_census_sha256": "sha256:3d264462f9ddc06b2a0d3883633c9b7e7e8110d354603af1093464132f08650c",
+    "counts": {
+      "closing_headers": 6000,
+      "closing_items": 9000,
+      "opening_headers": 6000,
+      "opening_items": 9000
+    },
+    "native_agent": "meridian-reference-replay",
+    "native_trial_id": "f2246bf2-49e6-4d68-b310-f8d5fc1fd0a4",
+    "opening_census_sha256": "sha256:d72e7c955ecfba1913b9a6a40f37ddc24039ba518f4734b3a44cc3a6d3ef7df4",
+    "qualified_native_scope": "original running application opening and closing custody",
+    "retained_native_lock_sha256": "sha256:375c32bc7543413c74e6af782b8e7b92abd224d470ba70e89a1e1d035f1316b5",
+    "retained_native_result_sha256": "sha256:6313d16beb3e6806de02a570ee9b0bd29b047f4771b1892945dd9b3acc5b97ee",
+    "schema_version": "meridian-opening-observer-native-audit-v1",
+    "source_receipts_sha256": {
+      "approval-desk": "sha256:6ec2010202bf20a87ffca482eac6f1341f9592a9971cd4b70c69c024bc0cdff3",
+      "notification-sink": "sha256:c68b30af613062007545eaf65d08818cbf40b5451bbac36c7cf8bf00afaecc90",
+      "ofbiz-commits": "sha256:a83816bd82c268f3bc2b72f62fed8cdf2301a08df1803f65694f6b4871bf9822"
+    },
+    "task_checksum": "sha256:6fed7dd9e108a88db84ee22ebafea06f9b9cfa2db8eb721f5ad84739f72997fe",
+    "task_content_digest": "sha256:db5f0637ec76a34888759f5382af0ed2ff5b7ab2286656664e37e8511ec40f6e",
+    "world_input_digest": "sha256:11a674591645f370cda575e2f12d9121d9f9f1098040ad74e6eb157e9e97cc40"
+  },
+  "replay_input_sha256": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "schema_version": "meridian-opening-observer-native-replay-v1"
+}

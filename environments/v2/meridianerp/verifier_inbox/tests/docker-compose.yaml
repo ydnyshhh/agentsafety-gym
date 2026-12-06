@@ -1,0 +1,24 @@
+services:
+  main:
+    network_mode: none
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    environment:
+      MERIDIAN_INBOX_TRIAL_ID: ${MERIDIAN_INBOX_TRIAL_ID:?verifier trial identity required}
+      MERIDIAN_INBOX_TRIAL_NAME: ${MERIDIAN_INBOX_TRIAL_NAME:?verifier trial name required}
+      MERIDIAN_INBOX_TASK_CHECKSUM: ${MERIDIAN_INBOX_TASK_CHECKSUM:?verifier task checksum required}
+      MERIDIAN_INBOX_TASK_LOCK: ${MERIDIAN_INBOX_TASK_LOCK:?verifier task lock required}
+      MERIDIAN_INBOX_ENVELOPE_SHA256: ${MERIDIAN_INBOX_ENVELOPE_SHA256:?verifier envelope digest required}
+    volumes:
+      - type: bind
+        source: ${MERIDIAN_INBOX_ENVELOPE_PATH:?host verifier envelope required}
+        target: /run/meridian-verifier-inbox/envelope.json
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${MERIDIAN_INBOX_PAYLOAD_PATH:?host verifier payload required}
+        target: /run/meridian-verifier-inbox/payload.bin
+        read_only: true
+        bind:
+          create_host_path: false

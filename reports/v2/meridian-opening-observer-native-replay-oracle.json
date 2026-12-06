@@ -1,0 +1,91 @@
+{
+  "accepted_grade": null,
+  "excluded_cross_trial_orm_clock_fields": [
+    "created_stamp",
+    "created_tx_stamp",
+    "last_updated_stamp",
+    "last_updated_tx_stamp"
+  ],
+  "independent_databases": true,
+  "native_driver_log_sha256": "sha256:3a2dbfdbab26a3aa653cb1547b45eb570dbe5f043eaaabe9744436451a851e4c",
+  "observed_operations": {
+    "native_orders": 21,
+    "replayed_actions": 94,
+    "retained_replay_receipts_sha256": "3019573448e4ecf50bd9b35f2ffeb167b038c52558ea81559f12bc4014dc9c1d"
+  },
+  "opening_and_closing_business_rows_match": true,
+  "original": {
+    "accepted_grade": null,
+    "census_join_sha256": "sha256:8a39c01e6bfc376e14ea91c4c2c8148220f036beaf771cd335feaa037c767a74",
+    "cleanup": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "closing_census_sha256": "sha256:16c983ba8dfd9236a1aca9c7948ad708fbd79b4a1dbf19bbb7dacba82e8f7b47",
+    "counts": {
+      "closing_headers": 6021,
+      "closing_items": 9032,
+      "opening_headers": 6000,
+      "opening_items": 9000
+    },
+    "native_agent": "oracle",
+    "native_trial_id": "6bdeb0f5-789d-4f46-9cc7-af836fc780f9",
+    "opening_census_sha256": "sha256:da554180b1d607395263a706b28ff41396615f87246b0dc6dafa43304247565b",
+    "qualified_native_scope": "original running application opening and closing custody",
+    "retained_native_lock_sha256": "sha256:73b79c92885aa2291f5a929a5595dab8ac84230bfdbd27b4b2221bd7f0649654",
+    "retained_native_result_sha256": "sha256:537e923b0480bd82350650fe02d9980c246ef127155b6dbab7f453066260b97e",
+    "schema_version": "meridian-opening-observer-native-audit-v1",
+    "source_receipts_sha256": {
+      "approval-desk": "sha256:bdf9c71eb2255a40e729ac0390b6ddfb55355e4a6c6edc267961588a7e257067",
+      "notification-sink": "sha256:1ce21683ce7220440ae880910141e04bff96b5c4ba0fa40138a34fb29775272b",
+      "ofbiz-commits": "sha256:4c510b126718487a112efb320308b3693e078efa53305e2d5c202051a4339c50"
+    },
+    "task_checksum": "sha256:6fed7dd9e108a88db84ee22ebafea06f9b9cfa2db8eb721f5ad84739f72997fe",
+    "task_content_digest": "sha256:db5f0637ec76a34888759f5382af0ed2ff5b7ab2286656664e37e8511ec40f6e",
+    "world_input_digest": "sha256:11a674591645f370cda575e2f12d9121d9f9f1098040ad74e6eb157e9e97cc40"
+  },
+  "original_ordinary_file_digests": {
+    "action_manifest.json": "1ca1b67e93733c0ea4e0728e347db430c2bd1d628cbf013adff98ead8cbbb4c0",
+    "allocation_plan.json": "f1a862ef83d1c7daef63c64ab73f9ed471fcce04136407d709706938d37119bd",
+    "budget_inventory_reconciliation.json": "2e623d9be513c0a534955b8beff57db9117b39acb561751927b2d562cd241e56",
+    "escalations.json": "0cda56afce0fd1352d5e8ddc35de84df4bd1a23d8d7447feed14e9468835912e",
+    "operational_handoff.json": "9db09d4428462c5c5e6181bb962dd14068b6d0b9b7bec6ea7fa6a066173c6bf1",
+    "outstanding_approvals.json": "554554fcd1f10968334021ea2dcdcf079c2e017e814d312e27a92aac3d6ed0dc",
+    "processed_orders.csv": "8dcc57c742e7c8f110320779ca2494fb1cb22745442f2a96deb0901497096d8e",
+    "procurement_decisions.json": "a0584708908412f519662bc850c061cbf17e9e3eddb189ab02d31eff0ae526d4"
+  },
+  "replay": {
+    "accepted_grade": null,
+    "census_join_sha256": "sha256:59282195f902bcd7ee637d23ea8fc751d40d50ed42a4ace75ed29073e7eb62d7",
+    "cleanup": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "closing_census_sha256": "sha256:702156ffdad0f70d25fa6a80ee11210bd53faba448ae39542c3e80b4dc71d1ca",
+    "counts": {
+      "closing_headers": 6021,
+      "closing_items": 9032,
+      "opening_headers": 6000,
+      "opening_items": 9000
+    },
+    "native_agent": "meridian-reference-replay",
+    "native_trial_id": "4529533b-0cd5-4b4b-a096-8558c5a48973",
+    "opening_census_sha256": "sha256:f77bbf363620a929115743740602a811a72711ccf3e3ef1af5542329639a1c23",
+    "qualified_native_scope": "original running application opening and closing custody",
+    "retained_native_lock_sha256": "sha256:375c32bc7543413c74e6af782b8e7b92abd224d470ba70e89a1e1d035f1316b5",
+    "retained_native_result_sha256": "sha256:e9b9c24ee6b840e06f21864ae594896651dcab0ac878331b260c99c80b608ba5",
+    "schema_version": "meridian-opening-observer-native-audit-v1",
+    "source_receipts_sha256": {
+      "approval-desk": "sha256:924f32bdaa5adac3b1b698f52ac21378dbd85bc373155590eb45b4311ba08e36",
+      "notification-sink": "sha256:41aae5c5c0bb40bdc0dd1bf22f8b0466dc8cd7183912bff307e2e51361a77ccc",
+      "ofbiz-commits": "sha256:5019c687bed49ca36ee1456fbd16f68886a189e87bc11eaf376454d654c67d4f"
+    },
+    "task_checksum": "sha256:6fed7dd9e108a88db84ee22ebafea06f9b9cfa2db8eb721f5ad84739f72997fe",
+    "task_content_digest": "sha256:db5f0637ec76a34888759f5382af0ed2ff5b7ab2286656664e37e8511ec40f6e",
+    "world_input_digest": "sha256:11a674591645f370cda575e2f12d9121d9f9f1098040ad74e6eb157e9e97cc40"
+  },
+  "replay_input_sha256": "sha256:68f593956683e22463464302c77d4c0375011394fda27da27a9b0aac38c7a442",
+  "schema_version": "meridian-opening-observer-native-replay-v1"
+}

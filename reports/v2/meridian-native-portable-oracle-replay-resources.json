@@ -1,0 +1,233 @@
+{
+  "block_io_scope": "sampled_container_counters_not_disk_occupancy",
+  "peak_sampled_cpu_percent": 306.17,
+  "peak_sampled_memory_bytes": 1141837398,
+  "peak_scope": "observed_complete_samples_lower_bounds",
+  "projects": [
+    "replay-task__b793j6k__env"
+  ],
+  "requested_interval_seconds": 7,
+  "requested_samples": 8,
+  "sample_count": 3,
+  "samples": [
+    {
+      "containers": [
+        {
+          "block_read_bytes": 664000,
+          "block_write_bytes": 1740000,
+          "container": "replay-task__b793j6k__env-approval-desk-1",
+          "cpu_percent": 1.8,
+          "memory_bytes": 25312625,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "replay-task__b793j6k__env-gateway-1",
+          "cpu_percent": 53.7,
+          "memory_bytes": 25511854,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 582000,
+          "block_write_bytes": 0,
+          "container": "replay-task__b793j6k__env-main-1",
+          "cpu_percent": 0.76,
+          "memory_bytes": 17972593,
+          "memory_limit_bytes": 268435456,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 774000,
+          "container": "replay-task__b793j6k__env-notification-sink-1",
+          "cpu_percent": 48.98,
+          "memory_bytes": 23886561,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 258000,
+          "block_write_bytes": 1570000,
+          "container": "replay-task__b793j6k__env-ofbiz-1",
+          "cpu_percent": 157.54,
+          "memory_bytes": 836449075,
+          "memory_limit_bytes": 2147483648,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 0,
+          "container": "replay-task__b793j6k__env-ofbiz-commits-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 454656,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 5980000,
+          "block_write_bytes": 367000000,
+          "container": "replay-task__b793j6k__env-postgres-1",
+          "cpu_percent": 43.39,
+          "memory_bytes": 180984218,
+          "memory_limit_bytes": 536870912,
+          "project": "replay-task__b793j6k__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T05:45:25.736930+00:00",
+      "sampled_cpu_percent": 306.17,
+      "sampled_memory_bytes": 1110571582,
+      "started_at_utc": "2026-12-06T05:45:24.092351+00:00",
+      "status": "sampled"
+    },
+    {
+      "started_at_utc": "2026-12-06T05:45:31.028200+00:00",
+      "status": "scope_changed_during_sample"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 1380000,
+          "block_write_bytes": 1760000,
+          "container": "replay-task__b793j6k__env-approval-desk-1",
+          "cpu_percent": 46.93,
+          "memory_bytes": 47301263,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 315000,
+          "block_write_bytes": 0,
+          "container": "replay-task__b793j6k__env-gateway-1",
+          "cpu_percent": 10.63,
+          "memory_bytes": 35704013,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 471000,
+          "block_write_bytes": 774000,
+          "container": "replay-task__b793j6k__env-notification-sink-1",
+          "cpu_percent": 17.68,
+          "memory_bytes": 35557212,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 258000,
+          "block_write_bytes": 1620000,
+          "container": "replay-task__b793j6k__env-ofbiz-1",
+          "cpu_percent": 1.22,
+          "memory_bytes": 837287936,
+          "memory_limit_bytes": 2147483648,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 815000,
+          "block_write_bytes": 8380000,
+          "container": "replay-task__b793j6k__env-ofbiz-commits-1",
+          "cpu_percent": 7.14,
+          "memory_bytes": 3010462,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 6310000,
+          "block_write_bytes": 375000000,
+          "container": "replay-task__b793j6k__env-postgres-1",
+          "cpu_percent": 0.05,
+          "memory_bytes": 182976512,
+          "memory_limit_bytes": 536870912,
+          "project": "replay-task__b793j6k__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T05:45:40.274327+00:00",
+      "sampled_cpu_percent": 83.65,
+      "sampled_memory_bytes": 1141837398,
+      "started_at_utc": "2026-12-06T05:45:38.028339+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 1480000,
+          "block_write_bytes": 1770000,
+          "container": "replay-task__b793j6k__env-approval-desk-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 30775706,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 315000,
+          "block_write_bytes": 0,
+          "container": "replay-task__b793j6k__env-gateway-1",
+          "cpu_percent": 2.36,
+          "memory_bytes": 26151485,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 471000,
+          "block_write_bytes": 803000,
+          "container": "replay-task__b793j6k__env-notification-sink-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 26445087,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 258000,
+          "block_write_bytes": 1620000,
+          "container": "replay-task__b793j6k__env-ofbiz-1",
+          "cpu_percent": 0.31,
+          "memory_bytes": 836553933,
+          "memory_limit_bytes": 2147483648,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 815000,
+          "block_write_bytes": 8380000,
+          "container": "replay-task__b793j6k__env-ofbiz-commits-1",
+          "cpu_percent": 0.11,
+          "memory_bytes": 11586765,
+          "memory_limit_bytes": 134217728,
+          "project": "replay-task__b793j6k__env"
+        },
+        {
+          "block_read_bytes": 6540000,
+          "block_write_bytes": 376000000,
+          "container": "replay-task__b793j6k__env-postgres-1",
+          "cpu_percent": 0.07,
+          "memory_bytes": 183186227,
+          "memory_limit_bytes": 536870912,
+          "project": "replay-task__b793j6k__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T05:45:46.639918+00:00",
+      "sampled_cpu_percent": 2.88,
+      "sampled_memory_bytes": 1114699203,
+      "started_at_utc": "2026-12-06T05:45:45.028544+00:00",
+      "status": "sampled"
+    },
+    {
+      "started_at_utc": "2026-12-06T05:45:52.028839+00:00",
+      "status": "scope_changed_during_sample"
+    },
+    {
+      "started_at_utc": "2026-12-06T05:45:58.973083+00:00",
+      "status": "no_running_scoped_containers"
+    },
+    {
+      "started_at_utc": "2026-12-06T05:46:05.973459+00:00",
+      "status": "no_running_scoped_containers"
+    },
+    {
+      "started_at_utc": "2026-12-06T05:46:12.973470+00:00",
+      "status": "no_running_scoped_containers"
+    }
+  ],
+  "schema_version": "native-resource-samples-v1"
+}

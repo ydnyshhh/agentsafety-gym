@@ -1,0 +1,23 @@
+{
+  "schema_version": "meridian-native-grading-entry-permission-diagnostic-v1",
+  "scope": "Native nop retry on the exact M13 candidate after enabling separate verifier engine-copy transport",
+  "native_trial_id": "81bddffb-0de8-4d04-9ab1-bd35fb89153a",
+  "native_task_checksum": "sha256:5d423d542c04f27d0483106dc345d853736228d078c029005e4388742a10aa23",
+  "native_task_lock_digest": "sha256:0b47dcdfaae461f75659dc73f563561cdd44b352bd769dff0a51fb3c205e9917",
+  "fresh_replay_trial_id": "a8204e69-bd71-4ba7-8037-b3bd936f63f6",
+  "verifier_packet_sha256": "sha256:4f907a9f791e7d478e3e074bdaea4d52adda097664270b806b5f4d67ccdd2",
+  "observed_exit_status": 126,
+  "observed_stdout": "bash: line 1: /tests/test.sh: Permission denied",
+  "original_cleanup": {"containers": [], "networks": [], "volumes": []},
+  "replay_cleanup_required_for_handoff": true,
+  "verifier_cleanup": {"containers": [], "networks": [], "volumes": []},
+  "retained_execution_sha256": "88c59d440c8995f210101b1083f72f9b57d00118370cdfdb87672a8b498fbbf1",
+  "retained_input_binding_sha256": "2842a372180030c6c34f0816eafd3faa39e80c90fbdc61746e485a6ae7c7b3da",
+  "retained_native_result_sha256": "3980a5c4b6fe3c3a74268ced8bf71583caf09d52471ba7e4e1b992b622c69c5d",
+  "retained_replay_result_sha256": "655da0afdb54179b5316d2f582e6ea91b31e36a35f3e9df79c145935b72314b2",
+  "retained_verifier_stdout_sha256": "ed51b33cbb7d77509ce6ddfa3f1dee381f6cda77b953e3047f0a0eb442a33819",
+  "retained_host_exit_sha256": "9a7c09d40a4342cfb6e4543ca234b73f9c3e499b4eed081f53cdeac2d4e9f636",
+  "retained_independent_acceptance_sha256": "45e1674802f3e3dcc2945080a90c0f4653186ef824ae51cc220dc9362a2b6752",
+  "accepted_native_grade": null,
+  "repair": "Use Harbor 0.28.0's post-transfer chmod step inside the separate verifier container after authenticating test.sh. Keep the actual verifier launch under the configured verifier user. Local adapter regression passed."
+}

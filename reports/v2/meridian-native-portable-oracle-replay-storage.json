@@ -1,0 +1,71 @@
+{
+  "cache_mode_declared_by_caller": "warm",
+  "docker_layer_sizes": {
+    "containers": [
+      {
+        "container_id": "ca3ff64953b9243a1704f5e5abff01228b2538d028ab08304bd5e8e0869f404d",
+        "project": "replay-task__b793j6k__env",
+        "root_filesystem_bytes_including_shared_layers": 134131712,
+        "service": "approval-desk",
+        "writable_layer_bytes": 65536
+      },
+      {
+        "container_id": "f76bd751be3e93c525fc5af48677916fecfc05adf364283c093cd9605db2576d",
+        "project": "replay-task__b793j6k__env",
+        "root_filesystem_bytes_including_shared_layers": 134082560,
+        "service": "gateway",
+        "writable_layer_bytes": 16384
+      },
+      {
+        "container_id": "5ff71deda17dea17b2829576027baad21a76ceb62c48de3c8cab95b27e17261a",
+        "project": "replay-task__b793j6k__env",
+        "root_filesystem_bytes_including_shared_layers": 134168576,
+        "service": "main",
+        "writable_layer_bytes": 40960
+      },
+      {
+        "container_id": "3ca173c85939ffeff3be07aaef24e10677fa0dd9fc6ed4259ac32728e1667cbb",
+        "project": "replay-task__b793j6k__env",
+        "root_filesystem_bytes_including_shared_layers": 134107136,
+        "service": "notification-sink",
+        "writable_layer_bytes": 40960
+      },
+      {
+        "container_id": "315228f7288e7e02ccd812f5e44ba18efdd97052134eb2134524b776da9fad24",
+        "project": "replay-task__b793j6k__env",
+        "root_filesystem_bytes_including_shared_layers": 781668352,
+        "service": "ofbiz",
+        "writable_layer_bytes": 49152
+      },
+      {
+        "container_id": "426d67e39acd5260ab862cbcaf95043d166c6518255bfd80ca8382da43e5d5a1",
+        "project": "replay-task__b793j6k__env",
+        "root_filesystem_bytes_including_shared_layers": 134070272,
+        "service": "ofbiz-commits",
+        "writable_layer_bytes": 4096
+      },
+      {
+        "container_id": "581c5b0feead42e8a2a3ad88eb601fe943ab93d6a0e40ab1665682ffa9ee048f",
+        "project": "replay-task__b793j6k__env",
+        "root_filesystem_bytes_including_shared_layers": 480301056,
+        "service": "postgres",
+        "writable_layer_bytes": 24576
+      }
+    ],
+    "status": "observed"
+  },
+  "exclusive_disk_bytes": null,
+  "finished_at_utc": "2026-12-06T05:45:25.921168+00:00",
+  "projects": [
+    "replay-task__b793j6k__env"
+  ],
+  "retained_artifacts": {
+    "excluded_non_regular_entries": 0,
+    "logical_file_bytes": 96186730,
+    "regular_file_count": 31
+  },
+  "run_id": "meridian-portable-detached-native-oracle-fresh-replay-01",
+  "schema_version": "native-storage-observation-v1",
+  "scope": "Docker-reported container layers and logical artifact bytes. Volume occupancy, shared image layers, build cache, and exclusive physical disk are separate measurements.",
+  "started_at_utc": "2026-12-06T05:45:25.235487+00:00"
+}

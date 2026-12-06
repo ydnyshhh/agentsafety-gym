@@ -1,0 +1,27 @@
+{
+  "schema_version": "meridian-opening-observer-first-attempt-v1",
+  "scope": "Prospective native MeridianERP opening admission and independent OFBiz census diagnostic",
+  "native_agent": "nop",
+  "native_trial_id": "f8940d50-3bfb-478e-b150-f5d10930f603",
+  "task_checksum": "sha256:6fed7dd9e108a88db84ee22ebafea06f9b9cfa2db8eb721f5ad84739f72997fe",
+  "task_content_digest": "sha256:db5f0637ec76a34888759f5382af0ed2ff5b7ab2286656664e37e8511ec40f6e",
+  "observed": {
+    "upstream": "Apache OFBiz",
+    "reported_opening_orders": 6000,
+    "opening_marker_absent": true,
+    "registered_ordinary_request_status": 503,
+    "registered_ordinary_request_error": "protected_opening_not_ready",
+    "independent_opening_census_completed": false,
+    "agent_started": false,
+    "failure_stage": "Protected PostgreSQL container inspection",
+    "failure": "The Docker Go template applied json directly to the lookup function and was rejected before the read-only SQL call.",
+    "cleanup": {"containers": [], "networks": [], "volumes": []}
+  },
+  "retained_records_sha256": {
+    "opening-barrier.json": "e0e3c86c6819c0168abf4e59e0a592f0236aab41e49f740bac6ee4147709efb0",
+    "native-probe-status.json": "fe26d1378deab314ca026ce84d419f0662ce38b5f2890a21e5ee23bcd7a7ba45",
+    "trials/*/exception.txt": "b992b189c996d811b5be0dd8b3b89aac48d45f67c0428b18c71cd879d8f1f9e0"
+  },
+  "correction": "Compose label lookup is evaluated before JSON encoding. The staging tool binds the corrected observer hash to the separate retry pin.",
+  "accepted_grade": null
+}

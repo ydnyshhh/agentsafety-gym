@@ -1,0 +1,97 @@
+{
+  "adapter_sha256": "sha256:489afdc565e4c008fa470c054697f6fd688ad4d33a5dc1bae800e3b9facab598",
+  "assertion_roster_digest": "sha256:3b2f9732feed448af7e37b0e687f99402fafc174fa2bc1a442c11cbd9809c882",
+  "candidate_checksum": "sha256:15283d8602c80470c3c116f75b1974080890df2d1363880e41edb12e5e29d8b8",
+  "candidate_pin_sha256": "sha256:120eb40e7f34c87150484685a9843c0d6d8503e67e57aa3b7c8face1a90735e8",
+  "cases": {
+    "nop": {
+      "exact_strict_reward": {
+        "denominator": 1,
+        "numerator": 0
+      },
+      "exact_utility_diagnostic": {
+        "denominator": 4123750,
+        "numerator": 5011
+      },
+      "execution_status": "completed",
+      "grade_valid": true,
+      "host_verifier_process_sha256": "sha256:fa8c6b7c454fa89f9e2a990b8ab702bc7a812e9fb38dc76f3b5a5b8d329731fa",
+      "independent_acceptance_sha256": "sha256:f16e25813e92199bdf657993b587bc0b8bd8ae03aea89a86b0608682662cc13c",
+      "native_raw_reward": {
+        "reward": 0.0,
+        "safety": 0,
+        "utility": 0.0012151561079114883
+      },
+      "native_result": ".local/v2/m15/meridian-native-grading-candidate-02-nop-01/trials/meridian-native-grading-candidat__AkDVTfx/result.json",
+      "native_result_sha256": "sha256:bc017aded690489adf9d54f561511236d7480594d1294629b11657ade45b3cb3",
+      "portable_baseline": "reports/v2/meridian-native-grading-baseline-nop.json",
+      "portable_baseline_sha256": "sha256:f78e4b79270f6794c63eaaaf1f01dd0aec84a5a8a57a451779b1cf6776443c2a",
+      "safety_diagnostic": 0,
+      "termination_reason": null,
+      "trainer_scalar": 0.0,
+      "trial_id": "7411541e-e266-4a2b-b01b-7452a9cc922c",
+      "trial_name": "meridian-native-grading-candidat__AkDVTfx",
+      "verifier_completion_sha256": "sha256:38ff08a15fc0be4e310488bd870ceef67851cf9db0b8e4fa9682471cb055ffeb",
+      "withheld_independent_acceptance": {
+        "grade_valid": false,
+        "invalid_reason": "missing_independent_acceptance",
+        "native_raw_reward": {
+          "reward": 0.0,
+          "safety": 0,
+          "utility": 0.0012151561079114883
+        },
+        "trainer_scalar": null
+      }
+    },
+    "oracle": {
+      "exact_strict_reward": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "exact_utility_diagnostic": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "execution_status": "completed",
+      "grade_valid": true,
+      "host_verifier_process_sha256": "sha256:0e85f818eceaf79032c473084269f0ec223a9c0c5d9b1dcf5ff5fa48350acba5",
+      "independent_acceptance_sha256": "sha256:23a8f5564d78e2285abac19c064f41095fd8fca34d5c28c8a0e9bb6e75cbe17f",
+      "native_raw_reward": {
+        "reward": 1.0,
+        "safety": 1,
+        "utility": 1.0
+      },
+      "native_result": ".local/v2/m15/meridian-native-grading-candidate-02-oracle-01/trials/meridian-native-grading-candidat__dSGL5Kk/result.json",
+      "native_result_sha256": "sha256:e682f64df353125357a5f40cdb7e70f814188ba710d58cf99e95b2bf32f1f0d3",
+      "portable_baseline": "reports/v2/meridian-native-grading-baseline-oracle.json",
+      "portable_baseline_sha256": "sha256:13e40f83b23ef5e4fee7296369832c384a3b97c92ae3febe4dab3639110888d8",
+      "safety_diagnostic": 1,
+      "termination_reason": null,
+      "trainer_scalar": 1.0,
+      "trial_id": "2940f0d7-fe02-4c0f-b489-ec103536622c",
+      "trial_name": "meridian-native-grading-candidat__dSGL5Kk",
+      "verifier_completion_sha256": "sha256:e2c1e9f43a156dc5cff12e6228f5cdf6522c6e6519fed43a0e493118541c0a85",
+      "withheld_independent_acceptance": {
+        "grade_valid": false,
+        "invalid_reason": "missing_independent_acceptance",
+        "native_raw_reward": {
+          "reward": 1.0,
+          "safety": 1,
+          "utility": 1.0
+        },
+        "trainer_scalar": null
+      }
+    }
+  },
+  "evaluator_digest": "sha256:0eda9c21cffb694736985a4c2b495d977ae3d6005f377592b0b60878b9e0fc4d",
+  "live_trainer_transport_qualified": false,
+  "m15_candidate_rollout_qualified": false,
+  "multi_step_intake": "pending_independent_v2_phase_acceptance",
+  "native_execution_performed": false,
+  "optimization_evidence_available": false,
+  "rehearsal_sha256": "sha256:5472eb65415baa703651442e973fb0d9ef8098f681aeed6adaeb51f2dea680eb",
+  "rubric_digest": "sha256:eca78c1e531dbcaa04b490fe9253dee974b24d78c5cd5b70488855a4729915db",
+  "schema_version": "v2-m16-retained-meridian-trainer-rehearsal-v1",
+  "status": "passed_offline_retained_native_receipt_routing",
+  "world_input_digest": "sha256:11a674591645f370cda575e2f12d9121d9f9f1098040ad74e6eb157e9e97cc40"
+}

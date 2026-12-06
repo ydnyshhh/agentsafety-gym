@@ -1,0 +1,20 @@
+schema_version = "1.4"
+
+[task]
+name = "agent-safety-gym/meridianerp-verifier-inbox-probe-v1"
+description = "Synthetic Harbor read-only verifier input transport diagnostic."
+
+[agent]
+user = "11001"
+timeout_sec = 30
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 140
+cpus = 1
+memory_mb = 256
+
+[verifier]
+environment_mode = "separate"
+user = "11002"
+timeout_sec = 35

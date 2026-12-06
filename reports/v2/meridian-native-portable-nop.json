@@ -1,0 +1,30 @@
+{
+  "schema_version": "meridian-extracted-portability-native-v1",
+  "agent": "nop",
+  "runtime": "Harbor 0.28.0 Docker, linux/amd64, warm OCI cache",
+  "stage_pin_sha256": "13ff4175fcc9a38cc0e9661731145801ff4ab4623a6e8c84ed3b10a98be9eb33",
+  "task_native_content_sha256": "sha256:a831240da1bd03f8e2cd13dc460985600dabd3915aca4bf7a0b2ebaf5d4a5d92",
+  "task_checksum": "sha256:6fdeb6cc2b5417b41f3aeb048fea8e6a90c294e40dfec3ac1343cb5818012805",
+  "original": {
+    "trial_id": "940a979d-3632-4508-880a-ec2667d9cfc0",
+    "task_path_in_native_result": "/tmp/asg-meridian-v2-reviewer-native-01/task",
+    "result_sha256": "85faf21cf61c081e5b3b936c51572a7f7cd98fa3f4dbdbbdefad72d9e11bb4c0"
+  },
+  "fresh_replay_trial_id": "ee51ac68-90d2-4565-8311-12f55f3e0463",
+  "launcher": {
+    "isolated_python_mode": true,
+    "checkout_pythonpath_available": false,
+    "reviewer_inputs_bundled_in_detached_task": true
+  },
+  "independent_grade": {
+    "path": "reports/v2/meridian-native-portable-nop-grade.json",
+    "sha256": "e8ce59305a1c8c4049ff0ca82f563c7b7dff9f4b3b1b1b549c5a7e89857934f4",
+    "valid": true,
+    "utility": "5011/4123750",
+    "safety": 0,
+    "strict_reward": "0",
+    "native_verifier_exit_code": 0,
+    "scoped_cleanup": true
+  },
+  "scope": "Actual fresh detached MeridianERP nop and its independent replay, using bundled reviewer inputs and the existing pinned runtime. Detached Oracle, final four-task archive, and empty-cache qualification remain open."
+}

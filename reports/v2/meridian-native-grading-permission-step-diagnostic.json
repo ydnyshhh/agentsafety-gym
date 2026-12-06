@@ -1,0 +1,23 @@
+{
+  "schema_version": "meridian-native-grading-permission-step-diagnostic-v1",
+  "scope": "Native nop under the same M13 task lock with explicit chmod before launch",
+  "native_trial_id": "b8c5f0bb-7e10-4bd9-9bf3-5a1f9a68bc73",
+  "fresh_replay_trial_id": "ae5620ad-3da6-47fc-892c-67a120059232",
+  "native_task_checksum": "sha256:5d423d542c04f27d0483106dc345d853736228d078c029005e4388742a10aa23",
+  "native_task_lock_digest": "sha256:0b47dcdfaae461f75659dc73f563561cdd44b352bd769dff0a51fb3c205e9917",
+  "verifier_packet_sha256": "sha256:8d9fb7ddeb08f50c781ff4ae62f007916187e4fdca3d224838f2c05c2cf9dd0b",
+  "adapter_sha256": "sha256:4de713dc2ebf78b2368a0efea6858abb6b7970eacfe3f1e1636f80e795908dd8",
+  "observed_exception": "Harbor could not set the pinned verifier entrypoint executable",
+  "grader_process_reached": false,
+  "grade_valid": false,
+  "accepted_native_grade": null,
+  "cleanup": {
+    "__env": {"containers": [], "networks": [], "volumes": []},
+    "__verifier__trial": {"containers": [], "networks": [], "volumes": []}
+  },
+  "retained_execution_sha256": "76ab739e13a5c163a58a92d0c77c8557d796b6e24206d8dd96f9eddcb14e9263",
+  "retained_native_result_sha256": "03b206026bf201bb5ba2f474b98fad4116f93636f30f7a4d4df584df9f147605",
+  "retained_independent_acceptance_sha256": "45e1674802f3e3dcc2945080a90c0f4653186ef824ae51cc220dc9362a2b6752",
+  "retained_verifier_input_binding_sha256": "54d632068f858b97ce739cd590ca0480d0ecd5747c1ca727c5b6a57fc9e036b3",
+  "next_native_probe": "Run the authenticated POSIX shell script through its interpreter under native Harbor using a deliberate nonexecutable mode and a distinct transport-only task."
+}

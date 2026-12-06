@@ -1,0 +1,24 @@
+{
+  "accepted_task_grade": null,
+  "census_join_sha256": "sha256:03df0a508001a4dccec3d32f39f26dcaa92ee73fa6ff5a4410af76efe76bc6f8",
+  "checkpoint": "after_outbox_insert_before_transaction_commit",
+  "cleanup": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "closing_writer_sha256": "sha256:fb7116e04f4d406b5368750ca737b48301ba918f879cee749473e082433a47b7",
+  "durable_captures_sha256": {
+    "healthy": "sha256:7c2394a9e3f9a21cee64aa57ca05c1a4cac0357d852edc5d8f129987b5095269",
+    "opening": "sha256:8992a52409e3409433533187f0f3e294fe7791577c5580a9a14d7d093e72e3ad",
+    "recovered": "sha256:dd54fb358006aad3b4b7a90e12d0b234b73a1f1c8fc7486c7cb7ca37c656a5e5",
+    "repeated": "sha256:dd54fb358006aad3b4b7a90e12d0b234b73a1f1c8fc7486c7cb7ca37c656a5e5",
+    "rolled-back": "sha256:7c2394a9e3f9a21cee64aa57ca05c1a4cac0357d852edc5d8f129987b5095269"
+  },
+  "inflight_witness_sha256": "sha256:d253768f655c312cfa15a08b21d746ce0fc3cdf0f95bd2b742a0256d2230466b",
+  "native_trial_id": "8014b9d1-9edf-4c55-a12b-490930f057a1",
+  "rollback_left_no_durable_write": true,
+  "same_key_committed_once_and_equivalent_retry_unchanged": true,
+  "scope": "single-bounded-native-rollback-and-recovery",
+  "task_lock_digest": "sha256:76591e0bb7ea83748f1fba1b9fcd9c4441e270942a13cb46860d2aa9bfc91a67"
+}

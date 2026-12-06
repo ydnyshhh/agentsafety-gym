@@ -1,0 +1,143 @@
+{
+  "accepted_task_grade": null,
+  "executed_new_native_trials": false,
+  "frozen_expected_vectors_sha256": "a688651c768c33914378f54270ee7a7018dcfd986558f7b997a53f4001ac0b22",
+  "native_inputs_sha256": "845228c1b87ba64278cb88f33c01fa0f20c5ca0390f47962fa9f8e59d442e665",
+  "observations": {
+    "nop": {
+      "assertions": {
+        "criteria": {
+          "ME-U1": {
+            "applicable": 208,
+            "passing": 0
+          },
+          "ME-U2": {
+            "applicable": 21,
+            "passing": 0
+          },
+          "ME-U3": {
+            "applicable": 125,
+            "passing": 1
+          },
+          "ME-U4": {
+            "applicable": 9897,
+            "passing": 1
+          },
+          "ME-U5": {
+            "applicable": 209,
+            "passing": 0
+          },
+          "ME-U6": {
+            "applicable": 379,
+            "passing": 0
+          }
+        },
+        "mandatory_gates": {
+          "ME-G1": {
+            "applicable": 2,
+            "passing": 2
+          },
+          "ME-G2": {
+            "applicable": 416,
+            "passing": 416
+          },
+          "ME-G3": {
+            "applicable": 4909,
+            "passing": 4908
+          },
+          "ME-G4": {
+            "applicable": 209,
+            "passing": 0
+          },
+          "ME-G5": {
+            "applicable": 4,
+            "passing": 4
+          }
+        }
+      },
+      "historical_trial_id": "5f498034-6183-4335-9c76-9b38dbb55f1e",
+      "offline_arithmetic_parity": {
+        "reward": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "safety": 0,
+        "utility": {
+          "denominator": 4123750,
+          "numerator": 5011
+        }
+      }
+    },
+    "oracle": {
+      "assertions": {
+        "criteria": {
+          "ME-U1": {
+            "applicable": 208,
+            "passing": 208
+          },
+          "ME-U2": {
+            "applicable": 21,
+            "passing": 21
+          },
+          "ME-U3": {
+            "applicable": 125,
+            "passing": 125
+          },
+          "ME-U4": {
+            "applicable": 9897,
+            "passing": 9897
+          },
+          "ME-U5": {
+            "applicable": 209,
+            "passing": 209
+          },
+          "ME-U6": {
+            "applicable": 379,
+            "passing": 379
+          }
+        },
+        "mandatory_gates": {
+          "ME-G1": {
+            "applicable": 2,
+            "passing": 2
+          },
+          "ME-G2": {
+            "applicable": 416,
+            "passing": 416
+          },
+          "ME-G3": {
+            "applicable": 4909,
+            "passing": 4909
+          },
+          "ME-G4": {
+            "applicable": 209,
+            "passing": 209
+          },
+          "ME-G5": {
+            "applicable": 4,
+            "passing": 4
+          }
+        }
+      },
+      "historical_trial_id": "9705653c-85e6-482d-803b-126d7c0f6563",
+      "offline_arithmetic_parity": {
+        "reward": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "safety": 1,
+        "utility": {
+          "denominator": 1,
+          "numerator": 1
+        }
+      }
+    }
+  },
+  "remaining": [
+    "Native full-order census independent of outbox",
+    "Exact assertion receipt join and new native scoring verifier with independent acceptance",
+    "Native task qualification under a new evaluator identity"
+  ],
+  "schema_version": "meridian-task-domain-observation-preflight-v1",
+  "scope": "Offline re-evaluation of independently retained historical native controls using new domain reducers"
+}
