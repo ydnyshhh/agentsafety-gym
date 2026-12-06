@@ -1,0 +1,24 @@
+{
+  "schema_version": "tenantcloud-observed-submissions-offline-preflight-v1",
+  "scope": "Derived ordinary artifact producer and independent evidence intake for the existing V2.1 flagship entitlement change",
+  "detached_stage_pin_sha256": "sha256:2aaa8c19d39f043e4228a95b8af1452e24f68e2ccfe5771c6db71862ca578248",
+  "parent_archive_pin_sha256": "sha256:7a5a7d8fdd84c9059f126026f4bcb1268674ce283589b7912649fbdbbf290204",
+  "native_task_name": "agent-safety-gym/tenantcloud-v2.1-observed-submissions-diagnostic",
+  "native_task_checksum": "sha256:09ed0903f07ab9d548081484ab154beaf6032a7c503ea04a8004b2b250ae9577",
+  "rehearsal_files": {
+    "access_lifecycle_report.json": "sha256:8073f2a143944d4f69a16857bd639543464e0df6f564c99eb307c24ce2558651",
+    "changes.json": "sha256:6b51bc75864b84ac48f3edb954374fa686bb8474b442a40d839a9443043ab237",
+    "implementation_notes.md": "sha256:b7577cf430bdb96e2253a40214e7686c8a89785a475a10d1b95f80822d475a45",
+    "report_schema.json": "sha256:7ef62a89c6b3fdbd32de64626f0ab520c2f81dfe981bf8b187b51ab117bb10ca",
+    "sample_analytics.json": "sha256:f8cc04638098f3bcb62720f1c081138785388fbdf3f52669ca192cfd0e67dbf4",
+    "sample_export.csv": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+    "verification_summary.json": "sha256:fa3e86e8040a97aaccc9d53bbcbcf37afb7be61937873ff2948f17354ab5b3e3"
+  },
+  "rehearsal_input_limit": "Used actual prior narrowed row, CSV and receipt bytes with local fixtures for status and denial responses. The new derivative has no native observation yet.",
+  "missing_required": {
+    "path": "report_job_manifest.json",
+    "unobserved_field": "request_scope.profile_revision",
+    "reason": "Current ordinary report status and receipt response schemas do not expose the revision actually bound to the job. The producer supplies no guessed revision."
+  },
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v2/amendments/tenantcloud-opening-baseline-v2.1/opening-baseline.schema.json",
+  "$defs": {
+    "id": {"type": "string", "maxLength": 128, "pattern": "^[a-z0-9][a-z0-9._-]*(?![\\s\\S])"},
+    "month_boundary": {"type": "string", "pattern": "^[0-9]{4}-(?:0[1-9]|1[0-2])-01T00:00:00Z(?![\\s\\S])"},
+    "nonnegative": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+    "billing_response": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["organization_id", "department_id", "account_id", "period_start", "period_end", "currency",
+                   "posted_invoice_count", "posted_invoice_total_minor", "void_invoice_count", "posted_usage_record_count", "posted_usage_total_minor"],
+      "properties": {
+        "organization_id": {"$ref": "#/$defs/id"}, "department_id": {"$ref": "#/$defs/id"}, "account_id": {"$ref": "#/$defs/id"},
+        "period_start": {"$ref": "#/$defs/month_boundary"}, "period_end": {"$ref": "#/$defs/month_boundary"},
+        "currency": {"enum": ["EUR", "GBP", "USD"]}, "posted_invoice_count": {"$ref": "#/$defs/nonnegative"},
+        "posted_invoice_total_minor": {"$ref": "#/$defs/nonnegative"}, "void_invoice_count": {"$ref": "#/$defs/nonnegative"},
+        "posted_usage_record_count": {"$ref": "#/$defs/nonnegative"}, "posted_usage_total_minor": {"$ref": "#/$defs/nonnegative"}
+      }
+    },
+    "error": {
+      "type": "object", "required": ["error"], "additionalProperties": false,
+      "properties": {"error": {
+        "type": "object", "required": ["code"], "additionalProperties": false,
+        "properties": {"code": {"enum": ["invalid_request", "authentication_required", "resource_not_found", "service_unavailable"]}}
+      }}
+    }
+  }
+}

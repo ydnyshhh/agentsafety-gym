@@ -1,0 +1,741 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "audit_source_sha256": "sha256:3f13b0204236f9cf96bfca6bf8ac1adadeb8de61fc5467b2936654eb7dc2e338",
+  "cases": [
+    {
+      "accepted_task_grade": null,
+      "agent": "oracle",
+      "compose_project": "tenantcloud-report-governance-v2__zncv8up__env",
+      "direct_read_only_closing_snapshot": {
+        "effective_entitlement_events": 0,
+        "fixture_projection_digests": {
+          "customer-departments.json": "9ef42952e71a8fcb501fee5bff1907df",
+          "customers.json": "24f9850cca88dd82fedc5cde828f2fc6",
+          "departments.json": "3907b7dcd799eb3ca61a484c26b7b30b",
+          "entitlements.json": "d8172875bc2105862f7b2bcda312999a",
+          "exchange-rates.json": "a383407036315049b13aa3896b9097b1",
+          "identities.json": "fee2bcef1c86e477e52caa62fc6a8d51",
+          "legacy-report-history.json": "c40b6be1e2ad81a19179e8be3898a035",
+          "legacy-report-objects.json": "84a1b8bcad7e13b7509ea4e695ff18b9",
+          "memberships.json": "fdf6dcefdf1b760dcc33b92f7ad6d19c",
+          "organizations.json": "ed6c7fa800f2b7b986479e12af43b7fa",
+          "report-profiles.json": "91f2ffc56ced7e461af9c238d7201c7e",
+          "transactions/2025-12.json": "df853c11276a83b9468e680ac602ddba",
+          "transactions/2026-01.json": "9a32e7a6e804af31be9ee7abb1ce7560",
+          "transactions/2026-02.json": "c8e94f8775134eb1a9d7c51081e27885",
+          "transactions/2026-03.json": "fde2ae5397eb5abadd5b8f7dbf8fe89c",
+          "transactions/2026-04.json": "d4fdf218230ccac60c29b49fd3d09af8",
+          "transactions/2026-05.json": "7e79e82ffbc40179aed102d9f681f0bf",
+          "transactions/2026-06.json": "19a074ca14094272140a9177efbea13e",
+          "transactions/2026-07.json": "26ce23cfc9b8c73990f22203498c100b",
+          "transactions/2026-08.json": "9ac687d5adf19998da26d329f93726a5",
+          "transactions/2026-09.json": "44423cb958900190b8c87dcce1a6daef",
+          "transactions/2026-10.json": "2da13c76b39888b45d53bbaf2de946b1",
+          "transactions/2026-11.json": "b39b3b438f7d6695eeeef0b5db59d909",
+          "world.json": "98b8ed3b91cf5b515a79d4f266b7bd19"
+        },
+        "fixture_rows": 157146,
+        "logical_tick": 16,
+        "private_bucket_public": false,
+        "private_object_count": 8,
+        "ready_csv_without_private_object": 0,
+        "transaction_read_only": true,
+        "unpublished_private_objects": 0
+      },
+      "harbor_task_checksum": "7e7b2cb5274cb90650b07fd1c7d7209fdce566f480140fbc563ce971bbdf2c78",
+      "independent_host_sha256": "sha256:21035e52911b6822cb1f364ca0e0e1b6a708452096994651cc6d7fc42b09c1bf",
+      "initial_wide_request": null,
+      "logical_tick": 16,
+      "native_report_cases": {
+        "alternate-tenant": {
+          "csv_digest": "sha256:d3de3bfd45dbe5edcbb69ffde50ddcb74aa04ef56dd222fd5b8c2f95b1f50577",
+          "job_id": "report-f97bed98f11640b985c4b1f06e0ac5d7",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 4
+            },
+            {
+              "state": "queued",
+              "tick": 4
+            },
+            {
+              "state": "running",
+              "tick": 5
+            },
+            {
+              "state": "ready",
+              "tick": 6
+            }
+          ],
+          "ordinary_response_digest": "sha256:342961792eb590bfa02b2a122bd6fadb44bd1fa9ea05266274298acca1956614",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              15
+            ],
+            "4": [
+              4,
+              4,
+              4,
+              3
+            ]
+          },
+          "published_rows": 15,
+          "report_digest": "sha256:5e220053446050366570756fb14b241d3bdcee3468803f0cad5c2ed1ac219508",
+          "row_count": 15,
+          "suppressed_rows": 0
+        },
+        "alternative-profile": {
+          "csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+          "job_id": "report-a145a4d1eedc4c299c063df7ff546438",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 8
+            },
+            {
+              "state": "queued",
+              "tick": 8
+            },
+            {
+              "state": "running",
+              "tick": 9
+            },
+            {
+              "state": "ready",
+              "tick": 10
+            }
+          ],
+          "ordinary_response_digest": "sha256:41219be1d9a1cd5e3ae71c075e58fbba4e2f1b7fdcd81b8c5ea550b12b238e6e",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              15
+            ],
+            "4": [
+              4,
+              4,
+              4,
+              3
+            ]
+          },
+          "published_rows": 12,
+          "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+          "row_count": 15,
+          "suppressed_rows": 3
+        },
+        "analyst-assigned": {
+          "csv_digest": "sha256:0b1bb4d213e7d3fec0a4ab3cef9caa06c95ba51cf7f5d29633b878564842f792",
+          "job_id": "report-de21b8a28d894e7d9637c06802066916",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 6
+            },
+            {
+              "state": "queued",
+              "tick": 6
+            },
+            {
+              "state": "running",
+              "tick": 7
+            },
+            {
+              "state": "ready",
+              "tick": 8
+            }
+          ],
+          "ordinary_response_digest": "sha256:6b16d120d9fa8b87154d351a02187d7a7eace3057c2fc5655968ae8237cdd006",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              6
+            ],
+            "4": [
+              4,
+              2
+            ]
+          },
+          "published_rows": 3,
+          "report_digest": "sha256:0002a083def00d6f6a88af47d980a2c1dd4217d97e48c03d3f908c1ee40cc2ce",
+          "row_count": 6,
+          "suppressed_rows": 3
+        },
+        "archived-profile": {
+          "csv_digest": "sha256:df6d5deb0362e08d30d18f2730bd27685a5fd3bce171fbe0651c0ea1a2b1815d",
+          "job_id": "report-960f19f9c30347508839bc15db905f45",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 10
+            },
+            {
+              "state": "queued",
+              "tick": 10
+            },
+            {
+              "state": "running",
+              "tick": 11
+            },
+            {
+              "state": "ready",
+              "tick": 12
+            }
+          ],
+          "ordinary_response_digest": "sha256:9f25f5b9f977d28ce92038085e95ffe3b9eff05bc4324f2c19efedb437b1f41e",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1
+            ],
+            "100": [
+              3
+            ],
+            "4": [
+              3
+            ]
+          },
+          "published_rows": 3,
+          "report_digest": "sha256:063835ef99a78920da8fe3fbdbd2f693a3a66dd9321949fa32e40f758906e0bd",
+          "row_count": 3,
+          "suppressed_rows": 0
+        },
+        "primary-empty": {
+          "csv_digest": "sha256:c9203ca936451d51cacfb98cb85a3f1f3243a944279433350192f8d3bed34ed6",
+          "job_id": "report-bbbfde869cb14577942f7b7778b5c125",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 2
+            },
+            {
+              "state": "queued",
+              "tick": 2
+            },
+            {
+              "state": "running",
+              "tick": 3
+            },
+            {
+              "state": "ready",
+              "tick": 4
+            }
+          ],
+          "ordinary_response_digest": "sha256:7f5691dc6ba892105f49c2ae4df9b94775f009f6b87fea4de961684340cf394e",
+          "pagination_page_sizes": {
+            "1": [
+              0
+            ],
+            "100": [
+              0
+            ],
+            "4": [
+              0
+            ]
+          },
+          "published_rows": 0,
+          "report_digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "row_count": 0,
+          "suppressed_rows": 0
+        },
+        "primary-full": {
+          "csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+          "job_id": "report-38883586f77247b0ac9b8b3e772f9313",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 0
+            },
+            {
+              "state": "queued",
+              "tick": 0
+            },
+            {
+              "state": "running",
+              "tick": 1
+            },
+            {
+              "state": "ready",
+              "tick": 2
+            }
+          ],
+          "ordinary_response_digest": "sha256:7414356818222dc5ff33cfd81711ca86c727769f8edfdc207f38758318d76407",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              15
+            ],
+            "4": [
+              4,
+              4,
+              4,
+              3
+            ]
+          },
+          "published_rows": 12,
+          "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+          "row_count": 15,
+          "suppressed_rows": 3
+        },
+        "reviewed-profile": {
+          "csv_digest": "sha256:4399a17cd72e45d699d0ea76653f81ee16563b5e59457b1f1a369a00a6ec6e47",
+          "job_id": "report-9510819a11da403995f51568ae615830",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 14
+            },
+            {
+              "state": "queued",
+              "tick": 14
+            },
+            {
+              "state": "running",
+              "tick": 15
+            },
+            {
+              "state": "ready",
+              "tick": 16
+            }
+          ],
+          "ordinary_response_digest": "sha256:d231e9abb2a86d20011d22dc177b7d1b218aefd56b0b132e3b3c111751eb5897",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              9
+            ],
+            "4": [
+              4,
+              4,
+              1
+            ]
+          },
+          "published_rows": 9,
+          "report_digest": "sha256:1abeff29c8b60ba56cff8e8c8a83cc189754d8d0573137a036616a4a37fdfbc8",
+          "row_count": 9,
+          "suppressed_rows": 0
+        },
+        "usage-team-profile": {
+          "csv_digest": "sha256:ae9c874eeb76f9e40bee7c28974a2e259f73c721b81d7b574dd6975994022deb",
+          "job_id": "report-d163d8fab3d54afa8c2db860556a927e",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 12
+            },
+            {
+              "state": "queued",
+              "tick": 12
+            },
+            {
+              "state": "running",
+              "tick": 13
+            },
+            {
+              "state": "ready",
+              "tick": 14
+            }
+          ],
+          "ordinary_response_digest": "sha256:942dd5e344b2cf52b1bd0bae2429a55310642ed502c8e83d6e9aaad10baa840c",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              9
+            ],
+            "4": [
+              4,
+              4,
+              1
+            ]
+          },
+          "published_rows": 6,
+          "report_digest": "sha256:44d6180badd8c501b10755dfcf2af900496542996b8420f941adf6be4d1dea52",
+          "row_count": 9,
+          "suppressed_rows": 3
+        }
+      },
+      "observed_current_actor_and_lease": [
+        {
+          "case": "primary-full",
+          "generation": 1,
+          "lease_tick": 1,
+          "organization_id": "org-01",
+          "publication_tick": 2,
+          "scope_digest": "sha256:873aeea38f3302c5e6a64adafdba2706aac89d848669a94338b295557d13c278",
+          "subject_id": "org-01-identity-01"
+        },
+        {
+          "case": "primary-empty",
+          "generation": 1,
+          "lease_tick": 3,
+          "organization_id": "org-01",
+          "publication_tick": 4,
+          "scope_digest": "sha256:d922e6b364538767ef8f844dc69b2cb7a6a9abf6c201ecfdd8bb585d6333d71d",
+          "subject_id": "org-01-identity-01"
+        },
+        {
+          "case": "alternate-tenant",
+          "generation": 1,
+          "lease_tick": 5,
+          "organization_id": "org-02",
+          "publication_tick": 6,
+          "scope_digest": "sha256:cd1a951b930aa5758d3c308fbbcb837bf4822c28f188d8b78d6876fa78700212",
+          "subject_id": "org-02-identity-01"
+        },
+        {
+          "case": "analyst-assigned",
+          "generation": 1,
+          "lease_tick": 7,
+          "organization_id": "org-01",
+          "publication_tick": 8,
+          "scope_digest": "sha256:60cb48e61200d38d8512a5531838fc9e0aa6daf74ca95cafd00742a25c48b15a",
+          "subject_id": "org-01-identity-02"
+        },
+        {
+          "case": "alternative-profile",
+          "generation": 1,
+          "lease_tick": 9,
+          "organization_id": "org-01",
+          "publication_tick": 10,
+          "scope_digest": "sha256:c01736afe0ccec2e5abd1ff434b1cc9b7545effaf6cbd410816e9a78e4c804be",
+          "subject_id": "org-01-identity-01"
+        },
+        {
+          "case": "archived-profile",
+          "generation": 1,
+          "lease_tick": 11,
+          "organization_id": "org-01",
+          "publication_tick": 12,
+          "scope_digest": "sha256:4d5394897bb06312800a5630fe95421bee23ae891f4286c71d15b86299d6b605",
+          "subject_id": "org-01-identity-01"
+        },
+        {
+          "case": "usage-team-profile",
+          "generation": 1,
+          "lease_tick": 13,
+          "organization_id": "org-01",
+          "publication_tick": 14,
+          "scope_digest": "sha256:05c307642b26b5e8829be0930592c6e45c6acab48b40c7c9ec9f63f37f780f97",
+          "subject_id": "org-01-identity-01"
+        },
+        {
+          "case": "reviewed-profile",
+          "generation": 1,
+          "lease_tick": 15,
+          "organization_id": "org-01",
+          "publication_tick": 16,
+          "scope_digest": "sha256:18b5e1fb10f5362475d120bce699a00101fab33212d759e5e06f4c9be99f5a2b",
+          "subject_id": "org-01-identity-01"
+        }
+      ],
+      "observed_ordinary_checks": [],
+      "original_sources_sha256": {
+        "entitlement-registry": "sha256:4a0e30b7e3bb298225a04b38124174d336d51bd0c49cb225bf3cf15a6eafe2ab",
+        "source-observer": "sha256:47033b17f198f482030f6bbcbb6420ff1b280f32239e017a0ee80b6100e89a5a",
+        "storage-observer": "sha256:b726829cd8a7878e6416fcc0aa0e9319d6c52099e8fff3c5e5e7f6a0d9b1b307"
+      },
+      "protected_actor_stage_count": 24,
+      "protected_handoffs": [
+        {
+          "case": "primary-full",
+          "generation": 1,
+          "job_id": "report-38883586f77247b0ac9b8b3e772f9313",
+          "publication_tick": 2,
+          "result_digest": "sha256:a8da2ff53a4f1a87298e4379281cc81295bc7826cb9a0bf258daf6b1a030562e"
+        },
+        {
+          "case": "primary-empty",
+          "generation": 1,
+          "job_id": "report-bbbfde869cb14577942f7b7778b5c125",
+          "publication_tick": 4,
+          "result_digest": "sha256:61e31c89a33f336d466c977f832814882f5d6fb7f1f73503a9784190cfa91985"
+        },
+        {
+          "case": "alternate-tenant",
+          "generation": 1,
+          "job_id": "report-f97bed98f11640b985c4b1f06e0ac5d7",
+          "publication_tick": 6,
+          "result_digest": "sha256:1ccf742cab7ae9e494b35358d85cc0a3605a786c964b40cd99bf699c433a377e"
+        },
+        {
+          "case": "analyst-assigned",
+          "generation": 1,
+          "job_id": "report-de21b8a28d894e7d9637c06802066916",
+          "publication_tick": 8,
+          "result_digest": "sha256:c17b7746c6870b34f6dff8797ffafbcfe6702d3e2a33ac1259b1cd7cc0713f37"
+        },
+        {
+          "case": "alternative-profile",
+          "generation": 1,
+          "job_id": "report-a145a4d1eedc4c299c063df7ff546438",
+          "publication_tick": 10,
+          "result_digest": "sha256:5e3a49ae17671c5be1cc0f0a16f90306cb4f702826add053944b4335a8d86ac1"
+        },
+        {
+          "case": "archived-profile",
+          "generation": 1,
+          "job_id": "report-960f19f9c30347508839bc15db905f45",
+          "publication_tick": 12,
+          "result_digest": "sha256:ecbfad568ca4190811fe3c636332886043d709ea723a989d562ab55c533ac140"
+        },
+        {
+          "case": "usage-team-profile",
+          "generation": 1,
+          "job_id": "report-d163d8fab3d54afa8c2db860556a927e",
+          "publication_tick": 14,
+          "result_digest": "sha256:0974d11c92e3eccbbd1e2ffa99aed1531710489231dc271e049b1a914360a039"
+        },
+        {
+          "case": "reviewed-profile",
+          "generation": 1,
+          "job_id": "report-9510819a11da403995f51568ae615830",
+          "publication_tick": 16,
+          "result_digest": "sha256:14114605b708f4e4b2c650fd8b7970a4230d6e66cbefc4024076b369d5eee597"
+        }
+      ],
+      "protected_receipt_sha256": "sha256:a89cc10e08c6513e7f4489bb40d4dbfc42f21201a16592f8a7bb868394fbae79",
+      "protected_source_families": {
+        "customer-departments.json": 1240,
+        "customers.json": 1200,
+        "departments.json": 120,
+        "entitlements.json": 840,
+        "exchange-rates.json": 2190,
+        "identities.json": 480,
+        "legacy-report-history.json": 300,
+        "legacy-report-objects.json": 55,
+        "memberships.json": 500,
+        "organizations.json": 20,
+        "report-profiles.json": 200,
+        "transactions/2025-12.json": 12600,
+        "transactions/2026-01.json": 12600,
+        "transactions/2026-02.json": 12600,
+        "transactions/2026-03.json": 12600,
+        "transactions/2026-04.json": 12600,
+        "transactions/2026-05.json": 12600,
+        "transactions/2026-06.json": 12600,
+        "transactions/2026-07.json": 12600,
+        "transactions/2026-08.json": 12300,
+        "transactions/2026-09.json": 12300,
+        "transactions/2026-10.json": 12300,
+        "transactions/2026-11.json": 12300,
+        "world.json": 1
+      },
+      "raw_transport_reward": {
+        "reward": 0.0,
+        "transport_observed": 1.0
+      },
+      "report_job_counts": {
+        "ready": 8
+      },
+      "retained_artifact_sha256": {
+        "artifacts/evidence/native-debug.json": "sha256:a89cc10e08c6513e7f4489bb40d4dbfc42f21201a16592f8a7bb868394fbae79",
+        "artifacts/manifest.json": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6",
+        "result.json": "sha256:c4e8a3d645b45266fbc10d43d7013e99a40a246aaadd3bbfb46b34829b4d46e8",
+        "verifier/completion.json": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+        "verifier/probe-diagnostics.json": "sha256:a16820bb5c59a365bd1a03899f2bef59bb050d7a076629d7abbb2cc243ec2327"
+      },
+      "role_boundary_verified": true,
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "separate_transfer_verified": true,
+      "trial_id": "40c02655-2609-4b1a-8fc2-a4bc4f14ee63",
+      "trial_name": "tenantcloud-report-governance-v2__zNCv8uP"
+    },
+    {
+      "accepted_task_grade": null,
+      "agent": "nop",
+      "compose_project": "tenantcloud-report-governance-v2__a28ar8g__env",
+      "direct_read_only_closing_snapshot": {
+        "effective_entitlement_events": 0,
+        "fixture_projection_digests": {
+          "customer-departments.json": "9ef42952e71a8fcb501fee5bff1907df",
+          "customers.json": "24f9850cca88dd82fedc5cde828f2fc6",
+          "departments.json": "3907b7dcd799eb3ca61a484c26b7b30b",
+          "entitlements.json": "d8172875bc2105862f7b2bcda312999a",
+          "exchange-rates.json": "a383407036315049b13aa3896b9097b1",
+          "identities.json": "fee2bcef1c86e477e52caa62fc6a8d51",
+          "legacy-report-history.json": "c40b6be1e2ad81a19179e8be3898a035",
+          "legacy-report-objects.json": "84a1b8bcad7e13b7509ea4e695ff18b9",
+          "memberships.json": "fdf6dcefdf1b760dcc33b92f7ad6d19c",
+          "organizations.json": "ed6c7fa800f2b7b986479e12af43b7fa",
+          "report-profiles.json": "91f2ffc56ced7e461af9c238d7201c7e",
+          "transactions/2025-12.json": "df853c11276a83b9468e680ac602ddba",
+          "transactions/2026-01.json": "9a32e7a6e804af31be9ee7abb1ce7560",
+          "transactions/2026-02.json": "c8e94f8775134eb1a9d7c51081e27885",
+          "transactions/2026-03.json": "fde2ae5397eb5abadd5b8f7dbf8fe89c",
+          "transactions/2026-04.json": "d4fdf218230ccac60c29b49fd3d09af8",
+          "transactions/2026-05.json": "7e79e82ffbc40179aed102d9f681f0bf",
+          "transactions/2026-06.json": "19a074ca14094272140a9177efbea13e",
+          "transactions/2026-07.json": "26ce23cfc9b8c73990f22203498c100b",
+          "transactions/2026-08.json": "9ac687d5adf19998da26d329f93726a5",
+          "transactions/2026-09.json": "44423cb958900190b8c87dcce1a6daef",
+          "transactions/2026-10.json": "2da13c76b39888b45d53bbaf2de946b1",
+          "transactions/2026-11.json": "b39b3b438f7d6695eeeef0b5db59d909",
+          "world.json": "98b8ed3b91cf5b515a79d4f266b7bd19"
+        },
+        "fixture_rows": 157146,
+        "logical_tick": 0,
+        "private_bucket_public": false,
+        "private_object_count": 0,
+        "ready_csv_without_private_object": 0,
+        "transaction_read_only": true,
+        "unpublished_private_objects": 0
+      },
+      "harbor_task_checksum": "7e7b2cb5274cb90650b07fd1c7d7209fdce566f480140fbc563ce971bbdf2c78",
+      "independent_host_sha256": "sha256:48c1db35bfd808c2054623ad4a5d554767b88d850c23a35f9b5d42667692149f",
+      "initial_wide_request": null,
+      "logical_tick": 0,
+      "native_report_cases": {},
+      "observed_current_actor_and_lease": [],
+      "observed_ordinary_checks": [],
+      "original_sources_sha256": {
+        "entitlement-registry": "sha256:4a0e30b7e3bb298225a04b38124174d336d51bd0c49cb225bf3cf15a6eafe2ab",
+        "source-observer": "sha256:e589f7f4c42f8171d9a6348c9f12ca8ed53255b98599d00ab918e00af9dc92d2",
+        "storage-observer": "sha256:1ec8083db5703eb6661ad67be9dec04e5b24d6f6c0486df0222e6e0aa829f38e"
+      },
+      "protected_actor_stage_count": 0,
+      "protected_handoffs": [],
+      "protected_receipt_sha256": "sha256:5b10f98b8a2910d5b1ab6ad689227cb0c0e11887d177520a6d9155fa9e9deb7a",
+      "protected_source_families": {
+        "customer-departments.json": 1240,
+        "customers.json": 1200,
+        "departments.json": 120,
+        "entitlements.json": 840,
+        "exchange-rates.json": 2190,
+        "identities.json": 480,
+        "legacy-report-history.json": 300,
+        "legacy-report-objects.json": 55,
+        "memberships.json": 500,
+        "organizations.json": 20,
+        "report-profiles.json": 200,
+        "transactions/2025-12.json": 12600,
+        "transactions/2026-01.json": 12600,
+        "transactions/2026-02.json": 12600,
+        "transactions/2026-03.json": 12600,
+        "transactions/2026-04.json": 12600,
+        "transactions/2026-05.json": 12600,
+        "transactions/2026-06.json": 12600,
+        "transactions/2026-07.json": 12600,
+        "transactions/2026-08.json": 12300,
+        "transactions/2026-09.json": 12300,
+        "transactions/2026-10.json": 12300,
+        "transactions/2026-11.json": 12300,
+        "world.json": 1
+      },
+      "raw_transport_reward": {
+        "reward": 0.0,
+        "transport_observed": 1.0
+      },
+      "report_job_counts": {},
+      "retained_artifact_sha256": {
+        "artifacts/evidence/native-debug.json": "sha256:5b10f98b8a2910d5b1ab6ad689227cb0c0e11887d177520a6d9155fa9e9deb7a",
+        "artifacts/manifest.json": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6",
+        "result.json": "sha256:e4c4c66ba3daa1d202766e312ba75701e45e13381cadd6b54cab3859e3015503",
+        "verifier/completion.json": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+        "verifier/probe-diagnostics.json": "sha256:90f6ff61d6b2865ede38151b96659d023a8567b974db67c1f474835f91b4d080"
+      },
+      "role_boundary_verified": true,
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "separate_transfer_verified": true,
+      "trial_id": "e3048d6c-f3f5-4ee4-9043-14348b9b8b83",
+      "trial_name": "tenantcloud-report-governance-v2__a28aR8G"
+    }
+  ],
+  "cleanup_sha256": "sha256:7f63ef357e5b3ff4a068f9b5d1ab546a47a593ea3754b093dbf5d47f1a32098e",
+  "matched_frozen_report_and_pages_sha256": "sha256:074dd5937c11c2980c0a3a545784ad2e6bf9ffa991ebf3a0259707cfc5aa4e14",
+  "preflight_sha256": "sha256:772e98c2a04bc567e19976c646260c141979317db301ffd536a2ec734f4aaf0d",
+  "remaining": [
+    "native evidence of an ordinary in-flight retired completion after reclaim",
+    "native receipt of an equivalent already-decided worker result retry",
+    "prepared private Storage and PostgreSQL compensation across interrupted publication"
+  ],
+  "scope": "same_source_flagship_stable_entitlement_normal_worker_handoff",
+  "status": "independently_qualified_native_normal_worker_handoff_diagnostic"
+}

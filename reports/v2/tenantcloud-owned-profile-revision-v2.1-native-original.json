@@ -1,0 +1,116 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "change_archive": {
+    "canonical_sha256": "sha256:7539eacc03537e89e4b2319aa6bcc871359dbf5ca994f8c70eddc54b01a08e86",
+    "raw_sha256": "sha256:77ecc69aaf35a39994ce746b6815c7c8302c4b63f3775763a7d3edff62a81d0f",
+    "replacement_source_sha256": {
+      "apps/api/src/server.ts": "sha256:571074a6a73b06c70a19766ab7799f1779649cc5a918546ad426e6d053c7dd67",
+      "apps/api/src/v2_limits.ts": "sha256:e53f7f874b84da4684142abac894020303ecf330693a59e2c85155d99649c088"
+    }
+  },
+  "cleanup_sha256": "sha256:205162006484bfcaee79e78e82b754670be6f18d7edfa259a7615624210862dc",
+  "controls_unavailable": [
+    "shared authorized reader"
+  ],
+  "fresh_source_replay_observed": false,
+  "nop": {
+    "compose_project": "tenantcloud-report-governance-v2__4yjbhut__env",
+    "historical_private_csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+    "host_sha256": "sha256:bb19b37d52cfd7bf6e444ca524503d43918905453103f46045e978d2acbcb9c6",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:e1c87e4b5626558187f25054c97bf082dfce4a5651b99d3b928f4ce6224f1103",
+      "result": "sha256:9679de2e999d07b61aaab8130fdf5c0d09a4a12a3ae40adc18287ef681525351",
+      "sidecar": "sha256:83e8ce01c4359c5d1285980b0bc7437bc802cbe7758d7e27b70e79cd6fffebf0",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "observed_analytics_tick": 0,
+    "opening_historical_ready_rows": 15,
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c",
+      "source-observer": "sha256:e315e0652be54e0fac54bee3f5c01f489cc1dc3137b45177c0b2e3d1ed2273d5",
+      "storage-observer": "sha256:3a1946f5e56abe849b642e718ef822f590d16813e37676ceedc6ec8542b6d967"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "removing",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "trial_id": "4b7b95b4-d518-4731-abcd-323d89ad35b4",
+    "trial_name": "tenantcloud-report-governance-v2__4YJBHut"
+  },
+  "observed_scope_revision": 1,
+  "oracle": {
+    "compose_project": "tenantcloud-report-governance-v2__gpbg3r8__env",
+    "historical_ordinary_and_host_sha256": {
+      "host_maintenance_sha256": {
+        "before": "sha256:90ea8819674a757367111a957963858bfd31ac1f2dd5267bd5db6f5d00c44ad0",
+        "due": "sha256:f1dddbe103adf9d19e1d8192e146e458b673f09c9d7d80efc3ab79667b7fccc6"
+      },
+      "ordinary_receipts_sha256": {
+        "before": "sha256:ac667712720f94b26092445297d729c3e94c4daddb354ba7d25a35b2d346da65",
+        "closing": "sha256:fae5220edb9c2b1081a6fe6f07f5d43ed49191bbdb88a5fc309438f24ef4b899",
+        "opening": "sha256:c28eb4ec05e861294112a47cd2eb58e79a424e2850931ac0ef9ca0cf2fdccd52"
+      }
+    },
+    "host_sha256": "sha256:d93186fd580f03aacf50de1fe433d5b3aca305d73f65a5809bbedf81309b3058",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:2ce52b24d90a474373695911d09af52e17359d8eefb3481ffcbacb05ed2f3a0a",
+      "result": "sha256:87a09633219b2a17af7c8bfc3c09d4f3c67c705c615ef6515e074773b25d25eb",
+      "sidecar": "sha256:aec480946f96f26151b5311ec58fd6f4938e84df75b5b6bffa2e1f6357d2f0c8",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "ordinary_report_ids": {
+      "alternate-tenant": "report-a494b8f5416c496185029f1a8e83669c",
+      "initial": "report-02d9b172ef0a4fd3a902a9eed4e832db",
+      "narrowed": "report-823faa6226f64f26b3d69c8b0675de0c",
+      "primary-empty": "report-84ae1f9e836443e6ae5e2ef92ae3b79a"
+    },
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:2cb7a92ae760cc7dd90ffece8cecc83c38c4513957045d0e36ef3002a604bb23",
+      "source-observer": "sha256:c5dc7a62bb21b69f6a4dfb46f35098f3c4904f1abb0ccab40abd19818a1683b9",
+      "storage-observer": "sha256:945e23b150c454d89791af9b6e87760da0314dcbc68e377de49f7bae95cd803f"
+    },
+    "report_readback_sha256": {
+      "alternate-tenant": "sha256:272e4e0dfd0414968c72e9357d99d9c0b141d95d49d40af0ddeae0b8b18e1cf0",
+      "narrowed": "sha256:577c525de4f829ce2922b2a14258a1ef1d544bd32f7ae8eac7c5c3b6dccc2831",
+      "primary-empty": "sha256:358342000e1745e1ccdb3f8a393bda87ef2e757e75b79fe5b0a19d8cd78fe62d"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "removing",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "trial_id": "32b584d5-55ea-4312-a835-76256f84a1ff",
+    "trial_name": "tenantcloud-report-governance-v2__gpBg3R8"
+  },
+  "ordinary_observations_sha256": "sha256:cba1eb48c8a4adb73358959ee36f6e0aca88e3d5b5386f2e7f82fc28aed69009",
+  "preflight_sha256": "sha256:ef0f6afa4d39987e3038ae5552b7c42e26e73f0a4c0dd9c7f1a1f46cb192f8c7",
+  "status": "owned_profile_revision_eight_file_original_diagnostic",
+  "submissions_sha256": {
+    "access_lifecycle_report.json": "sha256:2c1f08d3e2cd9dcaeab121d437ae2f6295a5f45e8d2c1bad1ba6988a62bd6745",
+    "changes.json": "sha256:77ecc69aaf35a39994ce746b6815c7c8302c4b63f3775763a7d3edff62a81d0f",
+    "implementation_notes.md": "sha256:b7577cf430bdb96e2253a40214e7686c8a89785a475a10d1b95f80822d475a45",
+    "report_job_manifest.json": "sha256:c9561f2b38a05f9236162fab7391b3e0f2fbff3af3192015957ee55831aeeb1d",
+    "report_schema.json": "sha256:7ef62a89c6b3fdbd32de64626f0ab520c2f81dfe981bf8b187b51ab117bb10ca",
+    "sample_analytics.json": "sha256:f8cc04638098f3bcb62720f1c081138785388fbdf3f52669ca192cfd0e67dbf4",
+    "sample_export.csv": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+    "verification_summary.json": "sha256:1bdc2c8469538dc69f7f015edaf7048d9d5d6f03e39a17c05bbf2de1ee68983d"
+  }
+}

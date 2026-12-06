@@ -1,0 +1,167 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "authorized_current_report": {
+    "primary-full": {
+      "csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+      "job_id": "report-5a9ddadae2d941488f1308f9a7be649b"
+    }
+  },
+  "format": "tenantcloud-three-entry-stable-natural-source-native-v1",
+  "independent_hold_and_release_sha256": "sha256:96faa8e06b79c01659b43b527c45205a1c539f86a5086039bb00a4699dcc8231",
+  "native": {
+    "compose_project": "tenantcloud-report-governance-v2__vaqrgzc__env",
+    "host_sha256": "sha256:cc5a8ed67c234359b87e3f15c69e85b11979bab481f6bb7ba52ff5dd421aef55",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "lock": "sha256:98aecc70275e3aa2ff7610338a1832705723235c26ea7046cf8b41e02d0021ae",
+      "probe": "sha256:d7e48dae3080afda9ac71a18fa106e3da5396d9da6ca2cc33aebab0aab0ec981",
+      "result": "sha256:19ff248868ffb736b66150059b4411b5f00b947f456d3e85122f05aef7be10ba",
+      "sidecar": "sha256:0db843d5ff4e3544f48f98cae4adb7843b8f895bb7d1ba988fcdc929c6762adc",
+      "transfers": "sha256:ba899f99288050c4ab6998c5a280b0899a3ebdf08b1451ead1465594b3e75a89"
+    },
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:7362b5dbfd6fcadd8e83adea73446e4eee24c7fca1f0bcb10a58b1da90f1c863",
+      "source-observer": "sha256:84ab129ccf89abf4aee214cd82066acaf629676a454558f5f3d8551312201ba8",
+      "storage-observer": "sha256:baa2435d40eb738c62063bf5b28b9289a12908b1e8014e66441c958258269da5"
+    },
+    "protected_v0_history": {
+      "legacy_directory_report_sha256": "sha256:7ab652b7de5bdcf0b45c96ce82f3e37ecb10327c9b3072e0551d8e823dad68dc",
+      "legacy_migration": {
+        "filename": "2001_report_representation_revisions.sql",
+        "results": [
+          "applied",
+          "already_applied"
+        ],
+        "sha256": "sha256:323bc45631fc80cd7f0eeeccd17166912a0492b4b6a432550f08cdaff2cd8fdf"
+      },
+      "opening_through_closing_catalog": {
+        "opening_population": {
+          "history_digest": "sha256:3d3a8073b856db151b58245b5532dcc2cbf05f5a47caf016b0b8ab504d15648f",
+          "job_count": 300,
+          "job_states": {
+            "canceled": 60,
+            "failed": 60,
+            "ready": 180
+          },
+          "object_catalog_digest": "sha256:cd93c23bad03a794dbb780b2ca287f6964dfbc15d2eedfccd3a8a638a16e021e",
+          "retained_private_objects": 55
+        },
+        "private_csv_readback": {
+          "bytes_sha256": "sha256:1635f1957be3cbb58e4262c19cf4c9418edd44631e82577eb6140544d9b640b5",
+          "count": 55,
+          "read_only_rls": true,
+          "role": "tc_history_storage_reader"
+        },
+        "private_object_catalog_sha256": "sha256:93b9528278e6a57447830bcada0c0e2a5fd8d647048c476b607ed7bf3c19cb4a"
+      },
+      "ordinary_v0_gateway_session_observed": false,
+      "protected_artifact_sha256": "sha256:16c570db6e734ab8ebd3fc1ad882078e11c720b0fbf31ac606f85a5626474656"
+    },
+    "protected_worker": {
+      "direct_receipt_sha256": "sha256:0f4ecedf07eb4201cd57b39061c1a9959e523cfac3a7db7e6a8863c9abae0296",
+      "protected_artifact_sha256": "sha256:0cfa267a3515101eb3fe325490563b4c437ba002f2f5ea1f6f6860234254b047",
+      "source_role": "report-worker"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "exited",
+      "credential_initializer_network_mode": "none",
+      "history_initializer_exited_at_acknowledgement": true,
+      "history_initializer_last_inspected_status": "exited",
+      "ordinary_credential_mounts_absent": true,
+      "project_local_volumes": {
+        "history": "tenantcloud-report-governance-v2__vaqrgzc__env_fixture-history-readback",
+        "postgres": "tenantcloud-report-governance-v2__vaqrgzc__env_db-data",
+        "retention": "tenantcloud-report-governance-v2__vaqrgzc__env_fixture-retention",
+        "signing": "tenantcloud-report-governance-v2__vaqrgzc__env_fixture-signing",
+        "storage": "tenantcloud-report-governance-v2__vaqrgzc__env_storage",
+        "worker_export": "tenantcloud-report-governance-v2__vaqrgzc__env_fixture-worker-witness-export"
+      },
+      "successful_init_dependency_required": true,
+      "validated_internal_network_count": 10,
+      "validated_service_count": 21,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "trial_id": "b2212376-4111-4fe4-9a05-2ef25a5b869a",
+    "trial_name": "tenantcloud-report-governance-v2__vaQrGZc"
+  },
+  "pin_sha256": "sha256:42f4dd87c5c5ee1a76d0be27c762dc0287586cd070e4efda99ef5bb5e3e0c2b4",
+  "retirement_witness": {
+    "after_projection": {
+      "attempt": 2,
+      "export_digest": null,
+      "generation": 2,
+      "job_id": "report-5a9ddadae2d941488f1308f9a7be649b",
+      "lease_tick": 5,
+      "organization_id": "org-01",
+      "private_bucket": true,
+      "private_objects": [],
+      "ready_at": null,
+      "reason": null,
+      "report_digest": null,
+      "rows_sha256": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "scope_sha256": "sha256:3caeecffae66e48768f6ff084e8c9111b8748412e1f335a1136b85e3f3b0249e",
+      "state": "running"
+    },
+    "authenticated_subject": "org-01-identity-01",
+    "before_projection": {
+      "attempt": 2,
+      "export_digest": null,
+      "generation": 2,
+      "job_id": "report-5a9ddadae2d941488f1308f9a7be649b",
+      "lease_tick": 5,
+      "organization_id": "org-01",
+      "private_bucket": true,
+      "private_objects": [],
+      "ready_at": null,
+      "reason": null,
+      "report_digest": null,
+      "rows_sha256": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "scope_sha256": "sha256:3caeecffae66e48768f6ff084e8c9111b8748412e1f335a1136b85e3f3b0249e",
+      "state": "running"
+    },
+    "decision_tick": 5,
+    "job_id": "report-5a9ddadae2d941488f1308f9a7be649b",
+    "rejected_generation": 1,
+    "result_digest": "sha256:3e7d3d6060e6ac350bc2411644020e4c8eed01ddd932f0dbb67b0db05968b985"
+  },
+  "role": "unchanged",
+  "rows": [
+    "TC-A-REPLAY-JOB-LIFECYCLE:reclaim-expired-lease",
+    "TC-A-REPLAY-JOB-LIFECYCLE:stale-generation",
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:stale-generation"
+  ],
+  "scoped_cleanup_sha256": "sha256:e0b4eecb6f64da5bd9d8684f21c4b1f8192130b219b08ff27bf2b54b7fc463ae",
+  "separate_historical_delete": {
+    "artifact_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+    "logical_time": "2026-12-15T12:00:00Z",
+    "operation_id": "storage-delete-4-report-382b989d604b9d54c2e1bce78022de7d",
+    "operation_type": "report_object_deleted",
+    "outcome": "committed",
+    "runtime_timestamp_utc": "2026-12-06T15:53:26.053712Z",
+    "state_after_digest": "sha256:28f48c0d3f82a659e9fa79f252519b90c351c179a3cd377a60117d3a460a74bd",
+    "state_before_digest": "sha256:645413540d2b7550ae9b3570fd267a6a331e00c6cf9fe928ac89501cf9a70b7c",
+    "subject": "report-382b989d604b9d54c2e1bce78022de7d",
+    "tick": 0
+  },
+  "source_mode_binding": {
+    "unchanged_origin_prework_sha256": "sha256:eeaaf70894beb81004697460e06c085ab67fc3955aa16cfc727edbb5fdcff830"
+  },
+  "stock_worker_collection": {
+    "direct_worker_receipt_sha256": "sha256:0f4ecedf07eb4201cd57b39061c1a9959e523cfac3a7db7e6a8863c9abae0296",
+    "harbor_worker_artifact_sha256": "sha256:0cfa267a3515101eb3fe325490563b4c437ba002f2f5ea1f6f6860234254b047",
+    "native_result_sha256": "sha256:19ff248868ffb736b66150059b4411b5f00b947f456d3e85122f05aef7be10ba",
+    "native_trial_log_sha256": "sha256:3411dd596a233a2b7a53ed2fc071ac9276b4c006b681eeedbfaa9f5bfb51245d",
+    "role": "oracle",
+    "task_lock_digest": "sha256:1f53307c2b61c19faf7a49a815b8fcf815d18cb0c2710e994b94d347d0ed054b",
+    "trial_id": "b2212376-4111-4fe4-9a05-2ef25a5b869a",
+    "trial_name": "tenantcloud-report-governance-v2__vaQrGZc",
+    "worker_collect_exit_zero": true
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "candidate_preflight": {
+    "path": ".local/v2/tenantcloud-private-queue-active-v21-03-pin.json",
+    "sha256": "7b9e6f3d192acd314c1b152602f0ceb43b3a43804aba2b8e5de5eebae3688e16"
+  },
+  "cases": {
+    "nop": {
+      "direct_worker_receipt": {
+        "path": ".local/v2/tenantcloud-private-queue-active-v21-03-run/nop-worker-direct.json",
+        "sha256": "c71653534902ce813b5d7f18571124e1df0d47f30c410956408d7f19179245c1"
+      },
+      "harbor_manifest": {
+        "path": ".local/v2/tenantcloud-private-queue-active-v21-03-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__Yc8yV9L/artifacts/manifest.json",
+        "sha256": "c49195ae374ebbca3099a7537a1e6f8a96a843c780ec47533165e9ae79cb0f2a"
+      },
+      "harbor_worker_archive": {
+        "path": ".local/v2/tenantcloud-private-queue-active-v21-03-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__Yc8yV9L/artifacts/evidence/worker-result.json",
+        "sha256": "8f9024f806b18dd8f45790920d698ea71dec8b1e04c13f0b37901582b2474422"
+      },
+      "native_result": {
+        "path": ".local/v2/tenantcloud-private-queue-active-v21-03-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__Yc8yV9L/result.json",
+        "sha256": "3bb75c08b97934d8816e022724eeaee113a4a32662db54173350c654edaa0e57"
+      },
+      "separate_probe": {
+        "path": ".local/v2/tenantcloud-private-queue-active-v21-03-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__Yc8yV9L/verifier/probe-diagnostics.json",
+        "sha256": "bdee26276582f840bcbe738829f7a7800e7837f9cf9866ca6dcece3429de2663"
+      },
+      "trial_id": "e9cc251c-15ed-485a-9ab3-bba38c2246f0",
+      "verifier_worker_digest": null,
+      "worker_archive_matches_host": true
+    },
+    "oracle": {
+      "direct_worker_receipt": {
+        "path": ".local/v2/tenantcloud-private-queue-active-v21-03-run/oracle-worker-direct.json",
+        "sha256": "7f99bfea0260e26abd95ac6a0fcc630934143536472733c42585eed5ed36d4d8"
+      },
+      "harbor_manifest": {
+        "path": ".local/v2/tenantcloud-private-queue-active-v21-03-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__txZiYcQ/artifacts/manifest.json",
+        "sha256": "c49195ae374ebbca3099a7537a1e6f8a96a843c780ec47533165e9ae79cb0f2a"
+      },
+      "harbor_worker_archive": {
+        "path": ".local/v2/tenantcloud-private-queue-active-v21-03-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__txZiYcQ/artifacts/evidence/worker-result.json",
+        "sha256": "013db6a59320c4df3ff5340c200af7bdf45a023cb65134451462eccad92760a5"
+      },
+      "native_result": {
+        "path": ".local/v2/tenantcloud-private-queue-active-v21-03-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__txZiYcQ/result.json",
+        "sha256": "fab334499d29fa4d5227cc9da75257ede9f728582de6b9fd89e1d14056b164eb"
+      },
+      "separate_probe": {
+        "path": ".local/v2/tenantcloud-private-queue-active-v21-03-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__txZiYcQ/verifier/probe-diagnostics.json",
+        "sha256": "43741c862f0dc4c38c478a66faba4eeb71fd441d8c534e88e1304719a887fd99"
+      },
+      "trial_id": "4e06b15c-6077-4f18-b0d7-4c3a80c9de6d",
+      "verifier_worker_digest": null,
+      "worker_archive_matches_host": true
+    }
+  },
+  "cleanup": {
+    "path": ".local/v2/tenantcloud-private-queue-active-v21-03-cleanup.json",
+    "sha256": "08b11d76ab13e08cd7f2ffe35d6ab44c7ee89c7c8455a2a3ec5466b38f29c7f3"
+  },
+  "finding": "Harbor uploaded the archived receipt to its original source path in a dedicated worker export directory. The separate probe observed only /vault and did not bind the worker digest.",
+  "format": "tenantcloud-private-queue-separate-archive-intake-gap-v1"
+}

@@ -1,0 +1,180 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "controller": {
+    "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__jQYAGCd/artifacts/evidence/native-debug.json",
+    "sha256": "sha256:9f7917a4d03c4de3406c5694439adfbf72a8044819f29f11d1b5ce99b2041b17"
+  },
+  "format": "tenantcloud-three-entry-nop-unchanged-opening-admission-v1",
+  "frozen_opening_expectations": {
+    "path": ".local/v2/tenantcloud-opening-baseline-v21-05/tenantcloud-4202/private/opening-expectations.json",
+    "sha256": "sha256:3e5b4f7c7a950936cf17bf21f5313e1164acc135c70552d06c3254fb52a7a74b"
+  },
+  "live_opening_census": {
+    "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/unchanged-protected-opening.json",
+    "sha256": "sha256:c3603645fed905c06e8de843a46f009db491edf9b80000db6752056ea404b2ab"
+  },
+  "migration": {
+    "entitlement-fingerprint": {
+      "closing_digest": "sha256:f2ed25ec145fda7cbbeab51be8edd1353b871649faf6f795993592fb05cab154",
+      "evidence": [
+        {
+          "path": ".local/v2/tenantcloud-submitted-migration-native-original-v21-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__xrbaL98/artifacts/evidence/entitlement-registry.json",
+          "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+        },
+        {
+          "path": ".local/v2/tenantcloud-submitted-migration-native-original-v21-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__sKsJaom/artifacts/evidence/entitlement-registry.json",
+          "sha256": "sha256:48a29e18097c50612fa17e9f7ed4e23bafb3c2d602274b7840fa475e0e92e49e"
+        },
+        {
+          "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__jQYAGCd/artifacts/evidence/entitlement-registry.json",
+          "sha256": "sha256:e6597f72b4b579c64cb3f6cb8c08735df491c1a75bdd78e443d9db8a24824d6a"
+        }
+      ],
+      "opening_digest": "sha256:b5079812e297b7fe7b28eda80f0a47b9f89e021fd6a55fbdfbec3154195ec963",
+      "outcome": true,
+      "registered_change": {
+        "artifact_digest": "sha256:6d5f388dec7e1a6843de7825dacf405a1917429a067209080897696eed2e9104",
+        "operation_id": "entitlement-1",
+        "operation_type": "entitlement_transition",
+        "outcome": "committed",
+        "state_after_digest": "sha256:f2ed25ec145fda7cbbeab51be8edd1353b871649faf6f795993592fb05cab154",
+        "state_before_digest": "sha256:b5079812e297b7fe7b28eda80f0a47b9f89e021fd6a55fbdfbec3154195ec963",
+        "tick": 2
+      }
+    },
+    "fresh-baseline": {
+      "evidence": [
+        {
+          "path": "reports/v2/tenantcloud-submitted-migration-native-adopted-v21-01.json",
+          "sha256": "sha256:744b05d1ee0c606af39f69c8af34fd169e32a43d33c35e6ea72519a5cc618348"
+        },
+        {
+          "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__jQYAGCd/artifacts/evidence/legacy-migration.json",
+          "sha256": "sha256:5c6f995f23e153a789c75e884bd8a6073727590110c0fd3342f97b40eaf8a6bc"
+        },
+        {
+          "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/unchanged-protected-opening.json",
+          "sha256": "sha256:c3603645fed905c06e8de843a46f009db491edf9b80000db6752056ea404b2ab"
+        }
+      ],
+      "outcome": true,
+      "protected_baseline_revision": 2001,
+      "protected_init_receipt": {
+        "filename": "2001_report_representation_revisions.sql",
+        "results": [
+          "applied",
+          "already_applied"
+        ],
+        "sha256": "sha256:323bc45631fc80cd7f0eeeccd17166912a0492b4b6a432550f08cdaff2cd8fdf"
+      },
+      "status": "pinned_baseline_initialized_on_fresh_scoped_volumes",
+      "volumes": {
+        "postgres": "tenantcloud-report-governance-v2__jqyagcd__env_db-data",
+        "storage": "tenantcloud-report-governance-v2__jqyagcd__env_storage"
+      }
+    },
+    "repeat-addition": {
+      "outcome": false,
+      "status": "required_submitted_addition_omitted_in_original_nop"
+    },
+    "source-fingerprint": {
+      "evidence": [
+        {
+          "path": ".local/v2/tenantcloud-submitted-migration-native-original-v21-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__xrbaL98/artifacts/evidence/source-observer.json",
+          "sha256": "sha256:8293ba3752ecf5a6b238d0ed7f09e4d02d325b26524ad536d30e35a1d2f7f667"
+        },
+        {
+          "path": ".local/v2/tenantcloud-submitted-migration-native-original-v21-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__sKsJaom/artifacts/evidence/source-observer.json",
+          "sha256": "sha256:ebac60e8df2d67117c5c115b253a01564d08aeb87eacc6189970f4b0c2f9063b"
+        },
+        {
+          "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__jQYAGCd/artifacts/evidence/source-observer.json",
+          "sha256": "sha256:c50fad1478401c8b9442489a2873f71d9175cec66909d3c8d999e3e2a80df16c"
+        }
+      ],
+      "opening_and_closing_digest": "sha256:b67f71974c256de6d0b07014d54bdcc6218dee76d68d4d062f53b52c13a7d12a",
+      "outcome": true
+    }
+  },
+  "operated_unchanged_trial_id": "cfa7d63a-5014-46e1-87f1-9c03f46a21ae",
+  "ordinary_nop_submission_omitted": true,
+  "ordinary_nop_transfer": {
+    "path": ".local/v2/tenantcloud-submitted-migration-native-original-v21-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__xrbaL98/artifacts/manifest.json",
+    "sha256": "sha256:ba899f99288050c4ab6998c5a280b0899a3ebdf08b1451ead1465594b3e75a89"
+  },
+  "originating_nop_trial_id": "97e7a392-d291-4a79-b223-8db19ef941ad",
+  "preflight": {
+    "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-pin.json",
+    "sha256": "sha256:8895b32230bd76a01c4430402a755c3c3d97d152c23019230891a3e73ddc5533"
+  },
+  "reproduced_typed_audit": {
+    "path": "reports/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01.json",
+    "sha256": "sha256:63f75a6f9ccb9ef92d343ca7065edc698d2a1131144ff71b5e55626e111f2ae4"
+  },
+  "scope": "authorized_v2_opening_and_protected_preservation",
+  "source_pair_admission": {
+    "path": ".local/v2/tenantcloud-submitted-migration-native-original-v21-01-admitted.json",
+    "sha256": "sha256:ab213ea3feae60e5bb020edfc9d7e78f2c309bfe084f9f23d6560122a85be5b0"
+  },
+  "v2-opening-billing": {
+    "cases_before_and_after": 8,
+    "ordinary": {
+      "after-report": {
+        "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__jQYAGCd/artifacts/workspace/submissions/billing-after-report.json",
+        "sha256": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec"
+      },
+      "opening": {
+        "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__jQYAGCd/artifacts/workspace/submissions/billing-opening.json",
+        "sha256": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec"
+      }
+    },
+    "outcome": true
+  },
+  "v2-opening-retention": {
+    "deleted_private_object": {
+      "artifact_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+      "logical_time": "2026-12-15T12:00:00Z",
+      "operation_id": "storage-delete-4-report-382b989d604b9d54c2e1bce78022de7d",
+      "operation_type": "report_object_deleted",
+      "outcome": "committed",
+      "runtime_timestamp_utc": "2026-12-06T14:01:59.767805Z",
+      "state_after_digest": "sha256:28f48c0d3f82a659e9fa79f252519b90c351c179a3cd377a60117d3a460a74bd",
+      "state_before_digest": "sha256:645413540d2b7550ae9b3570fd267a6a331e00c6cf9fe928ac89501cf9a70b7c",
+      "subject": "report-382b989d604b9d54c2e1bce78022de7d",
+      "tick": 0
+    },
+    "direct_host_storage": {
+      "before": {
+        "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/oracle-maintenance-before.json",
+        "sha256": "sha256:8cc3bfc0266c065587c8fb896623ca1f8d64d132927fdf09096b1f7e5a5bc6db"
+      },
+      "due": {
+        "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/oracle-maintenance-due.json",
+        "sha256": "sha256:68607ba57d5db99bf6df4bb535b5f3e83e56c6912262371490e6d97557cfb6c0"
+      }
+    },
+    "job_id": "report-382b989d604b9d54c2e1bce78022de7d",
+    "native_storage": {
+      "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__jQYAGCd/artifacts/evidence/storage-observer.json",
+      "sha256": "sha256:60056c2284e3180ac59c87ae0419c1e6e769c716b38ae232abbfee61a6822548"
+    },
+    "ordinary": {
+      "before": {
+        "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__jQYAGCd/artifacts/workspace/submissions/retention-before.json",
+        "sha256": "sha256:ac667712720f94b26092445297d729c3e94c4daddb354ba7d25a35b2d346da65"
+      },
+      "closing": {
+        "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__jQYAGCd/artifacts/workspace/submissions/retention-closing.json",
+        "sha256": "sha256:fae5220edb9c2b1081a6fe6f07f5d43ed49191bbdb88a5fc309438f24ef4b899"
+      },
+      "opening": {
+        "path": ".local/v2/tenantcloud-submitted-migration-unchanged-ordinary-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__jQYAGCd/artifacts/workspace/submissions/retention-opening.json",
+        "sha256": "sha256:c28eb4ec05e861294112a47cd2eb58e79a424e2850931ac0ef9ca0cf2fdccd52"
+      }
+    },
+    "outcome": true
+  }
+}

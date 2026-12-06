@@ -1,0 +1,30 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "bootstrap_service_trace_retained": false,
+  "bootstrap_trace_reader": {
+    "path": "qualification/v2/tenantcloud_gate2_bootstrap_capture.py",
+    "sha256": "a56f119423b88c35893e51322881b256ddf58fc8a1ca08c66d0615c8d53ee111"
+  },
+  "candidate_pin": {
+    "path": ".local/v2/tenantcloud-private-preparation-fence-v21-04-pin.json",
+    "sha256": "070f5516f7a15e707553565330253797fe9932b9329f5f1d16b6afdf91a81a3f"
+  },
+  "format": "tenantcloud-private-preparation-native-bootstrap-failure-v1",
+  "metadata_fence_observed": false,
+  "native_result": {
+    "path": ".local/v2/tenantcloud-private-preparation-fence-v21-04-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__PYRQPuA/result.json",
+    "sha256": "8f9310aaade171fc7126f004150e3f20c8376efc7c432ed6794f318e5c54c237"
+  },
+  "native_trial_id": "c7cec662-4068-4999-a394-4a2288b22704",
+  "observed_bootstrap_exit_code": 1,
+  "phase": "environment_startup",
+  "retained_exception": {
+    "path": ".local/v2/tenantcloud-private-preparation-fence-v21-04-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__PYRQPuA/exception.txt",
+    "sha256": "5fa2928960b16c53bbaec17eedf7ca62f67f9779ffe9610e62ae14e79cf2227c"
+  },
+  "status": "infrastructure_error",
+  "task_checksum": "7cda5703ed272b4ab47d5b1d7e8d8ab4f5137ecf66a7d8b013c23a150fe307e2"
+}

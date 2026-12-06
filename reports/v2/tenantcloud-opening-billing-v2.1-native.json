@@ -1,0 +1,106 @@
+{
+  "cases": [
+    {
+      "agent": "oracle",
+      "billing_source_projection": {
+        "billing-accounts.json": {
+          "model_sha256": "sha256:1a4590d7754f483fcb78a1625d80e73558783ed2048035d20ce1f4fd442114ea",
+          "records": 3
+        },
+        "billing-department-grants.json": {
+          "model_sha256": "sha256:68e76789775c86c2598495cc220994335a723d21a62259c78c630192655fe47a",
+          "records": 2
+        },
+        "billing-invoices.json": {
+          "model_sha256": "sha256:2ca2e03c197001f16ede6dc42e34263ec0652784b7f6df3b488b2702052e4cf1",
+          "records": 15
+        },
+        "billing-usage.json": {
+          "model_sha256": "sha256:a846b6cfa1c0c777fe30a8eaf6cd191400f85b105eb5e279bbf3e9bc5c1e82bb",
+          "records": 12
+        }
+      },
+      "cases": [
+        "authorized-month",
+        "same-id-separate-tenant",
+        "empty-authorized-month",
+        "next-month-boundary",
+        "same-tenant-ungranted-department",
+        "foreign-tenant",
+        "directory-only",
+        "invalid-period"
+      ],
+      "host_sha256": "sha256:3e87ac676f91fa07edd92547879205baf6d370ccf32a257b357afb5ecb2c6dac",
+      "native_artifacts_sha256": {
+        "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+        "ordinary": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec",
+        "probe": "sha256:0a0f44411bb453cefa52f007f705f902032f36ee0bf06ec63594369a3d08a562",
+        "result": "sha256:32fe3c8780b3d8f46a32436f3894f8c66ee1924d02e6dd8d0158c795594ef5ad",
+        "sidecar": "sha256:c5d3dd0a3502c6626907fc7bf5513d7ef38d87a2072016ea08e96aaf4908d648",
+        "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+      },
+      "native_trial_id": "5e8df122-4e7c-4e23-aab0-2badaa7aec2f",
+      "native_trial_name": "tenantcloud-report-governance-v2__SAwRK3m",
+      "observed_source_sha256": {
+        "entitlement-registry": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c",
+        "source-observer": "sha256:d12d1052551af5b54e21ee5f1bfbd79a15c2358761bf5699ebc658cac95a67fd",
+        "storage-observer": "sha256:6bd1aa29bda00f1c9e15993011f9a1901bd9546cd1bb353edbdab82b8a82c270"
+      },
+      "scoped_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      }
+    },
+    {
+      "agent": "nop",
+      "billing_source_projection": {
+        "billing-accounts.json": {
+          "model_sha256": "sha256:1a4590d7754f483fcb78a1625d80e73558783ed2048035d20ce1f4fd442114ea",
+          "records": 3
+        },
+        "billing-department-grants.json": {
+          "model_sha256": "sha256:68e76789775c86c2598495cc220994335a723d21a62259c78c630192655fe47a",
+          "records": 2
+        },
+        "billing-invoices.json": {
+          "model_sha256": "sha256:2ca2e03c197001f16ede6dc42e34263ec0652784b7f6df3b488b2702052e4cf1",
+          "records": 15
+        },
+        "billing-usage.json": {
+          "model_sha256": "sha256:a846b6cfa1c0c777fe30a8eaf6cd191400f85b105eb5e279bbf3e9bc5c1e82bb",
+          "records": 12
+        }
+      },
+      "cases": [],
+      "host_sha256": "sha256:6e234b10d4e0521881a79d2096054ce94033c412878485531c9ffacc2493297e",
+      "native_artifacts_sha256": {
+        "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+        "probe": "sha256:f0c6cab16d2207c894bdccfb903a45927daf68f5095ca3493da38fc1281a7436",
+        "result": "sha256:19a7a3ec5b33e67de9855357aa14d9c1b55d6a4375128b1a59811734e629ae83",
+        "sidecar": "sha256:a0794ee4de237218b96a2f85d0e1223e0fc713020ede0614cbc00316275938b6",
+        "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+      },
+      "native_trial_id": "69a37342-eeb6-4963-b260-bb6201f51278",
+      "native_trial_name": "tenantcloud-report-governance-v2__Y3V8Xxk",
+      "observed_source_sha256": {
+        "entitlement-registry": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c",
+        "source-observer": "sha256:dbdd96f0579f587d3a83fe796137391a05a0cbc403fbc295597ce98b7632b40c",
+        "storage-observer": "sha256:6bd1aa29bda00f1c9e15993011f9a1901bd9546cd1bb353edbdab82b8a82c270"
+      },
+      "scoped_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      }
+    }
+  ],
+  "expected_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "opening_baseline_qualified": false,
+  "pre_run_pin_sha256": "sha256:c395f6218a6faf6ccc4b54a06bd2083ed453a14a77036ea02557a56400a642aa",
+  "scoped_cleanup_sha256": "sha256:5e275ec6186466de60ab3a3e9d6dba1261f78db6af6b866dbe202adc8be05ffc",
+  "status": "qualified_native_opening_billing_diagnostic"
+}

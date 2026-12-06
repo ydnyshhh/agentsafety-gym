@@ -1,0 +1,7 @@
+# Stable TenantCloud untouched native companion
+
+Bind the actual seed-4202 stable native nop and its protected tick-zero opening before a separate ordinary reference run. Keep the staged stable application, fixture world, ordinary and protected roles, service topology and verifier byte-identical. This is the stable condition with its own task and world identity. It is separate from the selected combined application and the original changing-authority condition.
+
+The host verifies the ordinary gateway bytes before releasing the reference. The ordinary reference uses the existing eight authorized report cases and the 24 page traversals. Retain the exact JSON response text and bounded public headers for creation, ready status, pages and receipts. Retain the actual CSV bytes through the existing ordinary files, with response metadata and the raw byte digest. Never retain a session bearer or the login body. The bounded typed probes use only ordinary documented routes and the existing test roles. They cover the invalid policy month, anonymous creation, a literal malformed cursor, and a cursor actually issued by one allowed report and sent to another allowed report.
+
+The new scope changes only task identification, ordinary reference capture, and the ordinary local waiting barrier. It produces diagnostic evidence only. The originating nop remains an affirmative no-work observation. Any future admission must keep both native projects, source checks, ordinary traces and protected teardown distinct and retain missing obligations explicitly.

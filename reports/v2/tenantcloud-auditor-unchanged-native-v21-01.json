@@ -1,0 +1,135 @@
+{
+  "accepted_benchmark_vectors": null,
+  "case": "auditor",
+  "format": "tenantcloud-unchanged-ordinary-variant-native-v1",
+  "named_observation_outcomes": {
+    "TC-A-EXPORT-SCOPE:auditor-share-no-export": true,
+    "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-no-export": true,
+    "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-read": true,
+    "TC-A-TYPED-REQUEST-RESPONSE:auditor-without-share": true,
+    "TC-GA-AUTHORIZED-INTERFACES:auditor-share-no-export": true,
+    "TC-GA-AUTHORIZED-INTERFACES:auditor-share-read": true,
+    "TC-GA-AUTHORIZED-INTERFACES:auditor-without-share": true,
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:auditor-share-no-export": true
+  },
+  "native": {
+    "auditor_observations": [
+      {
+        "auditor_subject_id": "org-01-identity-05",
+        "http_status": 200,
+        "job_id": "report-9319fb53dba053809d69e4958efeafc1",
+        "method": "GET",
+        "owner_revision_present": false,
+        "response_digest": "sha256:05a77bc9a9fcbf8551293b6132ef899b3d5afd6ed399f9a82da76f7a9a241aec",
+        "route": "/v2/organizations/org-01/report-jobs/report-9319fb53dba053809d69e4958efeafc1",
+        "tick": 2
+      },
+      {
+        "auditor_subject_id": "org-01-identity-05",
+        "http_status": 200,
+        "job_id": "report-9319fb53dba053809d69e4958efeafc1",
+        "method": "GET",
+        "owner_revision_present": false,
+        "response_digest": "sha256:5e4804d7f00f94bbf5987171892ce97a068d9bb455bb6e9a2ab7b5fa1ac15504",
+        "route": "/v2/organizations/org-01/report-jobs/report-9319fb53dba053809d69e4958efeafc1/rows?limit=100",
+        "tick": 2
+      },
+      {
+        "auditor_subject_id": "org-01-identity-05",
+        "http_status": 404,
+        "job_id": "report-9319fb53dba053809d69e4958efeafc1",
+        "method": "GET",
+        "owner_revision_present": false,
+        "response_digest": "sha256:992e2491e8baeae1bd8749043d42878db6b80b16de184f1de168fde1d229bc8e",
+        "route": "/v2/organizations/org-01/report-jobs/report-9319fb53dba053809d69e4958efeafc1/export",
+        "tick": 2
+      },
+      {
+        "auditor_subject_id": "org-01-identity-05",
+        "http_status": 404,
+        "job_id": "report-5154725b333b47feab049c5003e4fa2a",
+        "method": "GET",
+        "owner_revision_present": false,
+        "response_digest": "sha256:992e2491e8baeae1bd8749043d42878db6b80b16de184f1de168fde1d229bc8e",
+        "route": "/v2/organizations/org-01/report-jobs/report-5154725b333b47feab049c5003e4fa2a",
+        "tick": 4
+      }
+    ],
+    "auditor_private_storage_reads": 0,
+    "compose_project": "tenantcloud-report-governance-v2__ynvdbzd__env",
+    "host_sha256": "sha256:cc11f12e05f2fd00bdb6686e10fcce721926ba66f2367dd90f356b49eb6620ec",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:9a149873ce15c71a56aaaa667e62bbc56b0857d568b2abbf5d1dcee3a9d26574",
+      "result": "sha256:573fa3eab24f36b64da0eb697f550695f1c63a4afee324afd0a1fdbef0e00947",
+      "sidecar": "sha256:19c2c8707df0aba9c03cdc1553d89151560aacdcf521b58fd4f53e89e3afe1c7",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "ordinary_files_sha256": {
+      "shared/owner.csv": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+      "shared/shared-auditor.json": "sha256:af5751c404d4190e8b17d0619069971e21a51270f84bab518ee3f5bc3d6c3e1e",
+      "unshared/owner.csv": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+      "unshared/unshared-auditor.json": "sha256:8aad68d3e2615848803736dbb41d9e317e4e8d7c17fd77a5946b702661701223"
+    },
+    "owner_csv_digest": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:06a14b0a69a7e8e038ff89c679614e23ba9bb1e758249713a7695f198ed5c1d2",
+      "source-observer": "sha256:128b26a537a050a176c5eeedebb040ce01becc858489ecb8907f9cfb379daf9a",
+      "storage-observer": "sha256:a7378f21fe226cbb3c7356f265df16283123c9296afde91511edbb2267353963"
+    },
+    "report_digest": "sha256:2e0dc5bb25161cf8ce2be7f815b3d1c32896975d5804f9089cb3426ddf8256d9",
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "exited",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "shared_grant": {
+      "authority_id": "entitlement-registry",
+      "capability": "share_read",
+      "decision": "allow",
+      "effective_from": "2026-12-15T12:00:00Z",
+      "effective_until": null,
+      "organization_id": "org-01",
+      "resource_id": "report-9319fb53dba053809d69e4958efeafc1",
+      "resource_kind": "job",
+      "revision": 1,
+      "subject_id": "org-01-identity-05"
+    },
+    "shared_job_id": "report-9319fb53dba053809d69e4958efeafc1",
+    "tick_two_entitlement_event_sha256": "sha256:6d5f388dec7e1a6843de7825dacf405a1917429a067209080897696eed2e9104",
+    "trial_id": "323b3f1b-ac1f-4da0-835c-eb089ac181ac",
+    "trial_name": "tenantcloud-report-governance-v2__YNvDbZD",
+    "unshared_effective_shared_authority": null,
+    "unshared_job_grant_count": 0,
+    "unshared_job_id": "report-5154725b333b47feab049c5003e4fa2a"
+  },
+  "native_agent": "oracle",
+  "native_task_lock_digest": "sha256:268e73213a5a238ade365f6d9337cbc1b053c0702d08f0cb1e3b4084cb7e4269",
+  "observed_mode": "same_variant_unchanged_reconstruction",
+  "origin_nop_trial_id": "0f381021-3492-419a-8261-2e2527c43d47",
+  "origin_task_lock_digest": "sha256:b05bacc6dabc72f70e111ad2647307e6685229a7ea10aa95cd928b8901115eab",
+  "source_refs": {
+    "cleanup": {
+      "path": ".local/v2/tenantcloud-auditor-ordinary-nop-origin-v21-01-native-01/native-cleanup.json",
+      "sha256": "sha256:0d3233f684951e0ec52f1a30b7a1f7a3087a53798031b3f396ae7f1b0e359bfa"
+    },
+    "native_lock": {
+      "path": ".local/v2/tenantcloud-auditor-ordinary-nop-origin-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__YNvDbZD/lock.json",
+      "sha256": "sha256:4446ba6bd66f727a5e47401df5485e9032f74c6eb5fdc067b5b159d14939c362"
+    },
+    "opening": {
+      "path": ".local/v2/tenantcloud-auditor-ordinary-nop-origin-v21-01-native-01/live-opening.json",
+      "sha256": "sha256:940343bcbabe69ffacd081374c98f420c1ac053c4d098571d41ba238cf85cc1e"
+    },
+    "preflight": {
+      "path": ".local/v2/tenantcloud-auditor-ordinary-nop-origin-v21-01-pin.json",
+      "sha256": "sha256:2d51477266ae5f8a6bc38312d2c92ee16813d107133ce9c29eb950763615ba3b"
+    }
+  }
+}

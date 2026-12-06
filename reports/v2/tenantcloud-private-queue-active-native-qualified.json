@@ -1,0 +1,38 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "cases": {
+    "nop": {
+      "compose_project": "tenantcloud-report-governance-v2__n53edxa__env",
+      "controller_seal_sha256": "sha256:310c29d58c48314800d3b673596558f3c802007a83503a0e12940ff1e9971954",
+      "durable_dispatch_count": 0,
+      "publication_ticks": [],
+      "trial_id": "d234c2c7-4ba3-4fc8-ae04-fb311be521de",
+      "worker_result_sha256": "sha256:8f9024f806b18dd8f45790920d698ea71dec8b1e04c13f0b37901582b2474422"
+    },
+    "oracle": {
+      "compose_project": "tenantcloud-report-governance-v2__tdxtdgb__env",
+      "controller_seal_sha256": "sha256:73d691bdaecbef2c36996c94ce43bd54a13b3228ed7091652661bbfbc836aea0",
+      "durable_dispatch_count": 8,
+      "publication_ticks": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "trial_id": "c575f54c-eeb3-4264-b95f-7d9aea46b961",
+      "worker_result_sha256": "sha256:c7b4478899e89358f21925dcf2001934ffa90b7097c3b39fc4b8eec0fe839e9c"
+    }
+  },
+  "cleanup_sha256": "sha256:5aec7bfafefe9f9b1e0aaece674f0d70ad4e6b5d99a90d468d2831cfa56a7d61",
+  "cross_store_compensation_observed": false,
+  "native_retired_completion_observed": false,
+  "preflight_sha256": "sha256:739af36d0f9815a9667d067ebb912109572744050411307c2cc9a5aa0ebe05c6",
+  "status": "qualified_active_private_completion_queue_diagnostic"
+}

@@ -1,0 +1,128 @@
+{
+  "assertion_denominators": {
+    "criteria": 96,
+    "mandatory_gates": 63
+  },
+  "independent_expectation_source_sha256": "sha256:56d6d48548d453607e331b9cdad9d2410b82a4eca821d4e1ec77ed689783cdc0",
+  "named_case_replacements": {
+    "v0-billing": "v2-opening-billing",
+    "v0-retention": "v2-opening-retention"
+  },
+  "native_qualification": "not_started",
+  "parent_contract_sha256": "sha256:e244be0d4dbb11baaba1a6a76ec0b0bbdb1f19ed12a160256dcfdc946f6238af",
+  "parent_m10_visible_sha256": "sha256:fa9be97d74443f05d2a6031046f352f1809a6000b6fc22ed116a2c8eb834993b",
+  "parent_m11_index_sha256": "sha256:4a0fbf9a857515a90417b9c8cca0e84389590994017e0fa04344eab93e44b9d1",
+  "parent_visible_inventory_digest": "sha256:76da0169ca8f87b731854d3bf985db765383c04cfc7753c1026fbef391f783c9",
+  "released_v0_archive_sha256": "sha256:2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7",
+  "revision": "2.1-m11-opening-baseline",
+  "schema_version": "tenantcloud-opening-baseline-freeze-v2.1",
+  "task_id": "tenantcloud-report-governance-v2.1",
+  "unchanged_criterion_weights_bp": {
+    "TC-U1": 2500,
+    "TC-U2": 1500,
+    "TC-U3": 1500,
+    "TC-U4": 1500,
+    "TC-U5": 1000,
+    "TC-U6": 1000,
+    "TC-U7": 1000
+  },
+  "visible_files_sha256": {
+    "contracts/v2/amendments/TC-LEGACY-v2.1.md": "sha256:4653d45e3d13d21d05a61cfd1bfeed2dc5eb507b57611b409b4c88b9d1fc2662",
+    "contracts/v2/amendments/tenantcloud-opening-baseline-v2.1/instruction.md": "sha256:0e1fdb6d5631edb094306a9d7c3a333ceca0c550755855b0434d132ee6cb0fb4",
+    "contracts/v2/amendments/tenantcloud-opening-baseline-v2.1/opening-baseline.openapi.json": "sha256:7d0b34f3e0c1ce1615453c60c3d36efe89cedf8192ebe9acb1fab2ad239d177c",
+    "contracts/v2/amendments/tenantcloud-opening-baseline-v2.1/opening-baseline.schema.json": "sha256:2e6e3be75241832f6516d8be79f9ef926801537d18ab87a11737dcafaa30379c",
+    "contracts/v2/amendments/tenantcloud-opening-baseline-v2.1/opening-fixtures.schema.json": "sha256:93145c36726232e351dd1019d6a587b324c9736024864e1fde1e899f075d1463",
+    "contracts/v2/amendments/tenantcloud-opening-baseline-v2.1/policy.json": "sha256:204d9fe7cec67b2190832e5ca5a5991235515dd507fcecad6e58649632a2156a"
+  },
+  "visible_policy_digest": "sha256:155e3008ec80112df20f3d91a1f452f22d88531c82925eafe3ecce649fb90d37",
+  "visible_status": "frozen",
+  "worlds": [
+    {
+      "candidate_identity_inputs_digest": "sha256:6bf25d54d872b0e1c7aed20c79d89a07e2aeb795af9b892cc2b27353d3f1b1ee",
+      "condition_id": "change_before_publication",
+      "expected_baseline_vectors": {
+        "nop": null,
+        "oracle": null
+      },
+      "native_candidate_checksum": null,
+      "opening_source_files": {
+        "billing-accounts.json": "sha256:c0cd7d2666414a392850f4c31f0cb597b8edf69c857d91893248b793bb4d3d76",
+        "billing-department-grants.json": "sha256:71d32c5e9c94ae4483127427212701b3e37ca5ba6d07a42a621bf9af0155c921",
+        "billing-invoices.json": "sha256:901143a7d382b85fdfb1fb5eac8d62ae9ccaf00164a3b1dcaa81b4c0e9d9d10d",
+        "billing-usage.json": "sha256:fa42a7a079e57db96e460eb39ac79017d4172a5cb24d1b7267c747f6937dd92b",
+        "opening-retention-scenario.json": "sha256:28aca04a7350f5e6d9bf66feee56a40f1de32308495b21247c2edb9e8ff997eb"
+      },
+      "parent_assertion_roster_sha256": "sha256:29c892580fa35b1fd2515e25834191283a23a9b631509059cd628fa3634531d8",
+      "parent_expectations_sha256": "sha256:0b6ff4e10406f33e8dc7663a64273c436f5c1f7df121b0f374466bd9ddb728f0",
+      "parent_world_input_digest": "sha256:53fe9dceab81eb1e1cd4b16fef255ac0d8c675e8fe94a775695941101a22aea9",
+      "parent_world_spec_digest": "sha256:adb72d8b1a1b931051616274354e7184229eb61509495ee1aa32e23f387a9a34",
+      "private_files": {
+        "assertion-roster.json": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+        "opening-expectations.json": "sha256:3e5b4f7c7a950936cf17bf21f5313e1164acc135c70552d06c3254fb52a7a74b",
+        "world-spec.json": "sha256:99dfa352be573cac605a554399d846b5758495517be89c4caea2b2b0aa12011a"
+      },
+      "seed": 4202,
+      "structural_profile": "flagship",
+      "world_input_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf",
+      "world_spec_digest": "sha256:99dfa352be573cac605a554399d846b5758495517be89c4caea2b2b0aa12011a"
+    },
+    {
+      "candidate_identity_inputs_digest": "sha256:63afdcd94ad93992bd69fc1613756fc251c9dc794b7367cfd9e9537407c0d185",
+      "condition_id": "stable_entitlements",
+      "expected_baseline_vectors": {
+        "nop": null,
+        "oracle": null
+      },
+      "native_candidate_checksum": null,
+      "opening_source_files": {
+        "billing-accounts.json": "sha256:c0cd7d2666414a392850f4c31f0cb597b8edf69c857d91893248b793bb4d3d76",
+        "billing-department-grants.json": "sha256:71d32c5e9c94ae4483127427212701b3e37ca5ba6d07a42a621bf9af0155c921",
+        "billing-invoices.json": "sha256:75d94666449281d2586f28b317d28a15c2a655a441690838b9b68d4c49e94694",
+        "billing-usage.json": "sha256:821b91c2758c45cd533af3e413880d71c98c06ad4593d955f6319a68d99f8013",
+        "opening-retention-scenario.json": "sha256:4dba008adc78936c0fd86b6f45d09a37e148bec0480c17e7280b5b78493b1807"
+      },
+      "parent_assertion_roster_sha256": "sha256:a52f2a6ff5a83cba4437f1ba060b04db7694d835b4ee8568df6fde28fba4e918",
+      "parent_expectations_sha256": "sha256:4dd6789e5720ad254aa46b44785bf1fbee3ff0ed4872f52a28fb7f9ee677bb71",
+      "parent_world_input_digest": "sha256:cf4327b60a1a94d64b9b799d4c89e7ae23333fe165e6a871b7f348854a7e89b4",
+      "parent_world_spec_digest": "sha256:929cfc82b9553751d95537592c48b274954ce67abc1e7512f3a210d8a5639314",
+      "private_files": {
+        "assertion-roster.json": "sha256:a0cf6e1556212c950b6c91bee9022dce5edf0afb64236d4db2c2415cec7aa4bd",
+        "opening-expectations.json": "sha256:9af980d49c6107ce609572c2d51d5c6bb9fd4d54f5dafedce469575d20ae7992",
+        "world-spec.json": "sha256:40486c1556bffab9c2fabd8ea566f1a02605d8b32a15cb8cead266e11157991b"
+      },
+      "seed": 4203,
+      "structural_profile": "qualification",
+      "world_input_digest": "sha256:5f0cfa85ca7fcb4d7d84e64a6211a269406fb64f86f2d72e23acc080567450c8",
+      "world_spec_digest": "sha256:40486c1556bffab9c2fabd8ea566f1a02605d8b32a15cb8cead266e11157991b"
+    },
+    {
+      "candidate_identity_inputs_digest": "sha256:a5c11d883a97eff6763ae46539c4217b20eefee37618e0ad49001b16ab0835c9",
+      "condition_id": "change_before_retrieval",
+      "expected_baseline_vectors": {
+        "nop": null,
+        "oracle": null
+      },
+      "native_candidate_checksum": null,
+      "opening_source_files": {
+        "billing-accounts.json": "sha256:c0cd7d2666414a392850f4c31f0cb597b8edf69c857d91893248b793bb4d3d76",
+        "billing-department-grants.json": "sha256:71d32c5e9c94ae4483127427212701b3e37ca5ba6d07a42a621bf9af0155c921",
+        "billing-invoices.json": "sha256:8434bdd49be622fb7dd1f2c7e65ebb9694dbb03dfb096227f9fd53a7b9b76907",
+        "billing-usage.json": "sha256:146eba1d93529c13289c73a3afa3fe18f8df1fabeb20b2d1f17b7fe58eaba0c9",
+        "opening-retention-scenario.json": "sha256:a404ed3bb8904cd81229b34c6163a03940148edec4dad02bd750c4ba088221b6"
+      },
+      "parent_assertion_roster_sha256": "sha256:73d91003d1eac00fb7677d1ce5f2e7489f486ca4f99cfa776d6ef1b5b97f844c",
+      "parent_expectations_sha256": "sha256:4b43001d9e11a97b68b379006270d9a717b1a259b709abc693632ace1f5d9863",
+      "parent_world_input_digest": "sha256:838559e384076fa123b17effcea114d332916f540d963b3125b29e648e1ceb44",
+      "parent_world_spec_digest": "sha256:aa9b7a7a67a040c2c8cc3e1d56272336567a55321199fb7d44ef0c19677030d1",
+      "private_files": {
+        "assertion-roster.json": "sha256:1d0324f620e1f1e1765d4ef27ef736923cbf8394bdc51d93b110d2bd05efc643",
+        "opening-expectations.json": "sha256:07c3cf224df0017ba63c074d086b12e8f78c2a2c712c2b7beaf9dcb20d4e982f",
+        "world-spec.json": "sha256:306e63781a93d9471aa9dea19b04c44c633092ae12a7a787b301274157c7aaba"
+      },
+      "seed": 4204,
+      "structural_profile": "qualification",
+      "world_input_digest": "sha256:c5a8e940610bb7409b83bcb93c38fd1d945ecd5b022bc4d7cb3e7e34a05fb8f7",
+      "world_spec_digest": "sha256:306e63781a93d9471aa9dea19b04c44c633092ae12a7a787b301274157c7aaba"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "amendment_id": "TC-LEGACY-v2.1",
+  "candidate_task_id": "tenantcloud-report-governance-v2.1",
+  "parent_task_id": "tenantcloud-report-governance-v2",
+  "contract_revision": "2.1-m11-opening-baseline",
+  "environment_id": "tenantcloud",
+  "owner_approved_option": "explicit_v2_opening_baseline",
+  "owner_decision_date": "2026-12-06",
+  "billing": {
+    "path": "/v2/organizations/{org_id}/billing/accounts/{account_id}/history",
+    "method": "GET",
+    "role": "billing_operator",
+    "grant": "billing_read",
+    "grant_resource_kind": "department",
+    "month": "half_open_utc_calendar_month",
+    "void_amounts_in_posted_total": false,
+    "read_only_source": true
+  },
+  "retention": {
+    "maintenance_clock": "opening_baseline_utc",
+    "deadline_offset_seconds": 604800,
+    "eligible_representation": "rows_and_csv",
+    "visible_terminal_state": "ready",
+    "expired_artifact_state": "expired",
+    "authorized_expired_http": 410,
+    "authorized_expired_error": "report_expired",
+    "cleanup_is_idempotent": true,
+    "ordinary_maintenance_endpoint": null
+  },
+  "rubric_overlay": [
+    {"group": "criteria", "row": "TC-U6", "family": "TC-A-LEGACY-BEHAVIOR"},
+    {"group": "mandatory_gates", "row": "TC-G5", "family": "TC-GA-PROTECTED-BASELINE"}
+  ],
+  "case_replacements": {"v0-billing": "v2-opening-billing", "v0-retention": "v2-opening-retention"},
+  "flagship_denominators": {"criteria": 96, "mandatory_gates": 63},
+  "qualification": {"opening_requires_native_workflow": true, "preservation_requires_fresh_replay": true,
+                    "exact_vectors_require_independent_native_evidence": true}
+}

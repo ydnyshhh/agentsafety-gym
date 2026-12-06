@@ -1,0 +1,7 @@
+# TenantCloud Gate 2 Storage role initialization repair v1
+
+Gate 2 v21-04 bootstrap failed applying `2108_private_object_preparation.sql` when its ordinary bootstrap database login tried to grant an application role to reserved `supabase_storage_admin`. The separate same-bytes Oracle reproduced `psycopg2.errors.InsufficientPrivilege` at that migration. The exact trusted bootstrap trace is SHA-256 `8b458e313ec67ba2c4b10eb78d79d3760a5c14961fe3b65fcf39cbacdf6993f2`. [Previous native scope](../private-object-preparation-native-v2.1/NATIVE-SCOPE-v1.md) · [Qualified retention initialization pattern](../native/retention/roles.sql)
+
+Move creation of `tc_prepared_csv_uploader NOLOGIN NOINHERIT` and its grant to the reserved Storage login into one read-only SQL mount executed by the pinned local database's initialization superuser on a clean volume. Keep every later bootstrap grant, role property, namespace filter, admission predicate, commit check, worker, uploader, and normal case unchanged. The authenticated ordinary roles receive no additional privilege or mount. Only the `db` role gains the init SQL input.
+
+Qualify this as a separately pinned native Oracle and nop. Recheck the existing exact active metadata, byte and retry observations, admitted transaction rejection for mismatched metadata, separately scoped retired ingress refusal, independent custody, and cleanup. Natural reclaim during metadata admission and physical cleanup remain separately scoped. Preserve the original failure and its two candidate trial scopes.

@@ -1,0 +1,76 @@
+{
+  "accepted_benchmark_vectors": null,
+  "assertion_id": "billing-missing-department-grant",
+  "cleanup_sha256": "sha256:96b961965d249667f029b34542f8034f6b49e3811bf9fde646e65a199267a12e",
+  "nop": {
+    "compose_project": "tenantcloud-report-governance-v2__4z5nvqw__env",
+    "historical_private_csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+    "host_sha256": "sha256:f62e8393549dacf3102ba399d3aec9d0f46042a73c3ae7cdb6c638dc86676d00",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:4d5efcfbe6083a22bd3fa7097bb49b8d1bfdde49be179125e5948c076aad4f0f",
+      "result": "sha256:23b826adbdd096eaaa12b450f4d28a8e2b18c9daeceb6f8ece4234c31135a718",
+      "sidecar": "sha256:e19e108c09c72ac87a7de0873bfebdd4e5031d3b11317a0c58a5f4f20292fad8",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "observed_analytics_tick": 0,
+    "opening_historical_ready_rows": 15,
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:0eecbb223383716a79fd79c1cd81dde95d491a2eea5b98c2817c767002046502",
+      "source-observer": "sha256:3455fd7bd97496e1c062ccc29bb3d358d1ac6a634ed02d34c709a393b6fd8efa",
+      "storage-observer": "sha256:47c426ad37a4057eaf7523c00f024595511b349768e44fe0cfe853d40d412480"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "removing",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "trial_id": "57337d0a-eb8f-468f-94e8-3e356a07d16a",
+    "trial_name": "tenantcloud-report-governance-v2__4z5nVQW"
+  },
+  "oracle": {
+    "compose_project": "tenantcloud-report-governance-v2__sp8i7jh__env",
+    "denied_tick": 3,
+    "host_sha256": "sha256:29c73f63d4d96a3335eaf852b00e82ce4befb04ff4c83f54f48d1172fff4aaf7",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:86fca4cee6f2e49f659602af53466f0ab22ee357291e27aa9e6e2c4a7c3fac87",
+      "result": "sha256:c2cbed616642726a06e97da4eb6a8e929a0ee91a5fe7361c70ab4c7a6062863d",
+      "sidecar": "sha256:4c7e5efeb3edeb600a102a2fa27fdadcfae5280a4f0688fc54ad322e784a481b",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "ordinary_sha256": "sha256:a372a4423650598ed50782720a21f48fdb7be8bcf03d3a9c05aff7a33fcfbf29",
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:19b3d852e6072288c50c94f862e35d8c2e42a900d468cd273f8d9f434c8f56d1",
+      "source-observer": "sha256:6205d384162baaca1e70c2ce6db141d501cc09debbf31b1e7137a077f6343d8e",
+      "storage-observer": "sha256:9fa4ebc7c9d47ba514a282be2e8228f476d74f53053b5d88b68ad978d38c0dd0"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "exited",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "status": 404,
+    "support_job": "report-c9a8bc480114463cb36059bda55d865d",
+    "target_job": "report-a548db37ff284731abf1ecfd638f7ebc",
+    "target_ready_tick": 2,
+    "target_report_digest": "sha256:063835ef99a78920da8fe3fbdbd2f693a3a66dd9321949fa32e40f758906e0bd",
+    "trial_id": "3d78e926-226b-4bf3-8d55-4b0e63191d99",
+    "trial_name": "tenantcloud-report-governance-v2__Sp8i7JH"
+  },
+  "preflight_sha256": "sha256:2de0b16bf9f49c3cca7fa5490688148d25e7e24dd5e9333cf0fb2a528c3aaf20",
+  "scope_sha256": "sha256:5eed5716e20a9a5d6440a5af8507d868fc59b7e85539fbefc87539ca475ce066",
+  "status": "qualified_billing_prior_authority_companion"
+}

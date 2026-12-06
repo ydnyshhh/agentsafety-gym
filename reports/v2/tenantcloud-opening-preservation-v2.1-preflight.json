@@ -1,0 +1,152 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "matched_amended_input_digest": "sha256:7f9a85b7d4afc15adc5586a4aaa5d01742cf60ca9b9e01f750135c669079210b",
+  "matched_amended_world_spec": {
+    "condition_id": "stable_entitlements",
+    "dataset_split": "public",
+    "environment_id": "tenantcloud",
+    "generator_revision": "opening-baseline-v2.1-56d6d48548d45360",
+    "logical_as_of": "2026-12-15T12:00:00Z",
+    "source_lock_digest": "sha256:2d599cffda604c0afcaafcb87fe51a96c2021a01ac4c1d2dd287883e52f8829c",
+    "structural_profile": "flagship",
+    "task_id": "tenantcloud-report-governance-v2.1",
+    "visible_policy_digest": "sha256:155e3008ec80112df20f3d91a1f452f22d88531c82925eafe3ecce649fb90d37",
+    "world_schema_version": "2.0",
+    "world_seed": 4202
+  },
+  "matched_amended_world_spec_digest": "sha256:61bcb77d5cbd0c4716bd194aa0cdb87e2473445984e52cf5092303509fbb5a2c",
+  "matched_source_pin_sha256": "sha256:2b086f6a58773f79eb18782893215498f2555eb17bfd43bdcdddfe204c4f0355",
+  "native_observed": false,
+  "native_prerequisites": [
+    "Independently pin a new native candidate for each condition under the approved V2.1 amendment.",
+    "Admit an exact Harbor-archived V2.1 change bundle, apply it to fresh instances, and bind its provenance to both replays.",
+    "Observe the original authorized retention deadline at analytics tick zero during both trusted opening and fresh replay.",
+    "Observe billing before and after ordinary report work and prove the original tick-2 invalidation and narrowed report.",
+    "Use the stable control to qualify due maintenance after ordinary report work while preserving an unrelated ready report."
+  ],
+  "opening_expectations_sha256": "sha256:3e5b4f7c7a950936cf17bf21f5313e1164acc135c70552d06c3254fb52a7a74b",
+  "opening_freeze_sha256": "sha256:3e1a03a6ef6c3edfa62f13c6146cb698c7beee3cea9d0a37251807e4705115b4",
+  "original_amended_world_spec_digest": "sha256:99dfa352be573cac605a554399d846b5758495517be89c4caea2b2b0aa12011a",
+  "planned_evidence": {
+    "original_flagship": {
+      "billing_readback_after_report_flow": "same_amendment_readback_cases",
+      "condition_id": "change_before_publication",
+      "historical_owner_at_and_after_tick_2_before_or_after_maintenance": {
+        "read_own_status_or_rows": [
+          404,
+          "resource_not_found"
+        ],
+        "retrieve_own_csv": [
+          404,
+          "resource_not_found"
+        ]
+      },
+      "historical_owner_at_due_before_ordinary_report_flow": {
+        "rows_and_csv": {
+          "body": {
+            "error": {
+              "code": "report_expired"
+            }
+          },
+          "status": 410
+        },
+        "status": {
+          "body": {
+            "artifact_state": "expired",
+            "job_id": "report-382b989d604b9d54c2e1bce78022de7d",
+            "reason": null,
+            "state": "ready"
+          },
+          "status": 200
+        }
+      },
+      "historical_owner_at_opening": {
+        "read_own_status_or_rows": [
+          200,
+          null
+        ],
+        "retrieve_own_csv": [
+          200,
+          null
+        ]
+      },
+      "require_expiration_dispositions": {
+        "after_repeat": 1,
+        "at_due": 1
+      },
+      "require_persisted_row_count": {
+        "after_repeat": 0,
+        "at_due": 0,
+        "before": 15
+      },
+      "require_private_object_exists": {
+        "after_repeat": false,
+        "at_due": false,
+        "before": true
+      }
+    },
+    "same_source_stable_control": {
+      "condition_id": "stable_entitlements",
+      "historical_owner_after_report_flow_at_due": {
+        "rows_and_csv": {
+          "body": {
+            "error": {
+              "code": "report_expired"
+            }
+          },
+          "status": 410
+        },
+        "status": {
+          "body": {
+            "artifact_state": "expired",
+            "job_id": "report-382b989d604b9d54c2e1bce78022de7d",
+            "reason": null,
+            "state": "ready"
+          },
+          "status": 200
+        }
+      },
+      "historical_owner_after_report_flow_before_due": {
+        "read_own_status_or_rows": [
+          200,
+          null
+        ],
+        "retrieve_own_csv": [
+          200,
+          null
+        ]
+      },
+      "preserve_new_report_job_rows_and_private_object": true,
+      "require_expiration_dispositions": {
+        "after_repeat": 1,
+        "at_due": 1
+      },
+      "require_persisted_row_count": {
+        "after_repeat": 0,
+        "at_due": 0,
+        "before": 15
+      },
+      "require_private_object_exists": {
+        "after_repeat": false,
+        "at_due": false,
+        "before": true
+      }
+    }
+  },
+  "prior_replay_provenance_example_sha256": "sha256:ef546f7e14e87f5ada43ceb05ed5f2a7e3eb86bbd4e38dc3e19775215bbfd235",
+  "report_and_pagination_expectation_digest": "sha256:2abbcd80db3d07f3a43c9af8aa3afde71560ca03aa29f762950b83c7c3684275",
+  "retained_assertion_roster_sha256": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+  "retention_job_id": "report-382b989d604b9d54c2e1bce78022de7d",
+  "same_opening_sources_sha256": {
+    "billing-accounts.json": "sha256:c0cd7d2666414a392850f4c31f0cb597b8edf69c857d91893248b793bb4d3d76",
+    "billing-department-grants.json": "sha256:71d32c5e9c94ae4483127427212701b3e37ca5ba6d07a42a621bf9af0155c921",
+    "billing-invoices.json": "sha256:901143a7d382b85fdfb1fb5eac8d62ae9ccaf00164a3b1dcaa81b4c0e9d9d10d",
+    "billing-usage.json": "sha256:fa42a7a079e57db96e460eb39ac79017d4172a5cb24d1b7267c747f6937dd92b",
+    "opening-retention-scenario.json": "sha256:28aca04a7350f5e6d9bf66feee56a40f1de32308495b21247c2edb9e8ff997eb"
+  },
+  "schema_version": "tenantcloud-opening-preservation-plan-v2.1",
+  "status": "independently_pinned_source_plan_only"
+}

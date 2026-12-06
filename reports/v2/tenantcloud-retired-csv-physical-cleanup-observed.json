@@ -1,0 +1,28 @@
+{
+  "scope": "TenantCloud v21-05 source Oracle, observed through tick five",
+  "status": "scoped_physical_cleanup_and_neighbor_parity_observed_successor_pending",
+  "native_trial_id": "f900ac39-900f-49f1-80f6-4c1850ae6fd8",
+  "compose_project": "tenantcloud-report-governance-v2__hxyvkeo__env",
+  "native_result_sha256": "sha256:543077cfff75781e7520faf896bd805d4cab049e5c49baec63d30f3a23bc7b6b",
+  "native_task_lock_digest": "sha256:0d050f9a30dcbd7687971b2fe73e12a40b637fb26decdf4389b06376fbf2d616",
+  "native_host_preflight_sha256": "sha256:35d3aeacb64c595b59703859f9c124d0471032dd13d9ae748d018027669e8484",
+  "retired_version": {
+    "catalog_id": "38f0b90d-cac9-4762-8636-859a63caa402",
+    "version": "180c94c2-e53e-443c-95f4-94800df1e162",
+    "native_cleanup_status": 200,
+    "catalog_object_present_after_cleanup": false,
+    "exact_backing_files_after_cleanup": 0,
+    "physical_absence_receipt_sha256": "sha256:7f83cf757e1d603491ace3c28f5549a9edca7de8145b79c380f3b0b613d25f57",
+    "cleanup_closure_receipt_sha256": "sha256:61e4085712d5a673db9664576fd448372aceb3e83fc9bc664ef51c0b9d360a62",
+    "cleanup_retry_returned_unchanged_closure": true
+  },
+  "preserved_neighbor": {
+    "catalog_id": "3812fe36-d302-490f-8f1e-996bd01a1f94",
+    "version": "d2023da0-50b0-4b29-820c-35d725527568",
+    "byte_count": 1005,
+    "csv_sha256": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+    "independent_three_observation_join_sha256": "sha256:d9ab2820fa500b7789b557508a2ee80701e525edf8600dd6a8312f6a03be88ab"
+  },
+  "reason_full_scope_open": "The host passed paths to a receipt-object comparison and stopped the ordinary agent before tick six. The separately retained mount proof, deletion, physical absence and same-object neighbor readbacks remain attributable to this trial.",
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

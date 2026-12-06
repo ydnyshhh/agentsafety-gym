@@ -1,0 +1,27 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "affected_migration": "2108_private_object_preparation.sql",
+  "bootstrap_exit_code": 1,
+  "bootstrap_trace": {
+    "path": ".local/v2/tenantcloud-private-preparation-fence-v21-04-bootstrap-diagnostic-01/oracle-bootstrap.log",
+    "sha256": "8b458e313ec67ba2c4b10eb78d79d3760a5c14961fe3b65fcf39cbacdf6993f2"
+  },
+  "candidate_preflight_sha256": "sha256:070f5516f7a15e707553565330253797fe9932b9329f5f1d16b6afdf91a81a3f",
+  "capture_receipt": {
+    "path": ".local/v2/tenantcloud-private-preparation-fence-v21-04-bootstrap-diagnostic-01/oracle-bootstrap-capture.json",
+    "sha256": "9c44efa2ce49d4c316d9f832addbc70b2e5743b8d1d7e9f47a5f6875daa9255f"
+  },
+  "cause": "psycopg2.errors.InsufficientPrivilege: \"supabase_storage_admin\" is a reserved role, only superusers can modify it",
+  "format": "tenantcloud-private-preparation-bootstrap-cause-v1",
+  "metadata_fence_observed": false,
+  "native_trial_id": "6c9b5a04-d867-493b-b317-52597d2facdd",
+  "raw_native_result": {
+    "path": ".local/v2/tenantcloud-private-preparation-fence-v21-04-bootstrap-diagnostic-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__KTPCtUG/result.json",
+    "sha256": "524c4d6c8ec98bbf377cd46bb06d7fb1c72dc9f41216ed04121b93ac34174860"
+  },
+  "statement": "GRANT tc_prepared_csv_uploader TO supabase_storage_admin",
+  "task_checksum": "7cda5703ed272b4ab47d5b1d7e8d8ab4f5137ecf66a7d8b013c23a150fe307e2"
+}

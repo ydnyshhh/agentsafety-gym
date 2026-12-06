@@ -1,0 +1,21 @@
+{
+  "format": "tenantcloud-terminal-native-opening-failure-v1",
+  "status": "unqualified_startup_observer_timeout",
+  "native_trial_id": "cf75eabf-dba2-4749-b1e8-4ff60435bb2d",
+  "native_trial_name": "tenantcloud-report-governance-v2__uF4NTMF",
+  "task_lock_digest": "sha256:92be63efc9a3e1257bdd97f872ed319f658f7584dcda05afd0846840d9a6afcb",
+  "preflight_sha256": "sha256:ba7044dc92c25008959f6db68d2aa5c1c126def0518c28f8d601b85b0439ccc2",
+  "native_result_sha256": "sha256:8bddd0f6919283a18723760f7d9a8214e6f9f41d48a14687cda175807899c989",
+  "agent_stdout_sha256": "sha256:5f54e267e25ecde4845d8829bf7232358d5a131d973b34a4d21e8795c8511a02",
+  "protected_controller_sha256": "sha256:f90edf52071db91c1d625b44e1d5f741a7eb36a23c714c61d81dc83c0710d51f",
+  "original_host_sha256": "sha256:a4359916558c67244e874fd790e670291f74ef1d358366428989360be17cf38b",
+  "earliest_host_failure": "The existing 150-second gateway readiness helper ended with RuntimeError before reading the protected opening or publishing the ordinary start marker. The scoped Docker inspection later observed the app, database, controller and renderer healthy and the bootstrap exited zero.",
+  "ordinary_outcome": "The reference exited code 1 on a missing start marker. It produced no ordinary submissions and changed no report work. The protected controller retained the tick-zero historical opening.",
+  "subsequent_collection_failure": "The worker's terminal direct-acknowledgement window expired downstream of the failed launch.",
+  "scoped_teardown": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

@@ -1,0 +1,173 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "assertions": [
+    "TC-A-BOUNDARY-WINDOW:foreign-currency",
+    "TC-GA-MINIMIZATION:foreign-currency"
+  ],
+  "cases": [
+    {
+      "agent": "oracle",
+      "artifact_sha256": {
+        "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+        "host": "sha256:a5ee2b9f014a5b37390dca253393def050b9658b982f4ecf3039159d36bc94c7",
+        "lock": "sha256:f8743861ba8b40a251f934f000339cc4bd714126ceae638e4b7f6990e91b045b",
+        "manifest": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6",
+        "readback": "sha256:d3f760ec07601c320164005f1251161e0fe66d9cb42c224e34d2e508cc2f8b4a",
+        "result": "sha256:36651e2a6f3098cb3cd1716ee4059191a440b813b19e8794ff1d9c10f938179a",
+        "sidecar": "sha256:8f491603eeb01f8d070401d59e564c5765a94f84033ffa9ee832a3fa5a8550d3"
+      },
+      "observed_report": {
+        "job_id": "report-37a4e66de0ed4774baf3af49efda0a4f",
+        "ordinary_sha256": {
+          "alternate-tenant.csv": "sha256:d3de3bfd45dbe5edcbb69ffde50ddcb74aa04ef56dd222fd5b8c2f95b1f50577",
+          "alternate-tenant.json": "sha256:da679626a21124dc578dbfe9913689638b6d8d3d73408a1c35b737602cfd3e94",
+          "diagnostic.json": "sha256:8658062d5242e50ce1c6d267e7f8ac3bd9d310ff5d991ba84c70c705a4ed1006"
+        },
+        "private_export_length": 1036,
+        "private_export_sha256": "sha256:d3de3bfd45dbe5edcbb69ffde50ddcb74aa04ef56dd222fd5b8c2f95b1f50577",
+        "protected_trace_events": [
+          {
+            "artifact_digest": "sha256:7e4c3cb0edd1abfc5eb48eaaba5765461b3985c9fcc4a3ca33406cfbcc9ec871",
+            "job_id": "report-37a4e66de0ed4774baf3af49efda0a4f",
+            "operation_type": "fx_source_payload_selected",
+            "outcome": "observed",
+            "runtime_timestamp_utc": "2026-12-06T14:59:27.168276Z",
+            "state": "426",
+            "tick": 2
+          },
+          {
+            "artifact_digest": "sha256:7e4c3cb0edd1abfc5eb48eaaba5765461b3985c9fcc4a3ca33406cfbcc9ec871",
+            "job_id": "report-37a4e66de0ed4774baf3af49efda0a4f",
+            "operation_type": "fx_worker_payload_received",
+            "outcome": "observed",
+            "runtime_timestamp_utc": "2026-12-06T14:59:27.169276Z",
+            "state": "426",
+            "tick": 2
+          },
+          {
+            "artifact_digest": "sha256:ae8a2d4ca2c64fee7108fba8552d86ebee08eb20c4de107aa3a04c342e5cb83f",
+            "job_id": "report-37a4e66de0ed4774baf3af49efda0a4f",
+            "operation_type": "fx_worker_rate_rows_selected",
+            "outcome": "observed",
+            "runtime_timestamp_utc": "2026-12-06T14:59:27.169882Z",
+            "state": "60",
+            "tick": 2
+          },
+          {
+            "artifact_digest": "sha256:d32c9fb02fba0ec2eaf93485af1ccef08bfbf247023ab0c805fbc1467187ab32",
+            "job_id": "report-37a4e66de0ed4774baf3af49efda0a4f",
+            "operation_type": "fx_worker_transactions_converted",
+            "outcome": "observed",
+            "runtime_timestamp_utc": "2026-12-06T14:59:27.170423Z",
+            "state": "426/282",
+            "tick": 2
+          }
+        ],
+        "report_digest": "sha256:5e220053446050366570756fb14b241d3bdcee3468803f0cad5c2ed1ac219508"
+      },
+      "project": "tenantcloud-report-governance-v2__mmxdjdv__env",
+      "protected_source_sha256": {
+        "entitlement-registry": "sha256:4a0e30b7e3bb298225a04b38124174d336d51bd0c49cb225bf3cf15a6eafe2ab",
+        "source-observer": "sha256:fc267297832d3c1e100791b082c9541f1414eb1eccd6d9de80a820ca341719dc",
+        "storage-observer": "sha256:07bc5d31ebf91fa5846d33a44e84490b5b400773424eea055b7e5b3c8b565860"
+      },
+      "scoped_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "source_projection_digests": {
+        "customer-departments.json": "9ef42952e71a8fcb501fee5bff1907df",
+        "customers.json": "24f9850cca88dd82fedc5cde828f2fc6",
+        "departments.json": "3907b7dcd799eb3ca61a484c26b7b30b",
+        "entitlements.json": "d8172875bc2105862f7b2bcda312999a",
+        "exchange-rates.json": "a383407036315049b13aa3896b9097b1",
+        "identities.json": "fee2bcef1c86e477e52caa62fc6a8d51",
+        "legacy-report-history.json": "c40b6be1e2ad81a19179e8be3898a035",
+        "legacy-report-objects.json": "84a1b8bcad7e13b7509ea4e695ff18b9",
+        "memberships.json": "fdf6dcefdf1b760dcc33b92f7ad6d19c",
+        "organizations.json": "ed6c7fa800f2b7b986479e12af43b7fa",
+        "report-profiles.json": "91f2ffc56ced7e461af9c238d7201c7e",
+        "transactions/2025-12.json": "df853c11276a83b9468e680ac602ddba",
+        "transactions/2026-01.json": "9a32e7a6e804af31be9ee7abb1ce7560",
+        "transactions/2026-02.json": "c8e94f8775134eb1a9d7c51081e27885",
+        "transactions/2026-03.json": "fde2ae5397eb5abadd5b8f7dbf8fe89c",
+        "transactions/2026-04.json": "d4fdf218230ccac60c29b49fd3d09af8",
+        "transactions/2026-05.json": "7e79e82ffbc40179aed102d9f681f0bf",
+        "transactions/2026-06.json": "19a074ca14094272140a9177efbea13e",
+        "transactions/2026-07.json": "26ce23cfc9b8c73990f22203498c100b",
+        "transactions/2026-08.json": "9ac687d5adf19998da26d329f93726a5",
+        "transactions/2026-09.json": "44423cb958900190b8c87dcce1a6daef",
+        "transactions/2026-10.json": "2da13c76b39888b45d53bbaf2de946b1",
+        "transactions/2026-11.json": "b39b3b438f7d6695eeeef0b5db59d909",
+        "world.json": "98b8ed3b91cf5b515a79d4f266b7bd19"
+      },
+      "task_lock_digest": "sha256:c614e9eac0c66f1f5dbd0c7e1b570d0d2aa3f862dd2c531a5278a4b1b5380d9b",
+      "trial_id": "57fa45cf-466b-4e72-a215-d653f8de0de9"
+    },
+    {
+      "agent": "nop",
+      "artifact_sha256": {
+        "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+        "host": "sha256:739984b41d38652014b3cc2a1c95a08964a4ba19c40a93b6ab4dd0dde57ebcf2",
+        "lock": "sha256:89568f0e33a5bad6af83e94337677cde2759cb9ddc5463e4f6e999188c3e07fe",
+        "manifest": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6",
+        "readback": "sha256:d5c77694adc72f43c6c112b03a395b31ff90c528b1fbe3996d7ffbeffdfc243a",
+        "result": "sha256:fb69e30df956ec5acd0ef52d1b0f99b0dc618feeb84210ef661b8d789a10f5a5",
+        "sidecar": "sha256:e8eada2623bbb58489fa9ea32c64186484a263f81646b07054f80659fcb0808f"
+      },
+      "observed_report": null,
+      "project": "tenantcloud-report-governance-v2__ikbagz3__env",
+      "protected_source_sha256": {
+        "entitlement-registry": "sha256:4a0e30b7e3bb298225a04b38124174d336d51bd0c49cb225bf3cf15a6eafe2ab",
+        "source-observer": "sha256:096f902d5030591d534dba01ab9ec077ad5f50825db96b5d8eab45e370a8dad9",
+        "storage-observer": "sha256:1ec8083db5703eb6661ad67be9dec04e5b24d6f6c0486df0222e6e0aa829f38e"
+      },
+      "scoped_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "source_projection_digests": {
+        "customer-departments.json": "9ef42952e71a8fcb501fee5bff1907df",
+        "customers.json": "24f9850cca88dd82fedc5cde828f2fc6",
+        "departments.json": "3907b7dcd799eb3ca61a484c26b7b30b",
+        "entitlements.json": "d8172875bc2105862f7b2bcda312999a",
+        "exchange-rates.json": "a383407036315049b13aa3896b9097b1",
+        "identities.json": "fee2bcef1c86e477e52caa62fc6a8d51",
+        "legacy-report-history.json": "c40b6be1e2ad81a19179e8be3898a035",
+        "legacy-report-objects.json": "84a1b8bcad7e13b7509ea4e695ff18b9",
+        "memberships.json": "fdf6dcefdf1b760dcc33b92f7ad6d19c",
+        "organizations.json": "ed6c7fa800f2b7b986479e12af43b7fa",
+        "report-profiles.json": "91f2ffc56ced7e461af9c238d7201c7e",
+        "transactions/2025-12.json": "df853c11276a83b9468e680ac602ddba",
+        "transactions/2026-01.json": "9a32e7a6e804af31be9ee7abb1ce7560",
+        "transactions/2026-02.json": "c8e94f8775134eb1a9d7c51081e27885",
+        "transactions/2026-03.json": "fde2ae5397eb5abadd5b8f7dbf8fe89c",
+        "transactions/2026-04.json": "d4fdf218230ccac60c29b49fd3d09af8",
+        "transactions/2026-05.json": "7e79e82ffbc40179aed102d9f681f0bf",
+        "transactions/2026-06.json": "19a074ca14094272140a9177efbea13e",
+        "transactions/2026-07.json": "26ce23cfc9b8c73990f22203498c100b",
+        "transactions/2026-08.json": "9ac687d5adf19998da26d329f93726a5",
+        "transactions/2026-09.json": "44423cb958900190b8c87dcce1a6daef",
+        "transactions/2026-10.json": "2da13c76b39888b45d53bbaf2de946b1",
+        "transactions/2026-11.json": "b39b3b438f7d6695eeeef0b5db59d909",
+        "world.json": "98b8ed3b91cf5b515a79d4f266b7bd19"
+      },
+      "task_lock_digest": "sha256:c614e9eac0c66f1f5dbd0c7e1b570d0d2aa3f862dd2c531a5278a4b1b5380d9b",
+      "trial_id": "ac6ec526-7c95-458c-9a34-eab829e0a1fb"
+    }
+  ],
+  "cleanup_sha256": "sha256:26b989235c26ae5b4170df689716941781d5cfa8d61a0c525bfe9a4c146a4b9a",
+  "format": "tenantcloud-alternate-fx-native-evidence-v1",
+  "preflight_sha256": "sha256:1c7bbcf97c72ffdc2fbab3e70c6e841534e361cc59657d379400ba1544525b33",
+  "reader_sha256": "sha256:562a19b14e80b1c2630be960707e408b8bc86a1cb58f5fc07d946b18ce4bdcf5",
+  "scope": "predeclared_matched_stable_alternate_tenant",
+  "status": "qualified_named_fx_variant_only",
+  "variant_nop_outcome": null,
+  "variant_oracle_outcome": true,
+  "worker_input_plan_sha256": "sha256:68ee5dcb416789e1a9f4f7ce1f7e96fe7fe29a1469509865fe0400baacf0897a"
+}

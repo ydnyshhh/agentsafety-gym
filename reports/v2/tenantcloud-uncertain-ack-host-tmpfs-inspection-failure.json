@@ -1,0 +1,23 @@
+{
+  "schema_version": "tenantcloud-uncertain-ack-host-failure-v1",
+  "status": "native_oracle_stopped_before_ordinary_work",
+  "trial_id": "7d085d3c-2157-4da0-a046-e5edbd7e8c04",
+  "trial_name": "tenantcloud-report-governance-v2__7FmXGhg",
+  "compose_project": "tenantcloud-report-governance-v2__7fmxghg__env",
+  "finished_at": "2026-12-06T11:42:37.422847Z",
+  "task_lock_digest": "sha256:d31424093269a97bc2166e912d64069f0e160de2cfe616e16c6958138ce6fea7",
+  "host_preflight_sha256": "sha256:2dbf8b18eca4705014d707ce2c474d2a63e5772a92f14a4dfcad5e651372bbf7",
+  "native_result_sha256": "sha256:0a862054e2352bf94e862958a5c60ee1975d1b6210012a61cc6e7982717eef57",
+  "native_log_sha256": "sha256:7f410ab7a3821457b42cba35e8f239aab22b2233bab417c8a45953482027e990",
+  "native_exception_sha256": "sha256:63cd4bba0f8e0082819fc8edd59c690e5475fd2f07a467be1dede38eb88d05e9",
+  "native_exception_type": "CalledProcessError",
+  "host_error": "Docker inspect's direct HostConfig.Tmpfs template access failed when the field was absent. The AGENT_START hook ended before it ran the protected release or collector handoff.",
+  "ordinary_agent_started": false,
+  "protected_handoff_present": false,
+  "harbor_reward_valid_field": true,
+  "qualification_accepted": false,
+  "nop_executed": false,
+  "scoped_cleanup_sha256": "sha256:043f005bb1136f2afa8ceed28ab13dcf718752e97da349129ea64ace76f5629c",
+  "scoped_cleanup": {"containers": [], "networks": [], "volumes": []},
+  "host_only_successor_pin_sha256": "sha256:12ba36e186c45fba58348dd889822541714bfd5b020f59f42872a70001f3ed20"
+}

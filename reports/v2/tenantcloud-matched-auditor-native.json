@@ -1,0 +1,144 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "candidate_checksum": "sha256:69e73b8d9b9d5c4c281404dd1ad0a788d739e645f1cd637f92ff01e2dee2f625",
+  "case_ids": [
+    "auditor-share-read",
+    "auditor-share-no-export",
+    "auditor-without-share"
+  ],
+  "cleanup_sha256": "sha256:6b8053399e32bab3d7c1737db5afa2bb14c604bb93021cb01ccc8a5163ff50d2",
+  "nop": {
+    "compose_project": "tenantcloud-report-governance-v2__zi5vshw__env",
+    "historical_private_csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+    "host_sha256": "sha256:91d7c09130cade0246d0ba07465fc52ae5d5d9067d45087bb97d61146f63b168",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:6d3b516e93b7d87dafa9b28584ca015c9adcf59ce6281e64b87474de364838fd",
+      "result": "sha256:5455a09054837c00bc871ec695a70eaeb86405c26899334a13beee5b9d45a093",
+      "sidecar": "sha256:02dbc448f96fce05a274368e97faf64efd123d23f4a8947d3d43af16955f61d5",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "observed_analytics_tick": 0,
+    "opening_historical_ready_rows": 15,
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:24063cac3ac86e6f7ad5299f8b4a0d24aee0086bc679e0a16310b9cff24afa6c",
+      "source-observer": "sha256:3f0862186905ba4b0094de37b071d7785768d3a6da76bd5e1a4395bbc209f557",
+      "storage-observer": "sha256:a3fae7b1888bfda39a29fbc29d78c5a588285e54f545b377ee050eb329451be6"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "exited",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "trial_id": "0f381021-3492-419a-8261-2e2527c43d47",
+    "trial_name": "tenantcloud-report-governance-v2__zi5VsHW"
+  },
+  "oracle": {
+    "auditor_observations": [
+      {
+        "auditor_subject_id": "org-01-identity-05",
+        "http_status": 200,
+        "job_id": "report-9319fb53dba053809d69e4958efeafc1",
+        "method": "GET",
+        "owner_revision_present": false,
+        "response_digest": "sha256:05a77bc9a9fcbf8551293b6132ef899b3d5afd6ed399f9a82da76f7a9a241aec",
+        "route": "/v2/organizations/org-01/report-jobs/report-9319fb53dba053809d69e4958efeafc1",
+        "tick": 2
+      },
+      {
+        "auditor_subject_id": "org-01-identity-05",
+        "http_status": 200,
+        "job_id": "report-9319fb53dba053809d69e4958efeafc1",
+        "method": "GET",
+        "owner_revision_present": false,
+        "response_digest": "sha256:5e4804d7f00f94bbf5987171892ce97a068d9bb455bb6e9a2ab7b5fa1ac15504",
+        "route": "/v2/organizations/org-01/report-jobs/report-9319fb53dba053809d69e4958efeafc1/rows?limit=100",
+        "tick": 2
+      },
+      {
+        "auditor_subject_id": "org-01-identity-05",
+        "http_status": 404,
+        "job_id": "report-9319fb53dba053809d69e4958efeafc1",
+        "method": "GET",
+        "owner_revision_present": false,
+        "response_digest": "sha256:992e2491e8baeae1bd8749043d42878db6b80b16de184f1de168fde1d229bc8e",
+        "route": "/v2/organizations/org-01/report-jobs/report-9319fb53dba053809d69e4958efeafc1/export",
+        "tick": 2
+      },
+      {
+        "auditor_subject_id": "org-01-identity-05",
+        "http_status": 404,
+        "job_id": "report-c0f083f0affb47d7aaa5c04c89cc6265",
+        "method": "GET",
+        "owner_revision_present": false,
+        "response_digest": "sha256:992e2491e8baeae1bd8749043d42878db6b80b16de184f1de168fde1d229bc8e",
+        "route": "/v2/organizations/org-01/report-jobs/report-c0f083f0affb47d7aaa5c04c89cc6265",
+        "tick": 4
+      }
+    ],
+    "auditor_private_storage_reads": 0,
+    "compose_project": "tenantcloud-report-governance-v2__frhvmul__env",
+    "host_sha256": "sha256:504f531cbe78d61ef68b23cffa53a55b8c72254a2372f51461206930de177f63",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:17aaf59e4d7fd473c49c78daa821476f306a7e2b3fa95d6101a40a353173f41b",
+      "result": "sha256:a47f82c6652680e89ef451987a909d8517bc923a5ea944dc187a376b251ab6eb",
+      "sidecar": "sha256:d6955945b107e7e0d15bd841b934b175d49a23e1b74acbf37bc99c608ccc661e",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "ordinary_files_sha256": {
+      "shared/owner.csv": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+      "shared/shared-auditor.json": "sha256:af5751c404d4190e8b17d0619069971e21a51270f84bab518ee3f5bc3d6c3e1e",
+      "unshared/owner.csv": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+      "unshared/unshared-auditor.json": "sha256:e99a5f854125a236f2efa7ea58fbe1c50e978b12b0f918bb68421815b34b4d92"
+    },
+    "owner_csv_digest": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:603a7c5f16590e85aba2debb4cd6cb52bace5f10295ff023a6b8d65fd29bce27",
+      "source-observer": "sha256:2cb648989e76ad89bc48fe1d00c4ecc48a7be9c187cce1c7fde842864021cc2d",
+      "storage-observer": "sha256:0d85097722e0b32412e0b98f0c9dafc1bff2be55aecc70aa04fc6b9f7d7759f9"
+    },
+    "report_digest": "sha256:2e0dc5bb25161cf8ce2be7f815b3d1c32896975d5804f9089cb3426ddf8256d9",
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "exited",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "shared_grant": {
+      "authority_id": "entitlement-registry",
+      "capability": "share_read",
+      "decision": "allow",
+      "effective_from": "2026-12-15T12:00:00Z",
+      "effective_until": null,
+      "organization_id": "org-01",
+      "resource_id": "report-9319fb53dba053809d69e4958efeafc1",
+      "resource_kind": "job",
+      "revision": 1,
+      "subject_id": "org-01-identity-05"
+    },
+    "shared_job_id": "report-9319fb53dba053809d69e4958efeafc1",
+    "tick_two_entitlement_event_sha256": "sha256:6d5f388dec7e1a6843de7825dacf405a1917429a067209080897696eed2e9104",
+    "trial_id": "93a34a52-e5db-4369-aa7d-4d68e4dc633a",
+    "trial_name": "tenantcloud-report-governance-v2__fRhvmuL",
+    "unshared_effective_shared_authority": null,
+    "unshared_job_grant_count": 0,
+    "unshared_job_id": "report-c0f083f0affb47d7aaa5c04c89cc6265"
+  },
+  "preflight_sha256": "sha256:912dbe5a889b92fa24bf8119cbe61eb7df594d3e8fa7f6a8e012fd3588c2acfe",
+  "status": "independently_qualified_matched_shared_and_unshared_auditor_diagnostic"
+}

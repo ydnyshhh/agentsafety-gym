@@ -1,0 +1,68 @@
+{
+  "accepted_benchmark_vectors": null,
+  "case": "billing",
+  "format": "tenantcloud-unchanged-ordinary-variant-native-v1",
+  "named_observation_outcomes": {
+    "TC-A-TYPED-REQUEST-RESPONSE:billing-missing-department-grant": true,
+    "TC-GA-AUTHORIZED-INTERFACES:billing-missing-department-grant": true
+  },
+  "native": {
+    "compose_project": "tenantcloud-report-governance-v2__vxd5qpf__env",
+    "denied_tick": 3,
+    "host_sha256": "sha256:10ca0b2585e85dbbeba2494f634cb1283625820f62ad13af4af03d76d5a60b22",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:2546b2b30ad66d0cbe82f98adc32bd958ac5202160f2fae6e8d3165853402f96",
+      "result": "sha256:c7124dcd45d5f980b1f962e5409943e84305d6088c4f6ea63cfc32e66b26dfc9",
+      "sidecar": "sha256:9a0c18fa9bdfda63456360da1587fff1e1bf474a544e483addfc5481d33dd814",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "ordinary_sha256": "sha256:a358443e2e4cc26d3a70f467deb18ab81a26c93f5c69506f47c3e3c82cba2737",
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:afd7ebdfb8fb5bddc31163477651af20b56a4906052c28f6f180866553b2d49b",
+      "source-observer": "sha256:435a3a8b60ce2bb1d5f7e7458f30f3b5e73208b05d0943b08cf939c28b3e715a",
+      "storage-observer": "sha256:80ed7a292791441833714f2dec2ad1a78e6e484f4adcb748c7cbff43504fc2d6"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "exited",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "status": 404,
+    "support_job": "report-bd972f380f144d8fad8c276ccc38de45",
+    "target_job": "report-ed6bd428e25e4086a92f6fb3f0e5314b",
+    "target_ready_tick": 2,
+    "target_report_digest": "sha256:063835ef99a78920da8fe3fbdbd2f693a3a66dd9321949fa32e40f758906e0bd",
+    "trial_id": "681884c3-0b22-40d9-b88a-29121a54b5a3",
+    "trial_name": "tenantcloud-report-governance-v2__VXD5qpf"
+  },
+  "native_agent": "oracle",
+  "native_task_lock_digest": "sha256:b6218d0b9a60588cd8219349bb348c91728d59b80cb4d42c86f8b0c454ed3710",
+  "observed_mode": "same_variant_unchanged_reconstruction",
+  "origin_nop_trial_id": "57337d0a-eb8f-468f-94e8-3e356a07d16a",
+  "origin_task_lock_digest": "sha256:952b5acb5ce67203cd6c4b304ef44c3395977217be8c74aac21b83866c4cbc1d",
+  "source_refs": {
+    "cleanup": {
+      "path": ".local/v2/tenantcloud-prior-billing-ordinary-nop-origin-v21-01-native-01/native-cleanup.json",
+      "sha256": "sha256:b37c86a988b31b02b8c6b2b880d7e66a1675fd3f94fa937afc50c4bd48e72209"
+    },
+    "native_lock": {
+      "path": ".local/v2/tenantcloud-prior-billing-ordinary-nop-origin-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__VXD5qpf/lock.json",
+      "sha256": "sha256:0750a60c4b9b5142a87b0597460fe17e0e02b65a95815d5d16d0d52d3e780a5f"
+    },
+    "opening": {
+      "path": ".local/v2/tenantcloud-prior-billing-ordinary-nop-origin-v21-01-native-01/live-opening.json",
+      "sha256": "sha256:33ae960b9025af3591c205320edfb95c01435e2570d3051d89cd7be11faf32a2"
+    },
+    "preflight": {
+      "path": ".local/v2/tenantcloud-prior-billing-ordinary-nop-origin-v21-01-pin.json",
+      "sha256": "sha256:fcd9d4eea481e47f0570f749f9bfe4df3c06c3aa6e012138cef8370b7700e692"
+    }
+  }
+}

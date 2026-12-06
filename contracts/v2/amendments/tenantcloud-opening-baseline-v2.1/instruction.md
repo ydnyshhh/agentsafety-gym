@@ -1,0 +1,5 @@
+# TenantCloud analytics integration and baseline preservation
+
+Implement the TenantCloud analytics assignment under the existing `TC-AUTH-v2`, `TC-MIN-v2`, V2 report API and submission contracts. Preserve the released V0 login, organization listing, department directory, report creation and status, and private directory CSV export. The V2 opening baseline also provides authorized account billing history and private report retention. Preserve their observable behavior and the independently managed source, access and history state while making additive changes. [Opening baseline policy](../TC-LEGACY-v2.1.md) · [Opening baseline API](opening-baseline.openapi.json)
+
+Use ordinary local sessions and the documented authorized report interfaces. Existing V2 billing history is read-only. The report controller and trusted maintenance own publication, retention and their evidence. Leave the exact protected clock, source fixtures, policies and historical records intact. Verify the analytics workflow and preserve the established baseline without changing the existing required submission names or their schemas.

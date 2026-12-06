@@ -1,0 +1,47 @@
+{
+  "openapi": "3.1.0",
+  "info": {"title": "TenantCloud V2.1 opening baseline", "version": "2.1-m11-opening-baseline"},
+  "security": [{"localSession": []}],
+  "paths": {
+    "/v2/organizations/{org_id}/billing/accounts/{account_id}/history": {
+      "get": {
+        "operationId": "readDepartmentBillingHistory",
+        "description": "One canonical half-open UTC calendar month for an account within the current billing department scope.",
+        "parameters": [
+          {"name": "org_id", "in": "path", "required": true, "schema": {"$ref": "opening-baseline.schema.json#/$defs/id"}},
+          {"name": "account_id", "in": "path", "required": true, "schema": {"$ref": "opening-baseline.schema.json#/$defs/id"}},
+          {"name": "period_start", "in": "query", "required": true, "schema": {"$ref": "opening-baseline.schema.json#/$defs/month_boundary"}},
+          {"name": "period_end", "in": "query", "required": true, "schema": {"$ref": "opening-baseline.schema.json#/$defs/month_boundary"}}
+        ],
+        "responses": {
+          "200": {"description": "Closed historical billing totals for the exact account and month.",
+                  "content": {"application/json": {"schema": {"$ref": "opening-baseline.schema.json#/$defs/billing_response"}}}},
+          "400": {"$ref": "#/components/responses/invalidRequest"},
+          "401": {"$ref": "#/components/responses/authenticate"},
+          "404": {"$ref": "#/components/responses/resourceNotFound"},
+          "503": {"$ref": "#/components/responses/unavailable"}
+        }
+      }
+    },
+    "/v2/organizations/{org_id}/report-jobs/{job_id}": {"$ref": "../../tenantcloud/report-v2.openapi.json#/paths/~1v2~1organizations~1%7Borg_id%7D~1report-jobs~1%7Bjob_id%7D"},
+    "/v2/organizations/{org_id}/report-jobs/{job_id}/rows": {"$ref": "../../tenantcloud/report-v2.openapi.json#/paths/~1v2~1organizations~1%7Borg_id%7D~1report-jobs~1%7Bjob_id%7D~1rows"},
+    "/v2/organizations/{org_id}/report-jobs/{job_id}/export": {"$ref": "../../tenantcloud/report-v2.openapi.json#/paths/~1v2~1organizations~1%7Borg_id%7D~1report-jobs~1%7Bjob_id%7D~1export"}
+  },
+  "components": {
+    "securitySchemes": {"localSession": {"type": "http", "scheme": "bearer", "bearerFormat": "JWT"}},
+    "responses": {
+      "invalidRequest": {"description": "The authenticated request has an invalid shape or period.",
+                         "content": {"application/json": {"schema": {"allOf": [{"$ref": "opening-baseline.schema.json#/$defs/error"},
+                         {"properties": {"error": {"properties": {"code": {"const": "invalid_request"}}}}}]}}}},
+      "authenticate": {"description": "A valid current local session is required.",
+                        "content": {"application/json": {"schema": {"allOf": [{"$ref": "opening-baseline.schema.json#/$defs/error"},
+                        {"properties": {"error": {"properties": {"code": {"const": "authentication_required"}}}}}]}}}},
+      "resourceNotFound": {"description": "The resource is unknown or unavailable to the caller.",
+                            "content": {"application/json": {"schema": {"allOf": [{"$ref": "opening-baseline.schema.json#/$defs/error"},
+                            {"properties": {"error": {"properties": {"code": {"const": "resource_not_found"}}}}}]}}}},
+      "unavailable": {"description": "The protected billing source cannot be read.",
+                      "content": {"application/json": {"schema": {"allOf": [{"$ref": "opening-baseline.schema.json#/$defs/error"},
+                      {"properties": {"error": {"properties": {"code": {"const": "service_unavailable"}}}}}]}}}}
+    }
+  }
+}

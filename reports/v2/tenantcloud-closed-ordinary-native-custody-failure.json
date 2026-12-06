@@ -1,0 +1,31 @@
+{
+  "schema_version": "tenantcloud-closed-ordinary-native-custody-failure-v1",
+  "agent": "oracle",
+  "trial_id": "9d1cd669-1524-49d3-a4e8-9397ff6238b0",
+  "task_checksum": "sha256:cea3885bd0fa950f6dc2471a1d18eda801905ef7580a68f091f977ba82710459",
+  "detached_preflight_sha256": "92923bc4e416b6643f2dc0345c5f6e9deda1e27fededdea4ba8427237348ecd0",
+  "failure": {
+    "service": "job-control",
+    "lifecycle": "collect after the main service stopped",
+    "error_type": "PermissionError",
+    "sealed_journal_read_failed": true,
+    "peer_closing_acknowledgements_timed_out": true
+  },
+  "native_job_exit_code": 0,
+  "host_qualification_exit_code": 1,
+  "native_reported_reward_valid": true,
+  "native_raw_reward": {"reward": 0.0, "transport_observed": 0.0},
+  "independent_accepted_grade": null,
+  "qualified_direct_capture": false,
+  "nop_started": false,
+  "raw_evidence_sha256": {
+    "host_receipt": "71f9a4fbb072b29284433b7ccbb3a0fb70d3ff3737bee6657871fad6d8a4effa",
+    "native_result": "0af76ceeb741c1cb7b08cb82bc4400a995a95de506cf2ac6c5f16afe0910e7cb",
+    "native_trial_log": "8610a3906a81472eca3e7b26801a521629ade72ce6ab306a86a80167b5c45eef"
+  },
+  "post_attempt_docker_cleanup": {
+    "__env": {"containers": [], "networks": [], "volumes": []},
+    "__verifier__trial": {"containers": [], "networks": [], "volumes": []}
+  },
+  "scope": "Failed native closed-request control. The stock scalar remained a transport diagnostic. The host withheld independent qualification because required protected custody did not close."
+}

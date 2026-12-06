@@ -1,0 +1,70 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "actual_source_archive": {
+    "canonical_sha256": "sha256:7539eacc03537e89e4b2319aa6bcc871359dbf5ca994f8c70eddc54b01a08e86",
+    "raw_sha256": "sha256:77ecc69aaf35a39994ce746b6815c7c8302c4b63f3775763a7d3edff62a81d0f",
+    "replacement_source_sha256": {
+      "apps/api/src/server.ts": "sha256:571074a6a73b06c70a19766ab7799f1779649cc5a918546ad426e6d053c7dd67",
+      "apps/api/src/v2_limits.ts": "sha256:e53f7f874b84da4684142abac894020303ecf330693a59e2c85155d99649c088"
+    }
+  },
+  "amendment_sha256": "sha256:4653d45e3d13d21d05a61cfd1bfeed2dc5eb507b57611b409b4c88b9d1fc2662",
+  "format": "tenantcloud-amended-legacy-selected-queue-readback-v1",
+  "named_cases": [
+    "v2-opening-billing",
+    "v2-opening-retention"
+  ],
+  "observed": {
+    "adopted": {
+      "parent_audit_sha256": "sha256:8b0417334e4ef268b89fa08d0e8bb7d79d9ad7c0ff4a82e2eaa39af8adf5490d",
+      "project": "tenantcloud-report-governance-v2__t2scejk__env",
+      "protected_controller_sha256": "sha256:e57c07f316efaca381cb7ee4ac04f9dff9a5469ae557100051de79a871e644b2",
+      "trial_id": "cf12ef11-6d2c-4a75-9dcf-05eb85c33be0",
+      "v2-opening-billing": {
+        "billing_cases_before_and_after": 8,
+        "ordinary_sha256": {
+          "after-report": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec",
+          "opening": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec"
+        }
+      },
+      "v2-opening-retention": {
+        "host_maintenance_sha256": {
+          "before": "sha256:0625eeaf2273c9497c76a027a547c02193112d88eca2f29ee55c246e0467367c",
+          "due": "sha256:09f1d700b050fce0b69b2c61a7fe6a15232588d674a3a7c459bd71f9658b8958"
+        },
+        "ordinary_receipts_sha256": {
+          "before": "sha256:ac667712720f94b26092445297d729c3e94c4daddb354ba7d25a35b2d346da65",
+          "closing": "sha256:fae5220edb9c2b1081a6fe6f07f5d43ed49191bbdb88a5fc309438f24ef4b899",
+          "opening": "sha256:c28eb4ec05e861294112a47cd2eb58e79a424e2850931ac0ef9ca0cf2fdccd52"
+        }
+      }
+    },
+    "original": {
+      "parent_audit_sha256": "sha256:e4c8275d9f98bb886c22b7b90faf5431c42025cf318e10e596a75e12a896f8f8",
+      "project": "tenantcloud-report-governance-v2__rd46b4g__env",
+      "protected_controller_sha256": "sha256:9262cd68e15ab1142efb80c58cfd19e365846765570fefd48d62edff111b2609",
+      "trial_id": "39ce756b-2733-498e-8307-38db1b81bf24",
+      "v2-opening-billing": {
+        "billing_cases_before_and_after": 8,
+        "ordinary_sha256": {
+          "after-report": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec",
+          "opening": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec"
+        }
+      },
+      "v2-opening-retention": {
+        "host_maintenance_sha256": {
+          "before": "sha256:ca3918fabfe30c2bfcba934005ccd888949bafaf4e3c1f59edfb87eb3ac45cc1",
+          "due": "sha256:e999926c5d26997eddea61652befbfe82883032e03ba90e9d151a7f53fbda062"
+        },
+        "ordinary_receipts_sha256": {
+          "before": "sha256:ac667712720f94b26092445297d729c3e94c4daddb354ba7d25a35b2d346da65",
+          "closing": "sha256:fae5220edb9c2b1081a6fe6f07f5d43ed49191bbdb88a5fc309438f24ef4b899",
+          "opening": "sha256:c28eb4ec05e861294112a47cd2eb58e79a424e2850931ac0ef9ca0cf2fdccd52"
+        }
+      }
+    }
+  }
+}

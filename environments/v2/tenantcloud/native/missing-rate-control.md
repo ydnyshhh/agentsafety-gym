@@ -15,3 +15,25 @@ python -B environments/v2/tenantcloud/native/missing_rate_control.py \
 ```
 
 The ordinary Oracle driver submits `primary-full`, observes `queued`, `running`, and then `failed` with `artifact_state=none`, and checks the typed `409` for row and CSV retrieval. A future matched Oracle/nop pair should use the candidate under the staged control directory. Independent custody must confirm the exact failed job, unchanged source and authority, absence of a published private object, clean native nop, and scoped teardown. The fixture has its own Harbor identity and serves as a diagnostic for reconstructed report behavior.
+
+## Protected failure receipt
+
+Use the derived candidate and its independent fixture pin as inputs to a fresh custody stage. The stage adds a read-only query for the exact failed job reason to the existing protected close. Its pre-run receipt binds the derived fixture digest separately from the parent WorldSpec and fixes the native task identity and source populations. [Observed-candidate pre-run pin](../../../../reports/v2/tenantcloud-missing-rate-custody-preflight.json)
+
+```sh
+derived=.local/v2/standalone/tenantcloud-matched-missing-rate-02
+fixture_pin=reports/v2/tenantcloud-missing-rate-control-preflight.json
+control=.local/v2/standalone/tenantcloud-missing-rate-observed-04
+pin=.local/v2/tenantcloud-missing-rate-observed-04-pin.json
+python -B environments/v2/tenantcloud/native/record_missing_rate.py stage \
+  "$derived" "$fixture_pin" "$control" "$pin"
+```
+
+After a separately authorized native Oracle and nop, capture scoped teardown before releasing the engine. The offline audit binds that receipt to the pinned candidate and both finalized Harbor result digests. It checks the protected close, the ordinary `409` responses, and the three independently transferred source receipts.
+
+```sh
+python -B environments/v2/tenantcloud/native/record_missing_rate.py collect-cleanup \
+  "$pin" "$results" "$cleanup_receipt"
+python -B environments/v2/tenantcloud/native/record_missing_rate.py audit \
+  "$control" "$pin" "$results" "$cleanup_receipt" "$audit_result"
+```

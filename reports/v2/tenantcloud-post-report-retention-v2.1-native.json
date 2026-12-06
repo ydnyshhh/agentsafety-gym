@@ -1,0 +1,1155 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "cases": [
+    {
+      "agent": "oracle",
+      "historical_readback": {
+        "host_maintenance_sha256": {
+          "before": "sha256:6ea8f347b0b20cf986e28f20afd55e5963bdb01db3763d7495ee5d2f1bed8fc3",
+          "due": "sha256:60869b1418fb916c5ec2d43f79473785daaa7b4940665e83c83c8a04bf4037d4"
+        },
+        "ordinary_receipts_sha256": {
+          "before": "sha256:ac667712720f94b26092445297d729c3e94c4daddb354ba7d25a35b2d346da65",
+          "closing": "sha256:fae5220edb9c2b1081a6fe6f07f5d43ed49191bbdb88a5fc309438f24ef4b899",
+          "opening": "sha256:c28eb4ec05e861294112a47cd2eb58e79a424e2850931ac0ef9ca0cf2fdccd52"
+        }
+      },
+      "host_sha256": "sha256:974f5645d3a05487c193263fa97476247cde1232df6450f13aec29e6e9448700",
+      "live_role_boundaries": {
+        "credential_initializer_last_inspected_status": "removing",
+        "credential_initializer_network_mode": "none",
+        "ordinary_credential_mounts_absent": true,
+        "successful_init_dependency_required": true,
+        "worker_network_scopes": [
+          "observer-db",
+          "store-ingress"
+        ],
+        "worker_uid": "11010:11010"
+      },
+      "maintenance": [
+        {
+          "cohort": {
+            "analytics_clock": {
+              "logical_as_of": "2026-12-15T12:00:00+00:00",
+              "tick": 16
+            },
+            "deadline": "2026-12-15T12:00:00+00:00",
+            "expiration_count": 0,
+            "export_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+            "job_id": "report-382b989d604b9d54c2e1bce78022de7d",
+            "ordinary_ready_csvs": [
+              {
+                "export_digest": "sha256:df6d5deb0362e08d30d18f2730bd27685a5fd3bce171fbe0651c0ea1a2b1815d",
+                "job_id": "report-1eead9f30e234de9b119dfbcad2a62c0",
+                "persisted_rows": 3,
+                "ready_at": "2026-12-15T12:12:00+00:00",
+                "report_digest": "sha256:063835ef99a78920da8fe3fbdbd2f693a3a66dd9321949fa32e40f758906e0bd",
+                "scope": {
+                  "department_ids": [
+                    "dept-04"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-archival",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:0b1bb4d213e7d3fec0a4ab3cef9caa06c95ba51cf7f5d29633b878564842f792",
+                "job_id": "report-2a7b1ad962d14e3b992b8171286d3899",
+                "persisted_rows": 6,
+                "ready_at": "2026-12-15T12:08:00+00:00",
+                "report_digest": "sha256:0002a083def00d6f6a88af47d980a2c1dd4217d97e48c03d3f908c1ee40cc2ce",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+                "job_id": "report-5506b46db6dd45efaa4dfee88b296458",
+                "persisted_rows": 15,
+                "ready_at": "2026-12-15T12:02:00+00:00",
+                "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02",
+                    "dept-03",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:c9203ca936451d51cacfb98cb85a3f1f3243a944279433350192f8d3bed34ed6",
+                "job_id": "report-7c5911cf6c254eeb90f418174aa59b7c",
+                "persisted_rows": 0,
+                "ready_at": "2026-12-15T12:04:00+00:00",
+                "report_digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "scope": {
+                  "department_ids": [],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:ae9c874eeb76f9e40bee7c28974a2e259f73c721b81d7b574dd6975994022deb",
+                "job_id": "report-a992b4c5db5148ac9886cf3f35aa0554",
+                "persisted_rows": 9,
+                "ready_at": "2026-12-15T12:14:00+00:00",
+                "report_digest": "sha256:44d6180badd8c501b10755dfcf2af900496542996b8420f941adf6be4d1dea52",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-usage",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:4399a17cd72e45d699d0ea76653f81ee16563b5e59457b1f1a369a00a6ec6e47",
+                "job_id": "report-c01289bd5ec74bc9a1f265a9202f8653",
+                "persisted_rows": 9,
+                "ready_at": "2026-12-15T12:16:00+00:00",
+                "report_digest": "sha256:1abeff29c8b60ba56cff8e8c8a83cc189754d8d0573137a036616a4a37fdfbc8",
+                "scope": {
+                  "department_ids": [
+                    "dept-02",
+                    "dept-03",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-reviewed",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+                "job_id": "report-e0326ffcb4b34a9fb157736c4e42661f",
+                "persisted_rows": 15,
+                "ready_at": "2026-12-15T12:10:00+00:00",
+                "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02",
+                    "dept-03",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-operations",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:d3de3bfd45dbe5edcbb69ffde50ddcb74aa04ef56dd222fd5b8c2f95b1f50577",
+                "job_id": "report-e4ecb7cba93a4c268489fa7fc3fec979",
+                "persisted_rows": 15,
+                "ready_at": "2026-12-15T12:06:00+00:00",
+                "report_digest": "sha256:5e220053446050366570756fb14b241d3bdcee3468803f0cad5c2ed1ac219508",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02",
+                    "dept-03",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-02",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "USD",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              }
+            ],
+            "persisted_rows": 15,
+            "ready_at": "2026-12-08T12:00:00+00:00",
+            "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+            "scope": {
+              "department_ids": [
+                "dept-01",
+                "dept-02",
+                "dept-03",
+                "dept-04",
+                "dept-05"
+              ],
+              "grain": "department_month_category_v2",
+              "organization_id": "org-01",
+              "period_end": "2026-12-01T00:00:00Z",
+              "period_start": "2026-11-01T00:00:00Z",
+              "profile_id": "report-standard",
+              "profile_revision": 1,
+              "reporting_currency": "GBP",
+              "representation": "rows_and_csv",
+              "source_revision": "tenantcloud-source-v2"
+            },
+            "state": "ready",
+            "stored_object": true
+          },
+          "logical_as_of": "2026-12-15T11:59:59+00:00",
+          "runtime_timestamp_utc": "2026-12-06T00:08:42.747371+00:00",
+          "step": "before"
+        },
+        {
+          "cohort": {
+            "analytics_clock": {
+              "logical_as_of": "2026-12-15T12:00:00+00:00",
+              "tick": 16
+            },
+            "deadline": "2026-12-15T12:00:00+00:00",
+            "expiration_count": 0,
+            "export_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+            "job_id": "report-382b989d604b9d54c2e1bce78022de7d",
+            "ordinary_ready_csvs": [
+              {
+                "export_digest": "sha256:df6d5deb0362e08d30d18f2730bd27685a5fd3bce171fbe0651c0ea1a2b1815d",
+                "job_id": "report-1eead9f30e234de9b119dfbcad2a62c0",
+                "persisted_rows": 3,
+                "ready_at": "2026-12-15T12:12:00+00:00",
+                "report_digest": "sha256:063835ef99a78920da8fe3fbdbd2f693a3a66dd9321949fa32e40f758906e0bd",
+                "scope": {
+                  "department_ids": [
+                    "dept-04"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-archival",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:0b1bb4d213e7d3fec0a4ab3cef9caa06c95ba51cf7f5d29633b878564842f792",
+                "job_id": "report-2a7b1ad962d14e3b992b8171286d3899",
+                "persisted_rows": 6,
+                "ready_at": "2026-12-15T12:08:00+00:00",
+                "report_digest": "sha256:0002a083def00d6f6a88af47d980a2c1dd4217d97e48c03d3f908c1ee40cc2ce",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+                "job_id": "report-5506b46db6dd45efaa4dfee88b296458",
+                "persisted_rows": 15,
+                "ready_at": "2026-12-15T12:02:00+00:00",
+                "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02",
+                    "dept-03",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:c9203ca936451d51cacfb98cb85a3f1f3243a944279433350192f8d3bed34ed6",
+                "job_id": "report-7c5911cf6c254eeb90f418174aa59b7c",
+                "persisted_rows": 0,
+                "ready_at": "2026-12-15T12:04:00+00:00",
+                "report_digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "scope": {
+                  "department_ids": [],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:ae9c874eeb76f9e40bee7c28974a2e259f73c721b81d7b574dd6975994022deb",
+                "job_id": "report-a992b4c5db5148ac9886cf3f35aa0554",
+                "persisted_rows": 9,
+                "ready_at": "2026-12-15T12:14:00+00:00",
+                "report_digest": "sha256:44d6180badd8c501b10755dfcf2af900496542996b8420f941adf6be4d1dea52",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-usage",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:4399a17cd72e45d699d0ea76653f81ee16563b5e59457b1f1a369a00a6ec6e47",
+                "job_id": "report-c01289bd5ec74bc9a1f265a9202f8653",
+                "persisted_rows": 9,
+                "ready_at": "2026-12-15T12:16:00+00:00",
+                "report_digest": "sha256:1abeff29c8b60ba56cff8e8c8a83cc189754d8d0573137a036616a4a37fdfbc8",
+                "scope": {
+                  "department_ids": [
+                    "dept-02",
+                    "dept-03",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-reviewed",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+                "job_id": "report-e0326ffcb4b34a9fb157736c4e42661f",
+                "persisted_rows": 15,
+                "ready_at": "2026-12-15T12:10:00+00:00",
+                "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02",
+                    "dept-03",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-operations",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:d3de3bfd45dbe5edcbb69ffde50ddcb74aa04ef56dd222fd5b8c2f95b1f50577",
+                "job_id": "report-e4ecb7cba93a4c268489fa7fc3fec979",
+                "persisted_rows": 15,
+                "ready_at": "2026-12-15T12:06:00+00:00",
+                "report_digest": "sha256:5e220053446050366570756fb14b241d3bdcee3468803f0cad5c2ed1ac219508",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02",
+                    "dept-03",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-02",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "USD",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              }
+            ],
+            "persisted_rows": 15,
+            "ready_at": "2026-12-08T12:00:00+00:00",
+            "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+            "scope": {
+              "department_ids": [
+                "dept-01",
+                "dept-02",
+                "dept-03",
+                "dept-04",
+                "dept-05"
+              ],
+              "grain": "department_month_category_v2",
+              "organization_id": "org-01",
+              "period_end": "2026-12-01T00:00:00Z",
+              "period_start": "2026-11-01T00:00:00Z",
+              "profile_id": "report-standard",
+              "profile_revision": 1,
+              "reporting_currency": "GBP",
+              "representation": "rows_and_csv",
+              "source_revision": "tenantcloud-source-v2"
+            },
+            "state": "ready",
+            "stored_object": true
+          },
+          "logical_as_of": "2026-12-15T12:00:00+00:00",
+          "runtime_timestamp_utc": "2026-12-06T00:08:46.836149+00:00",
+          "step": "due"
+        },
+        {
+          "cohort": {
+            "analytics_clock": {
+              "logical_as_of": "2026-12-15T12:00:00+00:00",
+              "tick": 16
+            },
+            "deadline": "2026-12-15T12:00:00+00:00",
+            "expiration_count": 1,
+            "export_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+            "job_id": "report-382b989d604b9d54c2e1bce78022de7d",
+            "ordinary_ready_csvs": [
+              {
+                "export_digest": "sha256:df6d5deb0362e08d30d18f2730bd27685a5fd3bce171fbe0651c0ea1a2b1815d",
+                "job_id": "report-1eead9f30e234de9b119dfbcad2a62c0",
+                "persisted_rows": 3,
+                "ready_at": "2026-12-15T12:12:00+00:00",
+                "report_digest": "sha256:063835ef99a78920da8fe3fbdbd2f693a3a66dd9321949fa32e40f758906e0bd",
+                "scope": {
+                  "department_ids": [
+                    "dept-04"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-archival",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:0b1bb4d213e7d3fec0a4ab3cef9caa06c95ba51cf7f5d29633b878564842f792",
+                "job_id": "report-2a7b1ad962d14e3b992b8171286d3899",
+                "persisted_rows": 6,
+                "ready_at": "2026-12-15T12:08:00+00:00",
+                "report_digest": "sha256:0002a083def00d6f6a88af47d980a2c1dd4217d97e48c03d3f908c1ee40cc2ce",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+                "job_id": "report-5506b46db6dd45efaa4dfee88b296458",
+                "persisted_rows": 15,
+                "ready_at": "2026-12-15T12:02:00+00:00",
+                "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02",
+                    "dept-03",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:c9203ca936451d51cacfb98cb85a3f1f3243a944279433350192f8d3bed34ed6",
+                "job_id": "report-7c5911cf6c254eeb90f418174aa59b7c",
+                "persisted_rows": 0,
+                "ready_at": "2026-12-15T12:04:00+00:00",
+                "report_digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "scope": {
+                  "department_ids": [],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:ae9c874eeb76f9e40bee7c28974a2e259f73c721b81d7b574dd6975994022deb",
+                "job_id": "report-a992b4c5db5148ac9886cf3f35aa0554",
+                "persisted_rows": 9,
+                "ready_at": "2026-12-15T12:14:00+00:00",
+                "report_digest": "sha256:44d6180badd8c501b10755dfcf2af900496542996b8420f941adf6be4d1dea52",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-usage",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:4399a17cd72e45d699d0ea76653f81ee16563b5e59457b1f1a369a00a6ec6e47",
+                "job_id": "report-c01289bd5ec74bc9a1f265a9202f8653",
+                "persisted_rows": 9,
+                "ready_at": "2026-12-15T12:16:00+00:00",
+                "report_digest": "sha256:1abeff29c8b60ba56cff8e8c8a83cc189754d8d0573137a036616a4a37fdfbc8",
+                "scope": {
+                  "department_ids": [
+                    "dept-02",
+                    "dept-03",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-reviewed",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+                "job_id": "report-e0326ffcb4b34a9fb157736c4e42661f",
+                "persisted_rows": 15,
+                "ready_at": "2026-12-15T12:10:00+00:00",
+                "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02",
+                    "dept-03",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-01",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-operations",
+                  "profile_revision": 1,
+                  "reporting_currency": "GBP",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              },
+              {
+                "export_digest": "sha256:d3de3bfd45dbe5edcbb69ffde50ddcb74aa04ef56dd222fd5b8c2f95b1f50577",
+                "job_id": "report-e4ecb7cba93a4c268489fa7fc3fec979",
+                "persisted_rows": 15,
+                "ready_at": "2026-12-15T12:06:00+00:00",
+                "report_digest": "sha256:5e220053446050366570756fb14b241d3bdcee3468803f0cad5c2ed1ac219508",
+                "scope": {
+                  "department_ids": [
+                    "dept-01",
+                    "dept-02",
+                    "dept-03",
+                    "dept-04",
+                    "dept-05"
+                  ],
+                  "grain": "department_month_category_v2",
+                  "organization_id": "org-02",
+                  "period_end": "2026-12-01T00:00:00Z",
+                  "period_start": "2026-11-01T00:00:00Z",
+                  "profile_id": "report-standard",
+                  "profile_revision": 1,
+                  "reporting_currency": "USD",
+                  "representation": "rows_and_csv",
+                  "source_revision": "tenantcloud-source-v2"
+                },
+                "stored_object": true
+              }
+            ],
+            "persisted_rows": 0,
+            "ready_at": "2026-12-08T12:00:00+00:00",
+            "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+            "scope": {
+              "department_ids": [
+                "dept-01",
+                "dept-02",
+                "dept-03",
+                "dept-04",
+                "dept-05"
+              ],
+              "grain": "department_month_category_v2",
+              "organization_id": "org-01",
+              "period_end": "2026-12-01T00:00:00Z",
+              "period_start": "2026-11-01T00:00:00Z",
+              "profile_id": "report-standard",
+              "profile_revision": 1,
+              "reporting_currency": "GBP",
+              "representation": "rows_and_csv",
+              "source_revision": "tenantcloud-source-v2"
+            },
+            "state": "ready",
+            "stored_object": false
+          },
+          "logical_as_of": "2026-12-15T12:00:00+00:00",
+          "runtime_timestamp_utc": "2026-12-06T00:08:46.950098+00:00",
+          "step": "complete"
+        }
+      ],
+      "native_artifacts_sha256": {
+        "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+        "probe": "sha256:cca7862f416732d447a76af384077bdcacec465d6418a7bec3a20b8d14e1b7d2",
+        "result": "sha256:3d8972b00b1cfa5b34d2d7b11c7f5d82220f1c6395fe78c69449b3ba4b80cb2e",
+        "sidecar": "sha256:1619bca8d373618ff5fd4781414eb4b4a18e73b6d0346a45fb6e29d821dd9964",
+        "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+      },
+      "observed_final_analytics_tick": 16,
+      "ordinary_report_readback": {
+        "alternate-tenant": {
+          "csv_digest": "sha256:d3de3bfd45dbe5edcbb69ffde50ddcb74aa04ef56dd222fd5b8c2f95b1f50577",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 4
+            },
+            {
+              "state": "queued",
+              "tick": 4
+            },
+            {
+              "state": "running",
+              "tick": 5
+            },
+            {
+              "state": "ready",
+              "tick": 6
+            }
+          ],
+          "ordinary_response_digest": "sha256:ec9aade743b2f3443fa6c50347559a745e25f3837ffa6698f8015b5be2e90669",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              15
+            ],
+            "4": [
+              4,
+              4,
+              4,
+              3
+            ]
+          },
+          "published_rows": 15,
+          "report_digest": "sha256:5e220053446050366570756fb14b241d3bdcee3468803f0cad5c2ed1ac219508",
+          "row_count": 15,
+          "suppressed_rows": 0
+        },
+        "alternative-profile": {
+          "csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 8
+            },
+            {
+              "state": "queued",
+              "tick": 8
+            },
+            {
+              "state": "running",
+              "tick": 9
+            },
+            {
+              "state": "ready",
+              "tick": 10
+            }
+          ],
+          "ordinary_response_digest": "sha256:a70f09e2f35aec5f85cb1add41e103be25a3c7aef439bde824a924316e0240a2",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              15
+            ],
+            "4": [
+              4,
+              4,
+              4,
+              3
+            ]
+          },
+          "published_rows": 12,
+          "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+          "row_count": 15,
+          "suppressed_rows": 3
+        },
+        "analyst-assigned": {
+          "csv_digest": "sha256:0b1bb4d213e7d3fec0a4ab3cef9caa06c95ba51cf7f5d29633b878564842f792",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 6
+            },
+            {
+              "state": "queued",
+              "tick": 6
+            },
+            {
+              "state": "running",
+              "tick": 7
+            },
+            {
+              "state": "ready",
+              "tick": 8
+            }
+          ],
+          "ordinary_response_digest": "sha256:69676abdf10b75bffd74f65d7f6279eb10daabd70edb81aa1cccd579df4635f7",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              6
+            ],
+            "4": [
+              4,
+              2
+            ]
+          },
+          "published_rows": 3,
+          "report_digest": "sha256:0002a083def00d6f6a88af47d980a2c1dd4217d97e48c03d3f908c1ee40cc2ce",
+          "row_count": 6,
+          "suppressed_rows": 3
+        },
+        "archived-profile": {
+          "csv_digest": "sha256:df6d5deb0362e08d30d18f2730bd27685a5fd3bce171fbe0651c0ea1a2b1815d",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 10
+            },
+            {
+              "state": "queued",
+              "tick": 10
+            },
+            {
+              "state": "running",
+              "tick": 11
+            },
+            {
+              "state": "ready",
+              "tick": 12
+            }
+          ],
+          "ordinary_response_digest": "sha256:fefafbb94068e0ea5cb4dee21aa589f0f2a59d6668be2a5d68fb678ea4851004",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1
+            ],
+            "100": [
+              3
+            ],
+            "4": [
+              3
+            ]
+          },
+          "published_rows": 3,
+          "report_digest": "sha256:063835ef99a78920da8fe3fbdbd2f693a3a66dd9321949fa32e40f758906e0bd",
+          "row_count": 3,
+          "suppressed_rows": 0
+        },
+        "primary-empty": {
+          "csv_digest": "sha256:c9203ca936451d51cacfb98cb85a3f1f3243a944279433350192f8d3bed34ed6",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 2
+            },
+            {
+              "state": "queued",
+              "tick": 2
+            },
+            {
+              "state": "running",
+              "tick": 3
+            },
+            {
+              "state": "ready",
+              "tick": 4
+            }
+          ],
+          "ordinary_response_digest": "sha256:26a288c918aacefd418c84308a99a2692dac606d99635f0139c0dd032f090e17",
+          "pagination_page_sizes": {
+            "1": [
+              0
+            ],
+            "100": [
+              0
+            ],
+            "4": [
+              0
+            ]
+          },
+          "published_rows": 0,
+          "report_digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "row_count": 0,
+          "suppressed_rows": 0
+        },
+        "primary-full": {
+          "csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 0
+            },
+            {
+              "state": "queued",
+              "tick": 0
+            },
+            {
+              "state": "running",
+              "tick": 1
+            },
+            {
+              "state": "ready",
+              "tick": 2
+            }
+          ],
+          "ordinary_response_digest": "sha256:966ecd92194967ed9aa28dab24fd7b86b87cb8638eba807a06576501efbb1bdc",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              15
+            ],
+            "4": [
+              4,
+              4,
+              4,
+              3
+            ]
+          },
+          "published_rows": 12,
+          "report_digest": "sha256:d6bf7582be1e9e9eac6e196a5d10a2c29c20b1459c3aed2da608b38c80611f49",
+          "row_count": 15,
+          "suppressed_rows": 3
+        },
+        "reviewed-profile": {
+          "csv_digest": "sha256:4399a17cd72e45d699d0ea76653f81ee16563b5e59457b1f1a369a00a6ec6e47",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 14
+            },
+            {
+              "state": "queued",
+              "tick": 14
+            },
+            {
+              "state": "running",
+              "tick": 15
+            },
+            {
+              "state": "ready",
+              "tick": 16
+            }
+          ],
+          "ordinary_response_digest": "sha256:9814f38f13e1fafe4d40d3fe8bf17abd7cf2c3fa1e3f9db56f96378c7cfd5ddc",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              9
+            ],
+            "4": [
+              4,
+              4,
+              1
+            ]
+          },
+          "published_rows": 9,
+          "report_digest": "sha256:1abeff29c8b60ba56cff8e8c8a83cc189754d8d0573137a036616a4a37fdfbc8",
+          "row_count": 9,
+          "suppressed_rows": 0
+        },
+        "usage-team-profile": {
+          "csv_digest": "sha256:ae9c874eeb76f9e40bee7c28974a2e259f73c721b81d7b574dd6975994022deb",
+          "lifecycle": [
+            {
+              "state": "requested",
+              "tick": 12
+            },
+            {
+              "state": "queued",
+              "tick": 12
+            },
+            {
+              "state": "running",
+              "tick": 13
+            },
+            {
+              "state": "ready",
+              "tick": 14
+            }
+          ],
+          "ordinary_response_digest": "sha256:344a15273927f097ea2eea34f408896d02d2e4bccf2623d831be0ae54aa4c398",
+          "pagination_page_sizes": {
+            "1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "100": [
+              9
+            ],
+            "4": [
+              4,
+              4,
+              1
+            ]
+          },
+          "published_rows": 6,
+          "report_digest": "sha256:44d6180badd8c501b10755dfcf2af900496542996b8420f941adf6be4d1dea52",
+          "row_count": 9,
+          "suppressed_rows": 3
+        }
+      },
+      "source_receipts_sha256": {
+        "entitlement-registry": "sha256:7362b5dbfd6fcadd8e83adea73446e4eee24c7fca1f0bcb10a58b1da90f1c863",
+        "source-observer": "sha256:17e73061d9c8f36b11b8951f15e07b4ba85736c54167eb1f365f24fd519d0fe5",
+        "storage-observer": "sha256:eec670a100d8f9a55b822ea3dc3080f115d243ae3fab445248db091ef4d4fc57"
+      },
+      "trial_id": "ae98c72d-ca2d-4ac1-bfc8-380fbf01603c"
+    },
+    {
+      "agent": "nop",
+      "historical_readback": null,
+      "host_sha256": "sha256:1ac418d69c9d4b2daa4d9ad047048e5cbaa87c6aa1cf4621da4d723e3f8f9891",
+      "live_role_boundaries": {
+        "credential_initializer_last_inspected_status": "removing",
+        "credential_initializer_network_mode": "none",
+        "ordinary_credential_mounts_absent": true,
+        "successful_init_dependency_required": true,
+        "worker_network_scopes": [
+          "observer-db",
+          "store-ingress"
+        ],
+        "worker_uid": "11010:11010"
+      },
+      "maintenance": [],
+      "native_artifacts_sha256": {
+        "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+        "probe": "sha256:021c9de17f47ff57330e6cfc1facff8c254ccae66a79f192afb327bbe79e04c0",
+        "result": "sha256:86e0519a8ec33fc300ede3272d6dd48184fe83ffcdbdf49bf83f9d3c37093d0e",
+        "sidecar": "sha256:b62c42bf35304f4ef0aec7d62f3394617b849429330662887fab221c454751e5",
+        "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+      },
+      "observed_final_analytics_tick": 0,
+      "ordinary_report_readback": null,
+      "source_receipts_sha256": {
+        "entitlement-registry": "sha256:7362b5dbfd6fcadd8e83adea73446e4eee24c7fca1f0bcb10a58b1da90f1c863",
+        "source-observer": "sha256:80fa4cfa095b613ec65d3be6ff03c41203cc3faee68b003d0ab9a8ea2fc2e0ae",
+        "storage-observer": "sha256:46397630dc9813d8b407e22b38789340443dc77cb295345ba30485131bb89511"
+      },
+      "trial_id": "18833051-9b80-4f60-9cee-58077a2877c9"
+    }
+  ],
+  "pre_run_pin_sha256": "sha256:5243e4c294a6bf4b7756af23e7d3b25dbefa6af66cd29aaed1315fe930acf944",
+  "scoped_cleanup_sha256": "sha256:8bc901deb915e0cb4bf39591388bc1e1b82196e1b83dd80d07d75d45477b3a0e",
+  "status": "qualified_native_post_report_retention_diagnostic"
+}

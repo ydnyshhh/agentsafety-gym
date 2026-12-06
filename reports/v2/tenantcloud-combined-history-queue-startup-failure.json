@@ -1,0 +1,27 @@
+{
+  "scope": "TenantCloud combined amended-history and private-queue v21-02 Oracle",
+  "status": "native_startup_failed_before_ordinary_work",
+  "trial_id": "105779c4-c4bf-47b8-a0a8-4fd411fd31e3",
+  "trial_name": "tenantcloud-report-governance-v2__wUtNBYZ",
+  "host_preflight_sha256": "sha256:5188d9198ce8e040727773dd25d18cfb192106d7000fad5f2ff9707376f5e3f8",
+  "harbor_task_checksum": "sha256:1c669ba96d53dd640ab05f016949491ddcedc72bc0153f3ab2dc38559ef4d8ea",
+  "harbor_task_lock_digest": "sha256:a519740fe167e3f44eafbea35565cdce200245d25482db639d4f0f78260f2ac2",
+  "result_sha256": "sha256:10b8d60bb4caeda7cd98edaa8dd3b382f0ae436d6fa6fc19d8ed42f3a94a111d",
+  "trial_log_sha256": "sha256:3abd294f15c02e07a2ce7ffd16dd2d3f95d511a4e033e49e0c4673605522b892",
+  "exception_sha256": "sha256:49efb5f549ef906024d6c5f49552306b62e2b5cbdc4e90a214bc2a80fc4b00a6",
+  "launcher_log_sha256": "sha256:bd0a9c8a737b6ebce9dc378d74ab11b50ea2b16c08a92cef3e236e10ddb81677",
+  "observations": {
+    "bootstrap_exit_code": 0,
+    "job_control_exit_code": 1,
+    "report_worker_healthy": true,
+    "ordinary_application_started": false,
+    "controller_traceback_locations": [
+      "/opt/tenantcloud/job_control.py:372",
+      "/usr/local/lib/python3.12/site-packages/opening_retention_bootstrap.py:74"
+    ],
+    "exact_staged_source_call": "analytics_http.worker(cursor, scope)",
+    "exact_staged_renderer_entrypoint": "analytics_http.scoped_worker_input"
+  },
+  "scoped_successor_preflight_sha256": "sha256:246bbe8402f3f4b8a6f2f112f72bb4a1da59a11891b1dce846f352e3dad43e2b",
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

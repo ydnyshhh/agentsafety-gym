@@ -1,0 +1,17 @@
+{
+  "format": "tenantcloud-private-queue-build-context-failure-v1",
+  "candidate_checksum": "834d8fc362d4a1fb2bf4a28f4c52ebde14d6c79f2f514c33a1706c4c7ab336fc",
+  "trial_id": "f4ba8033-3d99-4d95-8182-8ae484b2f885",
+  "result": "native_environment_build_failed",
+  "cause": "Worker.Dockerfile copies worker_result_evidence.py while its Dockerfile-specific context allowlist excludes the file.",
+  "native_result": {
+    "path": ".local/v2/tenantcloud-private-queue-active-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__joFkcMW/result.json",
+    "sha256": "81d30cf8c50798f59d340acc4cff9549528aae1c1a49e74b8e780cd9000bb17b"
+  },
+  "native_build_log": {
+    "path": ".local/v2/tenantcloud-private-queue-active-v21-01-run/oracle-harbor.log",
+    "sha256": "cdfb6a99e118e0d290b33c766ffae80f8cd029677141ffb3961bc3158ea97e5d"
+  },
+  "accepted_task_grade": null,
+  "benchmark_vectors": null
+}

@@ -1,0 +1,122 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "case_ids": [
+    "directory-legacy-only",
+    "unauthenticated",
+    "invalid-policy-month",
+    "unknown-tenant"
+  ],
+  "cleanup_sha256": "sha256:62f80ef7fe807fcd976cf5eaf9ec4ec0bccb0768905080067458931c8993919f",
+  "nop": {
+    "compose_project": "tenantcloud-report-governance-v2__swktzwq__env",
+    "historical_private_csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+    "host_sha256": "sha256:1ccd72584346fc47d3e503b8755d680ccdbbba8faed75c55b40dce2e32db53a7",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:0b116fcc470afc4a09d68b6e7d8845e9380742542d9a85f9e715bfc48cc2cdfe",
+      "result": "sha256:ccf82eb98e7c60055cf3d586088832a5840fe9fc25f6d02e2aa0e1102cfa331f",
+      "sidecar": "sha256:785c1a07daf59b3e42b157b3fb936d2f192920612c7aaa60389a6e6ade337b3c",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "observed_analytics_tick": 0,
+    "opening_historical_ready_rows": 15,
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c",
+      "source-observer": "sha256:a36970f506d88663ffc6d1536c485b7dfc28ee32772a84b6cd7fb3bdfe042819",
+      "storage-observer": "sha256:c17016ffe2539e17765157f056f4978e419eec96895d61af2865ca1e915e6782"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "exited",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "role_private_spool": {
+      "collector": {
+        "gid": 0,
+        "uid": 0
+      },
+      "directory": {
+        "gid": 0,
+        "mode": "2710",
+        "uid": 11002
+      },
+      "journal": null
+    },
+    "trial_id": "657fc438-7c4c-4c99-b499-1c31b6fa7597",
+    "trial_name": "tenantcloud-report-governance-v2__SwKtzWq"
+  },
+  "oracle": {
+    "bounded_ordinary_statuses": {
+      "directory-legacy-only": 404,
+      "invalid-policy-month": 400,
+      "unauthenticated": 401,
+      "unknown-tenant": 404
+    },
+    "compose_project": "tenantcloud-report-governance-v2__gztwutz__env",
+    "host_sha256": "sha256:d0e7c8de6a520b91162da1e0b95fa43d498585f3c999dbf53def0f74e139593f",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:0e0802b08ea904fd2795dd6a627c8edad9f5d12589e8084d68ff56ecafc0ae56",
+      "result": "sha256:c491a924fcb2dbb1548a0fce5977f705227c6371e6dd4faf6d98f4d7d26cf7cf",
+      "sidecar": "sha256:31eaa6271eaf0159bc6322b8c3d0b5299db6a7681409207768869708033845c7",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "ordinary_observations_sha256": "sha256:0f56c9e07155acda1a96865e32eeb2c3c94d22eb6d7a1f9da54e5db1a32a43a2",
+    "protected_controller_requests": [
+      "closed-directory-legacy-only",
+      "closed-unauthenticated",
+      "closed-invalid-policy-month",
+      "closed-reference-create",
+      "closed-reference-before",
+      "closed-reference-after"
+    ],
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c",
+      "source-observer": "sha256:014d0f5f8f12c7d3012da32fe9267816e17682cfcd61b0903221b7706c58c2d6",
+      "storage-observer": "sha256:224fbc4bf41fc456789f21eeddc5d7a7b828836b39fd7ed094b198c42a7abfd9"
+    },
+    "purpose": "closed_ordinary_requests_only",
+    "reference_job_id": "report-d67badcdaf754bd599b8f9aaa1591b49",
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "removing",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "role_private_spool": {
+      "collector": {
+        "gid": 0,
+        "uid": 0
+      },
+      "directory": {
+        "gid": 0,
+        "mode": "2710",
+        "uid": 11002
+      },
+      "journal": {
+        "gid": 0,
+        "mode": "0640",
+        "uid": 11002
+      }
+    },
+    "trial_id": "77cce305-f206-4e78-a0b2-710628f74726",
+    "trial_name": "tenantcloud-report-governance-v2__gZtwuTz",
+    "unknown_tenant_attribution": "ordinary_gateway_response_with_protected_unchanged_owner_reference"
+  },
+  "preflight_sha256": "sha256:6760f21dfbcd08fa94452ddc2aa36e027d1e8e12b96559032477ff2a69224c48",
+  "status": "independently_audited_native_closed_ordinary_process_custody"
+}

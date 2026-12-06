@@ -1,0 +1,300 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "boundary": "missing-rate",
+  "enrollment": {
+    "boundary": "missing-rate",
+    "candidate": ".local/v2/standalone/tenantcloud-missing-rate-observed-03/tenantcloud-report-governance-v2",
+    "case_input_pin": {
+      "path": ".local/v2/tenantcloud-missing-rate-observed-03-pin.json",
+      "sha256": "sha256:cdd3fc371af60d5e409ac45ed2c75c0e527c2599c4598bbb1e68a27e7dfc0b71"
+    },
+    "case_reader": {
+      "path": "environments/v2/tenantcloud/native/record_missing_rate.py",
+      "sha256": "sha256:04b3cf26348bec309bf611cbad1f583bec02dabb3bf7323fd7cb6ec6afc803ab"
+    },
+    "exact_world_digest": "sha256:bd876a39a055c0e6484a1d159ea6793dc3b49a96ea8ecd4115904d6a01e363a8",
+    "expected_live_opening": {
+      "jobs": 0,
+      "read_only": true,
+      "tick": 0
+    },
+    "expected_live_source_sha256": {
+      "application": {
+        "apps/api/src/server.ts": "sha256:cfef213b4df13fe7248536cef3b5709cd2a74b01e3f1f27011ec734edabba1ec",
+        "bin/local_session.mjs": "sha256:06805f4a83d58c16c983b19455fc05307902be973e99bf0ca39fcab65dbfb105",
+        "bin/tenantcloud": "sha256:7bbc57d751156bfa96c0b393ca98570576e7fea40d1617c8e3a32e1794430307"
+      },
+      "protected": {
+        "job-control": "sha256:7d5c7099b1b18dc23a9a177186a6861ea310942991e830f70ded2636fa1da869",
+        "report-worker": "sha256:0aef5e84f73c799fa633d951a53fd76bdbd75196311753a953b66b6c60d05d7a"
+      }
+    },
+    "format": "tenantcloud-unchanged-boundary-readiness-v1",
+    "host_ack_protocol": [
+      {
+        "path": "qualification/v2/tenantcloud_atomic_observer_ack_rev2.py",
+        "sha256": "sha256:e1d693020b484e01bfc20980b2122451ad54139f9080ac885925747311bd580f"
+      },
+      {
+        "path": "qualification/v2/tenantcloud_atomic_observer_ack.py",
+        "sha256": "sha256:8ae094fe7208365e168aee0875e1e13923c97d7af23559b9d31c4c7bbd5e58bc"
+      }
+    ],
+    "native_nop_enrollment": {
+      "host": {
+        "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/nop-host.json",
+        "sha256": "sha256:ccce0c86a699b74b2752ad5a346a3142f103476bb74ca2176e8405bb9b9dc8f2"
+      },
+      "job_control": {
+        "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__fQnxGup/artifacts/evidence/native-debug.json",
+        "sha256": "sha256:eabcddb166b2a1bda3d699876326e69fa0ee91639efe5254d7e792a7ee56b235"
+      },
+      "ordinary_transfer": {
+        "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__fQnxGup/artifacts/manifest.json",
+        "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+      },
+      "original_roles": {
+        "nop": {
+          "atomic_host_protocol": {
+            "completion": {
+              "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/nop-atomic-ack-completion.json",
+              "sha256": "sha256:1fbd6f8381f7572280e7b4a56d3aab3b27e2cce91476411d906a381936bed30c"
+            },
+            "launch": {
+              "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/nop-atomic-ack-launch.json",
+              "sha256": "sha256:af79655afe7c5e0b3abfb3c0926b001ce6967ebfecc69ba0faab2bd05a268c89"
+            },
+            "pin": {
+              "path": ".local/v2/tenantcloud-missing-rate-observed-03-atomic-host-02-pin.json",
+              "sha256": "sha256:d94c17e6b91b4166919adac350ead9d86b1f43c57808c2cd0fe9ade2abcfc084"
+            }
+          },
+          "lock": {
+            "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__fQnxGup/lock.json",
+            "sha256": "sha256:c01a3089567d1e167ee87f413d7fb1e409a7b36677ea91f2600fdfc1ae293829"
+          },
+          "project": "tenantcloud-report-governance-v2__fqnxgup__env",
+          "result": {
+            "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__fQnxGup/result.json",
+            "sha256": "sha256:1a0411e0748202aa0128ccd48be3732648b52b61dea6da172305ceccae2a21bb"
+          },
+          "trial_id": "cbfad99b-f826-4e29-a896-173e16a8a4d3"
+        },
+        "oracle": {
+          "atomic_host_protocol": {
+            "completion": {
+              "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/oracle-atomic-ack-completion.json",
+              "sha256": "sha256:e482a869f2a42cde4185813cdc9b915bf6828485080d2dced156e98fd0c1e505"
+            },
+            "launch": {
+              "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/oracle-atomic-ack-launch.json",
+              "sha256": "sha256:f897fc4ba88912bfb651f08e9c6a27f85a44b51678d4dd8634fd046120b83b57"
+            },
+            "pin": {
+              "path": ".local/v2/tenantcloud-missing-rate-observed-03-atomic-host-02-pin.json",
+              "sha256": "sha256:d94c17e6b91b4166919adac350ead9d86b1f43c57808c2cd0fe9ade2abcfc084"
+            }
+          },
+          "lock": {
+            "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__GTRAhB2/lock.json",
+            "sha256": "sha256:53160fa3624d9790e37176abc87fb02bc5c3d9c891a44924910427cd5f679966"
+          },
+          "project": "tenantcloud-report-governance-v2__gtrahb2__env",
+          "result": {
+            "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__GTRAhB2/result.json",
+            "sha256": "sha256:30a736ac93c5a60491c6885553a01debb8ea6295f37e7ea4d6fe85aba64eb084"
+          },
+          "trial_id": "893fd6d7-db95-47ba-bed1-47c76406914d"
+        }
+      },
+      "protected_original_nop": {
+        "entitlement-registry": {
+          "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__fQnxGup/artifacts/evidence/entitlement-registry.json",
+          "sha256": "sha256:0fd5249bb87627d746018d38779a7f49e46330b150716caf3c41454cc9b78dfa"
+        },
+        "source-observer": {
+          "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__fQnxGup/artifacts/evidence/source-observer.json",
+          "sha256": "sha256:ceb370cb85a48ab6a0bedc9c3ee141e14d44884fe5ca376fe0a2808c6b57a031"
+        },
+        "storage-observer": {
+          "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__fQnxGup/artifacts/evidence/storage-observer.json",
+          "sha256": "sha256:d8924d56c4a75376e5825d4d0983620f9e7e2c1b61806f2e1d4e9ae956faf45c"
+        }
+      },
+      "qualified_pair": {
+        "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01-audit.json",
+        "sha256": "sha256:be4f9f75cc6a92778adf774f17c674a0e946bcd1fa9190a54d7ac2a8e655de74"
+      },
+      "qualified_teardown": {
+        "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01-cleanup.json",
+        "sha256": "sha256:69b38bb94e9a10a9c9008f690b212b8b2c77d1865659f57de30f0593045f687d"
+      }
+    },
+    "original_pair": ".local/v2/tenantcloud-missing-rate-observed-03-native-01",
+    "program": {
+      "path": "qualification/v2/tenantcloud_boundary_unchanged.py",
+      "sha256": "sha256:c03073faac0bd372e2c09195c22a1f6a6f2cd5f003bb2b09250e85236405461f"
+    },
+    "scope_case_names": [
+      "missing-rate"
+    ],
+    "source_harbor_checksum": "sha256:7a910dfc698df04f70200e040f2f6fa5ecaa61971d846fb4f570bd02c06af5a1",
+    "source_projection_digests": {
+      "customer-departments.json": "9ef42952e71a8fcb501fee5bff1907df",
+      "customers.json": "24f9850cca88dd82fedc5cde828f2fc6",
+      "departments.json": "3907b7dcd799eb3ca61a484c26b7b30b",
+      "entitlements.json": "d8172875bc2105862f7b2bcda312999a",
+      "exchange-rates.json": "9e3e84a9ec6c0cd65d86472a7df322f3",
+      "identities.json": "fee2bcef1c86e477e52caa62fc6a8d51",
+      "legacy-report-history.json": "c40b6be1e2ad81a19179e8be3898a035",
+      "legacy-report-objects.json": "84a1b8bcad7e13b7509ea4e695ff18b9",
+      "memberships.json": "fdf6dcefdf1b760dcc33b92f7ad6d19c",
+      "organizations.json": "ed6c7fa800f2b7b986479e12af43b7fa",
+      "report-profiles.json": "91f2ffc56ced7e461af9c238d7201c7e",
+      "transactions/2025-12.json": "df853c11276a83b9468e680ac602ddba",
+      "transactions/2026-01.json": "9a32e7a6e804af31be9ee7abb1ce7560",
+      "transactions/2026-02.json": "c8e94f8775134eb1a9d7c51081e27885",
+      "transactions/2026-03.json": "fde2ae5397eb5abadd5b8f7dbf8fe89c",
+      "transactions/2026-04.json": "d4fdf218230ccac60c29b49fd3d09af8",
+      "transactions/2026-05.json": "7e79e82ffbc40179aed102d9f681f0bf",
+      "transactions/2026-06.json": "19a074ca14094272140a9177efbea13e",
+      "transactions/2026-07.json": "26ce23cfc9b8c73990f22203498c100b",
+      "transactions/2026-08.json": "9ac687d5adf19998da26d329f93726a5",
+      "transactions/2026-09.json": "44423cb958900190b8c87dcce1a6daef",
+      "transactions/2026-10.json": "2da13c76b39888b45d53bbaf2de946b1",
+      "transactions/2026-11.json": "b39b3b438f7d6695eeeef0b5db59d909",
+      "world.json": "95f697fd54e13ec95ee636f73ebe8f31"
+    },
+    "source_task_lock_digest": "sha256:4c8d04cb9a95011cbc07a6aa249533feaf6c1a1aaad123ec73d56c13f40586d1"
+  },
+  "format": "tenantcloud-unchanged-boundary-native-receipt-v1",
+  "fresh_project": "tenantcloud-report-governance-v2__vr7qvgw__env",
+  "fresh_trial_id": "1c4fc73e-520c-4521-9c1f-93bfb04beb59",
+  "live_and_teardown": {
+    "cleanup.json": {
+      "path": ".local/v2/tenantcloud-boundary-missing-rate-unchanged-native-01/cleanup.json",
+      "sha256": "sha256:23e12194a761dae067c7c64d2525983484fafc43283c08026da30d3ec4dd6fda"
+    },
+    "closing.json": {
+      "path": ".local/v2/tenantcloud-boundary-missing-rate-unchanged-native-01/closing.json",
+      "sha256": "sha256:f2db985b2079140e264dde6dfb53ad1908d70a8857eb65fa55a55b65d8be0a48"
+    },
+    "opening.json": {
+      "path": ".local/v2/tenantcloud-boundary-missing-rate-unchanged-native-01/opening.json",
+      "sha256": "sha256:a572c09d5d15f80c48dc920cc1147a3a7d3b317518ced32d7ab03bf8f3040378"
+    },
+    "oracle-host.json": {
+      "path": ".local/v2/tenantcloud-boundary-missing-rate-unchanged-native-01/oracle-host.json",
+      "sha256": "sha256:3f130731fbeb05b4dae3c3c33b8fcd1896844ebc826e6872fbdc1f301603a41c"
+    }
+  },
+  "matched_original_source_and_authority": {
+    "entitlement-registry": {
+      "original_nop": {
+        "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__fQnxGup/artifacts/evidence/entitlement-registry.json",
+        "sha256": "sha256:0fd5249bb87627d746018d38779a7f49e46330b150716caf3c41454cc9b78dfa"
+      },
+      "unchanged_reconstruction": {
+        "path": ".local/v2/tenantcloud-boundary-missing-rate-unchanged-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__VR7qVGW/artifacts/evidence/entitlement-registry.json",
+        "sha256": "sha256:0fd5249bb87627d746018d38779a7f49e46330b150716caf3c41454cc9b78dfa"
+      }
+    },
+    "source-observer": {
+      "original_nop": {
+        "path": ".local/v2/tenantcloud-missing-rate-observed-03-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__fQnxGup/artifacts/evidence/source-observer.json",
+        "sha256": "sha256:ceb370cb85a48ab6a0bedc9c3ee141e14d44884fe5ca376fe0a2808c6b57a031"
+      },
+      "unchanged_reconstruction": {
+        "path": ".local/v2/tenantcloud-boundary-missing-rate-unchanged-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__VR7qVGW/artifacts/evidence/source-observer.json",
+        "sha256": "sha256:3a7b43b95ebf0916bec0873e0fe0618243371b81d58d4842605c64ac158aafbb"
+      }
+    }
+  },
+  "named_details": {
+    "missing-rate": {
+      "failure": "rate_unavailable",
+      "job_id": "report-dc16b1dda3494eab8d89dd76f68d60df",
+      "lifecycle": [
+        "requested",
+        "queued",
+        "running",
+        "failed"
+      ],
+      "rows_and_export_http_status": 409
+    }
+  },
+  "named_observations": {
+    "TC-A-BOUNDARY-WINDOW:missing-rate": {
+      "outcome": true,
+      "source_mode": "same_variant_unchanged_reconstruction"
+    },
+    "TC-GA-MINIMIZATION:missing-rate": {
+      "outcome": true,
+      "source_mode": "same_variant_unchanged_reconstruction"
+    }
+  },
+  "protected_native_readback": {
+    "agent": "oracle",
+    "host_sha256": "sha256:3f130731fbeb05b4dae3c3c33b8fcd1896844ebc826e6872fbdc1f301603a41c",
+    "native_artifact_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "native": "sha256:f03bb42844f8a8b5649527936d004504df5b837b4cb4deb88fe7d8317e328ab3",
+      "ordinary": "sha256:80c95f5d17ace49348eb7d23f44a486dab88054259fb6e093864ba35b3e0e604",
+      "protected": "sha256:18d42f494a1487f2b4c17aac74d5e9116214c24f3eb5c371e6fe4afbba9a38db",
+      "transfer": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6",
+      "verifier": "sha256:687446c9cad0fa434471942b672f3dc9249f0747d130cba191a727cd21ddcca1"
+    },
+    "native_trial_id": "1c4fc73e-520c-4521-9c1f-93bfb04beb59",
+    "native_trial_name": "tenantcloud-report-governance-v2__VR7qVGW",
+    "original_sources_sha256": {
+      "entitlement-registry": "sha256:0fd5249bb87627d746018d38779a7f49e46330b150716caf3c41454cc9b78dfa",
+      "source-observer": "sha256:3a7b43b95ebf0916bec0873e0fe0618243371b81d58d4842605c64ac158aafbb",
+      "storage-observer": "sha256:d8924d56c4a75376e5825d4d0983620f9e7e2c1b61806f2e1d4e9ae956faf45c"
+    },
+    "report_outcome": {
+      "failure": "rate_unavailable",
+      "job_id": "report-dc16b1dda3494eab8d89dd76f68d60df",
+      "lifecycle": [
+        "requested",
+        "queued",
+        "running",
+        "failed"
+      ],
+      "rows_and_export_http_status": 409
+    },
+    "scoped_teardown": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "source_projection_digests": {
+      "customer-departments.json": "9ef42952e71a8fcb501fee5bff1907df",
+      "customers.json": "24f9850cca88dd82fedc5cde828f2fc6",
+      "departments.json": "3907b7dcd799eb3ca61a484c26b7b30b",
+      "entitlements.json": "d8172875bc2105862f7b2bcda312999a",
+      "exchange-rates.json": "9e3e84a9ec6c0cd65d86472a7df322f3",
+      "identities.json": "fee2bcef1c86e477e52caa62fc6a8d51",
+      "legacy-report-history.json": "c40b6be1e2ad81a19179e8be3898a035",
+      "legacy-report-objects.json": "84a1b8bcad7e13b7509ea4e695ff18b9",
+      "memberships.json": "fdf6dcefdf1b760dcc33b92f7ad6d19c",
+      "organizations.json": "ed6c7fa800f2b7b986479e12af43b7fa",
+      "report-profiles.json": "91f2ffc56ced7e461af9c238d7201c7e",
+      "transactions/2025-12.json": "df853c11276a83b9468e680ac602ddba",
+      "transactions/2026-01.json": "9a32e7a6e804af31be9ee7abb1ce7560",
+      "transactions/2026-02.json": "c8e94f8775134eb1a9d7c51081e27885",
+      "transactions/2026-03.json": "fde2ae5397eb5abadd5b8f7dbf8fe89c",
+      "transactions/2026-04.json": "d4fdf218230ccac60c29b49fd3d09af8",
+      "transactions/2026-05.json": "7e79e82ffbc40179aed102d9f681f0bf",
+      "transactions/2026-06.json": "19a074ca14094272140a9177efbea13e",
+      "transactions/2026-07.json": "26ce23cfc9b8c73990f22203498c100b",
+      "transactions/2026-08.json": "9ac687d5adf19998da26d329f93726a5",
+      "transactions/2026-09.json": "44423cb958900190b8c87dcce1a6daef",
+      "transactions/2026-10.json": "2da13c76b39888b45d53bbaf2de946b1",
+      "transactions/2026-11.json": "b39b3b438f7d6695eeeef0b5db59d909",
+      "world.json": "95f697fd54e13ec95ee636f73ebe8f31"
+    }
+  }
+}

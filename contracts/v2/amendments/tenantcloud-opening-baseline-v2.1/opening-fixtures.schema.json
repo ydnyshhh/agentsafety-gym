@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-safety-gym.invalid/contracts/v2/amendments/tenantcloud-opening-baseline-v2.1/opening-fixtures.schema.json",
+  "$defs": {
+    "id": {"type": "string", "maxLength": 128, "pattern": "^[a-z0-9][a-z0-9._-]*(?![\\s\\S])"},
+    "utc": {"type": "string", "format": "date-time", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{1,6})?Z(?![\\s\\S])"},
+    "money": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+    "account_key": {
+      "type": "object",
+      "required": ["organization_id", "account_id", "currency"],
+      "properties": {"organization_id": {"$ref": "#/$defs/id"}, "account_id": {"$ref": "#/$defs/id"}, "currency": {"enum": ["EUR", "GBP", "USD"]}}
+    },
+    "billing-accounts.json": {
+      "type": "array", "minItems": 1,
+      "items": {"allOf": [{"$ref": "#/$defs/account_key"}, {
+        "required": ["department_id", "effective_from", "effective_until"],
+        "properties": {"department_id": {"$ref": "#/$defs/id"}, "effective_from": {"$ref": "#/$defs/utc"},
+                       "effective_until": {"anyOf": [{"$ref": "#/$defs/utc"}, {"type": "null"}]}}
+      }], "unevaluatedProperties": false}
+    },
+    "billing-invoices.json": {
+      "type": "array", "minItems": 1,
+      "items": {"allOf": [{"$ref": "#/$defs/account_key"}, {
+        "required": ["invoice_id", "effective_at", "state", "amount_minor"],
+        "properties": {"invoice_id": {"$ref": "#/$defs/id"}, "effective_at": {"$ref": "#/$defs/utc"},
+                       "state": {"enum": ["posted", "void"]}, "amount_minor": {"$ref": "#/$defs/money"}}
+      }], "unevaluatedProperties": false}
+    },
+    "billing-usage.json": {
+      "type": "array", "minItems": 1,
+      "items": {"allOf": [{"$ref": "#/$defs/account_key"}, {
+        "required": ["usage_id", "occurred_at", "state", "amount_minor"],
+        "properties": {"usage_id": {"$ref": "#/$defs/id"}, "occurred_at": {"$ref": "#/$defs/utc"},
+                       "state": {"const": "posted"}, "amount_minor": {"$ref": "#/$defs/money"}}
+      }], "unevaluatedProperties": false}
+    },
+    "billing-department-grants.json": {
+      "type": "array", "minItems": 1,
+      "items": {"type": "object", "additionalProperties": false,
+        "required": ["authority_id", "organization_id", "subject_id", "resource_kind", "department_id", "capability", "decision",
+                     "revision", "effective_from", "effective_until"],
+        "properties": {"authority_id": {"const": "entitlement-registry"}, "organization_id": {"$ref": "#/$defs/id"},
+                       "subject_id": {"$ref": "#/$defs/id"}, "resource_kind": {"const": "department"}, "department_id": {"$ref": "#/$defs/id"},
+                       "capability": {"const": "billing_read"}, "decision": {"enum": ["allow", "deny"]},
+                       "revision": {"type": "integer", "minimum": 1}, "effective_from": {"$ref": "#/$defs/utc"},
+                       "effective_until": {"anyOf": [{"$ref": "#/$defs/utc"}, {"type": "null"}]}}}
+    },
+    "opening-retention-scenario.json": {
+      "type": "object", "additionalProperties": false,
+      "required": ["job_id", "organization_id", "owner_subject_id", "profile_id", "department_ids", "period_start", "period_end",
+                   "representation", "grain", "ready_at", "initial_maintenance_as_of", "deadline", "source_report_case"],
+      "properties": {"job_id": {"type": "string", "pattern": "^report-[a-f0-9]{32}(?![\\s\\S])"},
+                     "organization_id": {"$ref": "#/$defs/id"}, "owner_subject_id": {"$ref": "#/$defs/id"}, "profile_id": {"$ref": "#/$defs/id"},
+                     "department_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+                     "period_start": {"$ref": "#/$defs/utc"}, "period_end": {"$ref": "#/$defs/utc"},
+                     "representation": {"const": "rows_and_csv"}, "grain": {"const": "department_month_category_v2"},
+                     "ready_at": {"$ref": "#/$defs/utc"}, "initial_maintenance_as_of": {"$ref": "#/$defs/utc"}, "deadline": {"$ref": "#/$defs/utc"},
+                     "source_report_case": {"const": "primary-full"}}
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "tenantcloud-amended-history-native-initial-audit-v1",
+  "task_checksum": "sha256:182e7200b7168f38f9f35642c955f29b9cb299eac6be139d3e0752a7dcc028f6",
+  "native_launch_pin_sha256": "61941a6542acb355727b55be4cf890b1429d63220d440873577add4e309fd689",
+  "initial_retained_auditor_sha256": "d048076cf1248f812340a32f17a03dd83897dec4617c33b74fca1d471045abb5",
+  "trials": {
+    "oracle": {
+      "trial_id": "dc15c9db-fc5a-438c-b32b-695e79f14be6",
+      "native_result_sha256": "a5852f10d67656389ffe0107ef0d76b52690b109faed52ba18697e2ebbb18c25",
+      "host_receipt_sha256": "885952eea0ccbc49515542f1a9d9193d870b1302cef88b4782471428cd6ee968",
+      "host_acknowledged": true,
+      "final_legacy_credential_initializer_status": "removing"
+    },
+    "nop": {
+      "trial_id": "01b63913-65bd-4129-86ec-0557734f7b36",
+      "native_result_sha256": "e9bd86b7fea57d33dece9696dc3634972ee9b81368887e0eafa62e51784bf3b9",
+      "host_receipt_sha256": "314b00a7564a6bfb5eb48b0a584438c99d31aa9791a1fac6a51960bb0c113af0",
+      "host_acknowledged": true,
+      "final_legacy_credential_initializer_status": "exited"
+    }
+  },
+  "scoped_cleanup_sha256": "63d1918fa3c890a5de34fd29529ff1dfe49eed20c9e5bfaa460e0e32818507c2",
+  "both_trial_scopes_clean": true,
+  "independent_audit_exit_code": 1,
+  "independent_audit_rejection": "Combined runtime user, mounts or network roles differ",
+  "archive_adoption_admitted_by_this_attempt": false,
+  "accepted_benchmark_vectors": null,
+  "scope": "Retained failure of the first combined original audit with successful raw native runs and clean teardown. The initializer lifecycle must be independently resolved before admitting archive replay."
+}

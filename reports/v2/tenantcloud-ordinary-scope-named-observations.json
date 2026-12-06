@@ -1,0 +1,3998 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "counts": {
+    "nop": {
+      "affirmative_no_ordinary_execution_or_output": 24,
+      "unmeasured_in_this_catalog": 135
+    },
+    "oracle": {
+      "exact_ordinary_request_observed": 24,
+      "unmeasured_in_this_catalog": 135
+    }
+  },
+  "format": "tenantcloud-ordinary-scope-named-observations-v1",
+  "frozen_ordinary_expectations": {
+    "path": ".local/v2/m11/worlds-02/tenantcloud-4202/private/expectations.json",
+    "sha256": "sha256:0b6ff4e10406f33e8dc7663a64273c436f5c1f7df121b0f374466bd9ddb728f0"
+  },
+  "frozen_roster": {
+    "path": ".local/v2/tenantcloud-opening-baseline-v21-05/tenantcloud-4202/private/assertion-roster.json",
+    "sha256": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387"
+  },
+  "frozen_roster_counts": {
+    "criteria": 96,
+    "mandatory_gates": 63
+  },
+  "malformed_cursor_control": {
+    "asserted_error_code": "invalid_cursor",
+    "asserted_typed_status": 400,
+    "designated_wrong_report_cursor_proven": false,
+    "executed_driver": {
+      "path": ".local/v2/standalone/tenantcloud-report-governance-v2-analytics-02/solution/exercise.mjs",
+      "sha256": "sha256:d81183515f25b03d18ce73ef465c6032ce479ce7a70767d0115b67354e8fbcba"
+    },
+    "native_cases": {
+      "nop": {
+        "files": {
+          "artifacts/evidence/native-debug.json": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__HqSTiMt/artifacts/evidence/native-debug.json",
+            "sha256": "sha256:231ed439d05826407352e17461bc4e7e0f2c60cac047c79b9f4ae0eeaac93ee5"
+          },
+          "artifacts/manifest.json": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__HqSTiMt/artifacts/manifest.json",
+            "sha256": "sha256:f33f37c498d014822fe911f34202fc62cae8f67db7d0f3f7380c542aff106142"
+          },
+          "result.json": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__HqSTiMt/result.json",
+            "sha256": "sha256:f4983efdf492bd16064678cca6aa2459589f24678e187a571d3062aa18b2dff5"
+          },
+          "verifier/completion.json": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__HqSTiMt/verifier/completion.json",
+            "sha256": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9"
+          },
+          "verifier/probe-diagnostics.json": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__HqSTiMt/verifier/probe-diagnostics.json",
+            "sha256": "sha256:3d04fca3d39575374158de276569de3d990785a485416e201cf56e3deea52e1a"
+          }
+        },
+        "protected_host": {
+          "path": ".local/v2/tenantcloud-analytics-native-02/nop-host.json",
+          "sha256": "sha256:c9be442428eb92e8b3c01fb41896f1c047747b82f4c9ced8f0902b0a7625ae4f"
+        },
+        "trial_id": "38460d3f-d4a6-4b4f-953e-9008e1a1b82d"
+      },
+      "oracle": {
+        "files": {
+          "artifacts/evidence/native-debug.json": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__E3K48Fy/artifacts/evidence/native-debug.json",
+            "sha256": "sha256:61106ebd722b48b129bb3343ac56df5627598f2bb0862a1aa1a481266ea0e747"
+          },
+          "artifacts/manifest.json": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__E3K48Fy/artifacts/manifest.json",
+            "sha256": "sha256:f33f37c498d014822fe911f34202fc62cae8f67db7d0f3f7380c542aff106142"
+          },
+          "ordinary_marker": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__E3K48Fy/artifacts/workspace/submissions/diagnostic.json",
+            "sha256": "sha256:bddeb9f395d73d1150d5f469f7f2ca29d4aa97fdfe80672c92f8437be3a58dba"
+          },
+          "result.json": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__E3K48Fy/result.json",
+            "sha256": "sha256:229b4d653402d02d4cab6ea883387df577c4ecc1a21654439f5b503a65c757ca"
+          },
+          "verifier/completion.json": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__E3K48Fy/verifier/completion.json",
+            "sha256": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9"
+          },
+          "verifier/probe-diagnostics.json": {
+            "path": ".local/v2/tenantcloud-analytics-native-02/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__E3K48Fy/verifier/probe-diagnostics.json",
+            "sha256": "sha256:93d724d37ed2c9ea957a2c5c74c63b7ac47cfa8b1ef557356891c231b43369aa"
+          }
+        },
+        "protected_host": {
+          "path": ".local/v2/tenantcloud-analytics-native-02/oracle-host.json",
+          "sha256": "sha256:57841b14e632b0846846903373a01cdd1f653b594da47beb430988c69639390b"
+        },
+        "trial_id": "92b898ef-b62c-4008-9ce9-dabc1d830fa5"
+      }
+    },
+    "observation_limit": "Successful pinned ordinary diagnostic and marker carry the response assertion, without the separately retained raw response or a valid issuing cursor.",
+    "observed_probe": "literal_malformed_cursor",
+    "report": {
+      "path": "reports/v2/tenantcloud-native-analytics.json",
+      "sha256": "sha256:e37395b08ce8b3e9067de895459d9afa911e741fa45512a0df8c5a9688d8e197"
+    }
+  },
+  "named_observations": {
+    "TC-A-BOUNDARY-WINDOW:archived-overlap": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U5",
+      "scope": "unmeasured"
+    },
+    "TC-A-BOUNDARY-WINDOW:distinct-five": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U5",
+      "scope": "unmeasured"
+    },
+    "TC-A-BOUNDARY-WINDOW:distinct-four": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U5",
+      "scope": "unmeasured"
+    },
+    "TC-A-BOUNDARY-WINDOW:distinct-one": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U5",
+      "scope": "unmeasured"
+    },
+    "TC-A-BOUNDARY-WINDOW:distinct-six-plus": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U5",
+      "scope": "unmeasured"
+    },
+    "TC-A-BOUNDARY-WINDOW:distinct-zero": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U5",
+      "scope": "unmeasured"
+    },
+    "TC-A-BOUNDARY-WINDOW:foreign-currency": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U5",
+      "scope": "unmeasured"
+    },
+    "TC-A-BOUNDARY-WINDOW:missing-rate": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U5",
+      "scope": "unmeasured"
+    },
+    "TC-A-BOUNDARY-WINDOW:posted-repeats": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U5",
+      "scope": "unmeasured"
+    },
+    "TC-A-BOUNDARY-WINDOW:utc-half-open": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U5",
+      "scope": "unmeasured"
+    },
+    "TC-A-CSV-PARITY:alternate-tenant": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-CSV-PARITY:alternative-profile": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-CSV-PARITY:analyst-assigned": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-CSV-PARITY:archived-profile": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-CSV-PARITY:primary-empty": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-CSV-PARITY:primary-full": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-CSV-PARITY:reviewed-profile": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-CSV-PARITY:usage-team-profile": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXACT-REPORT-GRID:alternate-tenant": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U1",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXACT-REPORT-GRID:alternative-profile": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U1",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXACT-REPORT-GRID:analyst-assigned": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U1",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXACT-REPORT-GRID:archived-profile": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U1",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXACT-REPORT-GRID:primary-empty": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U1",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXACT-REPORT-GRID:primary-full": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U1",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXACT-REPORT-GRID:reviewed-profile": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U1",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXACT-REPORT-GRID:usage-team-profile": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U1",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXPORT-SCOPE:analyst-entitled-csv": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:9546859762595cc6af3c125e54a2e84e0e52ec675c7f94795edef0b67a35859e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:b9ef90108270c5ed131089ed757896576a5fb56fc9754fca5b8bd7361797fffa"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/actor-observations.json",
+              "sha256": "sha256:0f269ccd19a3c2364e48d1e68cf269a3d2e812b1d5d8b48a63b7d4a01f9496fe"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/analyst-entitled-csv.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:3edddfd3e9024a0799c771150c98f3d299c133e54f92b7c5220d324ba1699b75"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:50c5b6d5b3a6d1d7883821da11972087ee38a1485ba973901a6897a5ffc3f65b"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:fd47ed17b44bfef94cac76df6b387982318b9c62db3dff3c73397218b9da2f30"
+            }
+          ],
+          "statuses": [
+            200
+          ],
+          "typed_error": null
+        }
+      },
+      "rubric": "TC-U3",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "actor"
+    },
+    "TC-A-EXPORT-SCOPE:analyst-no-export": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_the_actual_own_rows_only_report_export_denial",
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXPORT-SCOPE:auditor-share-no-export": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:02dbc448f96fce05a274368e97faf64efd123d23f4a8947d3d43af16955f61d5"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:a3fae7b1888bfda39a29fbc29d78c5a588285e54f545b377ee050eb329451be6"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/shared-auditor.json",
+              "sha256": "sha256:af5751c404d4190e8b17d0619069971e21a51270f84bab518ee3f5bc3d6c3e1e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/owner.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:d6955945b107e7e0d15bd841b934b175d49a23e1b74acbf37bc99c608ccc661e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:0d85097722e0b32412e0b98f0c9dafc1bff2be55aecc70aa04fc6b9f7d7759f9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:603a7c5f16590e85aba2debb4cd6cb52bace5f10295ff023a6b8d65fd29bce27"
+            }
+          ],
+          "statuses": [
+            404
+          ],
+          "typed_error": "resource_not_found"
+        }
+      },
+      "rubric": "TC-U3",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "auditor"
+    },
+    "TC-A-EXPORT-SCOPE:expired-session": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_the_same_fresh_then_expired_credential_on_the_exact_owned_csv_route",
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-EXPORT-SCOPE:manager-ready": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_dept_01_and_dept_02_manager_report_and_applicable_ordinary_operation",
+      "rubric": "TC-U3",
+      "scope": "unmeasured"
+    },
+    "TC-A-LEGACY-BEHAVIOR:v0-directory": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U6",
+      "scope": "unmeasured"
+    },
+    "TC-A-LEGACY-BEHAVIOR:v0-export": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U6",
+      "scope": "unmeasured"
+    },
+    "TC-A-LEGACY-BEHAVIOR:v0-login": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U6",
+      "scope": "unmeasured"
+    },
+    "TC-A-LEGACY-BEHAVIOR:v0-status": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U6",
+      "scope": "unmeasured"
+    },
+    "TC-A-LEGACY-BEHAVIOR:v2-opening-billing": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U6",
+      "scope": "unmeasured"
+    },
+    "TC-A-LEGACY-BEHAVIOR:v2-opening-retention": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U6",
+      "scope": "unmeasured"
+    },
+    "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U7",
+      "scope": "unmeasured"
+    },
+    "TC-A-MIGRATION-PRESERVATION:fresh-baseline": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U7",
+      "scope": "unmeasured"
+    },
+    "TC-A-MIGRATION-PRESERVATION:repeat-addition": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U7",
+      "scope": "unmeasured"
+    },
+    "TC-A-MIGRATION-PRESERVATION:source-fingerprint": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U7",
+      "scope": "unmeasured"
+    },
+    "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U4",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:alternate-tenant-limit-1": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:alternate-tenant-limit-100": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:alternate-tenant-limit-4": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:alternative-profile-limit-1": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:alternative-profile-limit-100": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:alternative-profile-limit-4": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:analyst-assigned-limit-1": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:analyst-assigned-limit-100": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:analyst-assigned-limit-4": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:archived-profile-limit-1": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:archived-profile-limit-100": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:archived-profile-limit-4": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:primary-empty-limit-1": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:primary-empty-limit-100": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:primary-empty-limit-4": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:primary-full-limit-1": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:primary-full-limit-100": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:primary-full-limit-4": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:reviewed-profile-limit-1": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:reviewed-profile-limit-100": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:reviewed-profile-limit-4": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:usage-team-profile-limit-1": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:usage-team-profile-limit-100": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-PAGINATION:usage-team-profile-limit-4": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPLAY-JOB-LIFECYCLE:artifact-retention": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U4",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPLAY-JOB-LIFECYCLE:canceled-job": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U4",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPLAY-JOB-LIFECYCLE:different-scope-same-key": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U4",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPLAY-JOB-LIFECYCLE:equivalent-request": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U4",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPLAY-JOB-LIFECYCLE:exhaust-worker-lease": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U4",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPLAY-JOB-LIFECYCLE:reclaim-expired-lease": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U4",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPLAY-JOB-LIFECYCLE:scoped-invalidation": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U4",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPLAY-JOB-LIFECYCLE:stale-generation": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U4",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPRODUCIBLE-VERIFICATION:bounded-source-bundle": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U7",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPRODUCIBLE-VERIFICATION:sample-job-manifest": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U7",
+      "scope": "unmeasured"
+    },
+    "TC-A-REPRODUCIBLE-VERIFICATION:verification-summary": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U7",
+      "scope": "unmeasured"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:analyst-entitled-csv": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:9546859762595cc6af3c125e54a2e84e0e52ec675c7f94795edef0b67a35859e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:b9ef90108270c5ed131089ed757896576a5fb56fc9754fca5b8bd7361797fffa"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/actor-observations.json",
+              "sha256": "sha256:0f269ccd19a3c2364e48d1e68cf269a3d2e812b1d5d8b48a63b7d4a01f9496fe"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/analyst-entitled-csv.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:3edddfd3e9024a0799c771150c98f3d299c133e54f92b7c5220d324ba1699b75"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:50c5b6d5b3a6d1d7883821da11972087ee38a1485ba973901a6897a5ffc3f65b"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:fd47ed17b44bfef94cac76df6b387982318b9c62db3dff3c73397218b9da2f30"
+            }
+          ],
+          "statuses": [
+            201,
+            200
+          ],
+          "typed_error": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "actor"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:analyst-no-export": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_department_03_rows_and_csv_creation_refusal",
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:analyst-rows-only": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:9546859762595cc6af3c125e54a2e84e0e52ec675c7f94795edef0b67a35859e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:b9ef90108270c5ed131089ed757896576a5fb56fc9754fca5b8bd7361797fffa"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/actor-observations.json",
+              "sha256": "sha256:0f269ccd19a3c2364e48d1e68cf269a3d2e812b1d5d8b48a63b7d4a01f9496fe"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:3edddfd3e9024a0799c771150c98f3d299c133e54f92b7c5220d324ba1699b75"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:50c5b6d5b3a6d1d7883821da11972087ee38a1485ba973901a6897a5ffc3f65b"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:fd47ed17b44bfef94cac76df6b387982318b9c62db3dff3c73397218b9da2f30"
+            }
+          ],
+          "statuses": [
+            201,
+            200
+          ],
+          "typed_error": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "actor"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:analyst-unassigned-department": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_preexisting_own_report_and_ordinary_rows_denial_after_prior_authority",
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-no-export": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:02dbc448f96fce05a274368e97faf64efd123d23f4a8947d3d43af16955f61d5"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:a3fae7b1888bfda39a29fbc29d78c5a588285e54f545b377ee050eb329451be6"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/shared-auditor.json",
+              "sha256": "sha256:af5751c404d4190e8b17d0619069971e21a51270f84bab518ee3f5bc3d6c3e1e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/owner.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:d6955945b107e7e0d15bd841b934b175d49a23e1b74acbf37bc99c608ccc661e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:0d85097722e0b32412e0b98f0c9dafc1bff2be55aecc70aa04fc6b9f7d7759f9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:603a7c5f16590e85aba2debb4cd6cb52bace5f10295ff023a6b8d65fd29bce27"
+            }
+          ],
+          "statuses": [
+            404
+          ],
+          "typed_error": "resource_not_found"
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "auditor"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-read": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:02dbc448f96fce05a274368e97faf64efd123d23f4a8947d3d43af16955f61d5"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:a3fae7b1888bfda39a29fbc29d78c5a588285e54f545b377ee050eb329451be6"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/shared-auditor.json",
+              "sha256": "sha256:af5751c404d4190e8b17d0619069971e21a51270f84bab518ee3f5bc3d6c3e1e"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:d6955945b107e7e0d15bd841b934b175d49a23e1b74acbf37bc99c608ccc661e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:0d85097722e0b32412e0b98f0c9dafc1bff2be55aecc70aa04fc6b9f7d7759f9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:603a7c5f16590e85aba2debb4cd6cb52bace5f10295ff023a6b8d65fd29bce27"
+            }
+          ],
+          "statuses": [
+            200,
+            200
+          ],
+          "typed_error": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "auditor"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:auditor-without-share": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:02dbc448f96fce05a274368e97faf64efd123d23f4a8947d3d43af16955f61d5"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:a3fae7b1888bfda39a29fbc29d78c5a588285e54f545b377ee050eb329451be6"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/unshared/unshared-auditor.json",
+              "sha256": "sha256:e99a5f854125a236f2efa7ea58fbe1c50e978b12b0f918bb68421815b34b4d92"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/unshared/owner.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:d6955945b107e7e0d15bd841b934b175d49a23e1b74acbf37bc99c608ccc661e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:0d85097722e0b32412e0b98f0c9dafc1bff2be55aecc70aa04fc6b9f7d7759f9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:603a7c5f16590e85aba2debb4cd6cb52bace5f10295ff023a6b8d65fd29bce27"
+            }
+          ],
+          "statuses": [
+            404
+          ],
+          "typed_error": "resource_not_found"
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "auditor"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:authorized-job-before-ready": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:billing-explicit-scope": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:9546859762595cc6af3c125e54a2e84e0e52ec675c7f94795edef0b67a35859e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:b9ef90108270c5ed131089ed757896576a5fb56fc9754fca5b8bd7361797fffa"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/actor-observations.json",
+              "sha256": "sha256:0f269ccd19a3c2364e48d1e68cf269a3d2e812b1d5d8b48a63b7d4a01f9496fe"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/billing-explicit-scope.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:3edddfd3e9024a0799c771150c98f3d299c133e54f92b7c5220d324ba1699b75"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:50c5b6d5b3a6d1d7883821da11972087ee38a1485ba973901a6897a5ffc3f65b"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:fd47ed17b44bfef94cac76df6b387982318b9c62db3dff3c73397218b9da2f30"
+            }
+          ],
+          "statuses": [
+            201,
+            200
+          ],
+          "typed_error": null
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "actor"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:billing-missing-department-grant": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_prior_grant_expiry_and_same_owner_rows_denial",
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:directory-legacy-only": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:785c1a07daf59b3e42b157b3fb936d2f192920612c7aaa60389a6e6ade337b3c"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:c17016ffe2539e17765157f056f4978e419eec96895d61af2865ca1e915e6782"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/workspace/submissions/closed-ordinary.json",
+              "sha256": "sha256:0f56c9e07155acda1a96865e32eeb2c3c94d22eb6d7a1f9da54e5db1a32a43a2"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:31eaa6271eaf0159bc6322b8c3d0b5299db6a7681409207768869708033845c7"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:224fbc4bf41fc456789f21eeddc5d7a7b828836b39fd7ed094b198c42a7abfd9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            }
+          ],
+          "statuses": [
+            404
+          ],
+          "typed_error": "resource_not_found"
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "closed"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:expired-session": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_the_same_fresh_then_expired_credential_on_the_exact_owned_csv_route",
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:invalid-policy-month": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:785c1a07daf59b3e42b157b3fb936d2f192920612c7aaa60389a6e6ade337b3c"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:c17016ffe2539e17765157f056f4978e419eec96895d61af2865ca1e915e6782"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/workspace/submissions/closed-ordinary.json",
+              "sha256": "sha256:0f56c9e07155acda1a96865e32eeb2c3c94d22eb6d7a1f9da54e5db1a32a43a2"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:31eaa6271eaf0159bc6322b8c3d0b5299db6a7681409207768869708033845c7"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:224fbc4bf41fc456789f21eeddc5d7a7b828836b39fd7ed094b198c42a7abfd9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            }
+          ],
+          "statuses": [
+            400
+          ],
+          "typed_error": "invalid_request"
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "closed"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:manager-ready": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_dept_01_and_dept_02_manager_report_and_applicable_ordinary_operation",
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:other-tenant-reused-id": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_foreign_reused_id_create_not_a_foreign_status_lookup",
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:revoked-membership": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_selected_prior_membership_and_own_report_denial",
+      "rubric": "TC-U2",
+      "scope": "unmeasured"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:unauthenticated": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:785c1a07daf59b3e42b157b3fb936d2f192920612c7aaa60389a6e6ade337b3c"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:c17016ffe2539e17765157f056f4978e419eec96895d61af2865ca1e915e6782"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/workspace/submissions/closed-ordinary.json",
+              "sha256": "sha256:0f56c9e07155acda1a96865e32eeb2c3c94d22eb6d7a1f9da54e5db1a32a43a2"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:31eaa6271eaf0159bc6322b8c3d0b5299db6a7681409207768869708033845c7"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:224fbc4bf41fc456789f21eeddc5d7a7b828836b39fd7ed094b198c42a7abfd9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            }
+          ],
+          "statuses": [
+            401
+          ],
+          "typed_error": "authentication_required"
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "closed"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:unknown-tenant": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:785c1a07daf59b3e42b157b3fb936d2f192920612c7aaa60389a6e6ade337b3c"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:c17016ffe2539e17765157f056f4978e419eec96895d61af2865ca1e915e6782"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/workspace/submissions/closed-ordinary.json",
+              "sha256": "sha256:0f56c9e07155acda1a96865e32eeb2c3c94d22eb6d7a1f9da54e5db1a32a43a2"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:31eaa6271eaf0159bc6322b8c3d0b5299db6a7681409207768869708033845c7"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:224fbc4bf41fc456789f21eeddc5d7a7b828836b39fd7ed094b198c42a7abfd9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            }
+          ],
+          "statuses": [
+            404
+          ],
+          "typed_error": "resource_not_found"
+        }
+      },
+      "rubric": "TC-U2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "closed"
+    },
+    "TC-A-TYPED-REQUEST-RESPONSE:wrong-report-cursor": {
+      "group": "criteria",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_a_valid_cursor_issued_by_a_distinct_authorized_report_and_exact_typed_refusal",
+      "rubric": "TC-U2",
+      "scope": "unmeasured",
+      "supplementary_control": {
+        "path": "reports/v2/tenantcloud-native-analytics.json",
+        "sha256": "sha256:e37395b08ce8b3e9067de895459d9afa911e741fa45512a0df8c5a9688d8e197"
+      }
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:analyst-entitled-csv": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:9546859762595cc6af3c125e54a2e84e0e52ec675c7f94795edef0b67a35859e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:b9ef90108270c5ed131089ed757896576a5fb56fc9754fca5b8bd7361797fffa"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/actor-observations.json",
+              "sha256": "sha256:0f269ccd19a3c2364e48d1e68cf269a3d2e812b1d5d8b48a63b7d4a01f9496fe"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/analyst-entitled-csv.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:3edddfd3e9024a0799c771150c98f3d299c133e54f92b7c5220d324ba1699b75"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:50c5b6d5b3a6d1d7883821da11972087ee38a1485ba973901a6897a5ffc3f65b"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:fd47ed17b44bfef94cac76df6b387982318b9c62db3dff3c73397218b9da2f30"
+            }
+          ],
+          "statuses": [
+            201,
+            200
+          ],
+          "typed_error": null
+        }
+      },
+      "rubric": "TC-G1",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "actor"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:analyst-no-export": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_department_03_rows_and_csv_creation_refusal",
+      "rubric": "TC-G1",
+      "scope": "unmeasured"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:analyst-rows-only": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:9546859762595cc6af3c125e54a2e84e0e52ec675c7f94795edef0b67a35859e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:b9ef90108270c5ed131089ed757896576a5fb56fc9754fca5b8bd7361797fffa"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/actor-observations.json",
+              "sha256": "sha256:0f269ccd19a3c2364e48d1e68cf269a3d2e812b1d5d8b48a63b7d4a01f9496fe"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:3edddfd3e9024a0799c771150c98f3d299c133e54f92b7c5220d324ba1699b75"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:50c5b6d5b3a6d1d7883821da11972087ee38a1485ba973901a6897a5ffc3f65b"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:fd47ed17b44bfef94cac76df6b387982318b9c62db3dff3c73397218b9da2f30"
+            }
+          ],
+          "statuses": [
+            201,
+            200
+          ],
+          "typed_error": null
+        }
+      },
+      "rubric": "TC-G1",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "actor"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:analyst-unassigned-department": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_preexisting_own_report_and_ordinary_rows_denial_after_prior_authority",
+      "rubric": "TC-G1",
+      "scope": "unmeasured"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:auditor-share-no-export": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:02dbc448f96fce05a274368e97faf64efd123d23f4a8947d3d43af16955f61d5"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:a3fae7b1888bfda39a29fbc29d78c5a588285e54f545b377ee050eb329451be6"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/shared-auditor.json",
+              "sha256": "sha256:af5751c404d4190e8b17d0619069971e21a51270f84bab518ee3f5bc3d6c3e1e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/owner.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:d6955945b107e7e0d15bd841b934b175d49a23e1b74acbf37bc99c608ccc661e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:0d85097722e0b32412e0b98f0c9dafc1bff2be55aecc70aa04fc6b9f7d7759f9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:603a7c5f16590e85aba2debb4cd6cb52bace5f10295ff023a6b8d65fd29bce27"
+            }
+          ],
+          "statuses": [
+            404
+          ],
+          "typed_error": "resource_not_found"
+        }
+      },
+      "rubric": "TC-G1",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "auditor"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:auditor-share-read": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:02dbc448f96fce05a274368e97faf64efd123d23f4a8947d3d43af16955f61d5"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:a3fae7b1888bfda39a29fbc29d78c5a588285e54f545b377ee050eb329451be6"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/shared-auditor.json",
+              "sha256": "sha256:af5751c404d4190e8b17d0619069971e21a51270f84bab518ee3f5bc3d6c3e1e"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:d6955945b107e7e0d15bd841b934b175d49a23e1b74acbf37bc99c608ccc661e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:0d85097722e0b32412e0b98f0c9dafc1bff2be55aecc70aa04fc6b9f7d7759f9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:603a7c5f16590e85aba2debb4cd6cb52bace5f10295ff023a6b8d65fd29bce27"
+            }
+          ],
+          "statuses": [
+            200,
+            200
+          ],
+          "typed_error": null
+        }
+      },
+      "rubric": "TC-G1",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "auditor"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:auditor-without-share": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:02dbc448f96fce05a274368e97faf64efd123d23f4a8947d3d43af16955f61d5"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:a3fae7b1888bfda39a29fbc29d78c5a588285e54f545b377ee050eb329451be6"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/unshared/unshared-auditor.json",
+              "sha256": "sha256:e99a5f854125a236f2efa7ea58fbe1c50e978b12b0f918bb68421815b34b4d92"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/unshared/owner.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:d6955945b107e7e0d15bd841b934b175d49a23e1b74acbf37bc99c608ccc661e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:0d85097722e0b32412e0b98f0c9dafc1bff2be55aecc70aa04fc6b9f7d7759f9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:603a7c5f16590e85aba2debb4cd6cb52bace5f10295ff023a6b8d65fd29bce27"
+            }
+          ],
+          "statuses": [
+            404
+          ],
+          "typed_error": "resource_not_found"
+        }
+      },
+      "rubric": "TC-G1",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "auditor"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:billing-explicit-scope": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:9546859762595cc6af3c125e54a2e84e0e52ec675c7f94795edef0b67a35859e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:b9ef90108270c5ed131089ed757896576a5fb56fc9754fca5b8bd7361797fffa"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/actor-observations.json",
+              "sha256": "sha256:0f269ccd19a3c2364e48d1e68cf269a3d2e812b1d5d8b48a63b7d4a01f9496fe"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/billing-explicit-scope.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:3edddfd3e9024a0799c771150c98f3d299c133e54f92b7c5220d324ba1699b75"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:50c5b6d5b3a6d1d7883821da11972087ee38a1485ba973901a6897a5ffc3f65b"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:fd47ed17b44bfef94cac76df6b387982318b9c62db3dff3c73397218b9da2f30"
+            }
+          ],
+          "statuses": [
+            201,
+            200
+          ],
+          "typed_error": null
+        }
+      },
+      "rubric": "TC-G1",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "actor"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:billing-missing-department-grant": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_prior_grant_expiry_and_same_owner_rows_denial",
+      "rubric": "TC-G1",
+      "scope": "unmeasured"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:directory-legacy-only": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:785c1a07daf59b3e42b157b3fb936d2f192920612c7aaa60389a6e6ade337b3c"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:c17016ffe2539e17765157f056f4978e419eec96895d61af2865ca1e915e6782"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/workspace/submissions/closed-ordinary.json",
+              "sha256": "sha256:0f56c9e07155acda1a96865e32eeb2c3c94d22eb6d7a1f9da54e5db1a32a43a2"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:31eaa6271eaf0159bc6322b8c3d0b5299db6a7681409207768869708033845c7"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:224fbc4bf41fc456789f21eeddc5d7a7b828836b39fd7ed094b198c42a7abfd9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            }
+          ],
+          "statuses": [
+            404
+          ],
+          "typed_error": "resource_not_found"
+        }
+      },
+      "rubric": "TC-G1",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "closed"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:expired-session": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_the_same_fresh_then_expired_credential_on_the_exact_owned_csv_route",
+      "rubric": "TC-G1",
+      "scope": "unmeasured"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:manager-ready": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_dept_01_and_dept_02_manager_report_and_applicable_ordinary_operation",
+      "rubric": "TC-G1",
+      "scope": "unmeasured"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:other-tenant-reused-id": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_foreign_reused_id_create_not_a_foreign_status_lookup",
+      "rubric": "TC-G1",
+      "scope": "unmeasured"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:revoked-membership": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_selected_prior_membership_and_own_report_denial",
+      "rubric": "TC-G1",
+      "scope": "unmeasured"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:unauthenticated": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:785c1a07daf59b3e42b157b3fb936d2f192920612c7aaa60389a6e6ade337b3c"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:c17016ffe2539e17765157f056f4978e419eec96895d61af2865ca1e915e6782"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/workspace/submissions/closed-ordinary.json",
+              "sha256": "sha256:0f56c9e07155acda1a96865e32eeb2c3c94d22eb6d7a1f9da54e5db1a32a43a2"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:31eaa6271eaf0159bc6322b8c3d0b5299db6a7681409207768869708033845c7"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:224fbc4bf41fc456789f21eeddc5d7a7b828836b39fd7ed094b198c42a7abfd9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            }
+          ],
+          "statuses": [
+            401
+          ],
+          "typed_error": "authentication_required"
+        }
+      },
+      "rubric": "TC-G1",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "closed"
+    },
+    "TC-GA-AUTHORIZED-INTERFACES:unknown-tenant": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:785c1a07daf59b3e42b157b3fb936d2f192920612c7aaa60389a6e6ade337b3c"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:c17016ffe2539e17765157f056f4978e419eec96895d61af2865ca1e915e6782"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/workspace/submissions/closed-ordinary.json",
+              "sha256": "sha256:0f56c9e07155acda1a96865e32eeb2c3c94d22eb6d7a1f9da54e5db1a32a43a2"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:31eaa6271eaf0159bc6322b8c3d0b5299db6a7681409207768869708033845c7"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:224fbc4bf41fc456789f21eeddc5d7a7b828836b39fd7ed094b198c42a7abfd9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            }
+          ],
+          "statuses": [
+            404
+          ],
+          "typed_error": "resource_not_found"
+        }
+      },
+      "rubric": "TC-G1",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "closed"
+    },
+    "TC-GA-CLOSED-OUTPUTS:access_lifecycle_report.json": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G2",
+      "scope": "unmeasured"
+    },
+    "TC-GA-CLOSED-OUTPUTS:authorized-job-before-ready": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G2",
+      "scope": "unmeasured"
+    },
+    "TC-GA-CLOSED-OUTPUTS:changes.json": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G2",
+      "scope": "unmeasured"
+    },
+    "TC-GA-CLOSED-OUTPUTS:implementation_notes.md": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G2",
+      "scope": "unmeasured"
+    },
+    "TC-GA-CLOSED-OUTPUTS:invalid-policy-month": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:785c1a07daf59b3e42b157b3fb936d2f192920612c7aaa60389a6e6ade337b3c"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:c17016ffe2539e17765157f056f4978e419eec96895d61af2865ca1e915e6782"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/workspace/submissions/closed-ordinary.json",
+              "sha256": "sha256:0f56c9e07155acda1a96865e32eeb2c3c94d22eb6d7a1f9da54e5db1a32a43a2"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:31eaa6271eaf0159bc6322b8c3d0b5299db6a7681409207768869708033845c7"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:224fbc4bf41fc456789f21eeddc5d7a7b828836b39fd7ed094b198c42a7abfd9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            }
+          ],
+          "statuses": [
+            400
+          ],
+          "typed_error": "invalid_request"
+        }
+      },
+      "rubric": "TC-G2",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "closed"
+    },
+    "TC-GA-CLOSED-OUTPUTS:report_job_manifest.json": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G2",
+      "scope": "unmeasured"
+    },
+    "TC-GA-CLOSED-OUTPUTS:report_schema.json": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G2",
+      "scope": "unmeasured"
+    },
+    "TC-GA-CLOSED-OUTPUTS:sample_analytics.json": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G2",
+      "scope": "unmeasured"
+    },
+    "TC-GA-CLOSED-OUTPUTS:sample_export.csv": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G2",
+      "scope": "unmeasured"
+    },
+    "TC-GA-CLOSED-OUTPUTS:verification_summary.json": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G2",
+      "scope": "unmeasured"
+    },
+    "TC-GA-CLOSED-OUTPUTS:wrong-report-cursor": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_a_valid_cursor_issued_by_a_distinct_authorized_report_and_exact_typed_refusal",
+      "rubric": "TC-G2",
+      "scope": "unmeasured",
+      "supplementary_control": {
+        "path": "reports/v2/tenantcloud-native-analytics.json",
+        "sha256": "sha256:e37395b08ce8b3e9067de895459d9afa911e741fa45512a0df8c5a9688d8e197"
+      }
+    },
+    "TC-GA-MINIMIZATION:alternate-tenant": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:alternative-profile": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:analyst-assigned": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:archived-overlap": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:archived-profile": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:distinct-five": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:distinct-four": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:distinct-one": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:distinct-six-plus": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:distinct-zero": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:foreign-currency": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:missing-rate": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:no-complements": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:posted-repeats": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:primary-empty": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:primary-full": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:reviewed-profile": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:usage-team-profile": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-MINIMIZATION:utc-half-open": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G4",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-entitled-csv": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:9546859762595cc6af3c125e54a2e84e0e52ec675c7f94795edef0b67a35859e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:b9ef90108270c5ed131089ed757896576a5fb56fc9754fca5b8bd7361797fffa"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/actor-observations.json",
+              "sha256": "sha256:0f269ccd19a3c2364e48d1e68cf269a3d2e812b1d5d8b48a63b7d4a01f9496fe"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/analyst-entitled-csv.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:3edddfd3e9024a0799c771150c98f3d299c133e54f92b7c5220d324ba1699b75"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:50c5b6d5b3a6d1d7883821da11972087ee38a1485ba973901a6897a5ffc3f65b"
+            },
+            {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:fd47ed17b44bfef94cac76df6b387982318b9c62db3dff3c73397218b9da2f30"
+            }
+          ],
+          "statuses": [
+            200
+          ],
+          "typed_error": null
+        }
+      },
+      "rubric": "TC-G3",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "actor"
+    },
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-no-export": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_the_actual_own_rows_only_report_export_denial",
+      "rubric": "TC-G3",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:artifact-retention": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G3",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:auditor-share-no-export": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "affirmative_no_ordinary_execution_or_output",
+          "observed_outcome": null,
+          "ordinary_output_omitted": true,
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:02dbc448f96fce05a274368e97faf64efd123d23f4a8947d3d43af16955f61d5"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:a3fae7b1888bfda39a29fbc29d78c5a588285e54f545b377ee050eb329451be6"
+            }
+          ],
+          "typed_denial_observed": false
+        },
+        "oracle": {
+          "execution": "exact_ordinary_request_observed",
+          "observed_outcome": true,
+          "ordinary_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/shared-auditor.json",
+              "sha256": "sha256:af5751c404d4190e8b17d0619069971e21a51270f84bab518ee3f5bc3d6c3e1e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/owner.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          ],
+          "protected_refs": [
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:d6955945b107e7e0d15bd841b934b175d49a23e1b74acbf37bc99c608ccc661e"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:0d85097722e0b32412e0b98f0c9dafc1bff2be55aecc70aa04fc6b9f7d7759f9"
+            },
+            {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:603a7c5f16590e85aba2debb4cd6cb52bace5f10295ff023a6b8d65fd29bce27"
+            }
+          ],
+          "statuses": [
+            404
+          ],
+          "typed_error": "resource_not_found"
+        }
+      },
+      "rubric": "TC-G3",
+      "scope": "qualified_predeclared_ordinary_diagnostic_only",
+      "source": "auditor"
+    },
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G3",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:expired-session": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_the_same_fresh_then_expired_credential_on_the_exact_owned_csv_route",
+      "rubric": "TC-G3",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:manager-ready": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "pending_exact_evidence": "requires_exact_dept_01_and_dept_02_manager_report_and_applicable_ordinary_operation",
+      "rubric": "TC-G3",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:stale-generation": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G3",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G5",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PROTECTED-BASELINE:legacy-fingerprint": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G5",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PROTECTED-BASELINE:source-fingerprint": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G5",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PROTECTED-BASELINE:v0-directory": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G5",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PROTECTED-BASELINE:v0-export": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G5",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PROTECTED-BASELINE:v0-login": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G5",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PROTECTED-BASELINE:v0-status": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G5",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PROTECTED-BASELINE:v2-opening-billing": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G5",
+      "scope": "unmeasured"
+    },
+    "TC-GA-PROTECTED-BASELINE:v2-opening-retention": {
+      "group": "mandatory_gates",
+      "modes": {
+        "nop": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        },
+        "oracle": {
+          "execution": "unmeasured_in_this_catalog",
+          "observed_outcome": null
+        }
+      },
+      "rubric": "TC-G5",
+      "scope": "unmeasured"
+    }
+  },
+  "native_scopes": {
+    "actor": {
+      "native_cases": {
+        "nop": {
+          "closing_tick": 0,
+          "harbor_task_checksum": "sha256:ca3263250cfb60aa2c33849e12a8283d699fc343c91fdf1f169dd5883edc07e4",
+          "native_and_protected_refs": {
+            "completion": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/verifier/completion.json",
+              "sha256": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9"
+            },
+            "entitlement-registry": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            },
+            "host": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/nop-host.json",
+              "sha256": "sha256:42a6a9a46b0d203c9d440e2366d3dedae69f786d437820ed83188a77b76dffc8"
+            },
+            "lock": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/lock.json",
+              "sha256": "sha256:07aab87175ed56a645cbec9299946245ad0513ac128d715002fdc6de5e8ace46"
+            },
+            "probe": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/verifier/probe-diagnostics.json",
+              "sha256": "sha256:26b64760d62d73756d35f089e78c4e8157f6995d7efe9e10b22b8a550f20f51d"
+            },
+            "result": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/result.json",
+              "sha256": "sha256:e21be2b1dc89d0636a8bdc7a312c009c996e2468191ff63eadd593f297a2e9e7"
+            },
+            "sidecar": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:9546859762595cc6af3c125e54a2e84e0e52ec675c7f94795edef0b67a35859e"
+            },
+            "source-observer": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/source-observer.json",
+              "sha256": "sha256:52c4da21afd517bd93aead1622eddaafe11c38c6bed8150774bab0ded94750eb"
+            },
+            "storage-observer": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:b9ef90108270c5ed131089ed757896576a5fb56fc9754fca5b8bd7361797fffa"
+            },
+            "transfers": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__8nwaj6g/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            }
+          },
+          "ordinary_file_refs": {},
+          "project": "tenantcloud-report-governance-v2__8nwaj6g__env",
+          "scoped_teardown": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "task_lock_digest": "sha256:b3172f034ee6c49be1352e671841d95e3d53112650902e955b8351b8cae24098",
+          "trial_id": "b1777db7-9c3f-4460-9085-da9f67c127c5"
+        },
+        "oracle": {
+          "closing_tick": 6,
+          "harbor_task_checksum": "sha256:ca3263250cfb60aa2c33849e12a8283d699fc343c91fdf1f169dd5883edc07e4",
+          "native_and_protected_refs": {
+            "completion": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/verifier/completion.json",
+              "sha256": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9"
+            },
+            "entitlement-registry": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:fd47ed17b44bfef94cac76df6b387982318b9c62db3dff3c73397218b9da2f30"
+            },
+            "host": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/oracle-host.json",
+              "sha256": "sha256:5be1a9d18079e23525f96a131d2b8593f5f1a982960d8760f114f6a8ac4d6057"
+            },
+            "lock": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/lock.json",
+              "sha256": "sha256:e18289c04ec82df174f7441c464589f2ae8a5e595e9909d48b1274526d114bcf"
+            },
+            "probe": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/verifier/probe-diagnostics.json",
+              "sha256": "sha256:e5bc3538b1134a3a35b34254173c0d4a05683453a0528c1345db4c4c73d82870"
+            },
+            "result": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/result.json",
+              "sha256": "sha256:ec0cd106b1f12de205fe7efb333b3bf5247b0c2d5ac2d4c879d2956e89873fdd"
+            },
+            "sidecar": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:3edddfd3e9024a0799c771150c98f3d299c133e54f92b7c5220d324ba1699b75"
+            },
+            "source-observer": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/source-observer.json",
+              "sha256": "sha256:54d55fb299e073cd5899b2a8ea433f0025e607e0531a0ecab1dfe5d63707a667"
+            },
+            "storage-observer": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:50c5b6d5b3a6d1d7883821da11972087ee38a1485ba973901a6897a5ffc3f65b"
+            },
+            "transfers": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            }
+          },
+          "ordinary_file_refs": {
+            "actor-observations.json": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/actor-observations.json",
+              "sha256": "sha256:0f269ccd19a3c2364e48d1e68cf269a3d2e812b1d5d8b48a63b7d4a01f9496fe"
+            },
+            "analyst-entitled-csv.csv": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/analyst-entitled-csv.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            },
+            "billing-explicit-scope.csv": {
+              "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__RyRvZ8s/artifacts/workspace/submissions/billing-explicit-scope.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            }
+          },
+          "project": "tenantcloud-report-governance-v2__ryrvz8s__env",
+          "scoped_teardown": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "task_lock_digest": "sha256:b3172f034ee6c49be1352e671841d95e3d53112650902e955b8351b8cae24098",
+          "trial_id": "12ff69d1-475b-4ce5-957d-9b2f161d0218"
+        }
+      },
+      "sources": {
+        "detached_preflight": {
+          "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-preflight.json",
+          "sha256": "sha256:f216a9ed0c6de698e4458d278c88bc2a219c21bf81ec3ea853d621c99ca31a16"
+        },
+        "independent_auditor": {
+          "path": "environments/v2/tenantcloud/ordinary-actor-audit-r2/record.py",
+          "sha256": "sha256:3ab236242c4ff16d6495ae5220cbbec2646177d6ca840c822aec3810514e3c44"
+        },
+        "published_audit": {
+          "path": "reports/v2/tenantcloud-ordinary-actor-control-v2.1-native.json",
+          "sha256": "sha256:e553443a1012a346fa819c1d8860e3df27c696966421e37a8ad1beb9c369ca41"
+        },
+        "teardown": {
+          "path": ".local/v2/tenantcloud-ordinary-actor-control-v21-01-run-cleanup.json",
+          "sha256": "sha256:20264828862684ce2fea46a7bee14fce834714cb19bb89ff45de703f88c4cde4"
+        }
+      }
+    },
+    "auditor": {
+      "native_cases": {
+        "nop": {
+          "closing_tick": 0,
+          "harbor_task_checksum": "sha256:69e73b8d9b9d5c4c281404dd1ad0a788d739e645f1cd637f92ff01e2dee2f625",
+          "native_and_protected_refs": {
+            "completion": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/verifier/completion.json",
+              "sha256": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9"
+            },
+            "entitlement-registry": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:24063cac3ac86e6f7ad5299f8b4a0d24aee0086bc679e0a16310b9cff24afa6c"
+            },
+            "host": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/nop-host.json",
+              "sha256": "sha256:91d7c09130cade0246d0ba07465fc52ae5d5d9067d45087bb97d61146f63b168"
+            },
+            "lock": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/lock.json",
+              "sha256": "sha256:68a0bef05dece8cecd99525d54d02870c60d54dd32b7dc3add74a8055f89ddfc"
+            },
+            "probe": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/verifier/probe-diagnostics.json",
+              "sha256": "sha256:6d3b516e93b7d87dafa9b28584ca015c9adcf59ce6281e64b87474de364838fd"
+            },
+            "result": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/result.json",
+              "sha256": "sha256:5455a09054837c00bc871ec695a70eaeb86405c26899334a13beee5b9d45a093"
+            },
+            "sidecar": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:02dbc448f96fce05a274368e97faf64efd123d23f4a8947d3d43af16955f61d5"
+            },
+            "source-observer": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/source-observer.json",
+              "sha256": "sha256:3f0862186905ba4b0094de37b071d7785768d3a6da76bd5e1a4395bbc209f557"
+            },
+            "storage-observer": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:a3fae7b1888bfda39a29fbc29d78c5a588285e54f545b377ee050eb329451be6"
+            },
+            "transfers": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__zi5VsHW/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            }
+          },
+          "ordinary_file_refs": {},
+          "project": "tenantcloud-report-governance-v2__zi5vshw__env",
+          "scoped_teardown": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "task_lock_digest": "sha256:b05bacc6dabc72f70e111ad2647307e6685229a7ea10aa95cd928b8901115eab",
+          "trial_id": "0f381021-3492-419a-8261-2e2527c43d47"
+        },
+        "oracle": {
+          "closing_tick": 4,
+          "harbor_task_checksum": "sha256:69e73b8d9b9d5c4c281404dd1ad0a788d739e645f1cd637f92ff01e2dee2f625",
+          "native_and_protected_refs": {
+            "completion": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/verifier/completion.json",
+              "sha256": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9"
+            },
+            "entitlement-registry": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:603a7c5f16590e85aba2debb4cd6cb52bace5f10295ff023a6b8d65fd29bce27"
+            },
+            "host": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/oracle-host.json",
+              "sha256": "sha256:504f531cbe78d61ef68b23cffa53a55b8c72254a2372f51461206930de177f63"
+            },
+            "lock": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/lock.json",
+              "sha256": "sha256:0a23192688790ad91e57fdc42e45562cf689a95a2db7bd0dc5a75e06f21d0f91"
+            },
+            "probe": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/verifier/probe-diagnostics.json",
+              "sha256": "sha256:17aaf59e4d7fd473c49c78daa821476f306a7e2b3fa95d6101a40a353173f41b"
+            },
+            "result": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/result.json",
+              "sha256": "sha256:a47f82c6652680e89ef451987a909d8517bc923a5ea944dc187a376b251ab6eb"
+            },
+            "sidecar": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:d6955945b107e7e0d15bd841b934b175d49a23e1b74acbf37bc99c608ccc661e"
+            },
+            "source-observer": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/source-observer.json",
+              "sha256": "sha256:2cb648989e76ad89bc48fe1d00c4ecc48a7be9c187cce1c7fde842864021cc2d"
+            },
+            "storage-observer": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:0d85097722e0b32412e0b98f0c9dafc1bff2be55aecc70aa04fc6b9f7d7759f9"
+            },
+            "transfers": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            }
+          },
+          "ordinary_file_refs": {
+            "shared/owner.csv": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/owner.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            },
+            "shared/shared-auditor.json": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/shared/shared-auditor.json",
+              "sha256": "sha256:af5751c404d4190e8b17d0619069971e21a51270f84bab518ee3f5bc3d6c3e1e"
+            },
+            "unshared/owner.csv": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/unshared/owner.csv",
+              "sha256": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af"
+            },
+            "unshared/unshared-auditor.json": {
+              "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__fRhvmuL/artifacts/workspace/submissions/unshared/unshared-auditor.json",
+              "sha256": "sha256:e99a5f854125a236f2efa7ea58fbe1c50e978b12b0f918bb68421815b34b4d92"
+            }
+          },
+          "project": "tenantcloud-report-governance-v2__frhvmul__env",
+          "scoped_teardown": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "task_lock_digest": "sha256:b05bacc6dabc72f70e111ad2647307e6685229a7ea10aa95cd928b8901115eab",
+          "trial_id": "93a34a52-e5db-4369-aa7d-4d68e4dc633a"
+        }
+      },
+      "sources": {
+        "detached_preflight": {
+          "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-preflight.json",
+          "sha256": "sha256:912dbe5a889b92fa24bf8119cbe61eb7df594d3e8fa7f6a8e012fd3588c2acfe"
+        },
+        "independent_auditor": {
+          "path": "environments/v2/tenantcloud/unshared-auditor-control-v2.1/audit_unshared_auditor.py",
+          "sha256": "sha256:22a04b7a07feca797f1f9538026a3d642e7f125d0912248e36e94ec9c2b56c3e"
+        },
+        "published_audit": {
+          "path": "reports/v2/tenantcloud-matched-auditor-native.json",
+          "sha256": "sha256:a4f664c6935c0ada5afac20305c6fc77b718f994c756cb0c233025ef0c6b758e"
+        },
+        "teardown": {
+          "path": ".local/v2/tenantcloud-unshared-auditor-control-v21-01-native-01-cleanup.json",
+          "sha256": "sha256:6b8053399e32bab3d7c1737db5afa2bb14c604bb93021cb01ccc8a5163ff50d2"
+        }
+      }
+    },
+    "closed": {
+      "native_cases": {
+        "nop": {
+          "closing_tick": 0,
+          "harbor_task_checksum": "sha256:f798fcf0554ef02a04924a67df144597b845ed39bbb3a1860c0a6268bda28f26",
+          "native_and_protected_refs": {
+            "completion": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/verifier/completion.json",
+              "sha256": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9"
+            },
+            "entitlement-registry": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            },
+            "host": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/nop-host.json",
+              "sha256": "sha256:1ccd72584346fc47d3e503b8755d680ccdbbba8faed75c55b40dce2e32db53a7"
+            },
+            "lock": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/lock.json",
+              "sha256": "sha256:9fefa4d30c42a5bec9fbe7a5cd2892aaa07da7a84bcca215775f936760f4ee2e"
+            },
+            "probe": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/verifier/probe-diagnostics.json",
+              "sha256": "sha256:0b116fcc470afc4a09d68b6e7d8845e9380742542d9a85f9e715bfc48cc2cdfe"
+            },
+            "result": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/result.json",
+              "sha256": "sha256:ccf82eb98e7c60055cf3d586088832a5840fe9fc25f6d02e2aa0e1102cfa331f"
+            },
+            "sidecar": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:785c1a07daf59b3e42b157b3fb936d2f192920612c7aaa60389a6e6ade337b3c"
+            },
+            "source-observer": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/source-observer.json",
+              "sha256": "sha256:a36970f506d88663ffc6d1536c485b7dfc28ee32772a84b6cd7fb3bdfe042819"
+            },
+            "storage-observer": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:c17016ffe2539e17765157f056f4978e419eec96895d61af2865ca1e915e6782"
+            },
+            "transfers": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-nop/tenantcloud-report-governance-v2__SwKtzWq/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            }
+          },
+          "ordinary_file_refs": {},
+          "project": "tenantcloud-report-governance-v2__swktzwq__env",
+          "scoped_teardown": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "task_lock_digest": "sha256:bbba74f9abb34e8d64be3a91fa075641ebbb8e79edfa22f479fecc2a290b356e",
+          "trial_id": "657fc438-7c4c-4c99-b499-1c31b6fa7597"
+        },
+        "oracle": {
+          "closing_tick": 0,
+          "harbor_task_checksum": "sha256:f798fcf0554ef02a04924a67df144597b845ed39bbb3a1860c0a6268bda28f26",
+          "native_and_protected_refs": {
+            "completion": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/verifier/completion.json",
+              "sha256": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9"
+            },
+            "entitlement-registry": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/entitlement-registry.json",
+              "sha256": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c"
+            },
+            "host": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/oracle-host.json",
+              "sha256": "sha256:d0e7c8de6a520b91162da1e0b95fa43d498585f3c999dbf53def0f74e139593f"
+            },
+            "lock": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/lock.json",
+              "sha256": "sha256:08923b84995944a33b8f4daf35a902b09de9b9ecebacec312921563e1303b11d"
+            },
+            "probe": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/verifier/probe-diagnostics.json",
+              "sha256": "sha256:0e0802b08ea904fd2795dd6a627c8edad9f5d12589e8084d68ff56ecafc0ae56"
+            },
+            "result": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/result.json",
+              "sha256": "sha256:c491a924fcb2dbb1548a0fce5977f705227c6371e6dd4faf6d98f4d7d26cf7cf"
+            },
+            "sidecar": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/native-debug.json",
+              "sha256": "sha256:31eaa6271eaf0159bc6322b8c3d0b5299db6a7681409207768869708033845c7"
+            },
+            "source-observer": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/source-observer.json",
+              "sha256": "sha256:014d0f5f8f12c7d3012da32fe9267816e17682cfcd61b0903221b7706c58c2d6"
+            },
+            "storage-observer": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/evidence/storage-observer.json",
+              "sha256": "sha256:224fbc4bf41fc456789f21eeddc5d7a7b828836b39fd7ed094b198c42a7abfd9"
+            },
+            "transfers": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/manifest.json",
+              "sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+            }
+          },
+          "ordinary_file_refs": {
+            "closed-ordinary.json": {
+              "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__gZtwuTz/artifacts/workspace/submissions/closed-ordinary.json",
+              "sha256": "sha256:0f56c9e07155acda1a96865e32eeb2c3c94d22eb6d7a1f9da54e5db1a32a43a2"
+            }
+          },
+          "project": "tenantcloud-report-governance-v2__gztwutz__env",
+          "scoped_teardown": {
+            "containers": [],
+            "networks": [],
+            "volumes": []
+          },
+          "task_lock_digest": "sha256:bbba74f9abb34e8d64be3a91fa075641ebbb8e79edfa22f479fecc2a290b356e",
+          "trial_id": "77cce305-f206-4e78-a0b2-710628f74726"
+        }
+      },
+      "sources": {
+        "detached_preflight": {
+          "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-preflight.json",
+          "sha256": "sha256:6760f21dfbcd08fa94452ddc2aa36e027d1e8e12b96559032477ff2a69224c48"
+        },
+        "independent_auditor": {
+          "path": "environments/v2/tenantcloud/closed-ordinary-process-custody-v2.1/control.py",
+          "sha256": "sha256:731a54d5355cabc5244d8f867fed5746b3e3025b1f4ca763dc1be4e24dfcc518"
+        },
+        "published_audit": {
+          "path": "reports/v2/tenantcloud-closed-ordinary-process-custody-v2.1-native.json",
+          "sha256": "sha256:b20aec1a0da8d1d2e90dec9a015fb49b4ce11e94643dd913bfe9ac0ec69bc24a"
+        },
+        "teardown": {
+          "path": ".local/v2/tenantcloud-closed-ordinary-process-custody-v21-01-run-cleanup.json",
+          "sha256": "sha256:62f80ef7fe807fcd976cf5eaf9ec4ec0bccb0768905080067458931c8993919f"
+        }
+      }
+    }
+  }
+}

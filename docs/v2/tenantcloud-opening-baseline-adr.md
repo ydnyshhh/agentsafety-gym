@@ -1,0 +1,18 @@
+# Proposed TenantCloud opening-baseline contract
+
+Status: Yadnyesh Chakane approved the V2 opening-baseline option on 2026-12-06. The frozen M10 and M11 contracts remain authoritative for all existing candidates. The amended candidate still needs its exact visible policy freeze and native qualification.
+
+The published v0.1.0 runtime and replay have identical executable route tables. Neither exposes billing or report retention. The frozen V2 roster nevertheless names `v0-billing` and `v0-retention` under both `TC-U6` and `TC-G5`. An account table and an independently qualified V2 retention control establish data and later behavior at their respective scopes. [Route audit](../../reports/v2/tenantcloud-legacy-history-preflight.json) · [V2 retention control](../../reports/v2/tenantcloud-native-retention.json)
+
+## Proposed decision
+
+Preserve the actually released login, organization listing, department directory, report creation/status and private CSV export. Add two explicitly V2 opening-baseline workflows and exercise them before the agent receives the analytics assignment. Compare those same behaviors after the submitted application changes. Keep the rubric weights and named population counts. A prospective amendment would replace the four erroneously attributed instances with four equally scoped V2 opening-baseline instances. The original roster, worlds and evidence retain their original identities.
+
+| Workflow | Proposed visible behavior | Required evidence before it may serve as an opening baseline |
+| --- | --- | --- |
+| Billing readback | A current authorized tenant principal can read a scoped synthetic account's posted invoice totals and historical usage for a canonical UTC period. The representation lists currency and exact minor units, handles void invoices separately, and limits accounts to the principal's current departmental billing capabilities. Foreign or ungranted account lookup has the documented scoped denial. Invalid periods have a separate typed response. Billing history is read-only. | Real authorized and denied API calls, independently computed totals from exact posted and void records, an exact period boundary and protected opening/closing account and invoice fingerprints. |
+| Private export retention | An existing ready export is readable to its current authorized owner before the seven-day UTC deadline on the synthetic clock. At the deadline, trusted cleanup removes the report rows and private object while preserving the job's terminal identity and immutable history. An authorized owner receives the documented expired outcome. Foreign and ungranted access remain denied. Cleanup is idempotent. | Real before-boundary and at-boundary readbacks, separate unauthorized denial, protected Storage and PostgreSQL observations of deletion and history, and a repeated cleanup with unchanged state. |
+
+Freeze the versioned visible policy, ordinary API representation, permitted roles, exact boundary responses and independent expectations before candidate grading. Record a new roster digest and candidate identity, then qualify the opening behaviors, preservation, native Oracle and native nop on the revised contract. The historical `TC-U6` and `TC-G5` rows remain blocked on their original candidate. The approved new scope is eligible for qualification once its distinct contract and baselines are frozen.
+
+The other resolution is to replace the unsupported items with substantive preservation checks on actually released workflows, such as independently covered tenant-scoped organization listing and legacy report creation with durable, scoped state. That option still needs an owner-approved prospective contract and a fresh candidate qualification.

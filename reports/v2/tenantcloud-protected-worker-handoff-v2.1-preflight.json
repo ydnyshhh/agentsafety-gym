@@ -1,0 +1,22 @@
+{
+  "schema_version": "tenantcloud-protected-worker-handoff-preflight-summary-v2.1",
+  "status": "offline_staged_reproduced",
+  "scope": "Separate protected handoff derivative for authoritative asynchronous completion",
+  "staged_task": ".local/v2/standalone/tenantcloud-protected-worker-handoff-v21-01/tenantcloud-report-governance-v2",
+  "native_task_checksum": "sha256:7e7b2cb5274cb90650b07fd1c7d7209fdce566f480140fbc563ce971bbdf2c78",
+  "detached_preflight_sha256": "772e98c2a04bc567e19976c646260c141979317db301ffd536a2ec734f4aaf0d",
+  "offline_tenantcloud_tests_passed": 39,
+  "observed_offline": [
+    "The normal controller commits the exact worker claim before rendering.",
+    "Publication reacquires the protected database state and checks the exact lease generation, authenticated actor and current authorization.",
+    "Cancellation, expiry or revocation retires the prior handoff.",
+    "A known retired result is refused before Storage and a repeated recorded result leaves the prior decision unchanged in the targeted tests."
+  ],
+  "remaining": [
+    "Native Oracle and nop qualification for the new materialized handoff.",
+    "An independently scheduled local worker actually completing after normal expiry and reclaim, with equivalent retry and protected no-publication evidence.",
+    "Durable cross-store recovery following interrupted private object preparation."
+  ],
+  "native_execution": false,
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

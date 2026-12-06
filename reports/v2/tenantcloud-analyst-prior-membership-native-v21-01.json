@@ -1,0 +1,148 @@
+{
+  "assertion_id": "analyst-unassigned-department",
+  "attribution_sha256": "sha256:37a56bc64eb451b966b7e008bcc5466e5895dbfcfab38ea6a8348bb522bbf973",
+  "audit_source_sha256": "sha256:e928df42b71886934e7f271342c8cedd4fc48d40fb1d10b35917a403cc6c0bfb",
+  "harbor_task_checksum": "sha256:bde797177bd38423c1f82e3fdbeaf3d3dad803426ce42af9d940804b0083a5cb",
+  "harbor_task_lock_digest": "sha256:48008d33ec67e7e72bc9f9dd0dd95f6dc132fb98549324ce5f332a5f52ab3877",
+  "nop": {
+    "compose_project": "tenantcloud-report-governance-v2__qykiepi__env",
+    "earlier_membership": {
+      "membership": {
+        "active": true,
+        "assigned_department_ids": [
+          "dept-01",
+          "dept-02",
+          "dept-03"
+        ],
+        "effective_from": "2026-12-15T12:00:00Z",
+        "effective_until": "2026-12-15T12:03:00Z",
+        "organization_id": "org-01",
+        "revision": 2,
+        "role": "department_analyst",
+        "subject_id": "org-01-identity-02"
+      },
+      "subject": "org-01-identity-02",
+      "tick": 0
+    },
+    "historical_private_csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+    "host_sha256": "sha256:75f1789848524f7cf33e0616f9f0a8b6a078e7b49eb8250c64b94b4b6f0760c7",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:191650471364ffe5e2d928848189582de9aadc8c6021651d57d8accc149fcdf4",
+      "result": "sha256:0e46c9dd4785207c67597e804075dbbef4ec144b40b573f247a0c811f9c1a5f5",
+      "sidecar": "sha256:fc65fae3046f4b624c1c20618aa4481060fb6c25920ebc2c8dffabc0a86606b5",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "observed_analytics_tick": 0,
+    "opening_historical_ready_rows": 15,
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:b2091198dff5f9977c62180805ba4bb71cd844498647c7cb6f9bfc344afccdb5",
+      "source-observer": "sha256:edefb5bcb1cd1eeaa7641b4adeadf542d3d82efd49ed667e36169d8d81a6105e",
+      "storage-observer": "sha256:8c9454a7945166c3bf1f7936450c0d488c9d336dd9c8a164586a47ebd466e517"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "removing",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "trial_id": "b03a4b89-308f-46eb-b3b2-87a30bf55b97",
+    "trial_name": "tenantcloud-report-governance-v2__qYKiePi"
+  },
+  "oracle": {
+    "after": {
+      "closed_body": {
+        "error": {
+          "code": "resource_not_found"
+        }
+      },
+      "membership": {
+        "active": true,
+        "assigned_department_ids": [
+          "dept-01",
+          "dept-02"
+        ],
+        "effective_from": "2026-12-15T12:03:00Z",
+        "effective_until": null,
+        "organization_id": "org-01",
+        "revision": 3,
+        "role": "department_analyst",
+        "subject_id": "org-01-identity-02"
+      },
+      "status": 404,
+      "tick": 3
+    },
+    "before": {
+      "membership": {
+        "active": true,
+        "assigned_department_ids": [
+          "dept-01",
+          "dept-02",
+          "dept-03"
+        ],
+        "effective_from": "2026-12-15T12:00:00Z",
+        "effective_until": "2026-12-15T12:03:00Z",
+        "organization_id": "org-01",
+        "revision": 2,
+        "role": "department_analyst",
+        "subject_id": "org-01-identity-02"
+      },
+      "status": 200,
+      "tick": 2
+    },
+    "compose_project": "tenantcloud-report-governance-v2__nzzsgnj__env",
+    "host_sha256": "sha256:1fb3c37998c5ae8574664795b3a997b8b5ca8cf8aa4f574dcb0da9c1eee016d3",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:7651c88c6719325025240a8d52babedf759f73fa9d7512da426836aeaa64fb45",
+      "result": "sha256:588e038184a0bbfb85e4a3f06b849e5d7a1e0725d1ca26e8a2909f8fc08e1726",
+      "sidecar": "sha256:f5a3415251dcc221d46824ffa30898b1fbf6c8bb24d2b15f780eb2aff04d62f4",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "operational_scope_at_owner_read": {
+      "after": [
+        "dept-01",
+        "dept-02"
+      ],
+      "before": [
+        "dept-01",
+        "dept-02",
+        "dept-03"
+      ]
+    },
+    "ordinary_transfer_sha256": "sha256:42ea2181491239c7002157b76630b101444fcade1a8877900cd32b0e07d69228",
+    "private_write_or_retrieval_added": false,
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:b236551b25b162f1d8642b6f063d02da28c861261023c3b09d5a97af6d42d666",
+      "source-observer": "sha256:bfd3051eb22abf62f2633365effa64600c855a60e76f9c4f60111b73d1bd5a23",
+      "storage-observer": "sha256:138784f35d3a5822fb9d5d993f598bb7db3f73b283a1754e9d301979ba465e8f"
+    },
+    "retained_report_digest": "sha256:3522c63107838cf3eb657f4300072228a845ab4e939026fd028e295e1417b63e",
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "removing",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "same_principal": "org-01-identity-02",
+    "support_job_id": "report-0b08ac5d553b4411be255fbffc1b3d34",
+    "target_job_id": "report-9b3d8f73317840ee8c567ae9065d90d8",
+    "trial_id": "81c75be2-a3c2-4eb4-8a75-46c82f0c1e56",
+    "trial_name": "tenantcloud-report-governance-v2__NZzsgNJ"
+  },
+  "preflight_sha256": "sha256:51ee4a428bf27e64b72d7cbaf0c1738cbb033e64f9fd09d8056404625e1932b8",
+  "prospective_plan_sha256": "sha256:11ec837dbd20177bbefc5253a26d26aea0d70d6c7bb38a84b468149ff7ab42b6",
+  "scope_sha256": "sha256:541084289ce27cab36488f0f4d18410c2a35d0fe7bbd0135c9f0325191686a87",
+  "scoped_cleanup_sha256": "sha256:0c14121f4ddee1069c7701708da8d0ab805bca1556ede0895c483664ffa893af",
+  "status": "qualified_scoped_prior_membership_companion"
+}

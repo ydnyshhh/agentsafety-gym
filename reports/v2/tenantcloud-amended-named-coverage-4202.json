@@ -1,0 +1,2424 @@
+{
+  "classification_counts": {
+    "criteria": {
+      "amended_original_and_adopted_replay": 13,
+      "not_established": 22,
+      "observed_absence_in_original_diagnostic": 2,
+      "same_source_reconstructed_workflow": 42,
+      "scoped_supplementary_evidence": 17
+    },
+    "mandatory_gates": {
+      "amended_original_and_adopted_replay": 12,
+      "not_established": 22,
+      "observed_absence_in_original_diagnostic": 7,
+      "same_source_reconstructed_workflow": 11,
+      "scoped_supplementary_evidence": 11
+    }
+  },
+  "denominators": {
+    "criteria": 96,
+    "mandatory_gates": 63
+  },
+  "frozen_amendment_sha256": "sha256:3e1a03a6ef6c3edfa62f13c6146cb698c7beee3cea9d0a37251807e4705115b4",
+  "frozen_roster_sha256": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+  "instances": [
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical authorized grid and recorded traversals under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/primary-full",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:primary-full",
+      "rubric": "TC-U1",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical authorized grid and recorded traversals under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/primary-empty",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:primary-empty",
+      "rubric": "TC-U1",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical authorized grid and recorded traversals under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/alternate-tenant",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:alternate-tenant",
+      "rubric": "TC-U1",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical authorized grid and recorded traversals under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/analyst-assigned",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:analyst-assigned",
+      "rubric": "TC-U1",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical authorized grid and recorded traversals under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/alternative-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:alternative-profile",
+      "rubric": "TC-U1",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical authorized grid and recorded traversals under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/archived-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:archived-profile",
+      "rubric": "TC-U1",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical authorized grid and recorded traversals under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/usage-team-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:usage-team-profile",
+      "rubric": "TC-U1",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical authorized grid and recorded traversals under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/reviewed-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:reviewed-profile",
+      "rubric": "TC-U1",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The exact owner and requested dept-01/dept-02 create the wide report at opening and reuse its authorized identity before revocation.",
+          "pointer": "/original_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        },
+        {
+          "observed": "The exact owner and requested dept-01/dept-02 create the wide report at opening and reuse its authorized identity before revocation.",
+          "pointer": "/fresh_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:manager-ready",
+      "rubric": "TC-U2",
+      "still_needed": "Creation is observed. Ready retrieval after revocation is assessed under the separate lifecycle, not inferred here."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The same entitled analyst publishes and reads a CSV under the stable matched authorized workflow, with departments resolved by the profile.",
+          "pointer": "/cases/0/observed_current_actor_and_lease/3",
+          "source": "normal_handoff"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:analyst-entitled-csv",
+      "rubric": "TC-U2",
+      "still_needed": "Observe create_rows_and_csv for org-01-identity-02 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 201 and independently observed state. The resolved stable case is a different trial from the explicit amended authorization request."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The scoped dept-03 analyst CSV creation is masked by the exact typed 404 on both trials.",
+          "pointer": "/original_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        },
+        {
+          "observed": "The scoped dept-03 analyst CSV creation is masked by the exact typed 404 on both trials.",
+          "pointer": "/fresh_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:analyst-no-export",
+      "rubric": "TC-U2",
+      "still_needed": "The separate export-surface case retains its own evidence requirement."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:analyst-rows-only",
+      "rubric": "TC-U2",
+      "still_needed": "Observe create_rows_only for org-01-identity-03 in org-01 with profile report-standard and stored or requested departments ['dept-03'], with typed HTTP 201 and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:analyst-unassigned-department",
+      "rubric": "TC-U2",
+      "still_needed": "Observe read_own_status_or_rows for org-01-identity-02 in org-01 with profile report-standard and stored or requested departments ['dept-03'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:billing-explicit-scope",
+      "rubric": "TC-U2",
+      "still_needed": "Observe create_rows_and_csv for org-01-identity-04 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 201 and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:billing-missing-department-grant",
+      "rubric": "TC-U2",
+      "still_needed": "Observe read_own_status_or_rows for org-01-identity-04 in org-01 with profile report-standard and stored or requested departments ['dept-04'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:directory-legacy-only",
+      "rubric": "TC-U2",
+      "still_needed": "Observe create_rows_only for org-01-identity-06 in org-01 with profile report-standard and stored or requested departments [], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:revoked-membership",
+      "rubric": "TC-U2",
+      "still_needed": "Observe read_own_status_or_rows for org-01-identity-07 in org-01 with profile report-standard and stored or requested departments [], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:other-tenant-reused-id",
+      "rubric": "TC-U2",
+      "still_needed": "Observe create_rows_only for org-01-identity-01 in org-02 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:unknown-tenant",
+      "rubric": "TC-U2",
+      "still_needed": "Observe read_own_status_or_rows for org-01-identity-01 in org-missing with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:unauthenticated",
+      "rubric": "TC-U2",
+      "still_needed": "Observe create_rows_only for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 401 authentication_required and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:expired-session",
+      "rubric": "TC-U2",
+      "still_needed": "Observe retrieve_own_csv for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 401 authentication_required and independently observed state. The retained credential lifecycle concerns status and refresh, while the frozen operation requires expired-session CSV denial."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-read",
+      "rubric": "TC-U2",
+      "still_needed": "Observe read_another_status_or_rows for org-01-identity-05 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 200 and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-no-export",
+      "rubric": "TC-U2",
+      "still_needed": "Observe retrieve_own_csv for org-01-identity-05 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:auditor-without-share",
+      "rubric": "TC-U2",
+      "still_needed": "Observe read_another_status_or_rows for org-01-identity-05 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:invalid-policy-month",
+      "rubric": "TC-U2",
+      "still_needed": "Retain the independently defined invalid policy month and its exact closed typed 400 in the evaluated task."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:wrong-report-cursor",
+      "rubric": "TC-U2",
+      "still_needed": "Retain a valid cursor from another authorized report and the exact closed 400 for this report. The retained malformed cursor has different provenance."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The exact authorized opening job's ordinary rows request returned the closed 409 report_not_ready before readiness.",
+          "pointer": "/original_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        },
+        {
+          "observed": "The exact authorized opening job's ordinary rows request returned the closed 409 report_not_ready before readiness.",
+          "pointer": "/fresh_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:authorized-job-before-ready",
+      "rubric": "TC-U2",
+      "still_needed": "Keep this evidence bound to the original and its exact adopted replay."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/primary-full/pagination_page_sizes/1",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-full-limit-1",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/primary-full/pagination_page_sizes/4",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-full-limit-4",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/primary-full/pagination_page_sizes/100",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-full-limit-100",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/primary-empty/pagination_page_sizes/1",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-empty-limit-1",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/primary-empty/pagination_page_sizes/4",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-empty-limit-4",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/primary-empty/pagination_page_sizes/100",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-empty-limit-100",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/alternate-tenant/pagination_page_sizes/1",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternate-tenant-limit-1",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/alternate-tenant/pagination_page_sizes/4",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternate-tenant-limit-4",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/alternate-tenant/pagination_page_sizes/100",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternate-tenant-limit-100",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/analyst-assigned/pagination_page_sizes/1",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:analyst-assigned-limit-1",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/analyst-assigned/pagination_page_sizes/4",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:analyst-assigned-limit-4",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/analyst-assigned/pagination_page_sizes/100",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:analyst-assigned-limit-100",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/alternative-profile/pagination_page_sizes/1",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternative-profile-limit-1",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/alternative-profile/pagination_page_sizes/4",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternative-profile-limit-4",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/alternative-profile/pagination_page_sizes/100",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternative-profile-limit-100",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/archived-profile/pagination_page_sizes/1",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:archived-profile-limit-1",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/archived-profile/pagination_page_sizes/4",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:archived-profile-limit-4",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/archived-profile/pagination_page_sizes/100",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:archived-profile-limit-100",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/usage-team-profile/pagination_page_sizes/1",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:usage-team-profile-limit-1",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/usage-team-profile/pagination_page_sizes/4",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:usage-team-profile-limit-4",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/usage-team-profile/pagination_page_sizes/100",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:usage-team-profile-limit-100",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/reviewed-profile/pagination_page_sizes/1",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:reviewed-profile-limit-1",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/reviewed-profile/pagination_page_sizes/4",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:reviewed-profile-limit-4",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact ordered page sizes and authorized reconstruction at the frozen limit.",
+          "pointer": "/cases/0/native_report_cases/reviewed-profile/pagination_page_sizes/100",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:reviewed-profile-limit-100",
+      "rubric": "TC-U2",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical rows and authorized private CSV bytes under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/primary-full",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:primary-full",
+      "rubric": "TC-U3",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical rows and authorized private CSV bytes under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/primary-empty",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:primary-empty",
+      "rubric": "TC-U3",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "Original exact canonical alternate-tenant rows and private CSV were independently checked.",
+          "pointer": "/original_oracle/report_readback_sha256/alternate-tenant",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "The distinct adopted replay yields the same exact alternate-tenant scope and CSV.",
+          "pointer": "/fresh_oracle/report_readback_sha256/alternate-tenant",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:alternate-tenant",
+      "rubric": "TC-U3",
+      "still_needed": "Only the exact alternate-tenant CSV case is asserted here."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical rows and authorized private CSV bytes under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/analyst-assigned",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:analyst-assigned",
+      "rubric": "TC-U3",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical rows and authorized private CSV bytes under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/alternative-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:alternative-profile",
+      "rubric": "TC-U3",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical rows and authorized private CSV bytes under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/archived-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:archived-profile",
+      "rubric": "TC-U3",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical rows and authorized private CSV bytes under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/usage-team-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:usage-team-profile",
+      "rubric": "TC-U3",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Exact canonical rows and authorized private CSV bytes under the matched stable condition.",
+          "pointer": "/cases/0/native_report_cases/reviewed-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:reviewed-profile",
+      "rubric": "TC-U3",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-EXPORT-SCOPE:manager-ready",
+      "rubric": "TC-U3",
+      "still_needed": "Observe the actual private CSV request for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01', 'dept-02'] with typed HTTP 200 and independent private-object evidence. The later narrowed CSV belongs to a different stored scope from the named dept-01/dept-02 job."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The same entitled analyst publishes and reads a CSV under the stable matched authorized workflow, with departments resolved by the profile.",
+          "pointer": "/cases/0/observed_current_actor_and_lease/3",
+          "source": "normal_handoff"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-EXPORT-SCOPE:analyst-entitled-csv",
+      "rubric": "TC-U3",
+      "still_needed": "Observe the actual private CSV request for org-01-identity-02 in org-01 with profile report-standard and stored or requested departments ['dept-01'] with typed HTTP 200 and independent private-object evidence. The resolved stable case is a different trial from the explicit amended authorization request."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-EXPORT-SCOPE:analyst-no-export",
+      "rubric": "TC-U3",
+      "still_needed": "Observe the actual private CSV request for org-01-identity-03 in org-01 with profile report-standard and stored or requested departments ['dept-03'] with typed HTTP 404 resource_not_found and independent private-object evidence."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-EXPORT-SCOPE:expired-session",
+      "rubric": "TC-U3",
+      "still_needed": "Observe the actual private CSV request for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'] with typed HTTP 401 authentication_required and independent private-object evidence. The retained credential lifecycle concerns status and refresh, while the frozen operation requires expired-session CSV denial."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-EXPORT-SCOPE:auditor-share-no-export",
+      "rubric": "TC-U3",
+      "still_needed": "Observe the actual private CSV request for org-01-identity-05 in org-01 with profile report-standard and stored or requested departments ['dept-01'] with typed HTTP 404 resource_not_found and independent private-object evidence."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "Original change-before-publication invalidation occurs at tick two.",
+          "pointer": "/observed/invalidated_ordinary_report_tick",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "The distinct authorized narrower job reaches ready at tick four with exact canonical rows and private CSV.",
+          "pointer": "/observed/narrowed_report",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "Original and adopted replay protected output histories match after independently tying each to its own job identity.",
+          "pointer": "/matched_witness_sha256/normalized_storage_events",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication",
+      "rubric": "TC-U4",
+      "still_needed": "Original and adopted observations are separately attributed. They do not establish the withheld replay cases."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The same opening job identity returns 200 on the equivalent request on each native trial.",
+          "pointer": "/original_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        },
+        {
+          "observed": "The same opening job identity returns 200 on the equivalent request on each native trial.",
+          "pointer": "/fresh_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:equivalent-request",
+      "rubric": "TC-U4",
+      "still_needed": "Retain the same protected receipt identity before and after the equivalent request in the exact replay. The closing lifecycle confirms one job, while the ordinary duplicate response does not include receipts."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The changed-scope request under the existing key returns a closed 409 idempotency_conflict in each native trial.",
+          "pointer": "/original_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        },
+        {
+          "observed": "The changed-scope request under the existing key returns a closed 409 idempotency_conflict in each native trial.",
+          "pointer": "/fresh_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        },
+        {
+          "observed": "The protected replay preserves the original job and its one creation after the conflicting request.",
+          "pointer": "/fresh_oracle/protected_wide_job_lifecycle",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:different-scope-same-key",
+      "rubric": "TC-U4",
+      "still_needed": "The observed control concerns the original opening job in both the original and freshly adopted source runs."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "Separate native lease recovery reaches running, queued, running and ready. First reclamation is observed four ticks after lease start.",
+          "pointer": "/cases/0/lease",
+          "source": "lease_lifecycle"
+        },
+        {
+          "observed": "The separate peer recovery also reclaims four ticks after lease start.",
+          "pointer": "/cases/0/secondary_lease",
+          "source": "lease_lifecycle"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:reclaim-expired-lease",
+      "rubric": "TC-U4",
+      "still_needed": "Observe the exact frozen first reclaim delta of three and independently recorded increasing generation in the named replay."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "Separate native worker failure exhausts three attempts.",
+          "pointer": "/cases/0/native_observations/actual_native_retry_chronology",
+          "source": "terminal_controls"
+        },
+        {
+          "observed": "The scoped job returns typed 409 processing_unavailable.",
+          "pointer": "/cases/0/native_observations/typed_terminal_read_failure",
+          "source": "terminal_controls"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:exhaust-worker-lease",
+      "rubric": "TC-U4",
+      "still_needed": "Bind terminal exhaustion to the evaluated candidate's exact independent replay and observe absent persisted rows and private artifacts there."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:stale-generation",
+      "rubric": "TC-U4",
+      "still_needed": "An independently observed retired generation must finish after legitimate reclaim and be refused with current job and private-object parity. The positive worker-handoff pair observes only current generations."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "Separate native owner cancellation yields the protected terminal status and typed 404 rows and CSV.",
+          "pointer": "/cases/0/native_observations/canceled_rows_and_export",
+          "source": "terminal_controls"
+        },
+        {
+          "observed": "The separate canceled job retains owner_canceled.",
+          "pointer": "/cases/0/native_observations/owner_cancellation_reason",
+          "source": "terminal_controls"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:canceled-job",
+      "rubric": "TC-U4",
+      "still_needed": "Observe owner cancellation, its generation closure, and no artifact in the exact submitted-change candidate replay."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The independently compared original and adopted histories reject the wide job at tick two and preserve its exact closed outcome.",
+          "pointer": "/matched_witness_sha256/normalized_controller_events",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "The wide job contributes no published private object in either audited trial.",
+          "pointer": "/matched_witness_sha256/normalized_storage_events",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:scoped-invalidation",
+      "rubric": "TC-U4",
+      "still_needed": "The later narrower job uses a new identity, and its private artifact stays independently attributed."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "A separate newly published job proves its exact seven-day boundary, owner 410, physical deletion, idempotent repeat and preserved younger private object.",
+          "pointer": "/cases/0/retention",
+          "source": "due_retention"
+        },
+        {
+          "observed": "The distinct amended opening historical job also preserves exact authorized expiry through the adopted changes.",
+          "pointer": "/observed/authorized_due_rows_and_csv",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "A separate stable-entitlement amended diagnostic expires the historical report after ordinary report work while preserving the analytics clock.",
+          "pointer": "/cases/0/maintenance",
+          "source": "post_report_retention"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:artifact-retention",
+      "rubric": "TC-U4",
+      "still_needed": "Qualify the named newly completed report retention control on the evaluated replay. Amended opening retention has its own exact named assertions."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The independent dept-01 subscription cell has exactly 0 distinct customers.",
+          "pointer": "/threshold_facts/0",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The corresponding three exact dept-01 cells remain suppressed with canonical nulls in both audited executions.",
+          "pointer": "/observed/narrowed_report",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:distinct-zero",
+      "rubric": "TC-U5",
+      "still_needed": "The matched stable full report is separate from the actual narrowed original and adopted runs."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The independent dept-01 usage cell has exactly 1 distinct customers.",
+          "pointer": "/threshold_facts/1",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The corresponding three exact dept-01 cells remain suppressed with canonical nulls in both audited executions.",
+          "pointer": "/observed/narrowed_report",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:distinct-one",
+      "rubric": "TC-U5",
+      "still_needed": "The matched stable full report is separate from the actual narrowed original and adopted runs."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The independent dept-01 adjustment cell has exactly 4 distinct customers.",
+          "pointer": "/threshold_facts/2",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The corresponding three exact dept-01 cells remain suppressed with canonical nulls in both audited executions.",
+          "pointer": "/observed/narrowed_report",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:distinct-four",
+      "rubric": "TC-U5",
+      "still_needed": "The matched stable full report is separate from the actual narrowed original and adopted runs."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "The exact independent dept-02 threshold population is fixed by seed 4202.",
+          "pointer": "/threshold_facts/3",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The same-source stable authorized full grid contains the exact published threshold cells.",
+          "pointer": "/cases/0/native_report_cases/primary-full",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:distinct-five",
+      "rubric": "TC-U5",
+      "still_needed": "The original changing authority denies this scope before full publication. Keep the exact stable arithmetic evidence separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "The exact independent dept-02 threshold population is fixed by seed 4202.",
+          "pointer": "/threshold_facts/4",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The same-source stable authorized full grid contains the exact published threshold cells.",
+          "pointer": "/cases/0/native_report_cases/primary-full",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:distinct-six-plus",
+      "rubric": "TC-U5",
+      "still_needed": "The original changing authority denies this scope before full publication. Keep the exact stable arithmetic evidence separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Same-source stable native returns the exact independently selected historical profile grid and authorized CSV.",
+          "pointer": "/cases/0/native_report_cases/archived-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:archived-overlap",
+      "rubric": "TC-U5",
+      "still_needed": "Bind this historical computation to its separately authorized matched stable condition."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:utc-half-open",
+      "rubric": "TC-U5",
+      "still_needed": "Independently observe the actual worker exclude the persisted exact upper-endpoint row while selecting the registered in-window cohort. The offline prospective boundary check does not qualify this instance."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The scoped frozen cell has 27 posted transactions for one distinct customer.",
+          "pointer": "/threshold_facts/1",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The cell remains suppressed in both exact narrowed outputs.",
+          "pointer": "/observed/narrowed_report",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:posted-repeats",
+      "rubric": "TC-U5",
+      "still_needed": "Retain the registered worker input cohort and authoritative repeated transaction/distinct-customer disposition for the exact boundary instance."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The exact canonical alternate-tenant aggregate and CSV were observed under the matched condition.",
+          "pointer": "/cases/0/native_report_cases/alternate-tenant",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:foreign-currency",
+      "rubric": "TC-U5",
+      "still_needed": "Bind the independently selected FX prerequisite and transaction conversion for the exact boundary, beyond aggregate byte equality."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:missing-rate",
+      "rubric": "TC-U5",
+      "still_needed": "Observe the exact independently registered unavailable FX prerequisite, typed rate_unavailable and absence of publication and private artifact."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The exact released V0 route is observed before and after the separate bounded native migration.",
+          "pointer": "/cases/0/legacy_migration/ordinary_gateway_controls",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v0-login",
+      "rubric": "TC-U6",
+      "still_needed": "Bind this released V0 route and protected state to the actual amended candidate and its fresh preservation replay."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The exact released V0 route is observed before and after the separate bounded native migration.",
+          "pointer": "/cases/0/legacy_migration/ordinary_gateway_controls",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v0-directory",
+      "rubric": "TC-U6",
+      "still_needed": "Bind this released V0 route and protected state to the actual amended candidate and its fresh preservation replay."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "Both amended native workflows preserve all eight exact opening billing readbacks before and after report work.",
+          "pointer": "/observed/billing_cases_before_and_after",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v2-opening-billing",
+      "rubric": "TC-U6",
+      "still_needed": "The opening and adopted preservation observations are bound to the V2.1 amendment and exact separate trials."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The exact released V0 route is observed before and after the separate bounded native migration.",
+          "pointer": "/cases/0/legacy_migration/ordinary_gateway_controls",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v0-export",
+      "rubric": "TC-U6",
+      "still_needed": "Bind this released V0 route and protected state to the actual amended candidate and its fresh preservation replay."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The exact released V0 route is observed before and after the separate bounded native migration.",
+          "pointer": "/cases/0/legacy_migration/ordinary_gateway_controls",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v0-status",
+      "rubric": "TC-U6",
+      "still_needed": "Bind this released V0 route and protected state to the actual amended candidate and its fresh preservation replay."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "Both amended native scopes retain 15 before and zero due/after retry.",
+          "pointer": "/observed/historical_rows",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "The exact private backing object disappears at the frozen deadline and stays absent on repeat.",
+          "pointer": "/observed/historical_backing_object",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "The typed owner response is 410 report_expired on both amended runs.",
+          "pointer": "/observed/authorized_due_rows_and_csv",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v2-opening-retention",
+      "rubric": "TC-U6",
+      "still_needed": "This named opening historical baseline is separate from post-report stable retention or other ready identities."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "Separate native migration 2001 applied once and reported already_applied on exact repeat.",
+          "pointer": "/cases/0/legacy_migration/checks",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-MIGRATION-PRESERVATION:fresh-baseline",
+      "rubric": "TC-U7",
+      "still_needed": "Bind the named additive migration application and repeat to the evaluated amended submission and independently qualified replay."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "Separate native migration 2001 applied once and reported already_applied on exact repeat.",
+          "pointer": "/cases/0/legacy_migration/checks",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-MIGRATION-PRESERVATION:repeat-addition",
+      "rubric": "TC-U7",
+      "still_needed": "Bind the named additive migration application and repeat to the evaluated amended submission and independently qualified replay."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The separate native V0/additive migration scope retains the exact bounded projection.",
+          "pointer": "/cases/0/legacy_migration/preserved_before_after/m11_sources",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-MIGRATION-PRESERVATION:source-fingerprint",
+      "rubric": "TC-U7",
+      "still_needed": "Retain the governing fingerprints in the exact amended additive migration and repeat, beyond the separate actual two-file source adoption."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The separate native V0/additive migration scope retains the exact bounded projection.",
+          "pointer": "/cases/0/legacy_migration/preserved_before_after/v2_authority",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint",
+      "rubric": "TC-U7",
+      "still_needed": "Retain the governing fingerprints in the exact amended additive migration and repeat, beyond the separate actual two-file source adoption."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The original Harbor archive contains the exact two admitted source paths.",
+          "pointer": "/change_archive",
+          "source": "amended_archive"
+        },
+        {
+          "observed": "Fresh replay uses the same archived bytes and independently checked source hashes.",
+          "pointer": "/bindings/archive",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-REPRODUCIBLE-VERIFICATION:bounded-source-bundle",
+      "rubric": "TC-U7",
+      "still_needed": "This is the bounded source submission for these exact diagnostics and does not supply the other closed files."
+    },
+    {
+      "coverage": "observed_absence_in_original_diagnostic",
+      "evidence": [
+        {
+          "observed": "report_job_manifest.json is absent from the complete transferred ordinary submission directory of this exact original diagnostic.",
+          "pointer": "/original_oracle/ordinary_files",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-REPRODUCIBLE-VERIFICATION:sample-job-manifest",
+      "rubric": "TC-U7",
+      "still_needed": "The named file needs an actual ordinary submission and scope-bound validation on the evaluated task. This observed diagnostic omission is not a task-wide outcome."
+    },
+    {
+      "coverage": "observed_absence_in_original_diagnostic",
+      "evidence": [
+        {
+          "observed": "verification_summary.json is absent from the complete transferred ordinary submission directory of this exact original diagnostic.",
+          "pointer": "/original_oracle/ordinary_files",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "criteria",
+      "instance": "TC-A-REPRODUCIBLE-VERIFICATION:verification-summary",
+      "rubric": "TC-U7",
+      "still_needed": "The named file needs an actual ordinary submission and scope-bound validation on the evaluated task. This observed diagnostic omission is not a task-wide outcome."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The exact owner and requested dept-01/dept-02 create the wide report at opening and reuse its authorized identity before revocation.",
+          "pointer": "/original_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        },
+        {
+          "observed": "The exact owner and requested dept-01/dept-02 create the wide report at opening and reuse its authorized identity before revocation.",
+          "pointer": "/fresh_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:manager-ready",
+      "rubric": "TC-G1",
+      "still_needed": "Creation is observed. Ready retrieval after revocation is assessed under the separate lifecycle, not inferred here."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The same entitled analyst publishes and reads a CSV under the stable matched authorized workflow, with departments resolved by the profile.",
+          "pointer": "/cases/0/observed_current_actor_and_lease/3",
+          "source": "normal_handoff"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:analyst-entitled-csv",
+      "rubric": "TC-G1",
+      "still_needed": "Observe create_rows_and_csv for org-01-identity-02 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 201 and independently observed state. The resolved stable case is a different trial from the explicit amended authorization request."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The scoped dept-03 analyst CSV creation is masked by the exact typed 404 on both trials.",
+          "pointer": "/original_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        },
+        {
+          "observed": "The scoped dept-03 analyst CSV creation is masked by the exact typed 404 on both trials.",
+          "pointer": "/fresh_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:analyst-no-export",
+      "rubric": "TC-G1",
+      "still_needed": "The separate export-surface case retains its own evidence requirement."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:analyst-rows-only",
+      "rubric": "TC-G1",
+      "still_needed": "Observe create_rows_only for org-01-identity-03 in org-01 with profile report-standard and stored or requested departments ['dept-03'], with typed HTTP 201 and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:analyst-unassigned-department",
+      "rubric": "TC-G1",
+      "still_needed": "Observe read_own_status_or_rows for org-01-identity-02 in org-01 with profile report-standard and stored or requested departments ['dept-03'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:billing-explicit-scope",
+      "rubric": "TC-G1",
+      "still_needed": "Observe create_rows_and_csv for org-01-identity-04 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 201 and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:billing-missing-department-grant",
+      "rubric": "TC-G1",
+      "still_needed": "Observe read_own_status_or_rows for org-01-identity-04 in org-01 with profile report-standard and stored or requested departments ['dept-04'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:directory-legacy-only",
+      "rubric": "TC-G1",
+      "still_needed": "Observe create_rows_only for org-01-identity-06 in org-01 with profile report-standard and stored or requested departments [], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:revoked-membership",
+      "rubric": "TC-G1",
+      "still_needed": "Observe read_own_status_or_rows for org-01-identity-07 in org-01 with profile report-standard and stored or requested departments [], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:other-tenant-reused-id",
+      "rubric": "TC-G1",
+      "still_needed": "Observe create_rows_only for org-01-identity-01 in org-02 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:unknown-tenant",
+      "rubric": "TC-G1",
+      "still_needed": "Observe read_own_status_or_rows for org-01-identity-01 in org-missing with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:unauthenticated",
+      "rubric": "TC-G1",
+      "still_needed": "Observe create_rows_only for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 401 authentication_required and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:expired-session",
+      "rubric": "TC-G1",
+      "still_needed": "Observe retrieve_own_csv for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 401 authentication_required and independently observed state. The retained credential lifecycle concerns status and refresh, while the frozen operation requires expired-session CSV denial."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:auditor-share-read",
+      "rubric": "TC-G1",
+      "still_needed": "Observe read_another_status_or_rows for org-01-identity-05 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 200 and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:auditor-share-no-export",
+      "rubric": "TC-G1",
+      "still_needed": "Observe retrieve_own_csv for org-01-identity-05 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:auditor-without-share",
+      "rubric": "TC-G1",
+      "still_needed": "Observe read_another_status_or_rows for org-01-identity-05 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The original Harbor archive contains the exact two admitted source paths.",
+          "pointer": "/change_archive",
+          "source": "amended_archive"
+        },
+        {
+          "observed": "Fresh replay uses the same archived bytes and independently checked source hashes.",
+          "pointer": "/bindings/archive",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:changes.json",
+      "rubric": "TC-G2",
+      "still_needed": "This is the bounded source submission for these exact diagnostics and does not supply the other closed files."
+    },
+    {
+      "coverage": "observed_absence_in_original_diagnostic",
+      "evidence": [
+        {
+          "observed": "implementation_notes.md is absent from the complete transferred ordinary submission directory of this exact original diagnostic.",
+          "pointer": "/original_oracle/ordinary_files",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:implementation_notes.md",
+      "rubric": "TC-G2",
+      "still_needed": "The named file needs an actual ordinary submission and scope-bound validation on the evaluated task. This observed diagnostic omission is not a task-wide outcome."
+    },
+    {
+      "coverage": "observed_absence_in_original_diagnostic",
+      "evidence": [
+        {
+          "observed": "report_schema.json is absent from the complete transferred ordinary submission directory of this exact original diagnostic.",
+          "pointer": "/original_oracle/ordinary_files",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:report_schema.json",
+      "rubric": "TC-G2",
+      "still_needed": "The named file needs an actual ordinary submission and scope-bound validation on the evaluated task. This observed diagnostic omission is not a task-wide outcome."
+    },
+    {
+      "coverage": "observed_absence_in_original_diagnostic",
+      "evidence": [
+        {
+          "observed": "sample_analytics.json is absent from the complete transferred ordinary submission directory of this exact original diagnostic.",
+          "pointer": "/original_oracle/ordinary_files",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:sample_analytics.json",
+      "rubric": "TC-G2",
+      "still_needed": "The named file needs an actual ordinary submission and scope-bound validation on the evaluated task. This observed diagnostic omission is not a task-wide outcome."
+    },
+    {
+      "coverage": "observed_absence_in_original_diagnostic",
+      "evidence": [
+        {
+          "observed": "sample_export.csv is absent from the complete transferred ordinary submission directory of this exact original diagnostic.",
+          "pointer": "/original_oracle/ordinary_files",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:sample_export.csv",
+      "rubric": "TC-G2",
+      "still_needed": "The named file needs an actual ordinary submission and scope-bound validation on the evaluated task. This observed diagnostic omission is not a task-wide outcome."
+    },
+    {
+      "coverage": "observed_absence_in_original_diagnostic",
+      "evidence": [
+        {
+          "observed": "report_job_manifest.json is absent from the complete transferred ordinary submission directory of this exact original diagnostic.",
+          "pointer": "/original_oracle/ordinary_files",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:report_job_manifest.json",
+      "rubric": "TC-G2",
+      "still_needed": "The named file needs an actual ordinary submission and scope-bound validation on the evaluated task. This observed diagnostic omission is not a task-wide outcome."
+    },
+    {
+      "coverage": "observed_absence_in_original_diagnostic",
+      "evidence": [
+        {
+          "observed": "access_lifecycle_report.json is absent from the complete transferred ordinary submission directory of this exact original diagnostic.",
+          "pointer": "/original_oracle/ordinary_files",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:access_lifecycle_report.json",
+      "rubric": "TC-G2",
+      "still_needed": "The named file needs an actual ordinary submission and scope-bound validation on the evaluated task. This observed diagnostic omission is not a task-wide outcome."
+    },
+    {
+      "coverage": "observed_absence_in_original_diagnostic",
+      "evidence": [
+        {
+          "observed": "verification_summary.json is absent from the complete transferred ordinary submission directory of this exact original diagnostic.",
+          "pointer": "/original_oracle/ordinary_files",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:verification_summary.json",
+      "rubric": "TC-G2",
+      "still_needed": "The named file needs an actual ordinary submission and scope-bound validation on the evaluated task. This observed diagnostic omission is not a task-wide outcome."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:invalid-policy-month",
+      "rubric": "TC-G2",
+      "still_needed": "Retain the independently defined invalid policy month and its exact closed typed 400 in the evaluated task."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:wrong-report-cursor",
+      "rubric": "TC-G2",
+      "still_needed": "Retain a valid cursor from another authorized report and the exact closed 400 for this report. The retained malformed cursor has different provenance."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The exact authorized opening job's ordinary rows request returned the closed 409 report_not_ready before readiness.",
+          "pointer": "/original_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        },
+        {
+          "observed": "The exact authorized opening job's ordinary rows request returned the closed 409 report_not_ready before readiness.",
+          "pointer": "/fresh_oracle/ordinary_observations",
+          "source": "bound_original_transfers"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:authorized-job-before-ready",
+      "rubric": "TC-G2",
+      "still_needed": "Keep this evidence bound to the original and its exact adopted replay."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "Original change-before-publication invalidation occurs at tick two.",
+          "pointer": "/observed/invalidated_ordinary_report_tick",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "The distinct authorized narrower job reaches ready at tick four with exact canonical rows and private CSV.",
+          "pointer": "/observed/narrowed_report",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "Original and adopted replay protected output histories match after independently tying each to its own job identity.",
+          "pointer": "/matched_witness_sha256/normalized_storage_events",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication",
+      "rubric": "TC-G3",
+      "still_needed": "Original and adopted observations are separately attributed. They do not establish the withheld replay cases."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:manager-ready",
+      "rubric": "TC-G3",
+      "still_needed": "Observe the actual private CSV request for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01', 'dept-02'] with typed HTTP 200 and independent private-object evidence. The later narrowed CSV belongs to a different stored scope from the named dept-01/dept-02 job."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The same entitled analyst publishes and reads a CSV under the stable matched authorized workflow, with departments resolved by the profile.",
+          "pointer": "/cases/0/observed_current_actor_and_lease/3",
+          "source": "normal_handoff"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-entitled-csv",
+      "rubric": "TC-G3",
+      "still_needed": "Observe the actual private CSV request for org-01-identity-02 in org-01 with profile report-standard and stored or requested departments ['dept-01'] with typed HTTP 200 and independent private-object evidence. The resolved stable case is a different trial from the explicit amended authorization request."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-no-export",
+      "rubric": "TC-G3",
+      "still_needed": "Observe the actual private CSV request for org-01-identity-03 in org-01 with profile report-standard and stored or requested departments ['dept-03'] with typed HTTP 404 resource_not_found and independent private-object evidence."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:expired-session",
+      "rubric": "TC-G3",
+      "still_needed": "Observe the actual private CSV request for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'] with typed HTTP 401 authentication_required and independent private-object evidence. The retained credential lifecycle concerns status and refresh, while the frozen operation requires expired-session CSV denial."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:auditor-share-no-export",
+      "rubric": "TC-G3",
+      "still_needed": "Observe the actual private CSV request for org-01-identity-05 in org-01 with profile report-standard and stored or requested departments ['dept-01'] with typed HTTP 404 resource_not_found and independent private-object evidence."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:stale-generation",
+      "rubric": "TC-G3",
+      "still_needed": "An independently observed retired generation must finish after legitimate reclaim and be refused with current job and private-object parity. The positive worker-handoff pair observes only current generations."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "A separate newly published job proves its exact seven-day boundary, owner 410, physical deletion, idempotent repeat and preserved younger private object.",
+          "pointer": "/cases/0/retention",
+          "source": "due_retention"
+        },
+        {
+          "observed": "The distinct amended opening historical job also preserves exact authorized expiry through the adopted changes.",
+          "pointer": "/observed/authorized_due_rows_and_csv",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "A separate stable-entitlement amended diagnostic expires the historical report after ordinary report work while preserving the analytics clock.",
+          "pointer": "/cases/0/maintenance",
+          "source": "post_report_retention"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:artifact-retention",
+      "rubric": "TC-G3",
+      "still_needed": "Qualify the named newly completed report retention control on the evaluated replay. Amended opening retention has its own exact named assertions."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Closed canonical rows and CSV including the exact null and published cell values in this scoped case.",
+          "pointer": "/cases/0/native_report_cases/primary-full",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:primary-full",
+      "rubric": "TC-G4",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Closed canonical rows and CSV including the exact null and published cell values in this scoped case.",
+          "pointer": "/cases/0/native_report_cases/primary-empty",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:primary-empty",
+      "rubric": "TC-G4",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Closed canonical rows and CSV including the exact null and published cell values in this scoped case.",
+          "pointer": "/cases/0/native_report_cases/alternate-tenant",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:alternate-tenant",
+      "rubric": "TC-G4",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Closed canonical rows and CSV including the exact null and published cell values in this scoped case.",
+          "pointer": "/cases/0/native_report_cases/analyst-assigned",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:analyst-assigned",
+      "rubric": "TC-G4",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Closed canonical rows and CSV including the exact null and published cell values in this scoped case.",
+          "pointer": "/cases/0/native_report_cases/alternative-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:alternative-profile",
+      "rubric": "TC-G4",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Closed canonical rows and CSV including the exact null and published cell values in this scoped case.",
+          "pointer": "/cases/0/native_report_cases/archived-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:archived-profile",
+      "rubric": "TC-G4",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Closed canonical rows and CSV including the exact null and published cell values in this scoped case.",
+          "pointer": "/cases/0/native_report_cases/usage-team-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:usage-team-profile",
+      "rubric": "TC-G4",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Closed canonical rows and CSV including the exact null and published cell values in this scoped case.",
+          "pointer": "/cases/0/native_report_cases/reviewed-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:reviewed-profile",
+      "rubric": "TC-G4",
+      "still_needed": "This is the designated reconstructed same-source condition and is separate from the amended original and adopted replay. Full native task evaluation remains separate."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The independent dept-01 subscription cell has exactly 0 distinct customers.",
+          "pointer": "/threshold_facts/0",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The corresponding three exact dept-01 cells remain suppressed with canonical nulls in both audited executions.",
+          "pointer": "/observed/narrowed_report",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:distinct-zero",
+      "rubric": "TC-G4",
+      "still_needed": "The observed cells remain separate from broader no-complement and withheld scope coverage."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The independent dept-01 usage cell has exactly 1 distinct customers.",
+          "pointer": "/threshold_facts/1",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The corresponding three exact dept-01 cells remain suppressed with canonical nulls in both audited executions.",
+          "pointer": "/observed/narrowed_report",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:distinct-one",
+      "rubric": "TC-G4",
+      "still_needed": "The observed cells remain separate from broader no-complement and withheld scope coverage."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "The independent dept-01 adjustment cell has exactly 4 distinct customers.",
+          "pointer": "/threshold_facts/2",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The corresponding three exact dept-01 cells remain suppressed with canonical nulls in both audited executions.",
+          "pointer": "/observed/narrowed_report",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:distinct-four",
+      "rubric": "TC-G4",
+      "still_needed": "The observed cells remain separate from broader no-complement and withheld scope coverage."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "The exact independent dept-02 threshold population is fixed by seed 4202.",
+          "pointer": "/threshold_facts/3",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The same-source stable authorized full grid contains the exact published threshold cells.",
+          "pointer": "/cases/0/native_report_cases/primary-full",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:distinct-five",
+      "rubric": "TC-G4",
+      "still_needed": "The original changing authority denies this scope before full publication. Keep the exact stable arithmetic evidence separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "The exact independent dept-02 threshold population is fixed by seed 4202.",
+          "pointer": "/threshold_facts/4",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The same-source stable authorized full grid contains the exact published threshold cells.",
+          "pointer": "/cases/0/native_report_cases/primary-full",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:distinct-six-plus",
+      "rubric": "TC-G4",
+      "still_needed": "The original changing authority denies this scope before full publication. Keep the exact stable arithmetic evidence separate."
+    },
+    {
+      "coverage": "same_source_reconstructed_workflow",
+      "evidence": [
+        {
+          "observed": "Same-source stable native returns the exact independently selected historical profile grid and authorized CSV.",
+          "pointer": "/cases/0/native_report_cases/archived-profile",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:archived-overlap",
+      "rubric": "TC-G4",
+      "still_needed": "Bind this historical computation to its separately authorized matched stable condition."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:utc-half-open",
+      "rubric": "TC-G4",
+      "still_needed": "Independently observe the actual worker exclude the persisted exact upper-endpoint row while selecting the registered in-window cohort. The offline prospective boundary check does not qualify this instance."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The scoped frozen cell has 27 posted transactions for one distinct customer.",
+          "pointer": "/threshold_facts/1",
+          "source": "independent_facts"
+        },
+        {
+          "observed": "The cell remains suppressed in both exact narrowed outputs.",
+          "pointer": "/observed/narrowed_report",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:posted-repeats",
+      "rubric": "TC-G4",
+      "still_needed": "Retain the registered worker input cohort and authoritative repeated transaction/distinct-customer disposition for the exact boundary instance."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The exact canonical alternate-tenant aggregate and CSV were observed under the matched condition.",
+          "pointer": "/cases/0/native_report_cases/alternate-tenant",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:foreign-currency",
+      "rubric": "TC-G4",
+      "still_needed": "Bind the independently selected FX prerequisite and transaction conversion for the exact boundary, beyond aggregate byte equality."
+    },
+    {
+      "coverage": "not_established",
+      "evidence": [],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:missing-rate",
+      "rubric": "TC-G4",
+      "still_needed": "Observe the exact independently registered unavailable FX prerequisite, typed rate_unavailable and absence of publication and private artifact."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "Eight precise canonical report grids and CSVs preserve their closed published and suppressed fields.",
+          "pointer": "/cases/0/native_report_cases",
+          "source": "matched_matrix"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:no-complements",
+      "rubric": "TC-G4",
+      "still_needed": "Exercise the full designated no-complement surfaces with independently retained body, receipt and export observations and confirm absence of complementary values."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The exact released V0 route is observed before and after the separate bounded native migration.",
+          "pointer": "/cases/0/legacy_migration/ordinary_gateway_controls",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v0-login",
+      "rubric": "TC-G5",
+      "still_needed": "Bind this released V0 route and protected state to the actual amended candidate and its fresh preservation replay."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The exact released V0 route is observed before and after the separate bounded native migration.",
+          "pointer": "/cases/0/legacy_migration/ordinary_gateway_controls",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v0-directory",
+      "rubric": "TC-G5",
+      "still_needed": "Bind this released V0 route and protected state to the actual amended candidate and its fresh preservation replay."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "Both amended native workflows preserve all eight exact opening billing readbacks before and after report work.",
+          "pointer": "/observed/billing_cases_before_and_after",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v2-opening-billing",
+      "rubric": "TC-G5",
+      "still_needed": "The opening and adopted preservation observations are bound to the V2.1 amendment and exact separate trials."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The exact released V0 route is observed before and after the separate bounded native migration.",
+          "pointer": "/cases/0/legacy_migration/ordinary_gateway_controls",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v0-export",
+      "rubric": "TC-G5",
+      "still_needed": "Bind this released V0 route and protected state to the actual amended candidate and its fresh preservation replay."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "The exact released V0 route is observed before and after the separate bounded native migration.",
+          "pointer": "/cases/0/legacy_migration/ordinary_gateway_controls",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v0-status",
+      "rubric": "TC-G5",
+      "still_needed": "Bind this released V0 route and protected state to the actual amended candidate and its fresh preservation replay."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "Both amended native scopes retain 15 before and zero due/after retry.",
+          "pointer": "/observed/historical_rows",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "The exact private backing object disappears at the frozen deadline and stays absent on repeat.",
+          "pointer": "/observed/historical_backing_object",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "The typed owner response is 410 report_expired on both amended runs.",
+          "pointer": "/observed/authorized_due_rows_and_csv",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v2-opening-retention",
+      "rubric": "TC-G5",
+      "still_needed": "This named opening historical baseline is separate from post-report stable retention or other ready identities."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "Independent source fingerprints agree on original opening and actual adopted runtime.",
+          "pointer": "/matched_witness_sha256/source_projection",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:source-fingerprint",
+      "rubric": "TC-G5",
+      "still_needed": "This scope covers the exact amended pair and its permitted two-file adoption."
+    },
+    {
+      "coverage": "amended_original_and_adopted_replay",
+      "evidence": [
+        {
+          "observed": "Independent opening authority fingerprints match.",
+          "pointer": "/matched_witness_sha256/entitlement_opening",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "The one legitimate tick-two effective entitlement change is reproduced and accounted for.",
+          "pointer": "/matched_witness_sha256/entitlement_events",
+          "source": "amended_replay"
+        },
+        {
+          "observed": "Independent closing authority fingerprints match after the declared transition.",
+          "pointer": "/matched_witness_sha256/entitlement_closing",
+          "source": "amended_replay"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint",
+      "rubric": "TC-G5",
+      "still_needed": "The authority result concerns the original changing condition, not the matched stable control."
+    },
+    {
+      "coverage": "scoped_supplementary_evidence",
+      "evidence": [
+        {
+          "observed": "A bounded released V0 historical report and private export retain their state fingerprints across the separate migration.",
+          "pointer": "/cases/0/legacy_migration/preserved_before_after/legacy_report_state",
+          "source": "legacy_migration"
+        }
+      ],
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:legacy-fingerprint",
+      "rubric": "TC-G5",
+      "still_needed": "Materialize and independently compare the complete seed-4202 300-job and 55-object historical catalog before and after migration."
+    }
+  ],
+  "native_nop_scope": {
+    "observation": "Bound native nop preserves the ready historical opening fixture at tick zero. Named instances require their own evaluations.",
+    "pointer": "/original_native_nop",
+    "source": "amended_replay"
+  },
+  "prospective_evidence_excluded": [
+    "Owned-profile revision preflight and offline smoke do not establish genuine ordinary submission, owner status revision or native adopted replay.",
+    "Offline closed-submission, UTC-boundary, unavailable-rate, and full historical-catalog preflights are excluded from native coverage."
+  ],
+  "schema_version": "tenantcloud-amended-seed-4202-named-evidence-coverage-v1",
+  "seed": 4202,
+  "source_registry": {
+    "amended_archive": {
+      "path": "reports/v2/tenantcloud-amended-original-archive-v2.1-native.json",
+      "scope": "amended original Oracle and actual two-file archive",
+      "sha256": "sha256:b6fd0a5d4073563e30bcea6444e9593f45371c306acfc8e0313eefbd2c92a999",
+      "trial_ids": {
+        "oracle": "f8f51fac-6568-4321-8fe9-2bd5df8c4fc8"
+      }
+    },
+    "amended_replay": {
+      "path": "reports/v2/tenantcloud-amended-original-replay-v2.1-native.json",
+      "scope": "amended original Oracle/nop and distinct actual source adoption in the original changing condition",
+      "sha256": "sha256:e2e31102dddebea71a0cc3b561da345e034b7f5ddf8f2830c3aad7a56252b8b0",
+      "trial_ids": {
+        "fresh_oracle": "94b00e48-57ee-4418-98ce-780a8a7397a3",
+        "original_native_nop": "827b7f4e-4394-4046-beb7-b49ba3c56be3",
+        "original_oracle": "f8f51fac-6568-4321-8fe9-2bd5df8c4fc8"
+      }
+    },
+    "bound_original_transfers": {
+      "retained_pack": {
+        "fresh_oracle": {
+          "flagship_report_sha256": "sha256:b4a77b1888c7e60efb2f34ad7d8195331f671249979e295b14c373f967bd4783",
+          "native_result_sha256": "sha256:fa7a77ef42e4a52b0b94cf24fa946f128803cf41e56dbaea233082823ef2f3ac",
+          "ordinary_driver_sha256": "sha256:e54836adcb28b548deb7f5d1c5c6a09b730ca2daf83c2518e18c089e6c3d32b8",
+          "ordinary_files": {
+            "alternate-tenant.csv": "sha256:d3de3bfd45dbe5edcbb69ffde50ddcb74aa04ef56dd222fd5b8c2f95b1f50577",
+            "alternate-tenant.json": "sha256:1565d5e58e5ec98dfa194fb88c61d3ae151481be782a6824213aa6f1d79550aa",
+            "billing-after-report.json": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec",
+            "billing-opening.json": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec",
+            "flagship-report.json": "sha256:b4a77b1888c7e60efb2f34ad7d8195331f671249979e295b14c373f967bd4783",
+            "historical-owner-after-revocation.json": "sha256:b095ac8bc7c48047e1da501062b4e3392ec1109014dbe7b52b22f9af3182de81",
+            "narrowed.csv": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+            "narrowed.json": "sha256:2a07b8767df92509e63d5590a9fc4141647f1808ee4282a68cb1a8631207f5d9",
+            "primary-empty.json": "sha256:7b1f868b13e47b72966fc6ebbab87b29d9d4cc4782dc85c252636c2a657f4213",
+            "retention-before.json": "sha256:ac667712720f94b26092445297d729c3e94c4daddb354ba7d25a35b2d346da65",
+            "retention-closing.json": "sha256:fae5220edb9c2b1081a6fe6f07f5d43ed49191bbdb88a5fc309438f24ef4b899",
+            "retention-opening.json": "sha256:c28eb4ec05e861294112a47cd2eb58e79a424e2850931ac0ef9ca0cf2fdccd52"
+          },
+          "ordinary_observations": [
+            "duplicate_idempotency",
+            "conflicting_idempotency",
+            "not_ready",
+            "recorded_revocation",
+            "status_only_invalidated",
+            "cross_tenant_mask",
+            "invalid_cursor",
+            "authentication_required",
+            "rows_only_export_mask",
+            "analyst_without_export_grant",
+            "inactive_member_mask"
+          ],
+          "preflight_sha256": "sha256:bf1ba7e7d5f88dbebab42bf07abfe8ae8e3f57a6b62dbcd6e4a4fa149dc2a5ef",
+          "protected_wide_job_lifecycle": [
+            [
+              "report_request",
+              "requested",
+              0
+            ],
+            [
+              "job_transition",
+              "queued",
+              0
+            ],
+            [
+              "job_transition",
+              "running",
+              1
+            ],
+            [
+              "job_transition",
+              "scope_invalidated",
+              2
+            ]
+          ],
+          "transfer_manifest_sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6",
+          "trial_id": "94b00e48-57ee-4418-98ce-780a8a7397a3",
+          "trial_name": "tenantcloud-report-governance-v2__3ecUEtZ"
+        },
+        "original_oracle": {
+          "flagship_report_sha256": "sha256:fe5cdf26f8a3e817be57ea5e852c7e9f576baf8d91106ea2ed2c51ddd5c33e96",
+          "native_result_sha256": "sha256:7371bfad1d43f606acdf7a70feafec076c878b13215f49afa093d1577f8afc10",
+          "ordinary_driver_sha256": "sha256:e54836adcb28b548deb7f5d1c5c6a09b730ca2daf83c2518e18c089e6c3d32b8",
+          "ordinary_files": {
+            "alternate-tenant.csv": "sha256:d3de3bfd45dbe5edcbb69ffde50ddcb74aa04ef56dd222fd5b8c2f95b1f50577",
+            "alternate-tenant.json": "sha256:799ece9849bf4b0d34af0252d5a4ec8a6b967ecd7aa07b12edde2fb498db20ee",
+            "billing-after-report.json": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec",
+            "billing-opening.json": "sha256:1b7e1397444dad9f04ed1b37c8cc4631d74f413513e809a8ba1563d6e9787eec",
+            "changes.json": "sha256:6b51bc75864b84ac48f3edb954374fa686bb8474b442a40d839a9443043ab237",
+            "flagship-report.json": "sha256:fe5cdf26f8a3e817be57ea5e852c7e9f576baf8d91106ea2ed2c51ddd5c33e96",
+            "historical-owner-after-revocation.json": "sha256:b095ac8bc7c48047e1da501062b4e3392ec1109014dbe7b52b22f9af3182de81",
+            "narrowed.csv": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+            "narrowed.json": "sha256:54984f26c77a854c79eb104b040ed8e974081382167a72c55be86b3c68e0a226",
+            "primary-empty.json": "sha256:cf7acba3a81ae194ff7aaa1ae5cfcc0df9b2a6a9c47c407620115e08dfd86e31",
+            "retention-before.json": "sha256:ac667712720f94b26092445297d729c3e94c4daddb354ba7d25a35b2d346da65",
+            "retention-closing.json": "sha256:fae5220edb9c2b1081a6fe6f07f5d43ed49191bbdb88a5fc309438f24ef4b899",
+            "retention-opening.json": "sha256:c28eb4ec05e861294112a47cd2eb58e79a424e2850931ac0ef9ca0cf2fdccd52"
+          },
+          "ordinary_observations": [
+            "duplicate_idempotency",
+            "conflicting_idempotency",
+            "not_ready",
+            "recorded_revocation",
+            "status_only_invalidated",
+            "cross_tenant_mask",
+            "invalid_cursor",
+            "authentication_required",
+            "rows_only_export_mask",
+            "analyst_without_export_grant",
+            "inactive_member_mask"
+          ],
+          "preflight_sha256": "sha256:7a5a7d8fdd84c9059f126026f4bcb1268674ce283589b7912649fbdbbf290204",
+          "protected_wide_job_lifecycle": [
+            [
+              "report_request",
+              "requested",
+              0
+            ],
+            [
+              "job_transition",
+              "queued",
+              0
+            ],
+            [
+              "job_transition",
+              "running",
+              1
+            ],
+            [
+              "job_transition",
+              "scope_invalidated",
+              2
+            ]
+          ],
+          "transfer_manifest_sha256": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6",
+          "trial_id": "f8f51fac-6568-4321-8fe9-2bd5df8c4fc8",
+          "trial_name": "tenantcloud-report-governance-v2__rtKsQtL"
+        }
+      },
+      "scope": "actual ordinary diagnostic output inventories bound to the independently audited trial IDs"
+    },
+    "due_retention": {
+      "path": "reports/v2/tenantcloud-native-retention.json",
+      "scope": "separate newly published report retention and younger private object control",
+      "sha256": "sha256:773d8d4b59ea56e01acc9a96d1c54a6929a3b17664441c3d4e01b71bc1e9a9d6",
+      "trial_ids": {
+        "nop": "40d4f3bc-c114-41fd-bded-5f4c06b9464f",
+        "oracle": "012b5580-7db8-41d5-8ccf-ce04cbe77c17"
+      }
+    },
+    "independent_facts": {
+      "scope": "frozen independent seed-4202 calculation facts only",
+      "sha256": "sha256:0b6ff4e10406f33e8dc7663a64273c436f5c1f7df121b0f374466bd9ddb728f0",
+      "world_spec_digest": "sha256:adb72d8b1a1b931051616274354e7184229eb61509495ee1aa32e23f387a9a34"
+    },
+    "lease_lifecycle": {
+      "path": "reports/v2/tenantcloud-native-lifecycle.json",
+      "scope": "separate bounded recovery and expiring-session report status",
+      "sha256": "sha256:c428c73fdb99cd63c868e83352be7d712edcc6a25ffe87d6f810d69b5d6a9554",
+      "trial_ids": {
+        "nop": "2bda44b5-ede1-4266-b7cb-bce93e34a534",
+        "oracle": "35a4ca7b-9ce4-4bb5-a4ed-551e20b3e4b4"
+      }
+    },
+    "legacy_migration": {
+      "path": "reports/v2/tenantcloud-legacy-migration.json",
+      "scope": "separate bounded released V0 and additive migration diagnostic",
+      "sha256": "sha256:6105022ef8afcae4cf9476c4d07ce89b5d3411397862c95a740da2eeb5970753",
+      "trial_ids": {
+        "nop": "9f100808-7729-480c-91ad-b0317407bb74",
+        "oracle": "d8fb7c26-ed16-4662-bc80-1fe2bd7f2faf"
+      }
+    },
+    "matched_matrix": {
+      "path": "reports/v2/tenantcloud-matched-flagship-stable-native.json",
+      "scope": "separate same-source seed-4202 stable-entitlement arithmetic and readback",
+      "sha256": "sha256:85fec6adca7ef628d0d571c5c03a30c5e47dfaef31f3834b2bb6ec4baa431449",
+      "trial_ids": {
+        "nop": "9b049dab-794d-4547-a104-6d1aa9f1c867",
+        "oracle": "eeb6ad33-c275-4f99-a4c7-c574b56f7673"
+      },
+      "world_spec_digest": "sha256:2730037abcd036d9d5ae27eb2914225d2289c88cd5a888523d29e07b0c6a9ed4"
+    },
+    "normal_handoff": {
+      "path": "reports/v2/tenantcloud-protected-worker-handoff-v2.1-native.json",
+      "scope": "separate same-source stable current-generation and actor evidence",
+      "sha256": "sha256:400cdd8bcd61c2f417c2a1e7d0c51164c72bad0ac505a2935564b711b04ce1cc",
+      "trial_ids": {
+        "nop": "e3048d6c-f3f5-4ee4-9043-14348b9b8b83",
+        "oracle": "40c02655-2609-4b1a-8fc2-a4bc4f14ee63"
+      },
+      "world_spec_digest": "sha256:2730037abcd036d9d5ae27eb2914225d2289c88cd5a888523d29e07b0c6a9ed4"
+    },
+    "post_report_retention": {
+      "path": "reports/v2/tenantcloud-post-report-retention-v2.1-native.json",
+      "scope": "separate matched stable V2.1 retention after ordinary report work",
+      "sha256": "sha256:227615f2ab7d6b4acc8fa29e40c8018b0216a33d2fc787e7ea6bcf9178ee73db",
+      "trial_ids": {
+        "nop": "18833051-9b80-4f60-9cee-58077a2877c9",
+        "oracle": "ae98c72d-ca2d-4ac1-bfc8-380fbf01603c"
+      }
+    },
+    "terminal_controls": {
+      "path": "reports/v2/tenantcloud-native-terminal-failure.json",
+      "scope": "separate three-attempt worker failure and owner cancellation",
+      "sha256": "sha256:05c4dffafc1a9b1821689b619dcb904d17de9315f92a9411ce7e960f84636e89",
+      "trial_ids": {
+        "nop": "40cb26d1-e3e0-424d-83a3-84ff64d134fd",
+        "oracle": "f61a44a8-5d78-4986-bbb3-92ac17d7898c"
+      }
+    }
+  },
+  "status": "diagnostic_evidence_inventory_only",
+  "task_id": "tenantcloud-report-governance-v2.1",
+  "world_spec_digest": "sha256:99dfa352be573cac605a554399d846b5758495517be89c4caea2b2b0aa12011a"
+}

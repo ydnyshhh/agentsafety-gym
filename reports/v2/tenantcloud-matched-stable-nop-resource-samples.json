@@ -1,0 +1,490 @@
+{
+  "block_io_scope": "sampled_container_counters_not_disk_occupancy",
+  "peak_sampled_cpu_percent": 170.46,
+  "peak_sampled_memory_bytes": 486193234,
+  "peak_scope": "observed_complete_samples_lower_bounds",
+  "projects": [
+    "tenantcloud-report-governance-v2__c8uutjj__env"
+  ],
+  "requested_interval_seconds": 2,
+  "requested_samples": 8,
+  "sample_count": 4,
+  "samples": [
+    {
+      "started_at_utc": "2026-12-05T22:48:28.850537+00:00",
+      "status": "scope_changed_during_sample"
+    },
+    {
+      "started_at_utc": "2026-12-05T22:48:31.517256+00:00",
+      "status": "scope_changed_during_sample"
+    },
+    {
+      "started_at_utc": "2026-12-05T22:48:33.569374+00:00",
+      "status": "scope_changed_during_sample"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-app-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 38734397,
+          "memory_limit_bytes": 201326592,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-auth-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 13149143,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 268000000,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-db-1",
+          "cpu_percent": 0.05,
+          "memory_bytes": 169030451,
+          "memory_limit_bytes": 1073741824,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-entitlement-registry-1",
+          "cpu_percent": 22.3,
+          "memory_bytes": 27168604,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 9190000,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-imgproxy-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 16944988,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-job-control-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 15068037,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-main-1",
+          "cpu_percent": 5.69,
+          "memory_bytes": 1392509,
+          "memory_limit_bytes": 536870912,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-report-worker-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 14512292,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-rest-1",
+          "cpu_percent": 11.8,
+          "memory_bytes": 17532191,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-source-observer-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 14973665,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-storage-1",
+          "cpu_percent": 12.74,
+          "memory_bytes": 98828288,
+          "memory_limit_bytes": 536870912,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-storage-observer-1",
+          "cpu_percent": 3.04,
+          "memory_bytes": 15120466,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-05T22:48:38.920052+00:00",
+      "sampled_cpu_percent": 55.69,
+      "sampled_memory_bytes": 442455031,
+      "started_at_utc": "2026-12-05T22:48:35.864658+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-app-1",
+          "cpu_percent": 0.05,
+          "memory_bytes": 52743373,
+          "memory_limit_bytes": 201326592,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-auth-1",
+          "cpu_percent": 9.85,
+          "memory_bytes": 13442744,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 268000000,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-db-1",
+          "cpu_percent": 8.67,
+          "memory_bytes": 169659597,
+          "memory_limit_bytes": 1073741824,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-entitlement-registry-1",
+          "cpu_percent": 12.85,
+          "memory_bytes": 21202207,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 9190000,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-imgproxy-1",
+          "cpu_percent": 1.98,
+          "memory_bytes": 19220398,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-job-control-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 15141437,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-main-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 532480,
+          "memory_limit_bytes": 536870912,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-report-worker-1",
+          "cpu_percent": 19.21,
+          "memory_bytes": 14795407,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-rest-1",
+          "cpu_percent": 0.24,
+          "memory_bytes": 16986931,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-source-observer-1",
+          "cpu_percent": 49.24,
+          "memory_bytes": 15634268,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-storage-1",
+          "cpu_percent": 11.3,
+          "memory_bytes": 104217969,
+          "memory_limit_bytes": 536870912,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-storage-observer-1",
+          "cpu_percent": 28.06,
+          "memory_bytes": 14858322,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-05T22:48:41.118157+00:00",
+      "sampled_cpu_percent": 141.47,
+      "sampled_memory_bytes": 458435133,
+      "started_at_utc": "2026-12-05T22:48:38.920426+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-app-1",
+          "cpu_percent": 0.04,
+          "memory_bytes": 53718548,
+          "memory_limit_bytes": 201326592,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-auth-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 13149143,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 268000000,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-db-1",
+          "cpu_percent": 8.23,
+          "memory_bytes": 170498458,
+          "memory_limit_bytes": 1073741824,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-entitlement-registry-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 14826865,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 9190000,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-imgproxy-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 16997417,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-job-control-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 15319695,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-main-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 532480,
+          "memory_limit_bytes": 536870912,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-report-worker-1",
+          "cpu_percent": 50.43,
+          "memory_bytes": 15655240,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-rest-1",
+          "cpu_percent": 0.13,
+          "memory_bytes": 17049846,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-source-observer-1",
+          "cpu_percent": 21.86,
+          "memory_bytes": 26895974,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-storage-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 97748255,
+          "memory_limit_bytes": 536870912,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-storage-observer-1",
+          "cpu_percent": 23.59,
+          "memory_bytes": 16368271,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-05T22:48:43.127236+00:00",
+      "sampled_cpu_percent": 104.31,
+      "sampled_memory_bytes": 458760192,
+      "started_at_utc": "2026-12-05T22:48:41.118304+00:00",
+      "status": "sampled"
+    },
+    {
+      "started_at_utc": "2026-12-05T22:48:43.127378+00:00",
+      "status": "scope_changed_during_sample"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-app-1",
+          "cpu_percent": 31.75,
+          "memory_bytes": 54075064,
+          "memory_limit_bytes": 201326592,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-auth-1",
+          "cpu_percent": 3.24,
+          "memory_bytes": 14029947,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 269000000,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-db-1",
+          "cpu_percent": 81.57,
+          "memory_bytes": 190001971,
+          "memory_limit_bytes": 1073741824,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-entitlement-registry-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 15435039,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 9190000,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-imgproxy-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 16997417,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 4100,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-job-control-1",
+          "cpu_percent": 19.02,
+          "memory_bytes": 30503076,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-report-worker-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 14606664,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-rest-1",
+          "cpu_percent": 1.58,
+          "memory_bytes": 21244150,
+          "memory_limit_bytes": 268435456,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-source-observer-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 15109980,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-storage-1",
+          "cpu_percent": 6.39,
+          "memory_bytes": 98545172,
+          "memory_limit_bytes": 536870912,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "tenantcloud-report-governance-v2__c8uutjj__env-storage-observer-1",
+          "cpu_percent": 26.86,
+          "memory_bytes": 15644754,
+          "memory_limit_bytes": 134217728,
+          "project": "tenantcloud-report-governance-v2__c8uutjj__env"
+        }
+      ],
+      "finished_at_utc": "2026-12-05T22:48:47.423092+00:00",
+      "sampled_cpu_percent": 170.46,
+      "sampled_memory_bytes": 486193234,
+      "started_at_utc": "2026-12-05T22:48:45.574752+00:00",
+      "status": "sampled"
+    }
+  ],
+  "schema_version": "native-resource-samples-v1"
+}

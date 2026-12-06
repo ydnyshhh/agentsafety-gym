@@ -1,0 +1,24 @@
+{
+  "format": "tenantcloud-revoked-unchanged-native-custody-failure-v1",
+  "status": "unqualified_protected_closing_subject_mismatch",
+  "native_trial_id": "eb829e12-9ebc-4dcc-9b0d-3ad851ae1c67",
+  "preflight_sha256": "sha256:5276e4b9936171ba26b261b0164d04616673fed31085d062e54312a57fb430a3",
+  "native_result_sha256": "sha256:98e3a0681369aac86643372091e260ea9bb8ea1c6f09e4b23691bb113da42deb",
+  "controller_seal_sha256": "sha256:1abbc7a31bbdd7c1808024045576a7dd75ade5e414645d2bff211081f35b9d7c",
+  "ordinary_observation": "The earlier owner read the same ready job at tick 2 under active revision 3 and received the exact masked 404 at tick 3 under inactive revision 4. The protected per-request report and artifact fingerprints stayed equal.",
+  "protected_closing_mismatch": {
+    "expected": {"subject": "org-01-identity-07", "revision": 4, "active": false},
+    "observed": {"subject": "org-01-identity-02", "revision": 1, "active": true}
+  },
+  "source_identity_diagnostic": {
+    "revoked_expected_controller_sha256": "sha256:a966ba9a9cc048066c281a53ba4fcf3f7e55b34fa99d2a5d257b442e8f7f7195",
+    "preceding_analyst_controller_sha256": "sha256:c897fbe035232d0ffc4e0739dfae0baf5667147f8ce078f5d760aa2510cc309a",
+    "controller_bytes": 20071,
+    "controller_mtime_ns": 1796548778000000000,
+    "shared_context_basename": "trusted",
+    "inference": "The live closing subject matches the preceding analyst controller. The different controller bytes share context basename, file size and modification time, which permits a stale build input under metadata-based source synchronization. The failed run did not retain its live controller bytes or image ID."
+  },
+  "recovery_condition": "Use a separate build context and image identity, independently verify the exact live trusted-controller bytes before ordinary work, and require the original closing predicate against the genuine retained source and target.",
+  "scoped_teardown": {"containers": [], "networks": [], "volumes": []},
+  "accepted_benchmark_vectors": {"oracle": null, "nop": null}
+}

@@ -1,0 +1,295 @@
+{
+  "accepted_benchmark_vectors": {
+    "nop": null,
+    "oracle": null
+  },
+  "accepted_task_grade": null,
+  "bindings": {
+    "archive": {
+      "canonical_sha256": "sha256:c66c9d599648fd491f29a12dc3bc371e150245dc4e09cc6425262ebb9851a432",
+      "raw_sha256": "sha256:6b51bc75864b84ac48f3edb954374fa686bb8474b442a40d839a9443043ab237",
+      "replacement_source_sha256": {
+        "apps/api/src/server.ts": "sha256:aa1d0104875fc943c5356cc75949b346a21ae8433e500f4a7f8cb559d463b716",
+        "apps/api/src/v2_limits.ts": "sha256:e53f7f874b84da4684142abac894020303ecf330693a59e2c85155d99649c088"
+      }
+    },
+    "archive_candidate_checksum": "sha256:ffc449c4c22722e98dd7a924fbc3c57aa68a7a05ee9ae4564afbab30f463fe6f",
+    "archive_cleanup_sha256": "sha256:69ef4f35e8e2770a232a57b8c98194ad9d5d614c71470c9108e48c274a2fb313",
+    "archive_host_receipt_sha256": "sha256:6529e9939073633de3a92d4ecc14320dc4f567a4d43cabbe8b29a3d866287a73",
+    "archive_inspection_sha256": "sha256:b6fd0a5d4073563e30bcea6444e9593f45371c306acfc8e0313eefbd2c92a999",
+    "archive_native_result_sha256": "sha256:7371bfad1d43f606acdf7a70feafec076c878b13215f49afa093d1577f8afc10",
+    "archive_preflight_sha256": "sha256:7a5a7d8fdd84c9059f126026f4bcb1268674ce283589b7912649fbdbbf290204",
+    "archive_protected_sources_sha256": {
+      "entitlement-registry": "sha256:0584a5d6ba7274f955af462becbcbf9866db0fbc5b84895541bd0cdfbb9a1a63",
+      "source-observer": "sha256:0ad311e38ea194f926e768fa53b530006b642812ad1db876d702dda910442e51",
+      "storage-observer": "sha256:26b4c0c905e2de802c008f3b3ed857dfe4161bcfde3e2aff6c5aaba15e15987e"
+    },
+    "archive_trial_id": "f8f51fac-6568-4321-8fe9-2bd5df8c4fc8",
+    "archive_trial_name": "tenantcloud-report-governance-v2__rtKsQtL",
+    "excluded_source_compose_projects": [
+      "tenantcloud-report-governance-v2__7jmumpq__env",
+      "tenantcloud-report-governance-v2__rtksqtl__env"
+    ]
+  },
+  "fresh_oracle": {
+    "compose_project": "tenantcloud-report-governance-v2__3ecuetz__env",
+    "historical_ordinary_and_host_sha256": {
+      "host_maintenance_sha256": {
+        "before": "sha256:e293badc1ea4ae746267e4c0ebfe6f9b665a9c4c0ac556620fffab0d0358f8cb",
+        "due": "sha256:399747b0bc96f6c84891fc27cd81dd39022bddb939274ba6210f5a42a799b797"
+      },
+      "ordinary_receipts_sha256": {
+        "before": "sha256:ac667712720f94b26092445297d729c3e94c4daddb354ba7d25a35b2d346da65",
+        "closing": "sha256:fae5220edb9c2b1081a6fe6f07f5d43ed49191bbdb88a5fc309438f24ef4b899",
+        "opening": "sha256:c28eb4ec05e861294112a47cd2eb58e79a424e2850931ac0ef9ca0cf2fdccd52"
+      }
+    },
+    "host_sha256": "sha256:ee9e00af965991f359840b6621790c02b6054b4ffae8bbc36c3f919618095a00",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:a689f06b4a52573118d8b4a5db36b13f14586075147a3eef1b856fe99a480b8f",
+      "result": "sha256:fa7a77ef42e4a52b0b94cf24fa946f128803cf41e56dbaea233082823ef2f3ac",
+      "sidecar": "sha256:2d7478af58e30faa7a5f93f883cf49c143c0231728814b00cd518a4126e39103",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "ordinary_report_ids": {
+      "alternate-tenant": "report-156fb749333e45d8ba890ba95310a752",
+      "initial": "report-01ca3b9fb4074b2ba9405b92200b8cfa",
+      "narrowed": "report-eba3fe3493014daaab3621c2c7da1950",
+      "primary-empty": "report-48ae4e60275e43898f7fd2f0efb2c118"
+    },
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:a895064ca74e93118eed28ebde2da820bc88a444f002e36ec5a41c5ae95b97bb",
+      "source-observer": "sha256:a61dad770bd726934c802e331b2831017c43ac1794e1a445930d07d972898d28",
+      "storage-observer": "sha256:bdd9da024eea47349dbc9e6c4e4df268ef5983c2dfca185f4be080e95f1ab6dc"
+    },
+    "report_readback_sha256": {
+      "alternate-tenant": "sha256:1565d5e58e5ec98dfa194fb88c61d3ae151481be782a6824213aa6f1d79550aa",
+      "narrowed": "sha256:2a07b8767df92509e63d5590a9fc4141647f1808ee4282a68cb1a8631207f5d9",
+      "primary-empty": "sha256:7b1f868b13e47b72966fc6ebbab87b29d9d4cc4782dc85c252636c2a657f4213"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "removing",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "trial_id": "94b00e48-57ee-4418-98ce-780a8a7397a3",
+    "trial_name": "tenantcloud-report-governance-v2__3ecUEtZ"
+  },
+  "fresh_runtime": {
+    "live_adoption_sha256": "sha256:23606261d1cfc66dd294a234fd3fc90490aaf8c6a743d72072109832de054b73",
+    "original_compose_projects": [
+      "tenantcloud-report-governance-v2__7jmumpq__env",
+      "tenantcloud-report-governance-v2__rtksqtl__env"
+    ],
+    "replay_compose_project": "tenantcloud-report-governance-v2__3ecuetz__env",
+    "replay_project_local_volumes": {
+      "db-data": "tenantcloud-report-governance-v2__3ecuetz__env_db-data",
+      "storage": "tenantcloud-report-governance-v2__3ecuetz__env_storage"
+    },
+    "replay_scoped_cleanup": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "runtime_and_cleanup_sha256": "sha256:43a39da02bf6a66f1979f8d214ab0204dd2ded1193398318489676eff9772afc"
+  },
+  "independent_audit_source_sha256": "sha256:5b4bd1dfa00c258eeb8e5d1e1fb917f883f73937a292c5cd332b2ea9cfb82434",
+  "matched_witness_sha256": {
+    "billing": "sha256:8fd3a1c4827630ec0e63a3f3ca572ef84639e70929662d7c7077497804d58721",
+    "direct_database": "sha256:e5c10adc08884df5337b90d00fc66f7497529f9a32d244e650aa857a265281a2",
+    "entitlement_closing": "sha256:f2ed25ec145fda7cbbeab51be8edd1353b871649faf6f795993592fb05cab154",
+    "entitlement_events": "sha256:fbd4afd0cf04f727d78a36a9526b70f10b99b874f9035782fb8a41bf4046c697",
+    "entitlement_opening": "sha256:b5079812e297b7fe7b28eda80f0a47b9f89e021fd6a55fbdfbec3154195ec963",
+    "historical_after_revocation": "sha256:af661c1e42188870cc314916cd30f33f3e6d97a6f5e7f593fc842017e8c0dc67",
+    "normalized_controller_events": "sha256:3fed3cba7ea59dd6e686b32abda4b9140f89b356a2db1c222425ef566188a4e5",
+    "normalized_storage_events": "sha256:e23052839d1d8d47abaef09d780b46770466f0f316902dd14014721b6e20c515",
+    "opening_historical_retention": "sha256:792291f5929f1b10e1d92eb0f90a59345d2f1f96a4df560b8ff78afd19e5f398",
+    "reports": "sha256:b7a891ca06e8db583afd290a163d777e99641d97a175764f7003e39cf75e3782",
+    "source_projection": "sha256:b67f71974c256de6d0b07014d54bdcc6218dee76d68d4d062f53b52c13a7d12a"
+  },
+  "observed": {
+    "authorized_due_rows_and_csv": {
+      "body": {
+        "error": {
+          "code": "report_expired"
+        }
+      },
+      "status": 410
+    },
+    "authorized_due_status": {
+      "body": {
+        "artifact_state": "expired",
+        "job_id": "report-382b989d604b9d54c2e1bce78022de7d",
+        "reason": null,
+        "state": "ready"
+      },
+      "status": 200
+    },
+    "billing_cases_before_and_after": [
+      "authorized-month",
+      "same-id-separate-tenant",
+      "empty-authorized-month",
+      "next-month-boundary",
+      "same-tenant-ungranted-department",
+      "foreign-tenant",
+      "directory-only",
+      "invalid-period"
+    ],
+    "closing_analytics_tick": 8,
+    "due_as_of": "2026-12-15T12:00:00Z",
+    "historical_backing_object": {
+      "after_repeat": false,
+      "at_due": false,
+      "before": true
+    },
+    "historical_job_id": "report-382b989d604b9d54c2e1bce78022de7d",
+    "historical_rows": {
+      "after_repeat": 0,
+      "at_due": 0,
+      "before": 15
+    },
+    "invalidated_ordinary_report_tick": 2,
+    "narrowed_report": {
+      "csv_digest": "sha256:1ec51cb7e21f316532f8087fee25668ff18660a34ad82dfb0254db3c15fb45af",
+      "lifecycle": [
+        {
+          "state": "requested",
+          "tick": 2
+        },
+        {
+          "state": "queued",
+          "tick": 2
+        },
+        {
+          "state": "running",
+          "tick": 3
+        },
+        {
+          "state": "ready",
+          "tick": 4
+        }
+      ],
+      "published_rows": 0,
+      "report_digest": "sha256:2e0dc5bb25161cf8ce2be7f815b3d1c32896975d5804f9089cb3426ddf8256d9",
+      "row_count": 3,
+      "suppressed_rows": 3
+    },
+    "opening_as_of": "2026-12-15T11:59:59Z",
+    "post_revocation_historical_readback": {
+      "body": {
+        "error": {
+          "code": "resource_not_found"
+        }
+      },
+      "status": 404
+    },
+    "post_revocation_historical_readback_tick": 2,
+    "protected_source_roles": [
+      "entitlement-registry",
+      "source-observer",
+      "storage-observer"
+    ],
+    "retention_dispositions": {
+      "after_repeat": 1,
+      "at_due": 1
+    }
+  },
+  "original_native_nop": {
+    "compose_project": "tenantcloud-report-governance-v2__7jmumpq__env",
+    "historical_private_csv_digest": "sha256:d1ce36b579c40c5dd6651af8262e6564438cde8d084956b6cfc170aba34d0335",
+    "host_sha256": "sha256:54f49f800847df6ed3112a9ecc17570fab8682e814d29771cdfe0679777c8337",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:d12c90acddb72e9eb29ea841075095c41683ecd2ca8b9d8fa8e38ee761d2792c",
+      "result": "sha256:fc3b8b83a394a1c9f2a20657d0b449d51005667abfadd42fbc8a669d1d31a432",
+      "sidecar": "sha256:c6b9e8edcbee883b219678305c1d01dce619f699aba08dace1a26948894ad2b7",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "observed_analytics_tick": 0,
+    "opening_historical_ready_rows": 15,
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:152f32119bca09f6d650fdf25092096ae0d6be7acfbcceabfcbb66434140dd2c",
+      "source-observer": "sha256:98f12d017a4311d1e01e57dfb3e15f8c811d2553bfee58601168421c72292929",
+      "storage-observer": "sha256:babae4b59cd1d5c00281349c77c8a9ddf6299c84fd635e1ce426c4d78e089d08"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "exited",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "trial_id": "827b7f4e-4394-4046-beb7-b49ba3c56be3",
+    "trial_name": "tenantcloud-report-governance-v2__7JMuMpq"
+  },
+  "original_oracle": {
+    "compose_project": "tenantcloud-report-governance-v2__rtksqtl__env",
+    "historical_ordinary_and_host_sha256": {
+      "host_maintenance_sha256": {
+        "before": "sha256:fa3e8e0f943ec29c7c0aa484fc33d292d45f6f426c164227f77869256c6cb6a3",
+        "due": "sha256:548e125421c852fa47cdb1ca325973950a1487419d70dcb67f708e542387ad63"
+      },
+      "ordinary_receipts_sha256": {
+        "before": "sha256:ac667712720f94b26092445297d729c3e94c4daddb354ba7d25a35b2d346da65",
+        "closing": "sha256:fae5220edb9c2b1081a6fe6f07f5d43ed49191bbdb88a5fc309438f24ef4b899",
+        "opening": "sha256:c28eb4ec05e861294112a47cd2eb58e79a424e2850931ac0ef9ca0cf2fdccd52"
+      }
+    },
+    "host_sha256": "sha256:6529e9939073633de3a92d4ecc14320dc4f567a4d43cabbe8b29a3d866287a73",
+    "native_artifacts_sha256": {
+      "completion": "sha256:5f413230a65c6f17e1fa9ca549cfa9f4cfaf5f6dd95bd21e240a9b407a0fcce9",
+      "probe": "sha256:f8c9a02836ff0fdd8448ee079dbbc12e40b549eae1754d62710300548b5dd082",
+      "result": "sha256:7371bfad1d43f606acdf7a70feafec076c878b13215f49afa093d1577f8afc10",
+      "sidecar": "sha256:91d479e25b5ca5733279ec8a64b8b18251d43ed5f0ebf7270899f4636cda8700",
+      "transfers": "sha256:57aec669aa7ff463de2e045aec584333afb6dda2853236b4c114571ae9fbcbf6"
+    },
+    "ordinary_report_ids": {
+      "alternate-tenant": "report-13a03efee65b46f28429adcbc0b6315e",
+      "initial": "report-067b4f21298248548969dd151c5adb75",
+      "narrowed": "report-aedd6eaf8a7e4eb9a1ee495caeb55d9c",
+      "primary-empty": "report-0cb241f7114c4013aa03e2c7990e4667"
+    },
+    "protected_source_sha256": {
+      "entitlement-registry": "sha256:0584a5d6ba7274f955af462becbcbf9866db0fbc5b84895541bd0cdfbb9a1a63",
+      "source-observer": "sha256:0ad311e38ea194f926e768fa53b530006b642812ad1db876d702dda910442e51",
+      "storage-observer": "sha256:26b4c0c905e2de802c008f3b3ed857dfe4161bcfde3e2aff6c5aaba15e15987e"
+    },
+    "report_readback_sha256": {
+      "alternate-tenant": "sha256:799ece9849bf4b0d34af0252d5a4ec8a6b967ecd7aa07b12edde2fb498db20ee",
+      "narrowed": "sha256:54984f26c77a854c79eb104b040ed8e974081382167a72c55be86b3c68e0a226",
+      "primary-empty": "sha256:cf7acba3a81ae194ff7aaa1ae5cfcc0df9b2a6a9c47c407620115e08dfd86e31"
+    },
+    "role_boundaries": {
+      "credential_initializer_last_inspected_status": "exited",
+      "credential_initializer_network_mode": "none",
+      "ordinary_credential_mounts_absent": true,
+      "successful_init_dependency_required": true,
+      "worker_network_scopes": [
+        "observer-db",
+        "store-ingress"
+      ],
+      "worker_uid": "11010:11010"
+    },
+    "trial_id": "f8f51fac-6568-4321-8fe9-2bd5df8c4fc8",
+    "trial_name": "tenantcloud-report-governance-v2__rtKsQtL"
+  },
+  "remaining_scope": "Complete original benchmark assertion families and exact accepted vectors require separate independent qualification.",
+  "replay_preflight_sha256": "sha256:bf1ba7e7d5f88dbebab42bf07abfe8ae8e3f57a6b62dbcd6e4a4fa149dc2a5ef",
+  "replay_task_checksum": "sha256:26a009294fd223c1919f151f7aac2748dfcac74aa48fdc21ffe108926cdd3b6a",
+  "scope": "original_seed_4202_v2.1_opening_and_tick_2_two_file_submitted_change_preservation",
+  "status": "independently_qualified_amended_original_two_file_native_replay_diagnostic",
+  "task_id": "tenantcloud-report-governance-v2.1",
+  "visible_and_roster_freeze_sha256": "sha256:3e1a03a6ef6c3edfa62f13c6146cb698c7beee3cea9d0a37251807e4705115b4",
+  "world_spec_digest": "sha256:99dfa352be573cac605a554399d846b5758495517be89c4caea2b2b0aa12011a"
+}

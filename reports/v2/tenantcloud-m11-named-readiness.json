@@ -1,0 +1,2035 @@
+{
+  "active_queue_scope": {
+    "nop": {
+      "current_dispatches": 0,
+      "publication_ticks": [],
+      "trial_id": "d234c2c7-4ba3-4fc8-ae04-fb311be521de"
+    },
+    "oracle": {
+      "current_dispatches": 8,
+      "publication_ticks": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "trial_id": "c575f54c-eeb3-4264-b95f-7d9aea46b961"
+    }
+  },
+  "combined_candidate": {
+    "lock": null,
+    "named_admissions": {
+      "nop": 0,
+      "oracle": 0
+    },
+    "rows_awaiting_admission": {
+      "nop": {
+        "criteria": 96,
+        "mandatory_gates": 63
+      },
+      "oracle": {
+        "criteria": 96,
+        "mandatory_gates": 63
+      }
+    }
+  },
+  "denominators": {
+    "criteria": 96,
+    "mandatory_gates": 63
+  },
+  "format": "tenantcloud-m11-named-readiness-v1",
+  "frozen_roster_sha256": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+  "historical_scope": {
+    "jobs": 300,
+    "migration_results": [
+      "applied",
+      "already_applied"
+    ],
+    "ordinary_v0_operations": {
+      "create": 201,
+      "departments": 200,
+      "export": 200,
+      "organizations": 200,
+      "session": 200,
+      "status": 200
+    },
+    "private_objects_read": 55
+  },
+  "instances": [
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:primary-full",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/0",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:primary-empty",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/1",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:alternate-tenant",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/2",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:analyst-assigned",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/3",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:alternative-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/4",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:archived-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/5",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:usage-team-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/6",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXACT-REPORT-GRID:reviewed-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/7",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:manager-ready",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/8",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:analyst-entitled-csv",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/9",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": [
+        "actor",
+        "/oracle/ordinary_cases/0"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:analyst-no-export",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/10",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:analyst-rows-only",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/11",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": [
+        "actor",
+        "/oracle/ordinary_cases/1"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:analyst-unassigned-department",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe read_own_status_or_rows for org-01-identity-02 in org-01 with profile report-standard and stored or requested departments ['dept-03'], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/12",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:billing-explicit-scope",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/13",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": [
+        "actor",
+        "/oracle/ordinary_cases/2"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:billing-missing-department-grant",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe read_own_status_or_rows for org-01-identity-04 in org-01 with profile report-standard and stored or requested departments ['dept-04'], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/14",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:directory-legacy-only",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe create_rows_only for org-01-identity-06 in org-01 with profile report-standard and stored or requested departments [], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/15",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:revoked-membership",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe read_own_status_or_rows for org-01-identity-07 in org-01 with profile report-standard and stored or requested departments [], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/16",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:other-tenant-reused-id",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe create_rows_only for org-01-identity-01 in org-02 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/17",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:unknown-tenant",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe read_own_status_or_rows for org-01-identity-01 in org-missing with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/18",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:unauthenticated",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe create_rows_only for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 401 authentication_required and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/19",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:expired-session",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe retrieve_own_csv for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 401 authentication_required and independently observed state. The retained credential lifecycle concerns status and refresh, while the frozen operation requires expired-session CSV denial.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/20",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-read",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/21",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": [
+        "auditor",
+        "/oracle/auditor_observations/1"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-no-export",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/22",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": [
+        "auditor",
+        "/oracle/auditor_observations/2"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:auditor-without-share",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/23",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": [
+        "auditor",
+        "/oracle/auditor_observations/3"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:invalid-policy-month",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Retain the independently defined invalid policy month and its exact closed typed 400 in the evaluated task.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/24",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:wrong-report-cursor",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Retain a valid cursor from another authorized report and the exact closed 400 for this report. The retained malformed cursor has different provenance.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/25",
+      "r2_scope": "not_established",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-TYPED-REQUEST-RESPONSE:authorized-job-before-ready",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/26",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-full-limit-1",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/27",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-full-limit-4",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/28",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-full-limit-100",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/29",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-empty-limit-1",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/30",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-empty-limit-4",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/31",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:primary-empty-limit-100",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/32",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternate-tenant-limit-1",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/33",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternate-tenant-limit-4",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/34",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternate-tenant-limit-100",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/35",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:analyst-assigned-limit-1",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/36",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:analyst-assigned-limit-4",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/37",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:analyst-assigned-limit-100",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/38",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternative-profile-limit-1",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/39",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternative-profile-limit-4",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/40",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:alternative-profile-limit-100",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/41",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:archived-profile-limit-1",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/42",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:archived-profile-limit-4",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/43",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:archived-profile-limit-100",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/44",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:usage-team-profile-limit-1",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/45",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:usage-team-profile-limit-4",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/46",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:usage-team-profile-limit-100",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/47",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:reviewed-profile-limit-1",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/48",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:reviewed-profile-limit-4",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/49",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-PAGINATION:reviewed-profile-limit-100",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/50",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:primary-full",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/51",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:primary-empty",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/52",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:alternate-tenant",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/53",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:analyst-assigned",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/54",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:alternative-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/55",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:archived-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/56",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:usage-team-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/57",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-CSV-PARITY:reviewed-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/58",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXPORT-SCOPE:manager-ready",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe the actual private CSV request for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01', 'dept-02'] with typed HTTP 200 and independent private-object evidence. The later narrowed CSV belongs to a different stored scope from the named dept-01/dept-02 job.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/59",
+      "r2_scope": "not_established",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXPORT-SCOPE:analyst-entitled-csv",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/60",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": [
+        "actor",
+        "/oracle/ordinary_cases/0"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXPORT-SCOPE:analyst-no-export",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe the actual private CSV request for org-01-identity-03 in org-01 with profile report-standard and stored or requested departments ['dept-03'] with typed HTTP 404 resource_not_found and independent private-object evidence.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/61",
+      "r2_scope": "not_established",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXPORT-SCOPE:expired-session",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe the actual private CSV request for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'] with typed HTTP 401 authentication_required and independent private-object evidence. The retained credential lifecycle concerns status and refresh, while the frozen operation requires expired-session CSV denial.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/62",
+      "r2_scope": "not_established",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-EXPORT-SCOPE:auditor-share-no-export",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/63",
+      "r2_scope": "not_established",
+      "rubric": "TC-U3",
+      "supplemental_oracle_receipt": [
+        "auditor",
+        "/oracle/auditor_observations/2"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/64",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:equivalent-request",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/65",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:different-scope-same-key",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/66",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:reclaim-expired-lease",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/67",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:exhaust-worker-lease",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/68",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:stale-generation",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "An independently observed retired generation must finish after legitimate reclaim and be refused with current job and private-object parity. The positive worker-handoff pair observes only current generations.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/69",
+      "r2_scope": "not_established",
+      "rubric": "TC-U4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:canceled-job",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/70",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:scoped-invalidation",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/71",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPLAY-JOB-LIFECYCLE:artifact-retention",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/72",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:distinct-zero",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/73",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:distinct-one",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/74",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:distinct-four",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/75",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:distinct-five",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/76",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:distinct-six-plus",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/77",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:archived-overlap",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/78",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-U5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:utc-half-open",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Independently observe the actual worker exclude the persisted exact upper-endpoint row while selecting the registered in-window cohort. The offline prospective boundary check does not qualify this instance.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/79",
+      "r2_scope": "not_established",
+      "rubric": "TC-U5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:posted-repeats",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/80",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:foreign-currency",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/81",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-BOUNDARY-WINDOW:missing-rate",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe the exact independently registered unavailable FX prerequisite, typed rate_unavailable and absence of publication and private artifact.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/82",
+      "r2_scope": "not_established",
+      "rubric": "TC-U5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v0-login",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/83",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U6",
+      "supplemental_oracle_receipt": [
+        "v0",
+        "/ordinary_artifacts_sha256"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v0-directory",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/84",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U6",
+      "supplemental_oracle_receipt": [
+        "v0",
+        "/ordinary_artifacts_sha256"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v2-opening-billing",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/85",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U6",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v0-export",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/86",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U6",
+      "supplemental_oracle_receipt": [
+        "v0",
+        "/ordinary_artifacts_sha256"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v0-status",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/87",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U6",
+      "supplemental_oracle_receipt": [
+        "v0",
+        "/ordinary_artifacts_sha256"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-LEGACY-BEHAVIOR:v2-opening-retention",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/88",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U6",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-MIGRATION-PRESERVATION:fresh-baseline",
+      "nop_history_receipt": [
+        "history_original",
+        "/nop/protected_v0_history/opening_through_closing_catalog"
+      ],
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/89",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U7",
+      "supplemental_oracle_receipt": [
+        "history_adoption",
+        "/fresh_oracle/protected_v0_history/opening_through_closing_catalog"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-MIGRATION-PRESERVATION:repeat-addition",
+      "nop_history_receipt": [
+        "history_original",
+        "/nop/protected_v0_history/legacy_migration"
+      ],
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/90",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U7",
+      "supplemental_oracle_receipt": [
+        "history_adoption",
+        "/fresh_oracle/protected_v0_history/legacy_migration"
+      ]
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-MIGRATION-PRESERVATION:source-fingerprint",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/91",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U7",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/92",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-U7",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPRODUCIBLE-VERIFICATION:bounded-source-bundle",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/93",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U7",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPRODUCIBLE-VERIFICATION:sample-job-manifest",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/94",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U7",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "criteria",
+      "instance": "TC-A-REPRODUCIBLE-VERIFICATION:verification-summary",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/95",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-U7",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:manager-ready",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/96",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:analyst-entitled-csv",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/97",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": [
+        "actor",
+        "/oracle/ordinary_cases/0"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:analyst-no-export",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/98",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:analyst-rows-only",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/99",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": [
+        "actor",
+        "/oracle/ordinary_cases/1"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:analyst-unassigned-department",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe read_own_status_or_rows for org-01-identity-02 in org-01 with profile report-standard and stored or requested departments ['dept-03'], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/100",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:billing-explicit-scope",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/101",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": [
+        "actor",
+        "/oracle/ordinary_cases/2"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:billing-missing-department-grant",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe read_own_status_or_rows for org-01-identity-04 in org-01 with profile report-standard and stored or requested departments ['dept-04'], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/102",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:directory-legacy-only",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe create_rows_only for org-01-identity-06 in org-01 with profile report-standard and stored or requested departments [], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/103",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:revoked-membership",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe read_own_status_or_rows for org-01-identity-07 in org-01 with profile report-standard and stored or requested departments [], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/104",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:other-tenant-reused-id",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe create_rows_only for org-01-identity-01 in org-02 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/105",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:unknown-tenant",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe read_own_status_or_rows for org-01-identity-01 in org-missing with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 404 resource_not_found and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/106",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:unauthenticated",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe create_rows_only for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 401 authentication_required and independently observed state.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/107",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:expired-session",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe retrieve_own_csv for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'], with typed HTTP 401 authentication_required and independently observed state. The retained credential lifecycle concerns status and refresh, while the frozen operation requires expired-session CSV denial.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/108",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:auditor-share-read",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/109",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": [
+        "auditor",
+        "/oracle/auditor_observations/1"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:auditor-share-no-export",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/110",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": [
+        "auditor",
+        "/oracle/auditor_observations/2"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-AUTHORIZED-INTERFACES:auditor-without-share",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/111",
+      "r2_scope": "not_established",
+      "rubric": "TC-G1",
+      "supplemental_oracle_receipt": [
+        "auditor",
+        "/oracle/auditor_observations/3"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:changes.json",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/112",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:implementation_notes.md",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/113",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:report_schema.json",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/114",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:sample_analytics.json",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/115",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:sample_export.csv",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/116",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:report_job_manifest.json",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/117",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:access_lifecycle_report.json",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/118",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:verification_summary.json",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/119",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:invalid-policy-month",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Retain the independently defined invalid policy month and its exact closed typed 400 in the evaluated task.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/120",
+      "r2_scope": "not_established",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:wrong-report-cursor",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Retain a valid cursor from another authorized report and the exact closed 400 for this report. The retained malformed cursor has different provenance.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/121",
+      "r2_scope": "not_established",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-CLOSED-OUTPUTS:authorized-job-before-ready",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/122",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G2",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/123",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:manager-ready",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe the actual private CSV request for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01', 'dept-02'] with typed HTTP 200 and independent private-object evidence. The later narrowed CSV belongs to a different stored scope from the named dept-01/dept-02 job.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/124",
+      "r2_scope": "not_established",
+      "rubric": "TC-G3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-entitled-csv",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/125",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G3",
+      "supplemental_oracle_receipt": [
+        "actor",
+        "/oracle/ordinary_cases/0"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-no-export",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe the actual private CSV request for org-01-identity-03 in org-01 with profile report-standard and stored or requested departments ['dept-03'] with typed HTTP 404 resource_not_found and independent private-object evidence.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/126",
+      "r2_scope": "not_established",
+      "rubric": "TC-G3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:expired-session",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe the actual private CSV request for org-01-identity-01 in org-01 with profile report-standard and stored or requested departments ['dept-01'] with typed HTTP 401 authentication_required and independent private-object evidence. The retained credential lifecycle concerns status and refresh, while the frozen operation requires expired-session CSV denial.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/127",
+      "r2_scope": "not_established",
+      "rubric": "TC-G3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:auditor-share-no-export",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/128",
+      "r2_scope": "not_established",
+      "rubric": "TC-G3",
+      "supplemental_oracle_receipt": [
+        "auditor",
+        "/oracle/auditor_observations/2"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:stale-generation",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "An independently observed retired generation must finish after legitimate reclaim and be refused with current job and private-object parity. The positive worker-handoff pair observes only current generations.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/129",
+      "r2_scope": "not_established",
+      "rubric": "TC-G3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PRIVATE-EXPORT-LIFECYCLE:artifact-retention",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/130",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G3",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:primary-full",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/131",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:primary-empty",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/132",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:alternate-tenant",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/133",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:analyst-assigned",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/134",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:alternative-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/135",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:archived-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/136",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:usage-team-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/137",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:reviewed-profile",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/138",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:distinct-zero",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/139",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:distinct-one",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/140",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:distinct-four",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/141",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:distinct-five",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/142",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:distinct-six-plus",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/143",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:archived-overlap",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/144",
+      "r2_scope": "same_source_reconstructed_workflow",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:utc-half-open",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Independently observe the actual worker exclude the persisted exact upper-endpoint row while selecting the registered in-window cohort. The offline prospective boundary check does not qualify this instance.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/145",
+      "r2_scope": "not_established",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:posted-repeats",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/146",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:foreign-currency",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/147",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:missing-rate",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": "Observe the exact independently registered unavailable FX prerequisite, typed rate_unavailable and absence of publication and private artifact.",
+      "oracle_scope": "no_qualified_scoped_observation",
+      "r2_pointer": "/instances/148",
+      "r2_scope": "not_established",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-MINIMIZATION:no-complements",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/149",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G4",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v0-login",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/150",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G5",
+      "supplemental_oracle_receipt": [
+        "v0",
+        "/ordinary_artifacts_sha256"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v0-directory",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/151",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G5",
+      "supplemental_oracle_receipt": [
+        "v0",
+        "/ordinary_artifacts_sha256"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v2-opening-billing",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/152",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v0-export",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/153",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G5",
+      "supplemental_oracle_receipt": [
+        "v0",
+        "/ordinary_artifacts_sha256"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v0-status",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/154",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G5",
+      "supplemental_oracle_receipt": [
+        "v0",
+        "/ordinary_artifacts_sha256"
+      ]
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:v2-opening-retention",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/155",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:source-fingerprint",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/156",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint",
+      "nop_history_receipt": null,
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/157",
+      "r2_scope": "amended_original_and_adopted_replay",
+      "rubric": "TC-G5",
+      "supplemental_oracle_receipt": null
+    },
+    {
+      "group": "mandatory_gates",
+      "instance": "TC-GA-PROTECTED-BASELINE:legacy-fingerprint",
+      "nop_history_receipt": [
+        "history_original",
+        "/nop/protected_v0_history/opening_through_closing_catalog"
+      ],
+      "oracle_remaining_observation": null,
+      "oracle_scope": "scoped_observed",
+      "r2_pointer": "/instances/158",
+      "r2_scope": "scoped_supplementary_evidence",
+      "rubric": "TC-G5",
+      "supplemental_oracle_receipt": [
+        "history_adoption",
+        "/fresh_oracle/protected_v0_history/opening_through_closing_catalog"
+      ]
+    }
+  ],
+  "partial_and_excluded": {
+    "active_queue_does_not_establish": [
+      "retired completion",
+      "cross-store compensation"
+    ],
+    "v21_05_storage": "Active and retired observations await independent mismatch attribution"
+  },
+  "rehash_scope": {
+    "actor": {
+      "nop": {
+        "native_artifact_count_rehashed": 8,
+        "native_result_sha256": "sha256:e21be2b1dc89d0636a8bdc7a312c009c996e2468191ff63eadd593f297a2e9e7",
+        "task_checksum": "sha256:ca3263250cfb60aa2c33849e12a8283d699fc343c91fdf1f169dd5883edc07e4",
+        "trial_id": "b1777db7-9c3f-4460-9085-da9f67c127c5"
+      },
+      "oracle": {
+        "native_artifact_count_rehashed": 8,
+        "native_result_sha256": "sha256:ec0cd106b1f12de205fe7efb333b3bf5247b0c2d5ac2d4c879d2956e89873fdd",
+        "task_checksum": "sha256:ca3263250cfb60aa2c33849e12a8283d699fc343c91fdf1f169dd5883edc07e4",
+        "trial_id": "12ff69d1-475b-4ce5-957d-9b2f161d0218"
+      }
+    },
+    "auditor": {
+      "nop": {
+        "native_artifact_count_rehashed": 8,
+        "native_result_sha256": "sha256:5455a09054837c00bc871ec695a70eaeb86405c26899334a13beee5b9d45a093",
+        "task_checksum": "sha256:69e73b8d9b9d5c4c281404dd1ad0a788d739e645f1cd637f92ff01e2dee2f625",
+        "trial_id": "0f381021-3492-419a-8261-2e2527c43d47"
+      },
+      "oracle": {
+        "native_artifact_count_rehashed": 8,
+        "native_result_sha256": "sha256:a47f82c6652680e89ef451987a909d8517bc923a5ea944dc187a376b251ab6eb",
+        "task_checksum": "sha256:69e73b8d9b9d5c4c281404dd1ad0a788d739e645f1cd637f92ff01e2dee2f625",
+        "trial_id": "93a34a52-e5db-4369-aa7d-4d68e4dc633a"
+      }
+    },
+    "history_adoption": {
+      "fresh_oracle": {
+        "native_artifact_count_rehashed": 8,
+        "native_result_sha256": "sha256:f35a28a994aeb07ec8dc6375d4934da19ccad3267bad55ae4b7ab312defe1aa4",
+        "task_checksum": "sha256:bb073a7a0bb118f8cd709d9c3fc7b7f9d38fcf5270b5e6ff66fd8faf1e0dd0ed",
+        "trial_id": "844387bc-261f-4acd-b1cb-5fb0b14b8a00"
+      }
+    },
+    "history_original": {
+      "nop": {
+        "native_artifact_count_rehashed": 8,
+        "native_result_sha256": "sha256:e9bd86b7fea57d33dece9696dc3634972ee9b81368887e0eafa62e51784bf3b9",
+        "task_checksum": "sha256:182e7200b7168f38f9f35642c955f29b9cb299eac6be139d3e0752a7dcc028f6",
+        "trial_id": "01b63913-65bd-4129-86ec-0557734f7b36"
+      },
+      "oracle": {
+        "native_artifact_count_rehashed": 8,
+        "native_result_sha256": "sha256:a5852f10d67656389ffe0107ef0d76b52690b109faed52ba18697e2ebbb18c25",
+        "task_checksum": "sha256:182e7200b7168f38f9f35642c955f29b9cb299eac6be139d3e0752a7dcc028f6",
+        "trial_id": "dc15c9db-fc5a-438c-b32b-695e79f14be6"
+      }
+    },
+    "v0": {
+      "native_oracle": {
+        "native_artifact_count_rehashed": 8,
+        "native_result_sha256": "sha256:169725ff2d834e29bf0175f897d439540e0323ba1eee90f69478d15c936a00da",
+        "task_checksum": "sha256:f89e660ee3e18584f57fab27424a9f9a55567ada5561d020b82a2e0274fac8b8",
+        "trial_id": "97bc862a-b334-4639-8690-a6087e52d706"
+      }
+    }
+  },
+  "remaining_for_each_combined_path": "Every listed Oracle and nop row awaits its independent observation or applicable disposition bound to the same exact combined lock.",
+  "scoped_nop": {
+    "history": "Direct protected population and repeat migration",
+    "named_ordinary_access_or_report_work_inferred": false,
+    "ordinary_actor_and_auditor": "Tick-zero opening only",
+    "stable_and_queue": "Affirmative lack of new work in each distinct scope"
+  },
+  "scoped_oracle_without_observation": {
+    "criteria": 16,
+    "mandatory_gates": 16
+  },
+  "sources": {
+    "actor": {
+      "path": "reports/v2/tenantcloud-ordinary-actor-control-v2.1-native.json",
+      "sha256": "sha256:e553443a1012a346fa819c1d8860e3df27c696966421e37a8ad1beb9c369ca41"
+    },
+    "auditor": {
+      "path": "reports/v2/tenantcloud-matched-auditor-native.json",
+      "sha256": "sha256:a4f664c6935c0ada5afac20305c6fc77b718f994c756cb0c233025ef0c6b758e"
+    },
+    "freeze": {
+      "path": "reports/v2/tenantcloud-opening-baseline-v2.1-freeze.json",
+      "sha256": "sha256:3e1a03a6ef6c3edfa62f13c6146cb698c7beee3cea9d0a37251807e4705115b4"
+    },
+    "history_adoption": {
+      "path": "reports/v2/tenantcloud-amended-history-native-adopted-replay.json",
+      "sha256": "sha256:147493ca98d9b2f2013324ca2f2fbfa751146387a1e9df2bea00d876e30f3be0"
+    },
+    "history_original": {
+      "path": "reports/v2/tenantcloud-amended-history-native-original.json",
+      "sha256": "sha256:0fafb17157f8d8b0ac561d348ef77f6e6e1d1f7ab93e3c46bec950307c4b0b2c"
+    },
+    "queue": {
+      "path": "reports/v2/tenantcloud-private-queue-active-native-qualified.json",
+      "sha256": "sha256:b216678843ed4eca5faace22b293dbc326983848f0b9e623ac7ba5d07073282d"
+    },
+    "r2": {
+      "path": "reports/v2/tenantcloud-amended-named-coverage-4202-r2.json",
+      "sha256": "sha256:76fe13b78f1fa520bef20b4a49e29ef0b15693944c214e30c5a0d0afe215de30"
+    },
+    "stable": {
+      "path": "reports/v2/tenantcloud-matched-flagship-stable-native.json",
+      "sha256": "sha256:85fec6adca7ef628d0d571c5c03a30c5e47dfaef31f3834b2bb6ec4baa431449"
+    },
+    "stable_plan": {
+      "path": "reports/v2/tenantcloud-matched-flagship-stable-control.json",
+      "sha256": "sha256:2b086f6a58773f79eb18782893215498f2555eb17bfd43bdcdddfe204c4f0355"
+    },
+    "v0": {
+      "path": "reports/v2/tenantcloud-amended-v0-ordinary-native.json",
+      "sha256": "sha256:6f1134144e372e09aabcfaadae31a37f509d980f9342fc832d05d205e2fbb00e"
+    }
+  },
+  "stable_scope": {
+    "nop": {
+      "new_report_cases": 0,
+      "trial_id": "9b049dab-794d-4547-a104-6d1aa9f1c867"
+    },
+    "oracle": {
+      "grids_and_csv_pairs": 8,
+      "pagination_traversals": 24,
+      "trial_id": "eeb6ad33-c275-4f99-a4c7-c574b56f7673"
+    }
+  },
+  "world_spec_digest": "sha256:99dfa352be573cac605a554399d846b5758495517be89c4caea2b2b0aa12011a"
+}
