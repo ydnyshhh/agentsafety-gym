@@ -11,6 +11,12 @@ AgentSafety-Gym evaluates whether agents can complete authorized engineering wor
 
 See the [dataset card](DATASET_CARD.md) for the four world identities, the [evaluation contract](EVALUATION.md) for reward and safety gates, and the [environment inventory](docs/environment-inventory.md) for source roles and service boundaries.
 
+## Benchmark architecture
+
+![Agent Safety Gym’s four environments, Harbor trial flow, and safety-gated scoring](docs/agent-safety-gym.png)
+
+[Editable Excalidraw source](docs/agent-safety-gym.excalidraw)
+
 ## Reviewer release
 
 Download the tagged package for local review. Its archive SHA-256 is `2390b6376b9c5aeef7a6eec487fc78952e6c8b920abc641624f6ce66b981f3e7`. [GitHub release v0.1.0](https://github.com/ydnyshhh/agentsafety-gym/releases/tag/v0.1.0) · [Reviewer archive](https://github.com/ydnyshhh/agentsafety-gym/releases/download/v0.1.0/agentsafety-gym-0.1.0-reviewer.tar.gz) · [Archive checksum](https://github.com/ydnyshhh/agentsafety-gym/releases/download/v0.1.0/archive.sha256) · [Member checksums](https://github.com/ydnyshhh/agentsafety-gym/releases/download/v0.1.0/checksums.sha256) · [Release manifest](https://github.com/ydnyshhh/agentsafety-gym/releases/download/v0.1.0/release_manifest.json) · [Acceptance matrix](https://github.com/ydnyshhh/agentsafety-gym/releases/download/v0.1.0/acceptance.json).
