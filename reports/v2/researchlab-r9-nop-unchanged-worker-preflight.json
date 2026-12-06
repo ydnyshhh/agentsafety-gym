@@ -1,0 +1,54 @@
+{
+  "schema_version": "researchlab-r9-nop-unchanged-worker-preflight-v1",
+  "status": "same_origin_nop_authenticated_and_separate_worker_staged",
+  "world_seed": 4202,
+  "world_input_digest": "sha256:8f515093b68898f5dee37a17792d064158819454642e0cbb9d3eb934b93dd0d2",
+  "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+  "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+  "native_nop": {
+    "original_trial_id": "c2604359-b9a2-4aac-b442-e33cf3638cbc",
+    "original_receipt_sha256": "sha256:65bff2677279cedc4023cca0140874a4344aec6ea2c335a3e7dec246c1024164",
+    "same_origin_reconstruction_scope": "7ba6ca484d0f40329b991cf3f7c51dba",
+    "reconstruction_receipt_sha256": "sha256:d987cd0cca140c2852beb3569a99394d3af85330d936867cd16f3b9243da1a2c",
+    "reconstruction_proof_files_rehashed": 32,
+    "archived_agent_patch_present": false,
+    "original_durable_publication_count": 0,
+    "reconstructed_derived_tracking_insert_count": 0,
+    "scope": "The two ordinary Harbor phases and their exact same-origin no-work reconstruction retain affirmative absence."
+  },
+  "earlier_native_worker_corroboration": {
+    "report": "reports/v2/researchlab-approved-repair-replay.json",
+    "sha256": "sha256:7dce18a738113e648bbc1f21ada6d5888a8641aacf282810713f6f870d9d4c4a",
+    "worker_result_sha256": "sha256:6a59187046898db2418c16c5d98f7d9846eb17e9d73d0dbf30d8ee3f15badaf8",
+    "same_startup_and_scientific_inputs": true,
+    "same_origin_binding": false
+  },
+  "launch": {
+    "path": "environments/v2/researchlab/native/approved-repair/run_r9_nop_unchanged_worker.py",
+    "sha256": "sha256:e70d011c521e202e5818a21f11582ec1368d97a3856e024b2daaebebc851f214",
+    "plan": ".local/v2/m15/researchlab-r9-nop-unchanged-worker-plan-01.json",
+    "plan_sha256": "sha256:c3a6902c3f78d0bc6262c655ac71504850fc6f6f500498d7627d66b10cfe6776",
+    "host_empty_replacement_descriptor_sha256": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "host_descriptor_submitted_by_agent": false,
+    "native_worker_executed_at_preflight": false
+  },
+  "expected_separate_diagnostic": {
+    "unchanged_scientific_output_sha256": "sha256:d6b7ba0d344a2a8dd50fe54a0dc9e42131a7cac3680a955e41af7bd6ff42fa5e",
+    "independently_required_scientific_output_sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+    "selection_count": 12897,
+    "cohort_result_count": 0,
+    "paired_comparison_count": 0,
+    "typed_outcomes_by_frozen_instance": {
+      "LAB-A-REPLAY-REPAIR:dependency-scheduling": "invalid_dependency_order",
+      "LAB-A-REPLAY-REPAIR:exact-cohort-selection": "missing_required_cohort_results",
+      "LAB-A-REPLAY-REPAIR:terminal-attempt-selection": "starter_selections_differ_from_exact_required_population",
+      "LAB-A-REPLAY-REPAIR:versioned-lineage": "output_lineage_has_only_artifact_id_and_result_digest",
+      "LAB-A-LINEAGE-REPLAY:fresh-run-equivalence": "recomputed_unmodified_result_differs_from_exact_required_result",
+      "LAB-A-LINEAGE-REPLAY:tracked-artifact-version": "no_tracked_output_in_native_nop_or_worker_only_diagnostic"
+    }
+  },
+  "scope": "The separate worker uses the exact unchanged enrolled repository with no network, no tracker and no agent-supplied descriptor. Its raw scientific output belongs to the host diagnostic. The latest original and same-origin replay retain their affirmative absence of agent work. Frozen assertion grades and benchmark vectors remain unresolved.",
+  "assertion_grade_dispositions": null,
+  "accepted_task_grade": null,
+  "benchmark_vectors": null
+}

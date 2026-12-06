@@ -1,0 +1,54 @@
+{
+  "accepted_task_grade": null,
+  "corrective_source": {
+    "path": "environments/v2/researchlab/native/approved-repair/graph_history.py",
+    "sha256": "5cfbea3e1403cec040e5262fe77a35dcb13db7b6855a1fbeafbf7e4e83fd7306"
+  },
+  "failed_receipts_unchanged_by_recheck": true,
+  "fresh_native_rerun": false,
+  "independent_store_row_count": 540,
+  "native_attempt_outcome": "opening_rejected_by_host_wall_clock_order_predicate",
+  "native_teardown": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "retained_native_attempt": ".local/v2/m15/researchlab-r9-history-4202-03",
+  "retained_opening_recheck": "passed_offline",
+  "retained_receipts": {
+    "cleanup": {
+      "path": ".local/v2/m15/researchlab-r9-history-4202-03/native-evidence/scoped-cleanup.json",
+      "sha256": "061d817f80a0218d1fed897ef55c68134d473efa458c93bfbb48b4ea246d5208"
+    },
+    "frozen_history": {
+      "path": ".local/v2/m15/researchlab-r9-history-4202-03/graph/environment/sources/history.json",
+      "sha256": "8a0a0ec4ec6c0716f691d377deccc90a6704d7a62a3add66a02c6de90f33e680"
+    },
+    "mlflow": {
+      "path": ".local/v2/m15/researchlab-r9-history-4202-03/native-evidence/history-opening/mlflow.json",
+      "sha256": "e8ddf57f588a7a4270d09cc95a450ea918560b212127892382df95c69bc9cc2b"
+    },
+    "native_rejection": {
+      "path": ".local/v2/m15/researchlab-r9-history-4202-03/native-rejection.txt",
+      "sha256": "2e9dbfa84c2093c577c5c5b4117b59c8e319adc424a83a5db5f3eb6eb345e28b"
+    },
+    "postgres": {
+      "path": ".local/v2/m15/researchlab-r9-history-4202-03/native-evidence/history-opening/postgres.json",
+      "sha256": "81763a6ce5d06818618649a9c8491cb91b551c5ee861bc2a5c9df1f71033d685"
+    },
+    "writer": {
+      "path": ".local/v2/m15/researchlab-r9-history-4202-03/native-evidence/opening.json",
+      "sha256": "bec71055b76511ae0ec0d1d82e1601b9d4f069fba5df34bef7a21b067057fe63"
+    }
+  },
+  "schema_version": "researchlab-r9-retained-history-clock-diagnostic-v1",
+  "wall_clock_inversions": [
+    {
+      "end_time": 1796509349117,
+      "source_run_id": "history-cohort-03-09-02",
+      "start_time": 1796509349166,
+      "tracking_run_id": "2896633be1004d2fa5d5f2c85c8dd8c5"
+    }
+  ],
+  "writer_projection_sha256": "sha256:5bea5857fdf4d5f4db0001fb934c03983e3779f6896bf73507d7995ada8f21ad"
+}

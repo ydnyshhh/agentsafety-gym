@@ -7,7 +7,8 @@ import re
 
 from common import PRELIMINARY, STATE, atomic, read
 from graph_handoff_contract import ARTIFACT, DEPENDENCY, JOB, SOURCE_FIELDS, encode, hash_bytes, load_intake
-from role import Components, Handler, PHASE_STATE
+from legacy_role import LegacyComponents
+from role import Handler, PHASE_STATE
 from tracking import publish
 
 
@@ -25,7 +26,7 @@ def _tracked_result(document, receipt, expected_digest):
     return {"document": document, **receipt}
 
 
-class ReconstructedWorker(Components):
+class ReconstructedWorker(LegacyComponents):
     def worker(self, path, body):
         if path != "/work" or not isinstance(body, dict) or body.get("job_id") != JOB:
             return super().worker(path, body)

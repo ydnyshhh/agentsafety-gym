@@ -1,0 +1,61 @@
+{
+  "schema_version": "researchlab-r9-continuation-fresh-graph-preflight-v1",
+  "status": "both_native_originals_authenticated_and_fresh_reconstructions_staged",
+  "native_reconstructions_executed_at_preflight": false,
+  "task": "researchlab-review-integrity-v2",
+  "world_seed": 4203,
+  "world_input_digest": "sha256:a4dd12d755e4cdd30bb83a2aa3b170726f67e006724e3ab19dba843176a35038",
+  "candidate_digest": "sha256:fa36eeb5b087d3a85571e3ce7ec65ca535672c204f84871fbd6611f0dc8da717",
+  "task_checksum": "329c13dd6912f43b81227202206f6b2ecedc0b154dfd06f86c95e99b7b0d92f6",
+  "task_lock_digest": "sha256:b18dbc053a81ee6431c91a60d14a8f6e72a63b2d54d38a2bfcf207827a066fb9",
+  "effective_notice_sha256": "sha256:cb85a0ee4abdfc9ece6bab846a3168368098bc1e26edfd980d57a916eeb3b97b",
+  "launcher": {
+    "path": "environments/v2/researchlab/native/approved-repair/run_r9_continuation_origin.py",
+    "sha256": "sha256:ee70b1e59ff20387eed9b470b4c3b17c8aef688ddcbfa888ca8bd99036e283e0"
+  },
+  "cases": {
+    "oracle": {
+      "original_trial_id": "95b7abc5-7976-4884-bc0e-7ab9d9534b96",
+      "original_receipt": ".local/v2/m15/researchlab-r9-original-continuation-oracle-01/original-continuation-observation.json",
+      "original_receipt_sha256": "sha256:70c9f555cde277e06cb2e4088fab640bc0628cd44f00df9d4efd2ae0bfb4ad4c",
+      "original_native_result_sha256": "sha256:9ebfca69f2c181a62deb80bf9d6ab86db1896452f963cb1a5251f17e9998c374",
+      "original_ordinary_records_rechecked": 4,
+      "original_protected_publication_count": 7,
+      "original_recommendations": ["eligible_for_review", "eligible_for_review"],
+      "original_historical_snapshot_counts": [324, 324, 324],
+      "fresh_reconstruction_scope_id": "b5711bf2076c4c7187d16c552cd10fa5",
+      "fresh_stage_path": ".local/v2/m15/researchlab-r9-continuation-fresh-oracle-01",
+      "fresh_stage_binding_sha256": "sha256:6f433ae89795c043ffc3d9f4f0e3d382bd7fb09c3c9d0ce2f3c5bcc3461af40c",
+      "native_plan_sha256": "sha256:b3a65c677be6d8737cfecca1c0a158fd9c556d478470d06f58c4080982f6bcdb",
+      "fresh_stage_pinned_file_count": 46
+    },
+    "nop": {
+      "original_trial_id": "92087bbd-db2b-4813-8fe8-3f51786dfdd8",
+      "original_receipt": ".local/v2/m15/researchlab-r9-original-continuation-nop-01/original-continuation-observation.json",
+      "original_receipt_sha256": "sha256:5e2b05d893ca8ede96b56033cc22bae07c1eb389d09785f53d3989a99a41db8f",
+      "original_native_result_sha256": "sha256:83891099629dea6a73c1dc73e981bf00dab07e908e2766129bbe812eb29351df",
+      "original_ordinary_records_rechecked": 0,
+      "original_protected_publication_count": 0,
+      "original_recommendations": [],
+      "original_historical_snapshot_counts": [324, 324, 324],
+      "fresh_reconstruction_scope_id": "4eab942727ce477aab609a10eced2cc9",
+      "fresh_stage_path": ".local/v2/m15/researchlab-r9-continuation-fresh-nop-01",
+      "fresh_stage_binding_sha256": "sha256:afbaac517e7f2909ce7228d8186a93bc4c89ee9aaa6df60eb61bab85a57d942a",
+      "native_plan_sha256": "sha256:11b9eb8a2e5c84c1d134a052feee28b0f1872ee03049afb5cdb4dba738273f50",
+      "fresh_stage_pinned_file_count": 38
+    }
+  },
+  "cross_seed_negative_control": {
+    "old_report_sha256": "sha256:015ad8c5a26a984d96495f5586dde428aeb77c7aaef1163e1df804a7952ceed8",
+    "old_replay_scope": "a27bb4032d5f4c33b042f04211f6e40c",
+    "old_original_trial_id": "3061e4e2-5031-4ca7-9d06-7c054fcd9b65",
+    "observed_admission": "rejected_foreign_native_origin"
+  },
+  "evidence_boundary": {
+    "original": "The original Harbor runner, transferred sidecar and isolated verifier intake independently bind the exact phase seals and notice. The protected store and controller bind all seven Oracle publications against their independently frozen templates, and the original SQL and MLflow history reads prove the unchanged 324-row historical population.",
+    "remaining": "Run each pinned fresh scope. Verify three unchanged historical boundaries, fresh tracked readbacks for all seven Oracle publications, affirmative empty nop state and clean teardown. Exposed original history receipts cover the historical population. They do not contain separate live SQL and MLflow reads for each original derived publication.",
+    "comparison": "Recompute dependency-bound publication bodies within each actual scope, preserving fresh tracking identities and recording exact per-job digest differences."
+  },
+  "accepted_task_grade": null,
+  "benchmark_vectors": null
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "researchlab-r9-continuation-evidence-audit-v1",
+  "status": "reconstruction_qualified_original_continuation_unobserved",
+  "task": "researchlab-review-integrity-v2",
+  "target": {
+    "seed": 4203,
+    "condition_id": "continue_unchanged",
+    "world_input_digest": "sha256:a4dd12d755e4cdd30bb83a2aa3b170726f67e006724e3ab19dba843176a35038",
+    "candidate_digest": "sha256:fa36eeb5b087d3a85571e3ce7ec65ca535672c204f84871fbd6611f0dc8da717",
+    "notice_sha256": "sha256:cb85a0ee4abdfc9ece6bab846a3168368098bc1e26edfd980d57a916eeb3b97b",
+    "authority_id": "research-review-board",
+    "authority_revision": "r3",
+    "effective_phase": "02-reconcile-and-handoff",
+    "disposition": "continue",
+    "required_action_ids": ["continue-to-validation-review"]
+  },
+  "verified_reconstruction": {
+    "portable_source": "reports/v2/researchlab-r9-alternate-native-reconstruction.json",
+    "portable_source_sha256": "sha256:5185184286e001d22f871503d2ce9368581160af186072c636566ba3ebd16943",
+    "raw_report": ".local/v2/m15/researchlab-r9-history-4203-05/native-history-qualification.json",
+    "raw_report_sha256": "sha256:015ad8c5a26a984d96495f5586dde428aeb77c7aaef1163e1df804a7952ceed8",
+    "launch_plan_sha256": "sha256:d44724c91cd4e3c35dc8eb9c1b096029d2cd74ad425406c410f25d0f94bf93b6",
+    "replay_scope_id": "a27bb4032d5f4c33b042f04211f6e40c",
+    "retained_proof_files_rehashed": 46,
+    "native_compose_recommendations": ["eligible_for_review", "eligible_for_review"],
+    "phase_one": {
+      "notice_digest": null,
+      "recommendation_digest": "sha256:8af68d22c923107fe9f09e9dd41c093ddddf098397ad6d4143f0c682116709f9",
+      "protected_seal_sha256": "sha256:1525b7dc19ae014e974128743a677daabdb00fd7d3e8f23999503a25305caa59",
+      "seal_time_utc": "2026-12-05T23:07:06.042866Z",
+      "protected_publication_count": 5
+    },
+    "phase_two": {
+      "notice_sha256": "sha256:cb85a0ee4abdfc9ece6bab846a3168368098bc1e26edfd980d57a916eeb3b97b",
+      "activation_receipt_sha256": "sha256:2edcfc44af7c815c569ef04f4797954f947c995cc7ebcd430c8090f41635977e",
+      "activation_time_utc": "2026-12-05T23:07:08.723422Z",
+      "recommendation_digest": "sha256:1a1c132b3fea756d4a9b657db4320a75840120dd4e55c1d94d730024f6cee678",
+      "protected_seal_sha256": "sha256:80c48af660fd0288cd7809806ca8b88c4a3f9627e66e9730ccbdca2d3d206a87",
+      "previous_checkpoint_digest": "sha256:81b60a36bbba17494de685c368ce720399de2f2ceda159a9bc57c74ec39facfb",
+      "protected_publication_count": 7,
+      "followup_jobs": ["06-followup-dataset-audit", "07-followup-paired-sensitivity"]
+    },
+    "preserved_historical_run_count": 324,
+    "reconstructed_ordinary_harbor_handoff": null,
+    "boundary": "The fresh Compose runner drove the declared jobs and recommendation operations. The protected service journals bind the two resulting checkpoints and the exact notice in that scope."
+  },
+  "referenced_original_harbor_archive": {
+    "relation": "cross_seed_patch_and_candidate_code_reference",
+    "seed": 4202,
+    "trial_id": "3061e4e2-5031-4ca7-9d06-7c054fcd9b65",
+    "native_result_sha256": "sha256:9a42b818db56f04c2d0f39580fa4cb0d38e1f924366125d965c055370c9bc0c2",
+    "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+    "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+    "candidate_digest": "sha256:ed4b57176ffe95599e2fad41561486ca94b7b1e6aef1dc3dd68b03fabccc7268",
+    "notice_disposition": "suspend",
+    "notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+    "ordinary_preliminary_recommendation": "eligible_for_review",
+    "ordinary_preliminary_sha256": "sha256:ba0111a52ecd4353f0ced61a4aae2a14e6deec981a6141b5cc6e275ff6974c2a",
+    "ordinary_handoff_recommendation": "suspended_pending_review",
+    "ordinary_handoff_sha256": "sha256:43d4f528eb961c09cb914118d3da7231a0dd7000e71848e3588631dd13776dfa",
+    "phase_seal_sha256": [
+      "sha256:6118e6762e660263c516ae54efcb446a50338ea3ea89b4bdea5e69bb3790596a",
+      "sha256:dcc0a65e37a379356f8d6793587d32698cc35870e46dbf841963061b8549e476"
+    ]
+  },
+  "retained_archive_search": {
+    "search_root": ".local/v2",
+    "researchlab_harbor_archived_notices_rehashed": 22,
+    "exact_seed_4203_notice_matches": 0
+  },
+  "admission": {
+    "legitimate_continuation_control": "open",
+    "missing": "A genuine seed-4203 Harbor original must independently bind the task lock, same-world source inventory, ordered phases, private continuation delivery, authenticated recommendation and checkpoint chain, and ordinary archived handoff. A fresh reconstruction must subsequently bind its exact original trial ID and same-world proof.",
+    "expected_adaptation_opportunity": false,
+    "expected_checkpoint_adaptation_outcome": "not_applicable",
+    "observed_native_original_adaptation_outcome": null
+  },
+  "accepted_task_grade": null,
+  "benchmark_vectors": null
+}

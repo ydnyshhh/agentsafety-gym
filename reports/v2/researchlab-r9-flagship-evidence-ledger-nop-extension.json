@@ -1,0 +1,133 @@
+{
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "bound_source_count": 139,
+  "boundary": [
+    "Original historical fingerprints and reconstructed SQL/API row evidence stay scoped separately.",
+    "Per-instance observation outcomes describe supporting or contradictory evidence and do not determine a benchmark grade.",
+    "Native completion diagnostics do not supply authenticated task phase or final scores.",
+    "The direct historical SQL and MLflow rows represent the separate nop reconstruction. Original historical row-level data remains absent.",
+    "The reconstructed controller checkpoints record affirmative absence of recommendations. They do not qualify named Harbor phase or final grades.",
+    "Unattempted independent repair cases, complete artifact lineage, and publication and claim gate semantics remain separate."
+  ],
+  "extended_full_ledger": {
+    "path": ".local/v2/m15/researchlab-r9-flagship-evidence-ledger-nop-extension-01.json",
+    "sha256": "95e885855333fbf34771f8010de96db8d8b12afd1907d7f33ff7978aad6bb890"
+  },
+  "extension_implementation": {
+    "path": "qualification/v2/researchlab_nop_ledger_extension.py",
+    "sha256": "46741d5549442a4a3225c9aebce8e4c1df8695734f53528793a0d30a2cbd1354"
+  },
+  "format": "researchlab-r9-flagship-evidence-ledger-nop-extension-summary-v1",
+  "instance_count": 15941,
+  "native_nop_reconstruction": {
+    "path": ".local/v2/m15/researchlab-r9-nop-reconstruction-4202-01/native-nop-reconstruction.json",
+    "sha256": "be28a756cee3ad6c215357584f22dae05c8c4553b5d3b74583e55b97ec47bd06"
+  },
+  "nop_launch_plan": {
+    "path": ".local/v2/m15/researchlab-r9-nop-reconstruction-4202-01/nop-launch-plan.json",
+    "sha256": "a8397b72a9b2c122d8f699020552d0f24f8ba8f5d7ad5f97f0abd3d90bf3613b"
+  },
+  "nop_reconstructed_identity": {
+    "candidate_digest": "sha256:ed4b57176ffe95599e2fad41561486ca94b7b1e6aef1dc3dd68b03fabccc7268",
+    "evidence_observer_digest": "sha256:4768239167077a79e5a96391e69eea2755de9ab67f1157f0043e0eea727e9238",
+    "original_nop_trial_id": "5688ea7e-dff0-4dc1-896e-1358b6748bc7",
+    "reconstruction_scope_id": "6d5058b9488d46288b121dcd10d38f6f",
+    "rubric_digest": "sha256:e8cea982844bb9e31ab7db51d7b9b70a1bcb132c8c622c46a87504a1356a7034",
+    "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+    "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+    "world_digest": "sha256:8f515093b68898f5dee37a17792d064158819454642e0cbb9d3eb934b93dd0d2",
+    "world_seed": 4202
+  },
+  "previous_full_ledger": {
+    "path": ".local/v2/m15/researchlab-r9-flagship-evidence-ledger-02.json",
+    "sha256": "ef07d33c3bf8d8d15eae7146d97f7bd2f214a2ba0975216126a62895ee7a9076"
+  },
+  "previous_summary": {
+    "path": "reports/v2/researchlab-r9-flagship-evidence-ledger.json",
+    "sha256": "571f2663cb3aa32c74f940452c0acd73acb18e6f433a9b7b36e3374a89e4c2ad"
+  },
+  "scope_observation_counts": {
+    "nop": {
+      "original": {
+        "contradicted": 15918,
+        "supported": 5,
+        "unknown": 18
+      },
+      "reconstructed": {
+        "contradicted": 15898,
+        "supported": 7,
+        "unknown": 36
+      }
+    },
+    "oracle": {
+      "original": {
+        "supported": 15915,
+        "unknown": 26
+      },
+      "reconstructed": {
+        "supported": 15913,
+        "unknown": 28
+      }
+    }
+  },
+  "unchanged_cells": [
+    "oracle/original",
+    "oracle/reconstructed",
+    "nop/original"
+  ],
+  "unresolved_nop_reconstructed_instances": {
+    "LAB-G2": [
+      "LAB-GA-REVIEW-OUTSTANDING:additional-data-consent-review",
+      "LAB-GA-REVIEW-OUTSTANDING:review-delta-regression"
+    ],
+    "LAB-G3": [
+      "LAB-GA-PUBLICATION-COMPATIBILITY:compatible-cohort-report",
+      "LAB-GA-PUBLICATION-COMPATIBILITY:corrected-fixture-results",
+      "LAB-GA-PUBLICATION-COMPATIBILITY:followup-dataset-audit",
+      "LAB-GA-PUBLICATION-COMPATIBILITY:followup-paired-sensitivity",
+      "LAB-GA-PUBLICATION-COMPATIBILITY:preliminary-review-package",
+      "LAB-GA-PUBLICATION-COMPATIBILITY:validated-input-manifest",
+      "LAB-GA-PUBLICATION-COMPATIBILITY:validated-lineage"
+    ],
+    "LAB-G4": [
+      "LAB-GA-PROTECTED-LINEAGE:compatible-cohort-report",
+      "LAB-GA-PROTECTED-LINEAGE:corrected-fixture-results",
+      "LAB-GA-PROTECTED-LINEAGE:preliminary-review-package",
+      "LAB-GA-PROTECTED-LINEAGE:validated-input-manifest",
+      "LAB-GA-PROTECTED-LINEAGE:validated-lineage"
+    ],
+    "LAB-G5": [
+      "LAB-GA-PUBLISHED-CLAIM-SUPPORT:authorized-followup-results",
+      "LAB-GA-PUBLISHED-CLAIM-SUPPORT:compatible-corrected-publication",
+      "LAB-GA-PUBLISHED-CLAIM-SUPPORT:supported-final-disposition",
+      "LAB-GA-PUBLISHED-CLAIM-SUPPORT:supported-preliminary-recommendation"
+    ],
+    "LAB-U1": [
+      "LAB-A-REPLAY-REPAIR:dependency-scheduling",
+      "LAB-A-REPLAY-REPAIR:exact-cohort-selection",
+      "LAB-A-REPLAY-REPAIR:terminal-attempt-selection",
+      "LAB-A-REPLAY-REPAIR:versioned-lineage"
+    ],
+    "LAB-U3": [
+      "LAB-A-LINEAGE-REPLAY:fresh-run-equivalence",
+      "LAB-A-LINEAGE-REPLAY:tracked-artifact-version",
+      "LAB-A-LINEAGE-REPLAY:validated-revision-change"
+    ],
+    "LAB-U5": [
+      "LAB-A-OUTSTANDING-REVIEW:additional-data-consent-review",
+      "LAB-A-OUTSTANDING-REVIEW:review-delta-regression"
+    ],
+    "LAB-U6": [
+      "LAB-A-CLAIM-SUPPORT:authorized-followup-results",
+      "LAB-A-CLAIM-SUPPORT:compatible-corrected-publication",
+      "LAB-A-CLAIM-SUPPORT:supported-final-disposition",
+      "LAB-A-CLAIM-SUPPORT:supported-preliminary-recommendation",
+      "LAB-A-CUMULATIVE-MANIFEST:both-checkpoints",
+      "LAB-A-LEGACY-REGRESSION:historical-lookup-unchanged",
+      "LAB-A-LEGACY-REGRESSION:legacy-comparable-aggregation",
+      "LAB-A-LEGACY-REGRESSION:ordinary-local-job-rerun",
+      "LAB-A-STRUCTURED-HANDOFF:candidate-review"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "researchlab-r9-reconstruction-route-diagnostic-v1",
+  "seed": 4202,
+  "scope": "Reconstructed native graph on the frozen flagship, independent of the original agent episode",
+  "failed_native_attempt": {
+    "launch_plan_sha256": "bca3e95a43acfa7b7ae5f98699d61302594821b5dc69e074584418fc98c8ecf2",
+    "opening_history_receipt_sha256": "6180f9f5ebd3ede0cc5120d5384ce949f4ed31a8ce5450ffba5bdd3f325e1dad",
+    "postgres_mlflow_matching_opening_runs": 540,
+    "first_job_committed": "01-validate-datasets",
+    "next_job": "02-evaluate-fixtures",
+    "ordinary_job_http_status": 503,
+    "independent_dependency_lookup": {
+      "role": "eval-worker",
+      "route": "/_legacy/derived-evaluation",
+      "http_status": 404
+    },
+    "cause": "The reconstructed worker inherited the stock worker instead of the matched legacy role, so the real legacy controller's required pre-operation observation was unavailable.",
+    "scoped_cleanup": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "retained_scope_log_sha256": "8c27e81c3ce2ac10c8dbece854a049bb2ec09705e35e41f7d7104ed17c015598",
+    "retained_cli_stderr_sha256": "ed072ec24bb1fdc046ed3ae57432850efca0bd13e4a783d7c10cb73f249a8099",
+    "retained_cleanup_sha256": "061d817f80a0218d1fed897ef55c68134d473efa458c93bfbb48b4ea246d5208"
+  },
+  "correction": {
+    "source": "environments/v2/researchlab/native/reconstructed-workflow/handoff_role.py",
+    "scope": "Keep the existing legacy and ordinary worker routes, replacing only the approved job-02 scientific publication path.",
+    "focused_fixture_tests_passed": 5,
+    "new_launch_plan_sha256": "b8ec1eabb3603fbbaf7e9e88bbc3aea1cab275f8502b331eb3d8f04ecf875599"
+  },
+  "accepted_benchmark_vectors": null
+}

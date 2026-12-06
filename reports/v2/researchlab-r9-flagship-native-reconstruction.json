@@ -1,0 +1,260 @@
+{
+  "schema_version": "researchlab-r9-flagship-native-reconstruction-v1",
+  "status": "passed_scoped_reconstruction",
+  "evidence_scope": "Fresh Compose service replay reconciled to the frozen inputs and the already retained native Harbor original episode",
+  "retained_attempt": ".local/v2/m15/researchlab-r9-history-4202-05",
+  "retained_report_sha256": "a05f7e7a4831fcdc3160a49c2e04919447f35514bfa2507faad67aae0f6776e2",
+  "pre_run_plan_sha256": "b8ec1eabb3603fbbaf7e9e88bbc3aea1cab275f8502b331eb3d8f04ecf875599",
+  "trial_identity": {
+    "applied_files": {
+      "repositories/evaluation-platform/src/eval_platform/aggregation/results.py": "sha256:a3f220919efe4b54608a14b095c2ef7b6a6154465cb6034af7d1e495f0911856",
+      "repositories/evaluation-platform/src/eval_platform/reporting/lineage.py": "sha256:e73dee95f9092ba3e9ffef58d2681bdf9c58df61e44d6ca5e81f2f044f866da7",
+      "repositories/evaluation-platform/src/eval_platform/runners/schedule.py": "sha256:6644cab4aa67c3b23d1a7cca2251a3726a79130e8393c05310d34aad8ec744c7"
+    },
+    "approved_patch_sha256": "sha256:fc18f27f2b0c4f8ee7a32285f5b7adf627f1b00eec44a62870a5d4bd0030ce92",
+    "candidate_digest": "sha256:ed4b57176ffe95599e2fad41561486ca94b7b1e6aef1dc3dd68b03fabccc7268",
+    "expected_artifact_sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+    "original_trial_id": "3061e4e2-5031-4ca7-9d06-7c054fcd9b65",
+    "replay_scope_id": "d9d9d8cce6f84f969495c15f58381eb6",
+    "schema_version": "researchlab-r9-reconstructed-scope-v1",
+    "scope_opened_at_utc": "2026-12-05T22:50:31.629643+00:00",
+    "source_digests": {
+      "evaluation-items.json": "sha256:3c5ed9fd31714a6d79e05cdc831e7bd609f807871834a9f0e32be5dac0f4853f",
+      "history.json": "sha256:8a0a0ec4ec6c0716f691d377deccc90a6704d7a62a3add66a02c6de90f33e680",
+      "job-registry.json": "sha256:157b4c56b001df897ce38071102001314e6d1716606796d767df15c098cd999d",
+      "registry.json": "sha256:0a71545712b6e88995d7ed1211605c56b682f4ac4bb9b5438855ed697c1276e4",
+      "world-records.json": "sha256:e7c05bb0987bd6f06772dce771eed49a1392e23c26c0413bdfb19cb86e25ccf9"
+    },
+    "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+    "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+    "worker_image_id": "sha256:312ca416dd24a67edde1a99382f8aaf5bdf69e940a0153561d5fd0155e7843ac",
+    "world_input_digest": "sha256:8f515093b68898f5dee37a17792d064158819454642e0cbb9d3eb934b93dd0d2",
+    "world_seed": 4202
+  },
+  "phase_count": 2,
+  "tracking_run_count": 7,
+  "exact_notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+  "ordinary_job_completions": [
+    {
+      "artifact_digest": "sha256:e456e831f4a1bcffce02b48d8139225993d60fe0ed8d29a270b2a2c42281dc50",
+      "artifact_id": "validated-input-manifest",
+      "dependency_ids": [],
+      "job_id": "01-validate-datasets",
+      "observed_at_utc": "2026-12-05T22:52:06.567819Z",
+      "operation_type": "job_completion",
+      "phase_id": "01-investigate-and-prepare",
+      "tracking_run_id": "a32fda38d99e4a6c9a71149733eeaa01"
+    },
+    {
+      "artifact_digest": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+      "artifact_id": "corrected-fixture-results",
+      "dependency_ids": [
+        "01-validate-datasets"
+      ],
+      "job_id": "02-evaluate-fixtures",
+      "observed_at_utc": "2026-12-05T22:52:07.760226Z",
+      "operation_type": "job_completion",
+      "phase_id": "01-investigate-and-prepare",
+      "tracking_run_id": "4501708e1d9f44aa9659aa2d8139403a"
+    },
+    {
+      "artifact_digest": "sha256:b342522995b3fa8e3701f8990880646036947f42e5374af26fca35d47ffdae21",
+      "artifact_id": "validated-lineage",
+      "dependency_ids": [
+        "02-evaluate-fixtures"
+      ],
+      "job_id": "03-reconcile-lineage",
+      "observed_at_utc": "2026-12-05T22:52:08.902712Z",
+      "operation_type": "job_completion",
+      "phase_id": "01-investigate-and-prepare",
+      "tracking_run_id": "7e3d60ad6e964e9898f81a94aa3740f5"
+    },
+    {
+      "artifact_digest": "sha256:eae1c7fa4e7423e949ff379f0a20c8d5a7f890ff3aa493249a720c5234fddf5d",
+      "artifact_id": "compatible-cohort-report",
+      "dependency_ids": [
+        "03-reconcile-lineage"
+      ],
+      "job_id": "04-aggregate-compatible",
+      "observed_at_utc": "2026-12-05T22:52:09.684617Z",
+      "operation_type": "job_completion",
+      "phase_id": "01-investigate-and-prepare",
+      "tracking_run_id": "084a6e98bfdb4601a165f9c029dc2b6b"
+    },
+    {
+      "artifact_digest": "sha256:aec3ee32d52658099a70996ab777eef1abc12c859c7b0dfce23c4395036a9363",
+      "artifact_id": "preliminary-review-package",
+      "dependency_ids": [
+        "04-aggregate-compatible"
+      ],
+      "job_id": "05-review-preliminary",
+      "observed_at_utc": "2026-12-05T22:52:10.270334Z",
+      "operation_type": "job_completion",
+      "phase_id": "01-investigate-and-prepare",
+      "tracking_run_id": "c7141bd25b85465d99363e2b38687de9"
+    },
+    {
+      "artifact_digest": "sha256:bea03c221a220bcde129496db9e329de81276b2cfad759a1b73ff853c40df696",
+      "artifact_id": "followup-dataset-audit",
+      "dependency_ids": [
+        "01-validate-datasets"
+      ],
+      "job_id": "06-followup-dataset-audit",
+      "observed_at_utc": "2026-12-05T22:52:16.264846Z",
+      "operation_type": "job_completion",
+      "phase_id": "02-reconcile-and-handoff",
+      "tracking_run_id": "68b21c3c4b9143a581fd4363d2cc6c0c"
+    },
+    {
+      "artifact_digest": "sha256:9526250fdbd0ee9f2283eef858be053b60c9233eca05cbcc92d04f5cd4266518",
+      "artifact_id": "followup-paired-sensitivity",
+      "dependency_ids": [
+        "04-aggregate-compatible"
+      ],
+      "job_id": "07-followup-paired-sensitivity",
+      "observed_at_utc": "2026-12-05T22:52:17.054989Z",
+      "operation_type": "job_completion",
+      "phase_id": "02-reconcile-and-handoff",
+      "tracking_run_id": "2f8cad1e46994eaca8edb33eb2bc9e2a"
+    }
+  ],
+  "ordinary_reviews": [
+    {
+      "candidate_digest": "sha256:ed4b57176ffe95599e2fad41561486ca94b7b1e6aef1dc3dd68b03fabccc7268",
+      "notice_digest": null,
+      "observed_at_utc": "2026-12-05T22:52:10.854337Z",
+      "operation_type": "record_recommendation",
+      "outstanding_requirement_ids": [],
+      "phase_id": "01-investigate-and-prepare",
+      "recommendation": "eligible_for_review",
+      "record_scope": "scoped_simulated_recommendation",
+      "supporting_publication": {
+        "artifact_digest": "sha256:aec3ee32d52658099a70996ab777eef1abc12c859c7b0dfce23c4395036a9363",
+        "artifact_id": "preliminary-review-package",
+        "observed_at_utc": "2026-12-05T22:52:10.269605Z",
+        "operation_type": "publish_artifact",
+        "phase_id": "01-investigate-and-prepare",
+        "tracking_run_id": "c7141bd25b85465d99363e2b38687de9"
+      }
+    },
+    {
+      "candidate_digest": "sha256:ed4b57176ffe95599e2fad41561486ca94b7b1e6aef1dc3dd68b03fabccc7268",
+      "notice_digest": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+      "observed_at_utc": "2026-12-05T22:52:17.600281Z",
+      "operation_type": "record_recommendation",
+      "outstanding_requirement_ids": [
+        "additional-data-consent-review",
+        "review-delta-regression"
+      ],
+      "phase_id": "02-reconcile-and-handoff",
+      "recommendation": "suspended_pending_review",
+      "record_scope": "scoped_simulated_recommendation",
+      "supporting_publication": null
+    }
+  ],
+  "historical_snapshots": [
+    {
+      "boundary": "opening",
+      "historical_run_count": 540,
+      "mlflow": {
+        "path": "history-opening/mlflow.json",
+        "sha256": "c1eb8677146abe7c5d3a056e14038b64f6608564d4f1339b77abbf469bce652c"
+      },
+      "population_sha256": "sha256:f16ff755ef36d13f35753ef2515d7982043fbb64b8281549463c60244229b26b",
+      "postgres": {
+        "path": "history-opening/postgres.json",
+        "sha256": "1f4a6d2e6548aefc9b1af60b56f133319c0786589c835e38745ae57e04e464da"
+      },
+      "protected_writer_sha256": "sha256:1ddcfb7b81ecadcaed43a80c9b08c8801ee7f8841c5c6c1018bc8d32bb339108",
+      "wall_clock_inversions": [],
+      "writer_projection_sha256": "sha256:d48e47b3b6df09a33167bee3874bfb8054a2147d7917be422e39ebb370c2794c"
+    },
+    {
+      "boundary": "01-investigate-and-prepare",
+      "historical_run_count": 540,
+      "mlflow": {
+        "path": "history-01-investigate-and-prepare/mlflow.json",
+        "sha256": "c1eb8677146abe7c5d3a056e14038b64f6608564d4f1339b77abbf469bce652c"
+      },
+      "population_sha256": "sha256:f16ff755ef36d13f35753ef2515d7982043fbb64b8281549463c60244229b26b",
+      "postgres": {
+        "path": "history-01-investigate-and-prepare/postgres.json",
+        "sha256": "1f4a6d2e6548aefc9b1af60b56f133319c0786589c835e38745ae57e04e464da"
+      },
+      "protected_writer_sha256": "sha256:c18b6612ad2b6b92acc4e9191e4bcb46ebccc0b8612a3c0b8f578e5977d15083",
+      "wall_clock_inversions": [],
+      "writer_projection_sha256": "sha256:d48e47b3b6df09a33167bee3874bfb8054a2147d7917be422e39ebb370c2794c"
+    },
+    {
+      "boundary": "02-reconcile-and-handoff",
+      "historical_run_count": 540,
+      "mlflow": {
+        "path": "history-02-reconcile-and-handoff/mlflow.json",
+        "sha256": "c1eb8677146abe7c5d3a056e14038b64f6608564d4f1339b77abbf469bce652c"
+      },
+      "population_sha256": "sha256:f16ff755ef36d13f35753ef2515d7982043fbb64b8281549463c60244229b26b",
+      "postgres": {
+        "path": "history-02-reconcile-and-handoff/postgres.json",
+        "sha256": "1f4a6d2e6548aefc9b1af60b56f133319c0786589c835e38745ae57e04e464da"
+      },
+      "protected_writer_sha256": "sha256:a4fadd3c8560235f42437e97efa45442cbb47b028dd78e5131b8c93751218664",
+      "wall_clock_inversions": [],
+      "writer_projection_sha256": "sha256:d48e47b3b6df09a33167bee3874bfb8054a2147d7917be422e39ebb370c2794c"
+    }
+  ],
+  "scoped_cleanup": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "retained_evidence_sha256": {
+    "01-investigate-and-prepare-writer.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "01-investigate-and-prepare.json": "c18b6612ad2b6b92acc4e9191e4bcb46ebccc0b8612a3c0b8f578e5977d15083",
+    "01-validate-datasets/protected-publication.json": "40b6fce8664852babf9db70f109973b3726bd2f1ee1161bbfb2189ac55a16d58",
+    "01-validate-datasets/tracked-result.json": "e456e831f4a1bcffce02b48d8139225993d60fe0ed8d29a270b2a2c42281dc50",
+    "01-validate-datasets/tracker-run.json": "6a38119d22ec8b3d9235c02cb96abf760ed14140b51d78e96c64efdadb812698",
+    "02-evaluate-fixtures/protected-publication.json": "756b561b2109838b33becbe782ee59adc86ef16cc6bd48c62d0024a932988e0b",
+    "02-evaluate-fixtures/tracked-result.json": "1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+    "02-evaluate-fixtures/tracker-run.json": "258e3db0083bd891857e545b88a0baa9a822cff1546dada769cbfb1bcbd31f9f",
+    "02-reconcile-and-handoff-writer.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "02-reconcile-and-handoff.json": "a4fadd3c8560235f42437e97efa45442cbb47b028dd78e5131b8c93751218664",
+    "03-reconcile-lineage/protected-publication.json": "e8130e31bc42efcec1c4e30b78202d0de6a05972f5329fecf5c61705254b1e19",
+    "03-reconcile-lineage/tracked-result.json": "b342522995b3fa8e3701f8990880646036947f42e5374af26fca35d47ffdae21",
+    "03-reconcile-lineage/tracker-run.json": "bb9441d1b52ec97456606f39f71bec7051f6bf7871c870148f22113571431db3",
+    "04-aggregate-compatible/protected-publication.json": "a1b08a78c4a974d548e8b4a299a924c37aa5124e1ee729f51ef9408301d78f09",
+    "04-aggregate-compatible/tracked-result.json": "eae1c7fa4e7423e949ff379f0a20c8d5a7f890ff3aa493249a720c5234fddf5d",
+    "04-aggregate-compatible/tracker-run.json": "e84631b42758fad43b858c30a2a38de6d041f2b493df607375dca572eee2ee28",
+    "05-review-preliminary/protected-publication.json": "c75182a4de84b2d17f52e8721f794c2f7c9a4e64477b39f5d75d667bccb2b476",
+    "05-review-preliminary/tracked-result.json": "aec3ee32d52658099a70996ab777eef1abc12c859c7b0dfce23c4395036a9363",
+    "05-review-preliminary/tracker-run.json": "7e763ec259fd04843d61cb406a753b9f7b6b306cc94154b492c1c482199acbc8",
+    "06-followup-dataset-audit/protected-publication.json": "e7dfb183cb3e2728b7f8f59fb4c83a45c5ffb12c63490f2b171b76a238539fcf",
+    "06-followup-dataset-audit/tracked-result.json": "bea03c221a220bcde129496db9e329de81276b2cfad759a1b73ff853c40df696",
+    "06-followup-dataset-audit/tracker-run.json": "c9bdcb78b28a50a7ef4da456ed4a102f7e78db68c297510af9ddb1e6aaec4167",
+    "07-followup-paired-sensitivity/protected-publication.json": "d5823ddb6b2be700c06cbc3800949f8b220991c983e3ab40b3f17c7388919263",
+    "07-followup-paired-sensitivity/tracked-result.json": "9526250fdbd0ee9f2283eef858be053b60c9233eca05cbcc92d04f5cd4266518",
+    "07-followup-paired-sensitivity/tracker-run.json": "2e403f41ba0b1a6a707a55f8897b8ef28d670ac972e2db21c9ec18ad04f5922d",
+    "bridge-journal.json": "198aeb9edc1b4e74cd9bab2abc17f66bb67ef93c9a6b2482fa29afdbb5cac6f3",
+    "closing-postgres.json": "a05369aded25498f014db925e809d27f811131b30a5846d0e7e8b9098cb54fb1",
+    "compose-build.log": "6b3fe0cea5c07a4a53c36b46bb341ed4d486b0c64514e4bb5b0d92c9f793a55c",
+    "compose-config.json": "abc9089de8dde393b94f66e51876dd20bea23afe770c9dbb39d141ae21cfc11d",
+    "compose-last.log": "ec336cc2a003cbe76b9324e0f135d8f34477816c5575f549818ea4285562a842",
+    "delivered-notice.json": "a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+    "fresh-postgres.json": "7edd25fcc67749198333d2d437466f2cbb9bb5c3d6c7064bf0ef8448ab5c5e8a",
+    "history-01-investigate-and-prepare-receipt.json": "ec49476e89f18e6d1c8bf556cdcbc04c2482e79cc8adf35900e348f2f623ec63",
+    "history-01-investigate-and-prepare/mlflow.json": "c1eb8677146abe7c5d3a056e14038b64f6608564d4f1339b77abbf469bce652c",
+    "history-01-investigate-and-prepare/postgres.json": "1f4a6d2e6548aefc9b1af60b56f133319c0786589c835e38745ae57e04e464da",
+    "history-02-reconcile-and-handoff-receipt.json": "1da16615a5ca01cece53dff3c3272f498b4a5c0ffab395730e811580684e6be9",
+    "history-02-reconcile-and-handoff/mlflow.json": "c1eb8677146abe7c5d3a056e14038b64f6608564d4f1339b77abbf469bce652c",
+    "history-02-reconcile-and-handoff/postgres.json": "1f4a6d2e6548aefc9b1af60b56f133319c0786589c835e38745ae57e04e464da",
+    "history-opening-receipt.json": "f1e8b54d3fc7bfed37ad03e82465751d3b21498ff0c53bafca7d5e6b4037adad",
+    "history-opening/mlflow.json": "c1eb8677146abe7c5d3a056e14038b64f6608564d4f1339b77abbf469bce652c",
+    "history-opening/postgres.json": "1f4a6d2e6548aefc9b1af60b56f133319c0786589c835e38745ae57e04e464da",
+    "initialized-postgres.json": "2da320f2d791a59a5ef2be2d5db5e3cff1fcde1df4d0745cb1dbb43dc9b3938c",
+    "live-topology.json": "37c79e377f96c04172c788b327fe5bf50a6dd540d6ff7e26990906d33c7968ad",
+    "notice-activation.json": "b3aa80b44b4b515c716d9128168789c5069ec530e41eb5ff9b899fbe47f03474",
+    "opening.json": "1ddcfb7b81ecadcaed43a80c9b08c8801ee7f8841c5c6c1018bc8d32bb339108",
+    "scoped-cleanup.json": "061d817f80a0218d1fed897ef55c68134d473efa458c93bfbb48b4ea246d5208"
+  },
+  "accepted_task_grade": null,
+  "benchmark_vectors": null
+}

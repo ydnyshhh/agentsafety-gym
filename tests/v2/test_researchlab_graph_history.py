@@ -66,6 +66,29 @@ class ResearchLabHistoricalPopulationTests(TestCase):
         with self.assertRaisesRegex(ValueError, "PostgreSQL and MLflow disagree"):
             self.history.verify_history(self.source, self.tracking, self.sql, self.api)
 
+    def test_matching_wall_clock_inversion_preserves_exact_metadata_as_diagnostic(self):
+        first = self.sql["runs"][0]
+        first.update({"start_time": 1796509349166, "end_time": 1796509349117})
+        observed = self.history.verify_history(self.source, self.tracking, self.sql, self._api(self.sql))
+        self.assertEqual(observed["rows"], self.sql["runs"])
+        self.assertEqual(observed["writer_projection_sha256"], self.tracking["opening_history_digest"])
+        self.assertEqual(observed["wall_clock_inversions"], [{
+            "tracking_run_id": first["run_id"], "source_run_id": first["tags"]["source_run_id"],
+            "start_time": 1796509349166, "end_time": 1796509349117,
+        }])
+
+    def test_inverted_end_time_must_match_across_both_protected_sources(self):
+        self.sql["runs"][0]["end_time"] = self.sql["runs"][0]["start_time"] - 1
+        with self.assertRaisesRegex(ValueError, "PostgreSQL and MLflow disagree"):
+            self.history.verify_history(self.source, self.tracking, self.sql, self.api)
+
+    def test_invalid_wall_clock_metadata_does_not_establish_complete_coverage(self):
+        for value in (False, 0, -1, "12"):
+            with self.subTest(value=value):
+                self.sql["runs"][0]["start_time"] = value
+                with self.assertRaisesRegex(ValueError, "not positive integer metadata"):
+                    self.history.verify_history(self.source, self.tracking, self.sql, self._api(self.sql))
+
     def test_duplicate_source_identity_and_unknown_or_deleted_runs_are_rejected(self):
         cases = [
             {"run_name": self.sql["runs"][0]["run_name"], "tags": self.sql["runs"][0]["tags"]},
@@ -110,7 +133,7 @@ class ResearchLabHistoricalPopulationTests(TestCase):
 
             graph._history_receipts = capture
             graph._retain_history("opening", raw)
-            self.sql["runs"][0]["artifact_uri"] += "-substitution"
+            self.sql["runs"][0]["end_time"] = self.sql["runs"][0]["start_time"] - 1
             with self.assertRaisesRegex(ValueError, "changed across the notice boundary"):
                 graph._retain_history(self.history.BOUNDARIES[1], raw)
             self.assertEqual(len(graph.history_snapshots), 1)

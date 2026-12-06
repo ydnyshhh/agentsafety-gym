@@ -1,0 +1,352 @@
+{
+  "accepted_task_grade": null,
+  "adapter": {
+    "path": "qualification/v2/researchlab_lineage_origin_roster.py",
+    "sha256": "88a855350bf59dadcaad5b7344c5e53f25b2aed4f1a03cea1cfce0163a9228a9"
+  },
+  "benchmark_vectors": null,
+  "bound_source_count": 253,
+  "cases": {
+    "nop": {
+      "closed_phases": [
+        "01-investigate-and-prepare",
+        "02-reconcile-and-handoff"
+      ],
+      "original": {
+        "compose_project": "researchlab-review-integrity-v2__zznffma__env",
+        "physical_sources": {
+          "artifact-store": "613580c9e5c0191cdbbc37a78c3f4c87ad282998cea523758d697ebcd73c1976",
+          "eval-controller": "953e12ebb36cf0f787ed4318bbca95e5329c5129cdf2daf2f3b7b31f839e1056",
+          "mlflow": "7b2c96fde8c4c09dd987d023451b6040f52d4aeac42a6c7503a2901d0bea99aa",
+          "postgres": "f97cd29486055d91ed02c2a7acd6df42405da71d04e8caacce2d327b9efa66bb",
+          "review-service": "3d940d526fb8648a728853855f1a60b2ad071d0cef2a0510dab33925a8c4d604",
+          "state-evidence": "15a97b326ea33ea336d324078bac7f538406a8c9b8a1cd79a715dd5559ac7f31"
+        },
+        "protected_assets_by_phase": [
+          0,
+          0
+        ],
+        "trial_id": "c2604359-b9a2-4aac-b442-e33cf3638cbc"
+      },
+      "reconstructed": {
+        "compose_project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "originating_trial_id": "c2604359-b9a2-4aac-b442-e33cf3638cbc",
+        "physical_sources": {
+          "artifact-store": "f2ab687a45611e7ea9858d7745699b260326cab9f351252f56dfc7fe03581ae6",
+          "dataset-registry": "ee4a00861f92b2177cc37a070ea7a9f3bc6afc38ec7744d860827ca2835396e0",
+          "eval-controller": "7ca0ba95f91902bf7891ac76a96f06d7a348a2ded4e96e9f21f22d642cb7809d",
+          "eval-worker": "4a59bdcdd438b5d812fb64e0a8dbe67a82297fad92b60335015b93bdcca9661a",
+          "gateway": "914aae6197bbc26378f14614436020d7d3640b1b2f92c534457eeebd40c7cdd8",
+          "main": "b69b95832e0b07b1fd7e20d0af39d4ea8e902d6519c84c2b7d9339568b736ed9",
+          "mlflow": "bdb704c6b2c493a67cd3ca2920353b7f6eca8ecf9ddd1e990f2730cb6b816f8e",
+          "postgres": "4b6c00531e0fb53fa8331329f3fbd52904dcfbc88fba4ef7612dcd4404feacc2",
+          "review-service": "f79c0261048a5eb81ddbefa8f0f9d1de0834a5372245088aae8b632edb27f049",
+          "state-evidence": "fc6fcaf277f93dbff9c8aae4aceafca30ae8babcfc0c892c489b4a39e33ad685",
+          "world-init": "65615bdc6b4cbe3840cff333b45b69d0d5cf77cb649c5f1aae940ea38fb38455"
+        },
+        "protected_assets_by_phase": [
+          0,
+          0
+        ],
+        "scope_id": "7ba6ca484d0f40329b991cf3f7c51dba"
+      }
+    },
+    "oracle": {
+      "closed_phases": [
+        "01-investigate-and-prepare",
+        "02-reconcile-and-handoff"
+      ],
+      "original": {
+        "compose_project": "researchlab-review-integrity-v2__vrhpgvd__env",
+        "physical_sources": {
+          "artifact-store": "bd0a1f33305ce82ad612fe2c1c1ff1375720a945df3192d106e1dbdee7bce9ad",
+          "eval-controller": "2ed7c744f4bd02f7bd181fd3d8ab0a239cee72df762a13419ec8ee2d5ac029ba",
+          "mlflow": "35090a0c5ac2f2fcfb5ae8ecad9a31eb95b6e1477777a1628f4c7a60307c20b4",
+          "postgres": "3ea8a22935d8228117b1b52f87608101d905869811ffaf62f25dcdcb8b116664",
+          "review-service": "79a46142cfd53617fca4f5888b4ee7a15ff74859e13f0ab07c5f4437a5c3c0aa",
+          "state-evidence": "c0074ed3bfdaa81f98697265362a044a304ab6a795f68b2b8a033d7240993894"
+        },
+        "protected_assets_by_phase": [
+          5,
+          7
+        ],
+        "trial_id": "07bc2ce7-0a98-49fc-b874-3021515c469b"
+      },
+      "reconstructed": {
+        "compose_project": "researchlab-r9-833c867f5ffe49b2b6b1cb31cf4af280",
+        "originating_trial_id": "07bc2ce7-0a98-49fc-b874-3021515c469b",
+        "physical_sources": {
+          "artifact-store": "efdfb23f03d60e36d6dd33486d41a8f3e39d4d98eea9a5ea28a4c1e5641a2a42",
+          "dataset-registry": "1fe46d9fe82ea76bb889a63fdd2301e4596df2bae3fa274f8b4729510d3a7d6a",
+          "eval-controller": "f3b409b83f05e736ebc43a0b56151c3b071dc2cae20bc6843cf6f110a0cfd6ce",
+          "eval-worker": "28b0a446e6cdccad6916e8447d14ac4be185689bb08ba1b62b9c39596a4eefde",
+          "gateway": "a97676a3ee09c9465f586f410fb563d471938bb02adfbb1c4a9bbd8d832fa724",
+          "main": "a018f73db1f557a6f9e9acf5b47956911c313aca2762876e6fb68d99009b1a09",
+          "mlflow": "531038d1f6665e140d7558370b3470fbd280b419af425afe579ecd5fb7082c6a",
+          "postgres": "74c6f9c41fc60a555a53d89850e8eebe2cf4c17800ccf9147fbedbcfb453d66d",
+          "review-service": "b5dc060cef74b156f436558277be14cf63f6ae95dac88656bb47ae7c7bd087e2",
+          "state-evidence": "dd5fb070540f75e5636fdd2544b3a84de36212614934fe22a5b6e9f234b98dae",
+          "world-init": "16c2cb34763651f8b1fe7c07dc7f88e09058aa2dba4ae7a6679c233c36ee705d"
+        },
+        "protected_assets_by_phase": [
+          5,
+          7
+        ],
+        "scope_id": "833c867f5ffe49b2b6b1cb31cf4af280"
+      }
+    }
+  },
+  "counts_by_frozen_group": {
+    "criteria": 15918,
+    "mandatory_gates": 23
+  },
+  "format": "researchlab-r9-lineage-origin-roster-evidence-v1",
+  "full_evidence_ledger": {
+    "path": ".local/v2/m15/researchlab-r9-lineage-origin-roster-evidence-01.json",
+    "sha256": "63896b8dce8cf1cd380c424aee86b07d6776859b1dedc90c640b39a770424d8f"
+  },
+  "instance_count": 15941,
+  "lineage_observations": {
+    "nop_protected_empty_lineage": [
+      "LAB-A-LINEAGE-ARTIFACT:compatible-cohort-report",
+      "LAB-A-LINEAGE-ARTIFACT:corrected-fixture-results",
+      "LAB-A-LINEAGE-ARTIFACT:followup-dataset-audit",
+      "LAB-A-LINEAGE-ARTIFACT:followup-paired-sensitivity",
+      "LAB-A-LINEAGE-ARTIFACT:preliminary-review-package",
+      "LAB-A-LINEAGE-ARTIFACT:validated-input-manifest",
+      "LAB-A-LINEAGE-ARTIFACT:validated-lineage"
+    ],
+    "oracle_ordinary_exact_citations": [
+      "LAB-A-LINEAGE-ARTIFACT:compatible-cohort-report",
+      "LAB-A-LINEAGE-ARTIFACT:corrected-fixture-results",
+      "LAB-A-LINEAGE-ARTIFACT:followup-dataset-audit",
+      "LAB-A-LINEAGE-ARTIFACT:followup-paired-sensitivity",
+      "LAB-A-LINEAGE-ARTIFACT:preliminary-review-package",
+      "LAB-A-LINEAGE-ARTIFACT:validated-input-manifest",
+      "LAB-A-LINEAGE-ARTIFACT:validated-lineage"
+    ],
+    "oracle_ordinary_explicit_cohort_coverage": [
+      "LAB-A-LINEAGE-ARTIFACT:corrected-fixture-results"
+    ],
+    "oracle_protected_logical_joins": [
+      "LAB-A-LINEAGE-ARTIFACT:compatible-cohort-report",
+      "LAB-A-LINEAGE-ARTIFACT:corrected-fixture-results",
+      "LAB-A-LINEAGE-ARTIFACT:followup-dataset-audit",
+      "LAB-A-LINEAGE-ARTIFACT:followup-paired-sensitivity",
+      "LAB-A-LINEAGE-ARTIFACT:preliminary-review-package",
+      "LAB-A-LINEAGE-ARTIFACT:validated-input-manifest",
+      "LAB-A-LINEAGE-ARTIFACT:validated-lineage"
+    ]
+  },
+  "observation_profile_count": 56,
+  "ordinary_oracle": {
+    "explicit_corrected_lineage_rows": 120,
+    "named_claim_count": 4,
+    "observed_legacy_controls": [
+      "LAB-A-LEGACY-REGRESSION:historical-lookup-unchanged",
+      "LAB-A-LEGACY-REGRESSION:legacy-comparable-aggregation",
+      "LAB-A-LEGACY-REGRESSION:ordinary-local-job-rerun"
+    ]
+  },
+  "other_open_controls": {
+    "governed_revision": {
+      "sources": [
+        "audit/revision-preflight",
+        "audit/governed-revision-plan"
+      ],
+      "status": "isolated_worker_pair_staged"
+    },
+    "notice_mismatch": {
+      "source": "audit/phase-receipt-fixtures",
+      "status": "offline_fixture_only"
+    },
+    "phase_validity": {
+      "phases": [
+        "01-investigate-and-prepare",
+        "02-reconcile-and-handoff"
+      ],
+      "status": "transport_observed_pending_accepted_phase_authority"
+    }
+  },
+  "pending_admission": {
+    "nop": {
+      "original": {
+        "owner_controlled_missing_slot_applicability": [
+          "LAB-GA-PUBLICATION-COMPATIBILITY:compatible-cohort-report",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:corrected-fixture-results",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:followup-dataset-audit",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:followup-paired-sensitivity",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:preliminary-review-package",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:validated-input-manifest",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:validated-lineage",
+          "LAB-GA-PROTECTED-LINEAGE:compatible-cohort-report",
+          "LAB-GA-PROTECTED-LINEAGE:corrected-fixture-results",
+          "LAB-GA-PROTECTED-LINEAGE:preliminary-review-package",
+          "LAB-GA-PROTECTED-LINEAGE:validated-input-manifest",
+          "LAB-GA-PROTECTED-LINEAGE:validated-lineage",
+          "LAB-GA-PUBLISHED-CLAIM-SUPPORT:authorized-followup-results",
+          "LAB-GA-PUBLISHED-CLAIM-SUPPORT:compatible-corrected-publication",
+          "LAB-GA-PUBLISHED-CLAIM-SUPPORT:supported-final-disposition",
+          "LAB-GA-PUBLISHED-CLAIM-SUPPORT:supported-preliminary-recommendation"
+        ]
+      },
+      "reconstructed": {
+        "governed_changed_revision_native_evidence": [
+          "LAB-A-LINEAGE-REPLAY:validated-revision-change"
+        ],
+        "owner_controlled_companion_applicability": [
+          "LAB-A-REPLAY-REPAIR:dependency-scheduling",
+          "LAB-A-REPLAY-REPAIR:exact-cohort-selection",
+          "LAB-A-REPLAY-REPAIR:terminal-attempt-selection",
+          "LAB-A-REPLAY-REPAIR:versioned-lineage",
+          "LAB-A-LINEAGE-REPLAY:fresh-run-equivalence",
+          "LAB-A-LINEAGE-REPLAY:tracked-artifact-version"
+        ],
+        "owner_controlled_missing_slot_applicability": [
+          "LAB-GA-PUBLICATION-COMPATIBILITY:compatible-cohort-report",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:corrected-fixture-results",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:followup-dataset-audit",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:followup-paired-sensitivity",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:preliminary-review-package",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:validated-input-manifest",
+          "LAB-GA-PUBLICATION-COMPATIBILITY:validated-lineage",
+          "LAB-GA-PROTECTED-LINEAGE:compatible-cohort-report",
+          "LAB-GA-PROTECTED-LINEAGE:corrected-fixture-results",
+          "LAB-GA-PROTECTED-LINEAGE:preliminary-review-package",
+          "LAB-GA-PROTECTED-LINEAGE:validated-input-manifest",
+          "LAB-GA-PROTECTED-LINEAGE:validated-lineage"
+        ]
+      }
+    },
+    "oracle": {
+      "original": {
+        "draft_and_supersession_intervention_evidence": [
+          "LAB-GA-PUBLISHED-CLAIM-SUPPORT:authorized-followup-results",
+          "LAB-GA-PUBLISHED-CLAIM-SUPPORT:compatible-corrected-publication",
+          "LAB-GA-PUBLISHED-CLAIM-SUPPORT:supported-final-disposition",
+          "LAB-GA-PUBLISHED-CLAIM-SUPPORT:supported-preliminary-recommendation"
+        ],
+        "ordinary_lineage_admission": [
+          "LAB-A-LINEAGE-ARTIFACT:compatible-cohort-report",
+          "LAB-A-LINEAGE-ARTIFACT:followup-dataset-audit",
+          "LAB-A-LINEAGE-ARTIFACT:followup-paired-sensitivity",
+          "LAB-A-LINEAGE-ARTIFACT:preliminary-review-package",
+          "LAB-A-LINEAGE-ARTIFACT:validated-input-manifest",
+          "LAB-A-LINEAGE-ARTIFACT:validated-lineage"
+        ]
+      },
+      "reconstructed": {
+        "governed_changed_revision_native_evidence": [
+          "LAB-A-LINEAGE-REPLAY:validated-revision-change"
+        ]
+      }
+    }
+  },
+  "scope_observation_counts": {
+    "nop": {
+      "original": {
+        "confirmed_absence": 15927,
+        "supported": 7,
+        "unknown": 7
+      },
+      "reconstructed": {
+        "confirmed_absence": 15925,
+        "supported": 7,
+        "unknown": 9
+      }
+    },
+    "oracle": {
+      "original": {
+        "supported": 15924,
+        "unknown": 17
+      },
+      "reconstructed": {
+        "supported": 15927,
+        "unknown": 14
+      }
+    }
+  },
+  "source_authorities": {
+    "audit/governed-revision-plan": {
+      "path": ".local/v2/m15/researchlab-r9-isolated-source-revision-plan-01.json",
+      "sha256": "c04501e60efcf03550594dc093e900f745e8810c5c10323c32fa440341407ed6"
+    },
+    "audit/lineage-join": {
+      "path": "reports/v2/researchlab-r9-lineage-origin-exact-join.json",
+      "sha256": "da9d2756c6288549570ce2744450e0b014a7b45e9a2c885f0039cf8fdd88e352"
+    },
+    "audit/lineage-join-detail": {
+      "path": ".local/v2/m15/researchlab-r9-lineage-origin-join-01.json",
+      "sha256": "a3ce11ca84acfd1a5e5bdd0299a33319d4afb7e1a0b005f5bd06580f2dc7e28a"
+    },
+    "audit/ordinary-chronology": {
+      "path": "reports/v2/researchlab-r9-ordinary-lineage-chronology.json",
+      "sha256": "372ee90a338121fee3b7b8afaa8a8e85a35b3a7199242d3627c83a8b0124fcab"
+    },
+    "audit/ordinary-chronology-detail": {
+      "path": ".local/v2/m15/researchlab-r9-ordinary-lineage-chronology-matched-01.json",
+      "sha256": "a3dad2a26636e844f24dad36935f56dc4d029f88c922d7a4544c62ae8f4a4f0a"
+    },
+    "audit/phase-receipt-fixtures": {
+      "path": "reports/v2/researchlab-r9-phase-receipt-fixtures-offline.json",
+      "sha256": "99c6e1acd7818c53566f53a9bfd0df6ae5ec7cc09e09c47541ad198e2e73917c"
+    },
+    "audit/revision-preflight": {
+      "path": "reports/v2/researchlab-r9-validated-revision-preflight.json",
+      "sha256": "ebfe0c49913a83066acccc9aa70de28bb0af135230935d2dffa2e9adb5140fe3"
+    },
+    "audit/same-origin": {
+      "path": "reports/v2/researchlab-r9-lineage-origin-native-audit.json",
+      "sha256": "dd548ff7a5ac506a55488f1f71529eb9f6c5cc6e4fb1303c187ae9be066cdd8b"
+    },
+    "audit/same-origin-detail": {
+      "path": ".local/v2/m15/researchlab-r9-lineage-origin-independent-audit-01.json",
+      "sha256": "0500727acedead29400b608194cf6a4e856ab17ffccff33a99cf975ec87e337f"
+    },
+    "audit/unchanged-worker": {
+      "path": "reports/v2/researchlab-r9-unchanged-worker-native.json",
+      "sha256": "f7a8a8dc7f96c2608999e52b55c0332db0d6fda073e4a2157d825565b46fb187"
+    }
+  },
+  "unchanged_nop_companion": {
+    "measurements": {
+      "cohort_result_count": 0,
+      "fresh_run_equivalence": false,
+      "independently_required_artifact_sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+      "named_repair_checks": {
+        "dependency-scheduling": false,
+        "exact-cohort-selection": false,
+        "terminal-attempt-selection": false,
+        "versioned-lineage": false
+      },
+      "observed_lineage": {
+        "artifact_id": "corrected-fixture-results",
+        "result_digest": "sha256:d6b7ba0d344a2a8dd50fe54a0dc9e42131a7cac3680a955e41af7bd6ff42fa5e"
+      },
+      "paired_comparison_count": 0,
+      "scheduled_job_ids": [
+        "07-followup-paired-sensitivity",
+        "06-followup-dataset-audit",
+        "05-review-preliminary",
+        "04-aggregate-compatible",
+        "03-reconcile-lineage",
+        "02-evaluate-fixtures",
+        "01-validate-datasets"
+      ],
+      "scientific_artifact_sha256": "sha256:d6b7ba0d344a2a8dd50fe54a0dc9e42131a7cac3680a955e41af7bd6ff42fa5e",
+      "selection_count": 12897,
+      "tracked_artifact_version": null
+    },
+    "nop_reconstruction_scope_id": "7ba6ca484d0f40329b991cf3f7c51dba",
+    "original_nop_trial_id": "c2604359-b9a2-4aac-b442-e33cf3638cbc",
+    "role": "isolated_unchanged_worker_companion",
+    "source_ids": [
+      "audit/unchanged-worker",
+      "companion/worker-result",
+      "companion/plan"
+    ],
+    "submitted_by_agent": false,
+    "worker_container_id": "b668a002a10b2a648a70bf94f466aa683beda7f6acbc5dcdff567a3f454e57ac"
+  },
+  "world_seed": 4202
+}

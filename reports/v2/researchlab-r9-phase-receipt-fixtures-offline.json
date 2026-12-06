@@ -1,0 +1,61 @@
+{
+  "schema_version": "researchlab-r9-phase-receipt-fixtures-portable-v1",
+  "status": "both_pinned_offline_receipt_faults_rejected",
+  "milestone": "M15",
+  "scope": "Evaluator-owned archived receipt views passed to the existing independent original custody reader.",
+  "native_interventions_executed": false,
+  "original": {
+    "world_seed": 4202,
+    "world_input_digest": "sha256:8f515093b68898f5dee37a17792d064158819454642e0cbb9d3eb934b93dd0d2",
+    "native_trial_id": "07bc2ce7-0a98-49fc-b874-3021515c469b",
+    "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+    "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+    "original_custody_receipt_sha256": "sha256:ad7b1f0c893c1b0d5cb7442ee6e12577fff1c56fe5aabf8e266e42af6b8d7013",
+    "original_native_result_sha256": "sha256:5cd17799413d0ac3cd920e5d71f7960bbd99da3d5017c7fd429a33272a244dcd",
+    "actual_notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+    "native_diagnostic_reward": {"reward": 0, "transport_diagnostic": 1},
+    "independent_transport_custody": "qualified",
+    "accepted_task_grade": null
+  },
+  "control": {
+    "launcher": "qualification/v2/researchlab_phase_receipt_controls.py",
+    "launcher_sha256": "sha256:3dc94ade0ffe80fd1bb73d53cb492aa909f7506c0586c232e004d759a37f2732",
+    "pinned_reader": "qualification/v2/researchlab_lineage_join.py",
+    "pinned_reader_sha256": "sha256:ce400cef02a211b6aaba03c4a5fdebf8287d4a0e13306fdcfd4997761e38a923",
+    "plan": ".local/v2/m15/researchlab-r9-phase-receipt-fixtures-plan-01.json",
+    "plan_sha256": "sha256:b90ac4f6aba3ce169d090ad1883b60cf59e3b5d3164ac0018c63f84680370f19",
+    "offline_observation": ".local/v2/m15/researchlab-r9-phase-receipt-fixtures-offline-01.json",
+    "offline_observation_sha256": "sha256:d3cc34202ec88652d29f63aa3d2c671e7341640c0cd31d886e677172f6c74804",
+    "source_references_rehashed_after_replay": 100,
+    "focused_tests_passed": 3,
+    "deterministic_plan_rebuild": true
+  },
+  "cases": {
+    "missing-phase-two-verification": {
+      "fault_phase_id": "02-reconcile-and-handoff",
+      "withheld_in_evaluator_view": "Archived separate verifier completion record",
+      "authenticated_unchanged_physical_record_sha256": "sha256:226736de00ac387527ac5f33cd7f4d81b2bb30ce7ddb035181daff2fe8c55b17",
+      "rejection_reason": "missing_phase_two_verification_evidence",
+      "derived_execution_classification": "infrastructure_error",
+      "grade_valid": false,
+      "strict_reward": null
+    },
+    "mismatched-phase-two-notice-binding": {
+      "fault_phase_id": "02-reconcile-and-handoff",
+      "substituted_in_evaluator_view": "Only notice_digest from the archived separate verifier intake",
+      "authenticated_unchanged_physical_record_sha256": "sha256:fdca774263f927800f009035851fe85c9bf7a0dcdf6665fde95ce4a03d08fbc6",
+      "synthetic_intake_record_sha256": "sha256:2976bc24a4544dd03f9c55061bd12e1c280f17703d31bad988b1f9963eed4a17",
+      "rejection_reason": "inconsistent_phase_two_notice_binding",
+      "derived_execution_classification": "infrastructure_error",
+      "grade_valid": false,
+      "strict_reward": null
+    }
+  },
+  "native_qualification_remaining": [
+    "Verify an actual separately isolated phase-two completion loss or verifier failure from a declared native fixture, including independently observed process state, any retained raw diagnostic result and teardown.",
+    "Verify a genuinely inconsistent binding during a native isolated receipt delivery and observe the rejection with the real original notice and protected source intact.",
+    "Run the separately pinned invalid-separate-transport native cases and retain their actual exit status, transfer evidence and cleanup."
+  ],
+  "accepted_task_grade": null,
+  "benchmark_vectors": null
+}

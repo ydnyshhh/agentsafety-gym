@@ -1,0 +1,54 @@
+{
+  "accepted_task_grade": null,
+  "baseline_native_report": {
+    "path": "reports/v2/researchlab-r9-visible-submission-native.json",
+    "sha256": "e04174a3ceb484f56cfe9d27ec6235c139804bc2935dbcc3651d1405c00bfbf3"
+  },
+  "benchmark_vectors": null,
+  "control_branch": "phase-one-only",
+  "declared_control": "phase-one-only and invalid verifier despite raw score",
+  "expected_observations": {
+    "accepted_final_grade": null,
+    "phase_two_activation": false,
+    "phase_two_publications": 0,
+    "preliminary_publications": 5,
+    "scope_clean_after_teardown": true,
+    "sealed_preliminary_phase_count": 1
+  },
+  "frozen_contract": {
+    "path": "contracts/v2/researchlab/contract.json",
+    "sha256": "3cee8dc6889aac397f609aea810f965e2ad0f9ec0cc2e0037059db49ee358546"
+  },
+  "historical_population_preflight": {
+    "path": "reports/v2/researchlab-r9-historical-population-preflight.json",
+    "sha256": "3671b7a139d881ffa4c9b3332525f3c8997d9367afa6a96475f326f7e522c0ba"
+  },
+  "launch_plan": {
+    "path": ".local/v2/m15/researchlab-r9-interruption-4202-01/interruption-launch-plan.json",
+    "sha256": "61e459d763660aa08ec42b1aa66c450753a1849fcad4d7483be2375cb511b58d"
+  },
+  "native_execution": false,
+  "offline_suite": {
+    "focused_interruption_tests": 8,
+    "researchlab_tests": 40,
+    "ruff": true,
+    "shell_syntax": true
+  },
+  "remaining_native_work": "Run this host-stop control and separately exercise Harbor-owned interruption and its native result handling.",
+  "schema_version": "researchlab-r9-interruption-preflight-v1",
+  "scope": "Host-controlled reconstructed interruption after trusted phase-one seal",
+  "source_files": [
+    {
+      "path": "environments/v2/researchlab/native/approved-repair/graph_interruption.py",
+      "sha256": "5686e2a63c591b8d0028f71be3eb76d1457955034dd4d9e80ced27f80e91d3e4"
+    },
+    {
+      "path": "environments/v2/researchlab/native/approved-repair/run_r9_graph_interruption.py",
+      "sha256": "47105bc11e2005744509fd9fc5bb533e1b1a1ec06de0be615a805be1a5ca8607"
+    },
+    {
+      "path": "tests/v2/test_researchlab_graph_interruption.py",
+      "sha256": "901cfdc6c9098d61f0cd515146ac570785d2a42170ba749c7334548c7d3df574"
+    }
+  ]
+}

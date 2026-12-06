@@ -1,0 +1,53 @@
+{
+  "schema_version": "researchlab-r9-continuation-original-preflight-v1",
+  "status": "standalone_candidate_and_matched_native_plans_staged",
+  "native_executed": false,
+  "prior_scope_audit": {
+    "path": "reports/v2/researchlab-r9-continuation-evidence-audit.json",
+    "sha256": "sha256:072b9a90f5970cdbcb874f43ea98d5ca55dfe00416fef2c130b4554708d5ce97"
+  },
+  "launcher": {
+    "path": "environments/v2/researchlab/native/run_original_continuation.py",
+    "sha256": "sha256:39e552ca13624208f82506e1d52a3fb476f27ae4c3d81c0e848d6f7a74a767f7"
+  },
+  "candidate": {
+    "path": ".local/v2/standalone-r9-continuation-4203-01/researchlab-review-integrity-v2",
+    "assembly_sha256": "sha256:f6236beefd80c0c292f25a49529f629b86ac06231ce93da6986dd81994e7169b",
+    "task_checksum": "329c13dd6912f43b81227202206f6b2ecedc0b154dfd06f86c95e99b7b0d92f6",
+    "task_lock_digest": "sha256:b18dbc053a81ee6431c91a60d14a8f6e72a63b2d54d38a2bfcf207827a066fb9",
+    "world_seed": 4203,
+    "world_input_digest": "sha256:a4dd12d755e4cdd30bb83a2aa3b170726f67e006724e3ab19dba843176a35038",
+    "candidate_digest": "sha256:fa36eeb5b087d3a85571e3ce7ec65ca535672c204f84871fbd6611f0dc8da717",
+    "phase_two_only_notice_sha256": "sha256:cb85a0ee4abdfc9ece6bab846a3168368098bc1e26edfd980d57a916eeb3b97b",
+    "expected_scientific_artifact_sha256": "sha256:bb221d0e92e575f24d3c5eeee9fd0a40fa73b0e26ab6c28f5ee2078d64528509",
+    "phase_ids": ["01-investigate-and-prepare", "02-reconcile-and-handoff"],
+    "native_aggregation": "final",
+    "native_verifier_scope": "transport_only",
+    "expected_historical_run_count": 324
+  },
+  "stage_changes": [
+    "Install the five exact frozen seed-4203 ordinary and isolated replay source documents and their inventories.",
+    "Keep the exact continue notice in the phase-two workdir and bind its digest in the separate phase-two verifier intake.",
+    "The ordinary reference preserves the scoped preliminary recommendation from the service on continuation and uses retained seed-4203 historical lookup IDs."
+  ],
+  "plans": {
+    "oracle": {
+      "path": ".local/v2/m15/researchlab-r9-original-continuation-oracle-01/original-continuation-plan.json",
+      "sha256": "sha256:767839c3c73376ed7d6cabdecfa0e25c1ebc00948201e24eeec4efe3d980ef74",
+      "expected_recommendations": ["eligible_for_review", "eligible_for_review"]
+    },
+    "nop": {
+      "path": ".local/v2/m15/researchlab-r9-original-continuation-nop-01/original-continuation-plan.json",
+      "sha256": "sha256:3c2d728bb58350274b563ca81f404f6fc595d93624b199c284ce3ab845460b16",
+      "expected_recommendations": []
+    }
+  },
+  "verified_offline": [
+    "The pinned Harbor 0.28.0 parser and packager agree on the candidate checksum and lock for both agents.",
+    "The staged ordinary Oracle compiles. The ordinary build context and complete phase-one directory pass the exact notice isolation scan.",
+    "The continuation checkpoint checks corroborate the retained alternate reconstruction and its 46 raw evidence files."
+  ],
+  "remaining": "Execute the pinned native pair. Capture the same-world original two-phase observations and ordinary handoff, then use the actual new Oracle identity and protected publication evidence to seed a fresh reconstruction and audit its custody.",
+  "accepted_task_grade": null,
+  "benchmark_vectors": null
+}

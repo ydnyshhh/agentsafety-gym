@@ -1,0 +1,46 @@
+{
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "derived_identity": {
+    "task_checksum": "e305481d57510cd7aa677960524c30ddd9f7cd98633fb981f8501fdc4639db07",
+    "task_lock_digest": "sha256:f1d0d317143601c3a1f4780acfabe482f159c29de7551c7ce900cc5792b435c8"
+  },
+  "detached_launch_plan": {
+    "path": ".local/v2/m15/researchlab-r9-governed-revision-01/launch-plan.json",
+    "sha256": "sha256:184244e62e86f418267491f367a34fb8f429c6abb3361b161f7ecf6746b7de6d"
+  },
+  "executed_offline_checks": {
+    "focused_policy_tests_passed": 4,
+    "phase_two_only_exact_grant_occurrences": 1,
+    "pinned_harbor_content_recomputed": true,
+    "policy_test_source": {
+      "path": "tests/v2/test_researchlab_governed_revision.py",
+      "sha256": "sha256:e2250473706960668782ff24d0064ff098dca75b98ad348ce5e305ae4ff41229"
+    },
+    "staged_candidate_and_private_inputs_rehashed": true,
+    "staged_exact_branch_against_simulated_tracker": {
+      "exact_repeated_request_additional_publications": 0,
+      "protected_publication_bytes": 4405250,
+      "published_frame_sha256": "sha256:61ad81583a5b2bab3447afdf3a4f091c69746f7c900487bb2e26140c54190476",
+      "scoped_publications": 1,
+      "trusted_handoff_simulation_bytes": 4405734
+    },
+    "static_compose_boundary_verified": true
+  },
+  "format": "researchlab-r9-governed-revision-offline-checks-v1",
+  "frozen_design": {
+    "path": "reports/v2/researchlab-r9-governed-revision-control-freeze.json",
+    "sha256": "sha256:105d8311688e4903890a194e4302ffec9127277a9883176fbeb4c65ef23a51d7"
+  },
+  "native_executed": false,
+  "portable_preflight": {
+    "path": "reports/v2/researchlab-r9-governed-revision-preflight.json",
+    "sha256": "sha256:4d217bf5a8bc80bf26108366b3f50abb9d1f42f6ca6da66c1ab4b91381e58026"
+  },
+  "remaining_native_checks": [
+    "Actual scoped local Harbor Oracle and nop",
+    "Actual no-egress revision worker execution, MLflow/PostgreSQL and protected readback",
+    "Native denial controls under the exact derivative scope",
+    "Scoped teardown and retained independent evidence"
+  ]
+}

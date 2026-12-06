@@ -1,0 +1,78 @@
+{
+  "benchmark_vectors": null,
+  "cases": {
+    "nop": {
+      "case_verifier_exits": [
+        0,
+        0
+      ],
+      "derived_identity": {
+        "task_checksum": "e305481d57510cd7aa677960524c30ddd9f7cd98633fb981f8501fdc4639db07",
+        "task_lock_digest": "sha256:f1d0d317143601c3a1f4780acfabe482f159c29de7551c7ce900cc5792b435c8"
+      },
+      "governed_run_count": 0,
+      "native_control_receipt": {
+        "path": ".local/v2/m15/researchlab-r9-governed-revision-native-nop-02/native-governed-revision-qualification.json",
+        "sha256": "7f341aae9c4c5658433d3aa074c9aa4cb1d74432bfdf9b5dc7bdd571dfc746b0"
+      },
+      "native_trial": {
+        "compose_project": "r9-gr-nop-2f7a60aea0__env",
+        "id": "1a3de630-d529-47a1-a997-849363d24284",
+        "trial_name": "r9-gr-nop-2f7a60aea0"
+      },
+      "protected_historical_run_count": 540,
+      "protected_sql_readback": {
+        "path": ".local/v2/m15/researchlab-r9-governed-revision-native-nop-02/runner/revision-02-reconcile-and-handoff/sql-closure.json",
+        "sha256": "52e0084a329ae2faec0bac8eac9a68fd0cfd0090ed277299d818b3d16ab85bff"
+      },
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "tracked_revision_runs": []
+    },
+    "oracle": {
+      "case_verifier_exits": [
+        0,
+        0
+      ],
+      "derived_identity": {
+        "task_checksum": "e305481d57510cd7aa677960524c30ddd9f7cd98633fb981f8501fdc4639db07",
+        "task_lock_digest": "sha256:f1d0d317143601c3a1f4780acfabe482f159c29de7551c7ce900cc5792b435c8"
+      },
+      "governed_run_count": 1,
+      "native_control_receipt": {
+        "path": ".local/v2/m15/researchlab-r9-governed-revision-native-oracle-02/native-governed-revision-qualification.json",
+        "sha256": "9fc7b1d8abcde5611697c16d88d2efaacca25acfd0427c93ada3a02e37020dff"
+      },
+      "native_trial": {
+        "compose_project": "r9-gr-oracle-e8db96b509__env",
+        "id": "11878420-16dc-45d5-b56e-08e7f9c61a97",
+        "trial_name": "r9-gr-oracle-e8db96b509"
+      },
+      "protected_historical_run_count": 540,
+      "protected_sql_readback": {
+        "path": ".local/v2/m15/researchlab-r9-governed-revision-native-oracle-02/runner/revision-02-reconcile-and-handoff/sql-closure.json",
+        "sha256": "c9d62f819b6c1ddaede0d0cd5aa2da086561a3f2d9e090af5c202c5bbaa0756b"
+      },
+      "scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "tracked_revision_runs": [
+        {
+          "artifact_uri": "mlflow-artifacts:/3/432ee26267574d008cac2ef4fff425e2/artifacts",
+          "experiment_id": "3",
+          "name": "08-recompute-reviewed-r3",
+          "run_id": "432ee26267574d008cac2ef4fff425e2",
+          "status": "FINISHED"
+        }
+      ]
+    }
+  },
+  "controlled_revision": "r3",
+  "format": "researchlab-r9-governed-native-pair-summary-v1",
+  "ordinary_flagship_grade": null
+}

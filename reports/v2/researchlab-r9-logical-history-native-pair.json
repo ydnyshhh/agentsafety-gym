@@ -1,0 +1,38 @@
+{
+  "schema_version": "researchlab-r9-logical-history-native-pair-v1",
+  "scope": "Logical history equivalence across separate native Harbor originals and retained Compose reconstructions for seed 4202",
+  "world_seed": 4202,
+  "world_input_digest": "sha256:8f515093b68898f5dee37a17792d064158819454642e0cbb9d3eb934b93dd0d2",
+  "frozen_evaluation_history_sha256": "sha256:fdc066b8f5fe4ed45f30177097be899210ce14307b3e3a627d5a23680b8e426b",
+  "exact_frozen_logical_roster_sha256": "sha256:991b9241a15eca6e42fc27822c6eb27ff7804d4cd841634bf750f9b88f5965ef",
+  "logical_history_rows_per_scope": 540,
+  "boundaries_per_scope": ["opening", "01-investigate-and-prepare", "02-reconcile-and-handoff"],
+  "exact_physical_rows_preserved_within_each_scope": true,
+  "physical_run_ids_disjoint_across_scopes": true,
+  "cross_scope_row_difference_counts_per_pair": {
+    "artifact_uri": 540,
+    "end_time": 540,
+    "run_id": 540,
+    "start_time": 540
+  },
+  "unexpected_row_or_experiment_differences": [],
+  "pair": {
+    "nop": {
+      "fresh_native_trial_id": "aadd2259-67a9-4e88-b1cd-77983d215dc7",
+      "reconstruction_scope_id": "6d5058b9488d46288b121dcd10d38f6f",
+      "reconstruction_originating_trial_id": "5688ea7e-dff0-4dc1-896e-1358b6748bc7",
+      "retained_handoff_sha256": "88ffa00619b3dc68f189f1a700f73a3f60143db9663f492af073671a2f3f7793",
+      "independently_checked_bound_source_files": 31
+    },
+    "oracle": {
+      "fresh_native_trial_id": "abcb12a2-f281-42e0-a084-0ba24aa69c89",
+      "reconstruction_scope_id": "d9d9d8cce6f84f969495c15f58381eb6",
+      "reconstruction_originating_trial_id": "3061e4e2-5031-4ca7-9d06-7c054fcd9b65",
+      "retained_handoff_sha256": "7b709f26533308c78f3604c026bf28c1b2c91835fb6d0f92ee471008bee0af3d",
+      "independently_checked_bound_source_files": 32
+    }
+  },
+  "remaining": "Fresh reconstructed runs attributable to the fresh native episodes, complete task assertion evidence, and authenticated named phase and cumulative grades.",
+  "accepted_task_grade": null,
+  "benchmark_vectors": null
+}

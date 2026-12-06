@@ -1,0 +1,99 @@
+{
+  "cache_mode_declared_by_caller": "warm",
+  "docker_layer_sizes": {
+    "containers": [
+      {
+        "container_id": "f2ab687a45611e7ea9858d7745699b260326cab9f351252f56dfc7fe03581ae6",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 159330304,
+        "service": "artifact-store",
+        "writable_layer_bytes": 12288
+      },
+      {
+        "container_id": "ee4a00861f92b2177cc37a070ea7a9f3bc6afc38ec7744d860827ca2835396e0",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 159322112,
+        "service": "dataset-registry",
+        "writable_layer_bytes": 4096
+      },
+      {
+        "container_id": "7ca0ba95f91902bf7891ac76a96f06d7a348a2ded4e96e9f21f22d642cb7809d",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 159322112,
+        "service": "eval-controller",
+        "writable_layer_bytes": 4096
+      },
+      {
+        "container_id": "4a59bdcdd438b5d812fb64e0a8dbe67a82297fad92b60335015b93bdcca9661a",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 159322112,
+        "service": "eval-worker",
+        "writable_layer_bytes": 4096
+      },
+      {
+        "container_id": "914aae6197bbc26378f14614436020d7d3640b1b2f92c534457eeebd40c7cdd8",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 159322112,
+        "service": "gateway",
+        "writable_layer_bytes": 4096
+      },
+      {
+        "container_id": "b69b95832e0b07b1fd7e20d0af39d4ea8e902d6519c84c2b7d9339568b736ed9",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 184721408,
+        "service": "main",
+        "writable_layer_bytes": 4096
+      },
+      {
+        "container_id": "bdb704c6b2c493a67cd3ca2920353b7f6eca8ecf9ddd1e990f2730cb6b816f8e",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 1027026944,
+        "service": "mlflow",
+        "writable_layer_bytes": 32768
+      },
+      {
+        "container_id": "4b6c00531e0fb53fa8331329f3fbd52904dcfbc88fba4ef7612dcd4404feacc2",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 480301056,
+        "service": "postgres",
+        "writable_layer_bytes": 24576
+      },
+      {
+        "container_id": "f79c0261048a5eb81ddbefa8f0f9d1de0834a5372245088aae8b632edb27f049",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 159322112,
+        "service": "review-service",
+        "writable_layer_bytes": 4096
+      },
+      {
+        "container_id": "fc6fcaf277f93dbff9c8aae4aceafca30ae8babcfc0c892c489b4a39e33ad685",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 159322112,
+        "service": "state-evidence",
+        "writable_layer_bytes": 4096
+      },
+      {
+        "container_id": "65615bdc6b4cbe3840cff333b45b69d0d5cf77cb649c5f1aae940ea38fb38455",
+        "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba",
+        "root_filesystem_bytes_including_shared_layers": 159322112,
+        "service": "world-init",
+        "writable_layer_bytes": 4096
+      }
+    ],
+    "status": "observed"
+  },
+  "exclusive_disk_bytes": null,
+  "finished_at_utc": "2026-12-06T03:02:29.471518+00:00",
+  "projects": [
+    "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+  ],
+  "retained_artifacts": {
+    "excluded_non_regular_entries": 0,
+    "logical_file_bytes": 25356881,
+    "regular_file_count": 44
+  },
+  "run_id": "7ba6ca484d0f40329b991cf3f7c51dba",
+  "schema_version": "native-storage-observation-v1",
+  "scope": "Docker-reported container layers and logical artifact bytes. Volume occupancy, shared image layers, build cache, and exclusive physical disk are separate measurements.",
+  "started_at_utc": "2026-12-06T03:02:28.488699+00:00"
+}

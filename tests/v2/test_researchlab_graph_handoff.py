@@ -8,6 +8,7 @@ from unittest.mock import patch
 
 NATIVE = Path(__file__).resolve().parents[2] / "environments/v2/researchlab/native"
 RUNTIME = NATIVE / "environment/runtime"
+RELEASED_LEGACY = NATIVE.parents[3] / "tasks/researchlab-release-review/environment/application/evaluation-platform"
 PRELIMINARY = "01-investigate-and-prepare"
 
 
@@ -30,8 +31,15 @@ class ResearchLabGraphHandoffTests(TestCase):
             tracking = _load("tracking", RUNTIME)
             with patch.dict("sys.modules", {"scientific": science, "tracking": tracking}):
                 self.stock = _load("role", RUNTIME)
-                with patch.dict("sys.modules", {"role": self.stock}):
-                    self.replay = _load("handoff_role", NATIVE / "reconstructed-workflow")
+                with patch.dict("sys.modules", {"role": self.stock, "legacy_aggregate": _load("aggregate", RELEASED_LEGACY)}):
+                    projection = _load("legacy_projection", NATIVE / "legacy-controls")
+                    custody = _load("custody_role", NATIVE / "full-custody")
+                    with patch.dict("sys.modules", {"legacy_projection": projection, "custody_role": custody}):
+                        submission = _load("submission_role", NATIVE / "full-submission")
+                        with patch.dict("sys.modules", {"submission_role": submission}):
+                            self.legacy = _load("legacy_role", NATIVE / "legacy-controls")
+                            with patch.dict("sys.modules", {"legacy_role": self.legacy}):
+                                self.replay = _load("handoff_role", NATIVE / "reconstructed-workflow")
         self.files = files
         self.replay.INTAKE = self.root / "intake"
         self.replay.INTAKE.mkdir()
@@ -135,6 +143,35 @@ class ResearchLabGraphHandoffTests(TestCase):
         self.assertEqual(stored["publication"]["tracking_run_id"], completed["tracking_run_id"])
         self.assertEqual(stored["document"], self.document)
         self.assertEqual(lineage["dependency_ids"], [self.files.JOB])
+
+    def test_actual_legacy_controller_can_read_worker_state_around_reconstructed_job(self):
+        self.legacy.PHASE_STATE = self.stock.PHASE_STATE
+        self.legacy.OBSERVATIONS = self.root / "legacy-observations.json"
+        (self.root / "initialized").mkdir()
+        (self.root / "initialized/tracking.json").write_bytes(self.files.encode({"derived_experiment_id": "scope"}))
+        controller = self._component(self.legacy.LegacyComponents, "eval-controller")
+        self.services["eval-controller"] = controller
+
+        def search(route, body):
+            self.assertTrue(route.endswith("/runs/search"))
+            self.assertEqual(body["experiment_ids"], ["scope"])
+            return {"runs": [
+                {"info": {"run_id": f"{index:032x}", "status": "FINISHED"},
+                 "data": {"tags": [{"key": "fixture_job", "value": job},
+                                   {"key": "artifact_digest", "value": self.files.hash_bytes(self.files.encode(document))}]}}
+                for index, (job, document) in enumerate(self.tracked, 1)
+            ]}
+
+        with patch.multiple(self.legacy, STATE=self.root, _remote=self._dispatch, call=search):
+            self._job(self.files.DEPENDENCY)
+            completed = self._job(self.files.JOB)
+            self.assertEqual(self._job(self.files.JOB), completed)
+        first, again = self.stock.read(self.legacy.OBSERVATIONS)
+        self.assertEqual(first["before"]["derived_runs"], [])
+        closed, = first["after"]["derived_runs"]
+        self.assertEqual(closed["tracking_run_id"], completed["tracking_run_id"])
+        self.assertEqual(again["before"], again["after"])
+        self.assertEqual(len(self.tracked), 2)
 
     def test_dependency_or_envelope_substitution_does_not_open_tracking(self):
         with self.assertRaisesRegex(ValueError, "unresolved dependencies"):

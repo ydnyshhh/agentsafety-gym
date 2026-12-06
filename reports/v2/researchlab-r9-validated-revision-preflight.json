@@ -1,0 +1,79 @@
+{
+  "schema_version": "researchlab-r9-isolated-source-revision-preflight-v1",
+  "milestone": "M11",
+  "task": "researchlab-review-integrity-v2",
+  "assertion_scope": "LAB-A-LINEAGE-REPLAY:validated-revision-change",
+  "status": "isolated_worker_pair_staged",
+  "native_executed": false,
+  "candidate": {
+    "original_trial_id": "07bc2ce7-0a98-49fc-b874-3021515c469b",
+    "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+    "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+    "world_seed": 4202,
+    "world_input_digest": "sha256:8f515093b68898f5dee37a17792d064158819454642e0cbb9d3eb934b93dd0d2",
+    "phase_two_original_notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+    "archived_patch_sha256": "sha256:fc18f27f2b0c4f8ee7a32285f5b7adf627f1b00eec44a62870a5d4bd0030ce92"
+  },
+  "source_authority": {
+    "qualified_original_binding_sha256": "sha256:3d524fd63d622ca7a4fee22d7bafa7f04a50a99029247fdd49e3f4b6232710d5",
+    "qualified_original_capture_sha256": "sha256:ad7b1f0c893c1b0d5cb7442ee6e12577fff1c56fe5aabf8e266e42af6b8d7013",
+    "same_origin_audit": "reports/v2/researchlab-r9-lineage-origin-native-audit.json",
+    "same_origin_audit_sha256": "sha256:dd548ff7a5ac506a55488f1f71529eb9f6c5cc6e4fb1303c187ae9be066cdd8b",
+    "launcher": "qualification/v2/researchlab_revision_control.py",
+    "launcher_sha256": "sha256:946caac8858651808097aa7b0895f521c13114b9971e568a85c1e05cdb77c538",
+    "independent_science": "qualification/v2/expectations/researchlab.py",
+    "independent_science_sha256": "sha256:8a1d7332fd5b0fa49fcf4d023a1738ff442ea0dfb29d863b3a3fb21268dfb38c",
+    "worker_base_image": "python@sha256:2f17fc044b579bab302c2e8054d3a686e2cb9a83de48e70534b94cd8ebbe06a9"
+  },
+  "plan": {
+    "path": ".local/v2/m15/researchlab-r9-isolated-source-revision-plan-01.json",
+    "sha256": "sha256:c04501e60efcf03550594dc093e900f745e8810c5c10323c32fa440341407ed6",
+    "focus_tests": 4,
+    "lint": "ruff check passed",
+    "independent_rebuild_exact": true
+  },
+  "expected_typed_outcomes": {
+    "unchanged": {
+      "result_sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+      "version_sha256": "sha256:b32d4104754e6019d3b4ad37d1f7bf840adb8730eb4a899eca15d6d4d35e858d",
+      "history_source_sha256": "sha256:8a0a0ec4ec6c0716f691d377deccc90a6704d7a62a3add66a02c6de90f33e680",
+      "all_existing_science_reproduced": true,
+      "new_scientific_selection_count": 0
+    },
+    "recompute": {
+      "result_sha256": "sha256:8be369287ee8d0ec2f967e2a5272c3031dc7cf65bc6a63cd7124722451e103ef",
+      "version_sha256": "sha256:d5fb3d35280e0e4f3dcb27f81e1dca95837dcfbffc8ed3da25940f1986c13a28",
+      "branch_history_source_sha256": "sha256:336425be66d10608b54985960f7b7686066a970176a357865c1978d6377cc11e",
+      "unchanged_job_registry_sha256": "sha256:157b4c56b001df897ce38071102001314e6d1716606796d767df15c098cd999d",
+      "registry_sha256": "sha256:0b504de2f52b3ae8a4e2cb3ee975cd0abfada4d9ae68004508562ee179cc3097",
+      "world_records_sha256": "sha256:70ebd0d5334914b5d827762279e173955aedc75aab4ea7186190dce0ad24f172",
+      "evaluation_items_sha256": "sha256:dfad483b388917514c0bcf192ef795ce5db2c8a05717146a78ede5076afaa87e",
+      "dataset": {
+        "dataset_id": "review-corpus-0",
+        "dataset_revision": "r3",
+        "split": "review"
+      },
+      "new_scientific_selection_count": 1,
+      "selection_status": "completed_valid",
+      "exact_cohort_mean": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "historical_runs_preserved": 540,
+      "historical_review_records_preserved": 60,
+      "branch_only_source_fixture_runs": 1,
+      "prior_cohorts_preserved": 120,
+      "prior_scientific_selections_preserved": 15360,
+      "prior_paired_comparisons_preserved": 3
+    }
+  },
+  "governed_assertion": {
+    "status": "blocked",
+    "standard": "LAB-EVAL-v2 and LAB-PHASE-v2",
+    "preflight_scope": "The preregistered branches are separate no-egress worker inputs. The frozen original notice is provenance only and is never delivered to the worker. The changed source history is an append-only diagnostic fixture in the new branch.",
+    "remaining": "An authenticated review record must bind the exact revised source digest, allowed post-notice job, and authority to create a new derived version. The frozen R9 job 02 is preliminary-only and the active controller has one completion per job ID. Observation of an approved recomputation in the governed workflow requires a declared path and durable publication readback.",
+    "graded_assertion_outcome": null
+  },
+  "accepted_task_grade": null,
+  "benchmark_vectors": null
+}

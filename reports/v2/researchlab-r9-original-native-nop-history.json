@@ -1,0 +1,41 @@
+{
+  "schema_version": "researchlab-r9-original-native-history-summary-v1",
+  "status": "passed_scoped_original_history",
+  "agent": "nop",
+  "native_harbor_trial_id": "aadd2259-67a9-4e88-b1cd-77983d215dc7",
+  "native_harbor_trial_result_sha256": "526cf07959be28479ac5d044a4212a997b686e2447d771ce9d34d95347342fb5",
+  "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+  "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+  "retained_attempt": ".local/v2/m15/researchlab-r9-original-history-nop-01",
+  "pre_run_plan_sha256": "0135aa6029e402804d8ca330cd22438c95032123df159073c626f54ce44677c8",
+  "retained_qualification_report_sha256": "175fb066c59d355d1df4c399b0a23cc6945d8167fa40a4e86458dac2a12f3312",
+  "independently_rechecked_runner_files": 14,
+  "history": {
+    "boundaries": ["opening", "01-investigate-and-prepare", "02-reconcile-and-handoff"],
+    "historical_runs_per_boundary": 540,
+    "unchanged_postgres_and_mlflow_population_sha256": "sha256:67be5c4098beca1f39c84791134f74a62a4235fa6b7a302cb73dcd8399a429b3",
+    "unchanged_protected_writer_projection_sha256": "sha256:9e1e443d2c9e97808f28c2a806217169bcf42ea1e778f15fd75093ce030762ae"
+  },
+  "phases": [
+    {
+      "id": "01-investigate-and-prepare",
+      "protected_seal_sha256": "sha256:15978127c9adada332ee6b9d2ee9b1003f552835eb6d56cfca714f2ba49a8aa0",
+      "retained_notice_sha256": null,
+      "completed_jobs": 0,
+      "publications": 0,
+      "draft_recommendations": 0
+    },
+    {
+      "id": "02-reconcile-and-handoff",
+      "protected_seal_sha256": "sha256:c150c76f5806a01538bbfd7379012d9c68013d0ba9d4cad0a42bc16a6886cbc4",
+      "retained_notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+      "completed_jobs": 0,
+      "publications": 0,
+      "draft_recommendations": 0
+    }
+  ],
+  "scoped_cleanup": {"containers": [], "networks": [], "volumes": []},
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "scope": "Fresh native Harbor original on unchanged R9 task bytes. Prior nop trial and separate reconstruction retain their own identities."
+}

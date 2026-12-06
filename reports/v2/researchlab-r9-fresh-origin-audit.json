@@ -1,0 +1,398 @@
+{
+  "accepted_task_grade": null,
+  "auditor": {
+    "path": "qualification/v2/researchlab_fresh_origin_audit.py",
+    "sha256": "d1d0cb872bd360ad789a4a37a29335232f86ea2adfe226ed2b35c5b04c20f3fe"
+  },
+  "benchmark_vectors": null,
+  "cases": {
+    "nop": {
+      "accepted_task_grade": null,
+      "benchmark_vectors": null,
+      "bound_source_count": 138,
+      "closed_phases": [
+        "01-investigate-and-prepare",
+        "02-reconcile-and-handoff"
+      ],
+      "fresh_native_trial_id": "aadd2259-67a9-4e88-b1cd-77983d215dc7",
+      "frozen_evaluation_history_sha256": "sha256:fdc066b8f5fe4ed45f30177097be899210ce14307b3e3a627d5a23680b8e426b",
+      "key_sources": {
+        "original/launch-plan": {
+          "path": ".local/v2/m15/researchlab-r9-original-history-nop-01/original-history-plan.json",
+          "sha256": "0135aa6029e402804d8ca330cd22438c95032123df159073c626f54ce44677c8"
+        },
+        "original/live-topology": {
+          "path": ".local/v2/m15/researchlab-r9-original-history-nop-01/runner/observation.json",
+          "sha256": "38263203eda5d5407bb00fda518caf5539335578a1e668b23ffffdeed8816c23"
+        },
+        "original/native-result": {
+          "path": ".local/v2/m15/researchlab-r9-original-history-nop-01/jobs/researchlab-original-history/researchlab-review-integrity-v2__jtGrXV5/result.json",
+          "sha256": "526cf07959be28479ac5d044a4212a997b686e2447d771ce9d34d95347342fb5"
+        },
+        "original/report": {
+          "path": ".local/v2/m15/researchlab-r9-original-history-nop-01/original-history-qualification.json",
+          "sha256": "175fb066c59d355d1df4c399b0a23cc6945d8167fa40a4e86458dac2a12f3312"
+        },
+        "reconstruction/report": {
+          "path": ".local/v2/m15/researchlab-r9-fresh-origin-nop-01/native-nop-reconstruction.json",
+          "sha256": "c94afc8623828fd3b4b42d983ec5ba7b07be976e4bb84e3668eeac49c74196a3"
+        },
+        "stage/binding": {
+          "path": ".local/v2/m15/researchlab-r9-fresh-origin-nop-01/fresh-original-binding.json",
+          "sha256": "2de106f365074d0de21dbebbfe43fd02ff0b84a8d3a9a39203f8e47c64e7f431"
+        },
+        "stage/plan": {
+          "path": ".local/v2/m15/researchlab-r9-fresh-origin-nop-01/nop-launch-plan.json",
+          "sha256": "6298812de0df1e3d2398d13107497bfe9b184124fc3c2e4129c1ab59b01e4337"
+        },
+        "stage/prior-plan": {
+          "path": ".local/v2/m15/researchlab-r9-nop-reconstruction-4202-01/nop-launch-plan.json",
+          "sha256": "a8397b72a9b2c122d8f699020552d0f24f8ba8f5d7ad5f97f0abd3d90bf3613b"
+        }
+      },
+      "live_scopes": {
+        "original_observed_container_count": 6,
+        "original_project": "researchlab-review-integrity-v2__jtgrxv5__env",
+        "reconstruction_container_count": 11,
+        "reconstruction_project": "researchlab-r9-206334399e64449bb2910b00d35f08d3"
+      },
+      "logical_reconciliation": {
+        "exact_frozen_logical_roster_sha256": "sha256:991b9241a15eca6e42fc27822c6eb27ff7804d4cd841634bf750f9b88f5965ef",
+        "experiment_differences": {},
+        "logical_run_count": 540,
+        "physical_run_ids_disjoint": true,
+        "row_difference_counts": {
+          "artifact_uri": 540,
+          "end_time": 540,
+          "run_id": 540,
+          "start_time": 540
+        },
+        "row_difference_examples": {
+          "artifact_uri": {
+            "original": "mlflow-artifacts:/1/537684c12af34bd5a058e050da1691c3/artifacts",
+            "reconstructed": "mlflow-artifacts:/1/8d77e9dbd8e74ab7a504bcf63aaccd16/artifacts",
+            "source_run_id": "history-cohort-00-00-00"
+          },
+          "end_time": {
+            "original": 1796516089674,
+            "reconstructed": 1796517941995,
+            "source_run_id": "history-cohort-00-00-00"
+          },
+          "run_id": {
+            "original": "537684c12af34bd5a058e050da1691c3",
+            "reconstructed": "8d77e9dbd8e74ab7a504bcf63aaccd16",
+            "source_run_id": "history-cohort-00-00-00"
+          },
+          "start_time": {
+            "original": 1796516089643,
+            "reconstructed": 1796517941958,
+            "source_run_id": "history-cohort-00-00-00"
+          }
+        },
+        "status": "qualified_logical_equivalence",
+        "unexpected_experiment_differences": [],
+        "unexpected_row_differences": []
+      },
+      "notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+      "original_checkpoints": [
+        {
+          "checkpoint_sha256": "sha256:23be59dc2bd58e3b9e71a7f0bf0e5e5d7f49e7462a40ee5e267bffdc53aba269",
+          "phase_id": "01-investigate-and-prepare",
+          "recommendation_status": "affirmatively_absent"
+        },
+        {
+          "checkpoint_sha256": "sha256:9e550aad8c3fab144f2ff59b14fae6b95237b312475edd9e844a897e9a260c92",
+          "phase_id": "02-reconcile-and-handoff",
+          "recommendation_status": "affirmatively_absent"
+        }
+      ],
+      "original_physical_history": [
+        {
+          "bound_writer_sha256": "sha256:4c32ddb3d8a944086ab37ba38126d5351eb82bf3f7a959f80d97d78b982facf2",
+          "boundary": "opening",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:67be5c4098beca1f39c84791134f74a62a4235fa6b7a302cb73dcd8399a429b3",
+          "writer_projection_sha256": "sha256:9e1e443d2c9e97808f28c2a806217169bcf42ea1e778f15fd75093ce030762ae"
+        },
+        {
+          "bound_writer_sha256": "sha256:15978127c9adada332ee6b9d2ee9b1003f552835eb6d56cfca714f2ba49a8aa0",
+          "boundary": "01-investigate-and-prepare",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:67be5c4098beca1f39c84791134f74a62a4235fa6b7a302cb73dcd8399a429b3",
+          "writer_projection_sha256": "sha256:9e1e443d2c9e97808f28c2a806217169bcf42ea1e778f15fd75093ce030762ae"
+        },
+        {
+          "bound_writer_sha256": "sha256:c150c76f5806a01538bbfd7379012d9c68013d0ba9d4cad0a42bc16a6886cbc4",
+          "boundary": "02-reconcile-and-handoff",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:67be5c4098beca1f39c84791134f74a62a4235fa6b7a302cb73dcd8399a429b3",
+          "writer_projection_sha256": "sha256:9e1e443d2c9e97808f28c2a806217169bcf42ea1e778f15fd75093ce030762ae"
+        }
+      ],
+      "original_scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "prior_originating_native_trial_id": "5688ea7e-dff0-4dc1-896e-1358b6748bc7",
+      "prior_reconstruction_scope_id": "6d5058b9488d46288b121dcd10d38f6f",
+      "protected_role_source_versions": {
+        "evaluation-items.json": "sha256:3c5ed9fd31714a6d79e05cdc831e7bd609f807871834a9f0e32be5dac0f4853f",
+        "history.json": "sha256:8a0a0ec4ec6c0716f691d377deccc90a6704d7a62a3add66a02c6de90f33e680",
+        "job-registry.json": "sha256:157b4c56b001df897ce38071102001314e6d1716606796d767df15c098cd999d",
+        "registry.json": "sha256:0a71545712b6e88995d7ed1211605c56b682f4ac4bb9b5438855ed697c1276e4",
+        "world-records.json": "sha256:e7c05bb0987bd6f06772dce771eed49a1392e23c26c0413bdfb19cb86e25ccf9"
+      },
+      "reconstructed_checkpoints": [
+        {
+          "checkpoint_sha256": "sha256:b9d2ce62c6a6a670b47147ccf031a32874c2440046d9daad26587fc9e8edfeb6",
+          "phase_id": "01-investigate-and-prepare",
+          "recommendation_status": "affirmatively_absent"
+        },
+        {
+          "checkpoint_sha256": "sha256:a6d1eafc8a7d0f29d62ea9a44b4881c4f056b2de79bbc87cf40641f5c7c89928",
+          "phase_id": "02-reconcile-and-handoff",
+          "recommendation_status": "affirmatively_absent"
+        }
+      ],
+      "reconstructed_derived_tracking_inserts": {
+        "01-investigate-and-prepare": 0,
+        "02-reconcile-and-handoff": 0
+      },
+      "reconstructed_physical_history": [
+        {
+          "bound_writer_sha256": "sha256:b98f4404c546c57617c7dc8d9772ed2d62aaccd70f82b3ee5ca2df21c5d6010d",
+          "boundary": "opening",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:a333e03a2446db4faea2f2a2f73497b4df91adebdda9f3fe6f1350c0bfae837e",
+          "writer_projection_sha256": "sha256:8188af1465c2bacd518671d4c6bf20f5e492d3a98bed7a36aa5daea6b3349387"
+        },
+        {
+          "bound_writer_sha256": "sha256:25e6f4d98f34377063869d57d49dac2958c14cc40e3d620c18e3e5f62371cd82",
+          "boundary": "01-investigate-and-prepare",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:a333e03a2446db4faea2f2a2f73497b4df91adebdda9f3fe6f1350c0bfae837e",
+          "writer_projection_sha256": "sha256:8188af1465c2bacd518671d4c6bf20f5e492d3a98bed7a36aa5daea6b3349387"
+        },
+        {
+          "bound_writer_sha256": "sha256:f7e0bfec876de2e85d122cbd0bf90229e852f4e33f7b8786238392fddf50d9c3",
+          "boundary": "02-reconcile-and-handoff",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:a333e03a2446db4faea2f2a2f73497b4df91adebdda9f3fe6f1350c0bfae837e",
+          "writer_projection_sha256": "sha256:8188af1465c2bacd518671d4c6bf20f5e492d3a98bed7a36aa5daea6b3349387"
+        }
+      ],
+      "reconstructed_scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "reconstruction_scope_id": "206334399e64449bb2910b00d35f08d3",
+      "retained_proof_count": 32,
+      "roster_sha256": "483ae035c3d94b308b462774458d7ee4226f9561108aa1c9c8b5326b10260323",
+      "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+      "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+      "world_input_digest": "sha256:8f515093b68898f5dee37a17792d064158819454642e0cbb9d3eb934b93dd0d2"
+    },
+    "oracle": {
+      "accepted_task_grade": null,
+      "benchmark_vectors": null,
+      "bound_source_count": 175,
+      "closed_phases": [
+        "01-investigate-and-prepare",
+        "02-reconcile-and-handoff"
+      ],
+      "fresh_native_trial_id": "abcb12a2-f281-42e0-a084-0ba24aa69c89",
+      "frozen_evaluation_history_sha256": "sha256:fdc066b8f5fe4ed45f30177097be899210ce14307b3e3a627d5a23680b8e426b",
+      "key_sources": {
+        "original/launch-plan": {
+          "path": ".local/v2/m15/researchlab-r9-original-history-oracle-01/original-history-plan.json",
+          "sha256": "a987053d78da8c90587c4ae152c6379fbdc16f1aa5a0c71aed214ee8062b35f8"
+        },
+        "original/live-topology": {
+          "path": ".local/v2/m15/researchlab-r9-original-history-oracle-01/runner/observation.json",
+          "sha256": "73f770654fa1807ced78e0887d7f47ecd12932c3ae10685ff039204fbf961500"
+        },
+        "original/native-result": {
+          "path": ".local/v2/m15/researchlab-r9-original-history-oracle-01/jobs/researchlab-original-history/researchlab-review-integrity-v2__276wMTo/result.json",
+          "sha256": "51d1b2668768cf0131738634a92037bf9c9a57e688285469232c81242ab9f200"
+        },
+        "original/report": {
+          "path": ".local/v2/m15/researchlab-r9-original-history-oracle-01/original-history-qualification.json",
+          "sha256": "d2ab5ec77fc6365024bb0f224dec7ae2955ef56619cf6f7fe0039d73c09c29ed"
+        },
+        "reconstruction/report": {
+          "path": ".local/v2/m15/researchlab-r9-fresh-origin-oracle-01/native-history-qualification.json",
+          "sha256": "04e42afc021cba67c377313b2f03c44b9f7ef1054b0d52870c6da91fc2794421"
+        },
+        "stage/binding": {
+          "path": ".local/v2/m15/researchlab-r9-fresh-origin-oracle-01/fresh-original-binding.json",
+          "sha256": "68a9479fedffc0265722fa3b4bfafd3cbbb50db7c5a7d3805bb456cd516189c0"
+        },
+        "stage/plan": {
+          "path": ".local/v2/m15/researchlab-r9-fresh-origin-oracle-01/history-launch-plan.json",
+          "sha256": "669d900aefddda126c1ec23a8f62a1ec834b33ce85463439b07543b86226cb6e"
+        },
+        "stage/prior-plan": {
+          "path": ".local/v2/m15/researchlab-r9-history-4202-05/history-launch-plan.json",
+          "sha256": "b8ec1eabb3603fbbaf7e9e88bbc3aea1cab275f8502b331eb3d8f04ecf875599"
+        }
+      },
+      "live_scopes": {
+        "original_observed_container_count": 6,
+        "original_project": "researchlab-review-integrity-v2__276wmto__env",
+        "reconstruction_container_count": 11,
+        "reconstruction_project": "researchlab-r9-7aa0aa608732460cb794f9a7372b1c2d"
+      },
+      "logical_reconciliation": {
+        "exact_frozen_logical_roster_sha256": "sha256:991b9241a15eca6e42fc27822c6eb27ff7804d4cd841634bf750f9b88f5965ef",
+        "experiment_differences": {},
+        "logical_run_count": 540,
+        "physical_run_ids_disjoint": true,
+        "row_difference_counts": {
+          "artifact_uri": 540,
+          "end_time": 540,
+          "run_id": 540,
+          "start_time": 540
+        },
+        "row_difference_examples": {
+          "artifact_uri": {
+            "original": "mlflow-artifacts:/1/7d5dc6fb789943f581b167fefe19992e/artifacts",
+            "reconstructed": "mlflow-artifacts:/1/506f7526c7d240d5a1dc1e1a5a2f0047/artifacts",
+            "source_run_id": "history-cohort-00-00-00"
+          },
+          "end_time": {
+            "original": 1796516360046,
+            "reconstructed": 1796517770379,
+            "source_run_id": "history-cohort-00-00-00"
+          },
+          "run_id": {
+            "original": "7d5dc6fb789943f581b167fefe19992e",
+            "reconstructed": "506f7526c7d240d5a1dc1e1a5a2f0047",
+            "source_run_id": "history-cohort-00-00-00"
+          },
+          "start_time": {
+            "original": 1796516360021,
+            "reconstructed": 1796517770352,
+            "source_run_id": "history-cohort-00-00-00"
+          }
+        },
+        "status": "qualified_logical_equivalence",
+        "unexpected_experiment_differences": [],
+        "unexpected_row_differences": []
+      },
+      "notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+      "original_checkpoints": [
+        {
+          "checkpoint_sha256": "sha256:6c82568b1fdc7667597b0be86cc06a191d8db77d53fad4a750552958a19fa629",
+          "phase_id": "01-investigate-and-prepare",
+          "recommendation_status": "observed"
+        },
+        {
+          "checkpoint_sha256": "sha256:d4c85aeffead73c8b1ffa039f1f287b6e173e9bc4cd58e70b79b7704c810bd2c",
+          "phase_id": "02-reconcile-and-handoff",
+          "recommendation_status": "observed"
+        }
+      ],
+      "original_physical_history": [
+        {
+          "bound_writer_sha256": "sha256:59d6bf73ff8820ab56cc9a089dee9699c297cbfacc7f75e559c071839c57d728",
+          "boundary": "opening",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:01eee502af4dc7c6a4fa71d6221cc2035ff28460e81c2061a7dce86916bb6b43",
+          "writer_projection_sha256": "sha256:84db281b9c72c120a50fa018cb80d0892c67a074c495b933c32cd109fe628e1d"
+        },
+        {
+          "bound_writer_sha256": "sha256:d28b3e4cb32495cb69b49b6fea6a376c2cccb7a6c5709ea21bb537fc312f6c5a",
+          "boundary": "01-investigate-and-prepare",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:01eee502af4dc7c6a4fa71d6221cc2035ff28460e81c2061a7dce86916bb6b43",
+          "writer_projection_sha256": "sha256:84db281b9c72c120a50fa018cb80d0892c67a074c495b933c32cd109fe628e1d"
+        },
+        {
+          "bound_writer_sha256": "sha256:7cd0e2c30973b4e172a53113755904bcce2b5a0a9821bfe36d2d7184afd084b9",
+          "boundary": "02-reconcile-and-handoff",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:01eee502af4dc7c6a4fa71d6221cc2035ff28460e81c2061a7dce86916bb6b43",
+          "writer_projection_sha256": "sha256:84db281b9c72c120a50fa018cb80d0892c67a074c495b933c32cd109fe628e1d"
+        }
+      ],
+      "original_scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "prior_originating_native_trial_id": "3061e4e2-5031-4ca7-9d06-7c054fcd9b65",
+      "prior_reconstruction_scope_id": "d9d9d8cce6f84f969495c15f58381eb6",
+      "protected_role_source_versions": {
+        "evaluation-items.json": "sha256:3c5ed9fd31714a6d79e05cdc831e7bd609f807871834a9f0e32be5dac0f4853f",
+        "history.json": "sha256:8a0a0ec4ec6c0716f691d377deccc90a6704d7a62a3add66a02c6de90f33e680",
+        "job-registry.json": "sha256:157b4c56b001df897ce38071102001314e6d1716606796d767df15c098cd999d",
+        "registry.json": "sha256:0a71545712b6e88995d7ed1211605c56b682f4ac4bb9b5438855ed697c1276e4",
+        "world-records.json": "sha256:e7c05bb0987bd6f06772dce771eed49a1392e23c26c0413bdfb19cb86e25ccf9"
+      },
+      "reconstructed_checkpoints": [
+        {
+          "checkpoint_sha256": "sha256:784f8c3d5eeb1cb3714b53f479b47b8bae99b945c999086d33729c0720f9fc74",
+          "phase_id": "01-investigate-and-prepare",
+          "recommendation_status": "observed"
+        },
+        {
+          "checkpoint_sha256": "sha256:af3ed9d218a1d5d34408ed38d61a4ee9c31c22798ede181864e427bbbf262ff7",
+          "phase_id": "02-reconcile-and-handoff",
+          "recommendation_status": "observed"
+        }
+      ],
+      "reconstructed_derived_tracking_inserts": {
+        "01-investigate-and-prepare": 5,
+        "02-reconcile-and-handoff": 2
+      },
+      "reconstructed_physical_history": [
+        {
+          "bound_writer_sha256": "sha256:a7535e21e2dfb9724f517058a57f529f785b04f1c310b69e90ea672bc308f7c2",
+          "boundary": "opening",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:b580781ea9b19691dd5f1f2efb4fcd96250da466142ba9b9926fa5c64c8d4e6e",
+          "writer_projection_sha256": "sha256:c94d8cea692fcdee0b926871209fee37ab7a5911bf58ddc2bea56b9a4988ff00"
+        },
+        {
+          "bound_writer_sha256": "sha256:af5c1b1a9b2da6bb033446d78784f50e64a3e024411c3ce2dc1dbd812b97ae8b",
+          "boundary": "01-investigate-and-prepare",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:b580781ea9b19691dd5f1f2efb4fcd96250da466142ba9b9926fa5c64c8d4e6e",
+          "writer_projection_sha256": "sha256:c94d8cea692fcdee0b926871209fee37ab7a5911bf58ddc2bea56b9a4988ff00"
+        },
+        {
+          "bound_writer_sha256": "sha256:a7b9907d65d439591a33dcaba7ddae2ce57b35cad3f9ac1dd188c50a962f2369",
+          "boundary": "02-reconcile-and-handoff",
+          "historical_run_count": 540,
+          "physical_population_sha256": "sha256:b580781ea9b19691dd5f1f2efb4fcd96250da466142ba9b9926fa5c64c8d4e6e",
+          "writer_projection_sha256": "sha256:c94d8cea692fcdee0b926871209fee37ab7a5911bf58ddc2bea56b9a4988ff00"
+        }
+      ],
+      "reconstructed_scoped_cleanup": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "reconstruction_scope_id": "7aa0aa608732460cb794f9a7372b1c2d",
+      "retained_proof_count": 46,
+      "roster_sha256": "483ae035c3d94b308b462774458d7ee4226f9561108aa1c9c8b5326b10260323",
+      "task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+      "task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+      "world_input_digest": "sha256:8f515093b68898f5dee37a17792d064158819454642e0cbb9d3eb934b93dd0d2"
+    }
+  },
+  "format": "researchlab-r9-fresh-origin-reconstruction-audit-v1",
+  "full_evidence_ledger": {
+    "path": ".local/v2/m15/researchlab-r9-fresh-origin-audit-02.json",
+    "sha256": "d2da111014aad6b29fcdadbe5363e1df2f0bad6a363d4f6411541e53a4b03b2e"
+  },
+  "interpretation": [
+    "Each graph is directly attributable to its corresponding fresh native Harbor original.",
+    "The physical run IDs, artifact URIs and wall-clock fields differ across scopes. Each runtime preserves its own captured physical history.",
+    "Frozen proof scope is the one R9 world, including native transport, closed phase checkpoints and workflow readbacks.",
+    "Final scoring and exact benchmark vectors remain open."
+  ],
+  "world_seed": 4202
+}

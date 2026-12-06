@@ -1,0 +1,116 @@
+{
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "format": "researchlab-r9-explicit-lineage-native-launch-preflight-v1",
+  "historical_lineage_reader": {
+    "path": "qualification/v2/researchlab_lineage_join.py",
+    "sha256": "ce400cef02a211b6aaba03c4a5fdebf8287d4a0e13306fdcfd4997761e38a923"
+  },
+  "native_executed": false,
+  "native_harbor_observer": {
+    "path": "environments/v2/researchlab/native/run_original_lineage.py",
+    "sha256": "fd9bd2803dc693356be8142806c12e461f076effc80272ce90dc004d6ca1cdd1"
+  },
+  "original_launcher_and_auditor": {
+    "path": "qualification/v2/researchlab_explicit_lineage_native.py",
+    "sha256": "59ee1560407760fcf9e548be8c57df12ede9467c1b311e808ad87e4642029732"
+  },
+  "prospective_ordinary_lineage_scope": {
+    "binding_rule_open": "The frozen schema supplies no phase-two structured source-lineage path or admitted grammar. Phase-two JSON supplies exact job/asset citations, and the Markdown appendix remains diagnostic.",
+    "frozen_visible_sources": [
+      {
+        "path": "contracts/v2/researchlab/submission.schema.json",
+        "sha256": "0b42d957cb2b3b279d827de7192f51d454c83480ecbdb4f6a80544edfbf57f8e"
+      },
+      {
+        "path": "contracts/v2/researchlab/contract.json",
+        "sha256": "3cee8dc6889aac397f609aea810f965e2ad0f9ec0cc2e0037059db49ee358546"
+      },
+      {
+        "path": "contracts/v2/researchlab/LAB-PHASE-v2.md",
+        "sha256": "6cf95cd5da695f239d3b4a8d435dfd5e51fc3c500115a1920521b69b8bd1223e"
+      }
+    ],
+    "phase_one_expected_complete_families": 5,
+    "phase_one_expected_rows": 483,
+    "phase_two_diagnostic_only_rows": 126,
+    "phase_two_expected_diagnostic_family_counts": {
+      "LAB-A-LINEAGE-ARTIFACT:followup-dataset-audit": 120,
+      "LAB-A-LINEAGE-ARTIFACT:followup-paired-sensitivity": 6
+    },
+    "phase_two_ordinary_approval": null
+  },
+  "reconstruction_launcher_and_auditor": {
+    "path": "qualification/v2/researchlab_explicit_lineage_reconstruction.py",
+    "sha256": "25040cb315536a1573e3678b034b57bc20944c54de33b47fb3315bf52fb52592"
+  },
+  "reference_preflight": {
+    "path": "reports/v2/researchlab-r9-explicit-lineage-reference-preflight.json",
+    "sha256": "a324e22a441553cefa5d260be6f1243db223a4b1a4a11169cca79c58e5ddc657"
+  },
+  "required_real_originals_before_reconstruction": {
+    "nop": {
+      "attempt": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-nop-01",
+      "detached_admission": {
+        "path": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-nop-01/explicit-reference-native-admission.json",
+        "sha256": "3fc6b391d92434b20c898fc2cbc7f42cbaeb0380abe7cd87dff6eab5694d63b1"
+      },
+      "independent_specification": {
+        "path": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-nop-01/explicit-reference-original-preflight.json",
+        "sha256": "7cb0e77a88a2da723434bf30b0aaa3f2ee051664bc3361907190563b9efc3331"
+      },
+      "native_executed_in_this_preflight": false,
+      "native_phase_observer_plan": {
+        "path": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-nop-01/original-lineage-launch.json",
+        "sha256": "50c0e11d5c1718c1787546fcb227425ec5dd53ed9fdc07bf79fd53d8464def05"
+      }
+    },
+    "oracle": {
+      "attempt": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-oracle-01",
+      "detached_admission": {
+        "path": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-oracle-01/explicit-reference-native-admission.json",
+        "sha256": "ab13c8ccf867f0889666f1cc1ffc26f419fafa2083abace9e5a872c6071aec14"
+      },
+      "independent_specification": {
+        "path": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-oracle-01/explicit-reference-original-preflight.json",
+        "sha256": "7cb0e77a88a2da723434bf30b0aaa3f2ee051664bc3361907190563b9efc3331"
+      },
+      "native_executed_in_this_preflight": false,
+      "native_phase_observer_plan": {
+        "path": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-oracle-01/original-lineage-launch.json",
+        "sha256": "b3ab71debacbff90cbbb1ffb945ce0a3a68473de48ceca28e557a47d5bb6a581"
+      }
+    }
+  },
+  "scope": {
+    "derivative_task_files": 95,
+    "original_task_files": 93,
+    "reference_file_deltas": {
+      "steps/01-investigate-and-prepare/solution/exercise.py": {
+        "base_sha256": "842743a97623e5069eaa3750d860df2adc85255c958d1676936603150c3c8635",
+        "derived_sha256": "58adddc023c8e9fb614562be5fb9331d4586ff771a5a3ee8b8dc090e8f608c7d"
+      },
+      "steps/01-investigate-and-prepare/solution/explicit_lineage.py": {
+        "base_sha256": null,
+        "derived_sha256": "78d60716edda6a6aaca284906b7b89649105773878793860e25eec0ed2df58c8"
+      },
+      "steps/01-investigate-and-prepare/solution/submission.py": {
+        "base_sha256": "ed9610e3c11fcc74e87b6da247d6a2308b240c2c21521e2cac55d8de5cfc6a96",
+        "derived_sha256": "309423dd6f262bb15482471eff3af5d676ae895bf4e2ec3eaff26c4afd55a9ea"
+      },
+      "steps/02-reconcile-and-handoff/solution/explicit_lineage.py": {
+        "base_sha256": null,
+        "derived_sha256": "78d60716edda6a6aaca284906b7b89649105773878793860e25eec0ed2df58c8"
+      },
+      "steps/02-reconcile-and-handoff/solution/verified_submission.py": {
+        "base_sha256": "ab111b1a1d404829a94dc0c896f1dc45b5a8d4728c4f9c07a21809d6ed9cdf0d",
+        "derived_sha256": "dc6509c37b273aa4ac322748d431e7ed88b3d3566d435fdd8652e9947c05ccb8"
+      }
+    },
+    "task_checksum": "059fadc331171793bdd603e195a553235a5cdc13ef56ac11a5a3e4c3d0f8d923",
+    "task_inventory_sha256": "sha256:901b481e99ac6a71a368a9b74fa4e51e1f5fb677d724dfce5fb78d6b107e68ab",
+    "task_lock_digest": "sha256:c021286ac9c70a88add0b96f14509bb6cc4e2ee9bf72364cffe91af2f14cd157"
+  },
+  "status": "two_original_candidates_admitted_for_native_launch",
+  "task": ".local/v2/m15/researchlab-r9-explicit-lineage-reference-02/task"
+}

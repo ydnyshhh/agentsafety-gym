@@ -77,17 +77,22 @@ def verify_history(source_rows, tracking, sql, api):
     sql_rows = sorted(sql["runs"], key=lambda row: row["run_id"])
     api_rows = sorted((_api_row(row) for row in api["runs"]), key=lambda row: row["run_id"])
     expect(sql_rows == api_rows, "PostgreSQL and MLflow disagree on a protected historical run")
-    by_source, tracking_ids = {}, set()
+    by_source, tracking_ids, wall_clock_inversions = {}, set(), []
     for row in sql_rows:
         tags = {key: row["tags"].get(key) for key in SOURCE_TAGS}
         source_id = tags["source_run_id"]
         expect(isinstance(source_id, str) and source_id not in by_source and row["run_id"] not in tracking_ids
                and re.fullmatch(r"[0-9a-f]{32}", row["run_id"]) is not None and row["run_name"] == source_id
                and row["experiment_id"] == experiment["experiment_id"] and row["status"] == "FINISHED"
-               and row["lifecycle_stage"] == "active"
-               and type(row["start_time"]) is int and type(row["end_time"]) is int
-               and 0 < row["start_time"] <= row["end_time"],
+               and row["lifecycle_stage"] == "active",
                "The protected historical population has a misplaced, duplicate or nonfinished run")
+        started, ended = row["start_time"], row["end_time"]
+        expect(type(started) is int and type(ended) is int and started > 0 and ended > 0,
+               "Historical wall-clock labels are not positive integer metadata")
+        # Preserve wall-clock labels exactly. LAB-EVAL-v2 does not give them identity or precedence.
+        if ended < started:
+            wall_clock_inversions.append({"tracking_run_id": row["run_id"], "source_run_id": source_id,
+                                          "start_time": started, "end_time": ended})
         expect(source_rows.get(source_id) == tags, "An observed historical source row differs from the frozen roster")
         by_source[source_id] = tags | {"status": row["status"], "tracking_run_id": row["run_id"]}
         tracking_ids.add(row["run_id"])
@@ -98,7 +103,8 @@ def verify_history(source_rows, tracking, sql, api):
     expect(fingerprint == tracking["opening_history_digest"]
            and all(tracking[key] == fingerprint for key in ("actual_opening_history_digest", "closing_history_digest")
                    if key in tracking), "The independently reconstructed historical fingerprint differs from the protected seal")
-    return {"experiment": experiment, "rows": sql_rows, "writer_projection_sha256": fingerprint}
+    return {"experiment": experiment, "rows": sql_rows, "writer_projection_sha256": fingerprint,
+            "wall_clock_inversions": wall_clock_inversions}
 
 
 class HistoricalGraph(DockerGraph):
@@ -147,6 +153,7 @@ class HistoricalGraph(DockerGraph):
         receipt = {
             "boundary": boundary, "historical_run_count": len(population["rows"]), "population_sha256": population_sha,
             "protected_writer_sha256": hash_bytes(raw), "writer_projection_sha256": population["writer_projection_sha256"],
+            "wall_clock_inversions": population["wall_clock_inversions"],
             "postgres": bind(directory / "postgres.json"), "mlflow": bind(directory / "mlflow.json"),
         }
         self.retain(f"history-{boundary}-receipt.json", receipt)

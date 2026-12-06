@@ -1,0 +1,450 @@
+{
+  "block_io_scope": "sampled_container_counters_not_disk_occupancy",
+  "peak_sampled_cpu_percent": 262.56,
+  "peak_sampled_memory_bytes": 730542572,
+  "peak_scope": "observed_complete_samples_lower_bounds",
+  "projects": [
+    "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+  ],
+  "requested_interval_seconds": 5,
+  "requested_samples": 8,
+  "sample_count": 5,
+  "samples": [
+    {
+      "containers": [
+        {
+          "block_read_bytes": 25200000,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-artifact-store-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 41984983,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-dataset-registry-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 18570281,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 4100,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-mlflow-1",
+          "cpu_percent": 80.35,
+          "memory_bytes": 381576806,
+          "memory_limit_bytes": 1610612736,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 64400000,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-postgres-1",
+          "cpu_percent": 24.01,
+          "memory_bytes": 46703575,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-review-service-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 17406362,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-world-init-1",
+          "cpu_percent": 7.56,
+          "memory_bytes": 19597885,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:02:31.812171+00:00",
+      "sampled_cpu_percent": 111.95,
+      "sampled_memory_bytes": 525839892,
+      "started_at_utc": "2026-12-06T03:02:29.862187+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 25200000,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-artifact-store-1",
+          "cpu_percent": 7.52,
+          "memory_bytes": 42781901,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-dataset-registry-1",
+          "cpu_percent": 27.06,
+          "memory_bytes": 29527900,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 4100,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-mlflow-1",
+          "cpu_percent": 94.14,
+          "memory_bytes": 380528230,
+          "memory_limit_bytes": 1610612736,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 67500000,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-postgres-1",
+          "cpu_percent": 13.9,
+          "memory_bytes": 46976205,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-review-service-1",
+          "cpu_percent": 41.59,
+          "memory_bytes": 17783849,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-world-init-1",
+          "cpu_percent": 7.56,
+          "memory_bytes": 19828572,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:02:37.183116+00:00",
+      "sampled_cpu_percent": 191.77,
+      "sampled_memory_bytes": 537426657,
+      "started_at_utc": "2026-12-06T03:02:34.862396+00:00",
+      "status": "sampled"
+    },
+    {
+      "started_at_utc": "2026-12-06T03:02:39.725022+00:00",
+      "status": "scope_changed_during_sample"
+    },
+    {
+      "started_at_utc": "2026-12-06T03:02:44.725132+00:00",
+      "status": "scope_changed_during_sample"
+    },
+    {
+      "started_at_utc": "2026-12-06T03:02:49.725246+00:00",
+      "status": "scope_changed_during_sample"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 25200000,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-artifact-store-1",
+          "cpu_percent": 24.56,
+          "memory_bytes": 75235328,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-dataset-registry-1",
+          "cpu_percent": 0.04,
+          "memory_bytes": 17395876,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-eval-controller-1",
+          "cpu_percent": 47.93,
+          "memory_bytes": 39164314,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 16400,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-eval-worker-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 84410368,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-gateway-1",
+          "cpu_percent": 62.33,
+          "memory_bytes": 31184650,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-main-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 450560,
+          "memory_limit_bytes": 7192996479,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 4100,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-mlflow-1",
+          "cpu_percent": 0.41,
+          "memory_bytes": 388392550,
+          "memory_limit_bytes": 1610612736,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 70500000,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-postgres-1",
+          "cpu_percent": 16.23,
+          "memory_bytes": 49356472,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-review-service-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 38398853,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-state-evidence-1",
+          "cpu_percent": 8.06,
+          "memory_bytes": 1851785,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:02:57.673862+00:00",
+      "sampled_cpu_percent": 159.59,
+      "sampled_memory_bytes": 725840756,
+      "started_at_utc": "2026-12-06T03:02:54.726073+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 25200000,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-artifact-store-1",
+          "cpu_percent": 45.96,
+          "memory_bytes": 75256300,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-dataset-registry-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 17395876,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-eval-controller-1",
+          "cpu_percent": 58.98,
+          "memory_bytes": 38765855,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 16400,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-eval-worker-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 84357939,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-gateway-1",
+          "cpu_percent": 93.67,
+          "memory_bytes": 30870077,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-main-1",
+          "cpu_percent": 0.0,
+          "memory_bytes": 450560,
+          "memory_limit_bytes": 7192996479,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 4100,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-mlflow-1",
+          "cpu_percent": 43.59,
+          "memory_bytes": 389126554,
+          "memory_limit_bytes": 1610612736,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 70500000,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-postgres-1",
+          "cpu_percent": 10.19,
+          "memory_bytes": 53582234,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-review-service-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 38398853,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-state-evidence-1",
+          "cpu_percent": 10.13,
+          "memory_bytes": 2338324,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:03:01.882416+00:00",
+      "sampled_cpu_percent": 262.56,
+      "sampled_memory_bytes": 730542572,
+      "started_at_utc": "2026-12-06T03:02:59.726121+00:00",
+      "status": "sampled"
+    },
+    {
+      "containers": [
+        {
+          "block_read_bytes": 25200000,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-artifact-store-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 64267223,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-dataset-registry-1",
+          "cpu_percent": 45.93,
+          "memory_bytes": 18979226,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-eval-controller-1",
+          "cpu_percent": 0.01,
+          "memory_bytes": 38472253,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 16400,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-eval-worker-1",
+          "cpu_percent": 0.02,
+          "memory_bytes": 84148224,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-gateway-1",
+          "cpu_percent": 3.4,
+          "memory_bytes": 18035507,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-main-1",
+          "cpu_percent": 75.03,
+          "memory_bytes": 1916797,
+          "memory_limit_bytes": 7192996479,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 4100,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-mlflow-1",
+          "cpu_percent": 0.22,
+          "memory_bytes": 388182835,
+          "memory_limit_bytes": 1610612736,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 0,
+          "block_write_bytes": 70500000,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-postgres-1",
+          "cpu_percent": 7.19,
+          "memory_bytes": 48045752,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 4100,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-review-service-1",
+          "cpu_percent": 34.54,
+          "memory_bytes": 39520829,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        },
+        {
+          "block_read_bytes": 12300,
+          "block_write_bytes": 0,
+          "container": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba-state-evidence-1",
+          "cpu_percent": 5.59,
+          "memory_bytes": 1360003,
+          "memory_limit_bytes": 536870912,
+          "project": "researchlab-r9-7ba6ca484d0f40329b991cf3f7c51dba"
+        }
+      ],
+      "finished_at_utc": "2026-12-06T03:03:07.257826+00:00",
+      "sampled_cpu_percent": 171.94,
+      "sampled_memory_bytes": 702928649,
+      "started_at_utc": "2026-12-06T03:03:04.726312+00:00",
+      "status": "sampled"
+    }
+  ],
+  "schema_version": "native-resource-samples-v1"
+}

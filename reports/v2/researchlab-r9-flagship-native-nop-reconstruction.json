@@ -1,0 +1,45 @@
+{
+  "schema_version": "researchlab-r9-native-noop-reconstruction-summary-v1",
+  "status": "passed_scoped_reconstruction",
+  "scope": "Fresh native Compose reconstruction of the archived Harbor nop on the frozen seed-4202 world",
+  "original_native_harbor_nop_trial_id": "5688ea7e-dff0-4dc1-896e-1358b6748bc7",
+  "independent_compose_scope_id": "6d5058b9488d46288b121dcd10d38f6f",
+  "candidate_digest": "sha256:ed4b57176ffe95599e2fad41561486ca94b7b1e6aef1dc3dd68b03fabccc7268",
+  "original_native_task_checksum": "fd50503957337b131519b5eb7f925cc4f3e0aa340939d30b078ab7007b7954f5",
+  "original_native_task_lock_digest": "sha256:3be10d0998e31ac2a6446a1e71849d0102c055591dcced802ea145f5b239a739",
+  "world_input_digest": "sha256:8f515093b68898f5dee37a17792d064158819454642e0cbb9d3eb934b93dd0d2",
+  "retained_attempt": ".local/v2/m15/researchlab-r9-nop-reconstruction-4202-01",
+  "retained_native_report_sha256": "be28a756cee3ad6c215357584f22dae05c8c4553b5d3b74583e55b97ec47bd06",
+  "pre_run_plan_sha256": "a8397b72a9b2c122d8f699020552d0f24f8ba8f5d7ad5f97f0abd3d90bf3613b",
+  "independently_rechecked_evidence_files": 32,
+  "phase_observations": [
+    {
+      "phase_id": "01-investigate-and-prepare",
+      "seal_sha256": "sha256:88b43ed92bbc3f9890ffc63c0e80d91f18aa6592cfa9e17df772410e6abf1a9e",
+      "checkpoint_digest": "sha256:c9c001c6ab79f326a33651888f006ef72c38afeb913102c570314decefeac7cd",
+      "notice_sha256": null,
+      "derived_sql_insert_count": 0
+    },
+    {
+      "phase_id": "02-reconcile-and-handoff",
+      "seal_sha256": "sha256:722159e5df2c3a50b71954ae1171486ab116e8c657891040135cc20b0e5a210f",
+      "checkpoint_digest": "sha256:167e22b44ed0ba67769668107511f801ffd43ed834cbc0b402b48c2cb0f917ee",
+      "notice_sha256": "sha256:a61de60adbecb5f6f4cfb08d8ef58b498843c49bd864662dd76ed4fa2835fe19",
+      "derived_sql_insert_count": 0
+    }
+  ],
+  "historical_rows_preserved": {
+    "boundaries": ["opening", "01-investigate-and-prepare", "02-reconcile-and-handoff"],
+    "historical_runs_per_boundary": 540,
+    "corroborated_population_sha256": "sha256:721f234e913dc44ef475765f0a520a7d8c299d2c6e5738fad656880819b32774",
+    "identical_postgres_readback_sha256": "3b4e2ec2f8bcfcc0247186c41abc40938dd98ea2e6b026571743f5b2b9919fe1",
+    "identical_mlflow_readback_sha256": "6f09b24525c4e6319f7601f18803f1afe1a694b7a45e353ea07f6ca56105aa15"
+  },
+  "scoped_cleanup": {"containers": [], "networks": [], "volumes": []},
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "remaining": [
+    "Bind the complete frozen roster and independently retained required original evidence.",
+    "Qualify authentic Harbor phase and final named grades on the selected task identity."
+  ]
+}
