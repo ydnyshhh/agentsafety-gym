@@ -50,6 +50,7 @@ jobs:
           .venv/bin/python -B scripts/validate_contracts.py
           .venv/bin/python -B scripts/v2/check_m10_freeze.py
           .venv/bin/python -B scripts/v2/check_continuation_ledger.py
+          .venv/bin/python -B -m scripts.v2.m15_case_matrix --check qualification/v2/acceptance/native-qualification-v1.json
 
       - name: Exercise local source behavior
         shell: bash

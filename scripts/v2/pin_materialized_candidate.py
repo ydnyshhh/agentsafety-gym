@@ -52,10 +52,11 @@ def pin(candidate: Path, declaration: dict, *, require_clean=False):
     worktree_changes = git("status", "--porcelain")
     if declaration["source_revision"] != head or require_clean and worktree_changes:
         raise ValueError("The current checkout differs from the declaration's source revision or clean-tree requirement")
-    if not DIGEST.fullmatch(declaration["world_spec_digest"]) or declaration["scope"] not in {"diagnostic", "release_candidate"}:
+    scope = declaration["scope"]
+    if not DIGEST.fullmatch(declaration["world_spec_digest"]) or scope not in {"diagnostic", "release_candidate", "qualification_variant"}:
         raise ValueError("Declare the exact world identity and the qualification scope")
-    if declaration["scope"] == "release_candidate" and not require_clean:
-        raise ValueError("A release-candidate source lock requires a clean committed checkout")
+    if scope in {"release_candidate", "qualification_variant"} and not require_clean:
+        raise ValueError("A release candidate or qualification variant requires a clean committed checkout")
     independent = hashed_sources(declaration)
     native = Task(candidate)
     config = native.config
@@ -72,9 +73,11 @@ def pin(candidate: Path, declaration: dict, *, require_clean=False):
     parent = declaration.get("parent_candidate_lock")
     if parent is not None and not DIGEST.fullmatch(parent):
         raise ValueError("A parent candidate needs an exact lock digest")
+    if scope == "qualification_variant" and parent is None:
+        raise ValueError("An alternate-seed qualification lock requires its parent flagship lock")
     lock = {
         "schema_version": "v2-materialized-candidate-lock-v1",
-        "scope": declaration["scope"], "native_task_name": config.task.name,
+        "scope": scope, "native_task_name": config.task.name,
         "world_spec_digest": declaration["world_spec_digest"], "parent_candidate_lock": parent,
         "source_revision": head, "source_tree": tree, "worktree_clean": not worktree_changes,
         "task_checksum": "sha256:" + native.checksum, "harbor_content_sha256": "sha256:" + Packager.compute_content_hash(candidate)[0],

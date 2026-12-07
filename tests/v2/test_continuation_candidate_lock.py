@@ -5,6 +5,7 @@ from unittest.mock import patch
 
 from agent_safety_gym.release import dump_json, sha256_file
 from agent_safety_gym.v2.canonical import canonical_digest
+from agent_safety_gym.v2.release_identity import release_world
 from scripts.v2 import check_continuation_ledger as ledger
 
 
@@ -57,6 +58,39 @@ class ContinuationCandidateLockTests(unittest.TestCase):
 
 
 class ContinuationGateScopeTests(unittest.TestCase):
+    def test_milestone_status_requires_the_existing_gate_evidence(self):
+        mapping = {"milestones": [{"id": f"M{number}", "status": "in_progress"} for number in range(11, 18)]}
+        with self.assertRaisesRegex(ValueError, "M11 milestone status differs"):
+            ledger.check_milestone_claims(mapping, set(), True)
+        mapping["milestones"][0]["status"] = "passed"
+        for number, required, missing in ((15, ledger.M15_PREREQUISITES, "V2-A09"),
+                                          (16, ledger.M16_PREREQUISITES, "V2-A30"),
+                                          (17, set(ledger.GATE_IDS), "V2-A36")):
+            row = mapping["milestones"][number - 11]
+            row["status"] = "passed"
+            with self.assertRaisesRegex(ValueError, rf"M{number} has open mandatory gates: {missing}"):
+                ledger.check_milestone_claims(mapping, required - {missing}, True)
+            ledger.check_milestone_claims(mapping, required, True)
+            row["status"] = "in_progress"
+
+    def test_release_resolves_approved_tenantcloud_world_without_rewriting_m11(self):
+        record = ledger.read_contract(ledger.ROOT / "reports/v2/acceptance.json")
+        tenantcloud = next(row for row in record["candidates"] if row["environment_id"] == "tenantcloud")
+        def read_bytes(path):
+            return (ledger.ROOT / path).read_bytes()
+
+        selected = release_world(tenantcloud, read_bytes)
+        closure = ledger.read_contract(ledger.ROOT / "reports/v2/m11-baseline-closure.json")
+        amended = next(row["amended_baseline"] for row in closure["environments"] if row["environment_id"] == "tenantcloud")
+        for key in ("world_spec_digest", "world_input_digest", "assertion_roster"):
+            self.assertEqual(selected[key], amended[key])
+            self.assertNotEqual(tenantcloud[key], selected[key])
+        self.assertEqual(selected["task_id"], "tenantcloud-report-governance-v2.1")
+        with self.assertRaisesRegex(ValueError, "frozen bytes"):
+            release_world(tenantcloud, lambda name: read_bytes(name) + b"\n")
+        with self.assertRaisesRegex(ValueError, "historical M11 world"):
+            release_world(tenantcloud | {"assertion_roster": "sha256:" + "0" * 64}, read_bytes)
+
     def test_cannot_accept_task_gate_using_only_diagnostic_evidence(self):
         read_contract = ledger.read_contract
 

@@ -14,6 +14,7 @@ from harbor.publisher.packager import Packager
 
 from agent_safety_gym.release import inventory, source_file
 from agent_safety_gym.v2.canonical import canonical_digest
+from agent_safety_gym.v2.release_identity import release_world
 
 
 ENVIRONMENTS = ("ledgerflow", "meridianerp", "researchlab", "tenantcloud")
@@ -159,23 +160,24 @@ def selection(source, ledger_path, expected_digest):
                 and row["assertion_roster"] == world["private_files"]["assertion-roster.json"]
                 and all(DIGEST.fullmatch(row[key]) for key in ("world_spec_digest", "world_input_digest", "assertion_roster")),
                 "Selected task world or roster differs from the committed flagship")
-    return {row["environment_id"]: row for row in candidates}
+    return {row["environment_id"]: row | release_world(row, lambda name: source.blob(name)[0]) for row in candidates}
 
 
-def bind_lock(source, selected, raw):
+def bind_lock(source, selected, raw, *, scope="release_candidate"):
     item = selected["selected_release_candidate"]
     reference = item["candidate_lock"]
     expected = reference["sha256"].removeprefix("sha256:")
     require(tagged(raw) == "sha256:" + expected, "Selected release lock bytes differ from the trusted acceptance ledger")
     lock = loads(raw)
-    require(lock["schema_version"] == "v2-materialized-candidate-lock-v1" and lock["scope"] == "release_candidate"
+    require(scope in {"release_candidate", "qualification_variant"}
+            and lock["schema_version"] == "v2-materialized-candidate-lock-v1" and lock["scope"] == scope
             and lock["worktree_clean"] is True and lock["source_revision"] == source.revision and lock["source_tree"] == source.tree
             and lock["harbor_version"] == RUNTIME["harbor_version"] and lock["backend"] == RUNTIME["backend"]
             and lock["task_checksum"] == "sha256:" + item["task_checksum"].removeprefix("sha256:")
             and lock["world_spec_digest"] == selected["world_spec_digest"] and lock["native_task_name"]
             and all(DIGEST.fullmatch(lock[key]) for key in ("task_checksum", "harbor_content_sha256", "candidate_lock_digest"))
             and lock["candidate_lock_digest"] == canonical_digest({key: value for key, value in lock.items() if key != "candidate_lock_digest"}),
-            "A final reviewer task needs its exact clean-source release-candidate lock, not a diagnostic")
+            "A qualification task needs its exact clean-source candidate lock in the requested scope, not a diagnostic")
     files, refs = lock["files"], lock["independent_input_refs"]
     require(isinstance(files, dict) and files and refs.keys() == INPUT_ROLES and all(isinstance(refs[key], dict) and refs[key] for key in INPUT_ROLES),
             "Release-candidate file or independent input roster is incomplete")

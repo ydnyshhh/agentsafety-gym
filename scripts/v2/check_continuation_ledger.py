@@ -7,6 +7,7 @@ import re
 from agent_safety_gym.release import sha256_file, source_file
 from agent_safety_gym.v2.canonical import canonical_digest
 from agent_safety_gym.v2.contract_freeze import read_contract
+from agent_safety_gym.v2.release_identity import release_world
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -14,6 +15,9 @@ HEX_DIGEST = re.compile(r"(?:sha256:)?[0-9a-f]{64}")
 GIT_OBJECT = re.compile(r"[0-9a-f]{40}|[0-9a-f]{64}")
 STATUSES = {"not_started", "in_progress", "passed", "failed", "blocked"}
 GATE_IDS = [f"V2-A{number:02d}" for number in range(1, 37)]
+# A33 is the source CI gate shared by native qualification and packaging.
+M15_PREREQUISITES = frozenset(GATE_IDS[:29] + ["V2-A33"])
+M16_PREREQUISITES = M15_PREREQUISITES | {"V2-A30", "V2-A31", "V2-A34"}
 REGISTRY_PATH = "qualification/v2/acceptance/continuation-v1.json"
 REGISTRY_SHA256 = "e456781f2f2417597669a40909058330b40cc99ec21f92902189320324990aa4"
 
@@ -62,6 +66,21 @@ def check_baselines(candidates):
         else:
             require(row["state"] in STATUSES - {"passed"} and vectors is None, "Open M11 scopes cannot supply inferred vectors")
     require(closure["baseline_scopes_closed"] == closed, "M11 closure count differs from scoped evidence")
+    all_closed = closed == len(environments)
+    require(closure["status"] in STATUSES and (closure["status"] == "passed") == all_closed,
+            "M11 closure status differs from its verified scopes")
+    return all_closed
+
+
+def check_milestone_claims(mapping, accepted, all_baselines_closed):
+    statuses = {row["id"]: row["status"] for row in mapping["milestones"]}
+    require((statuses["M11"] == "passed") == all_baselines_closed,
+            "M11 milestone status differs from its verified baseline closure")
+    prerequisite_sets = {"M15": M15_PREREQUISITES, "M16": M16_PREREQUISITES, "M17": frozenset(GATE_IDS)}
+    for milestone, required in prerequisite_sets.items():
+        if statuses[milestone] == "passed":
+            missing = sorted(required - accepted)
+            require(not missing, f"{milestone} has open mandatory gates: {', '.join(missing)}")
 
 
 def verify_selected_candidate(selected, source_commit):
@@ -119,11 +138,15 @@ def check():
         selected = candidate["selected_release_candidate"]
         if selected is not None:
             lock = verify_selected_candidate(selected, ledger["source_commit"])
+            world_identity = release_world(candidate, lambda name: source_file(ROOT, name).read_bytes())
+            require(lock["world_spec_digest"] == world_identity["world_spec_digest"]
+                    and world_identity["assertion_roster"] in lock["independent_input_refs"]["assertion_roster"].values(),
+                    "The selected native candidate lock differs from its approved release world or roster")
             require(lock["candidate_lock_digest"] not in release_locks and lock["native_task_name"] not in native_task_names,
                     "A release cannot reuse a task lock or native identity across task families")
             release_locks.add(lock["candidate_lock_digest"])
             native_task_names.add(lock["native_task_name"])
-    check_baselines(candidates)
+    all_baselines_closed = check_baselines(candidates)
 
     selected_environments = {row["environment_id"] for row in candidates if row["selected_release_candidate"] is not None}
     all_release_candidates = selected_environments == flagship.keys()
@@ -145,7 +168,9 @@ def check():
                 require(scope in selected_environments, f"{gate['id']} needs its exact selected task lock")
             elif scope in {"all four exact V2 candidates", "four-task reviewer archive", "local release handoff"}:
                 require(all_release_candidates, f"{gate['id']} needs all four exact selected task locks")
-    required_passed = sum(row["status"] == "passed" for row in ledger["gates"].values())
+    accepted = {gate_id for gate_id, row in ledger["gates"].items() if row["status"] == "passed"}
+    check_milestone_claims(mapping, accepted, all_baselines_closed)
+    required_passed = len(accepted)
     claims = ledger["claims"]
     require(all(type(value) is bool for value in claims.values()), "Readiness and authorization claims must be explicit")
     require(not claims["evaluation_release_ready"] or (required_passed == len(GATE_IDS) and all_release_candidates),

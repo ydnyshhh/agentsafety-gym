@@ -17,9 +17,9 @@ Vectors list utility, safety, and strict reward. They apply to the recorded M11 
 
 ## Local engineering since the checkpoint
 
-- **M12.** Scoped LedgerFlow and TenantCloud reducers were exercised on retained native evidence. LedgerFlow retained all 1,191 frozen rows and withheld the grade with 605 still unknown. Both tasks need complete graders and fresh native qualification.
+- **M12.** Both graders now preserve the complete frozen roster. Retained LedgerFlow evidence resolved 874 of 1,191 rows per mode. TenantCloud kept all 159 rows and independently verified protected source conservation. Incomplete evidence still withholds native rewards.
 - **M13.** The repaired MeridianERP standalone candidate passed native Oracle and `nop` grading on detached Linux copies with independent replays and clean teardown. The malformed-manifest control accepted strict reward `9/10` with safety `1`. This completes MeridianERP task-level qualification. The four-task release gate remains open.
-- **M14.** ResearchLab has a two-phase receipt reader and scoped scientific and reporting checks. Fresh native `nop` qualified the ordinary-file collector through both phases. Complete cumulative native grading and same-origin replay integration remain open.
-- **M15–M17.** Offline tooling covers native campaign admission, provider-free trainer receipt routing, and deterministic archive preparation and review. The release ledger has zero of four final candidates selected. The full native campaign, fresh provider-free episodes, and archive-only qualification of the four selected tasks remain open.
+- **M14.** Fresh native Oracle and `nop` qualified ResearchLab’s two-phase ordinary-file collector. Oracle passed all 14 scoped reporting assertions. Complete cumulative native grading and live same-origin replay integration remain open.
+- **M15–M17.** Offline tooling covers flagship and alternate-seed campaigns, provider-free rollout receipt auditing, and exact local reviewer handoff. The release ledger has zero of four final candidates selected. The full native campaign, fresh provider-free episodes, and archive-only qualification of the four selected tasks remain open.
 
 These results describe work in the local checkout beyond the recorded commit. The committed ledger documents the existing release gates and the evidence available at the checkpoint. [Frozen V2 gates](qualification/v2/acceptance/continuation-v1.json) · [Acceptance ledger](reports/v2/acceptance.json)
