@@ -2,21 +2,28 @@
 
 import argparse
 from datetime import datetime, timezone
+from importlib.metadata import distribution
+from inspect import getfile
 from pathlib import Path, PurePosixPath
+from platform import machine, system
 from shutil import copytree
 from tempfile import TemporaryDirectory
+
+from harbor.models.task.task import Task
+from harbor.publisher.packager import Packager
 
 from scripts.v2.m15_baseline_campaign import (
     PLAN, SLOTS, evidence, qualify_case, read_bound, utc,
 )
 from scripts.v2.reviewer_inputs import (
-    ARCHIVE, ENVIRONMENTS, MANIFEST, RUNTIME, SUM, GitSource, file_digest, json_bytes, loads,
+    ARCHIVE, ENVIRONMENTS, MANIFEST, PHASES, RUNTIME, SUM, GitSource, file_digest, json_bytes, loads,
     materialized_index, require, tagged,
 )
 from scripts.v2.verify_m17_independent import unpack, verify
 
 
 PLAN_SCHEMA = "v2-m17-archive-native-plan-v1"
+PREFLIGHT_SCHEMA = "v2-m17-archive-native-preflight-v1"
 LAUNCH_SCHEMA = "v2-m17-archive-native-launch-v1"
 OBSERVATIONS = "v2-m17-archive-native-observations-v1"
 M15_AUDIT = "v2-m15-baseline-campaign-audit-v1"
@@ -93,6 +100,48 @@ def prepare(source, ledger, ledger_digest, package, repeat, m15, m15_digest, cam
             "candidates": candidates, "cases": cases}
 
 
+def preflight(plan, plan_digest, case_id):
+    """Measure the current extraction and parser before the independent reviewer launch."""
+    require(plan["schema_version"] == PLAN_SCHEMA and plan["runtime"] == RUNTIME
+            and set(plan["candidates"]) == set(ENVIRONMENTS) and set(plan["cases"]) == CASE_IDS and case_id in CASE_IDS,
+            "Use the exact four-task archive-native review plan")
+    case = plan["cases"][case_id]
+    environment, agent = case_id.split("/")
+    require(case["environment"] == environment and case["native_agent"] == agent,
+            "The launch preflight case does not match the planned task and agent")
+    case_paths = {row["task_path"] for row in plan["cases"].values()}
+    require(len(case_paths) == len(CASE_IDS), "Archive-only cases must start in distinct extracted task directories")
+    require(system() == "Linux" and machine() == "x86_64", "Use the Linux/amd64 reviewer host for archive-native preflight")
+    task = Path(case["task_path"])
+    require(task.is_absolute() and str(task) == case["task_path"] and task.resolve() == task,
+            "Use the exact absolute extraction path without symbolic aliases")
+
+    harbor = distribution("harbor")
+    require(harbor.version == RUNTIME["harbor_version"], "The active reviewer interpreter needs the pinned Harbor version")
+    for anchor, name in ((Task, "harbor/models/task/task.py"), (Packager, "harbor/publisher/packager.py")):
+        imported = Path(getfile(anchor)).resolve(strict=True)
+        require(imported == Path(harbor.locate_file(name)).resolve(strict=True),
+                "The active Harbor parser differs from the installed distribution")
+    inventory_sha256 = tagged(json_bytes(materialized_index(task)))
+    require(inventory_sha256 == case["inventory_sha256"], "The extraction file bytes or POSIX modes changed since preparation")
+
+    candidate = plan["candidates"][environment]
+    native = Task(task)
+    phase_names = tuple(step.name for step in native.config.steps or ())
+    task_checksum = "sha256:" + native.checksum
+    harbor_content_sha256 = "sha256:" + Packager.compute_content_hash(task)[0]
+    require(native.config.task.name == candidate["native_task_name"] and task_checksum == candidate["task_checksum"]
+            and harbor_content_sha256 == candidate["harbor_content_sha256"]
+            and phase_names == (PHASES if environment == "researchlab" else ()),
+            "The installed Harbor parser did not reproduce the planned task and phase identities")
+    return {"schema_version": PREFLIGHT_SCHEMA, "observed_at": datetime.now(timezone.utc).isoformat(),
+            "plan_sha256": plan_digest, "archive_sha256": plan["archive_sha256"], "case_id": case_id,
+            "checked_task_path": task.as_posix(), "inventory_sha256": inventory_sha256, "task_checksum": task_checksum,
+            "harbor_content_sha256": harbor_content_sha256, "harbor_version": harbor.version,
+            "python_host_platform": "linux/amd64", "native_task_name": native.config.task.name, "phase_names": list(phase_names),
+            "native_trials_executed": 0}
+
+
 def _admit_case(root, plan, plan_digest, case_id, observed):
     case = plan["cases"][case_id]
     env, agent = case_id.split("/")
@@ -146,12 +195,16 @@ def main():
         stage.add_argument(f"--{name}", required=True, type=Path)
     for name in ("source-commit", "ledger-sha256", "m15-plan-sha256", "m15-audit-sha256"):
         stage.add_argument(f"--{name}", required=True)
+    inspect = commands.add_parser("preflight")
+    inspect.add_argument("--plan", required=True, type=Path)
+    inspect.add_argument("--plan-sha256", required=True)
+    inspect.add_argument("--case", required=True, choices=sorted(CASE_IDS))
     verify_runs = commands.add_parser("audit")
     for name in ("evidence-root", "plan", "observations"):
         verify_runs.add_argument(f"--{name}", required=True, type=Path)
     for name in ("plan-sha256", "observations-sha256"):
         verify_runs.add_argument(f"--{name}", required=True)
-    for command in (stage, verify_runs):
+    for command in (stage, inspect, verify_runs):
         command.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     require(not args.output.exists() and not args.output.is_symlink(), "Use a new report destination")
@@ -161,6 +214,12 @@ def main():
         campaign = read_bound(args.m15_audit, args.m15_audit_sha256)
         result = prepare(source, args.ledger, args.ledger_sha256, args.package, args.repeat_package, m15,
                          args.m15_plan_sha256, campaign, args.m15_audit_sha256, args.extractions)
+    elif args.action == "preflight":
+        plan = read_bound(args.plan, args.plan_sha256)
+        output = args.output.resolve()
+        require(all(not output.is_relative_to(Path(case["task_path"]).resolve()) for case in plan["cases"].values()),
+                "Keep the preflight report outside the archive extractions")
+        result = preflight(plan, args.plan_sha256, args.case)
     else:
         plan = read_bound(args.plan, args.plan_sha256)
         observations = read_bound(args.observations, args.observations_sha256)

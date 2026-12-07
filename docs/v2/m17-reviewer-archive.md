@@ -43,6 +43,16 @@ After approving the release documents and lock files, prepare an explicit `v2-m1
 
 Use `python -B -m scripts.v2.m17_archive_native prepare --help` after two independent builds and the audited M15 baseline campaign. Supply the separately held digests of the acceptance ledger, M15 plan, and M15 native audit. The preparation independently verifies both packages and their byte equality, then copies each archive member task into a fresh separate Oracle or nop directory outside the checkout. It checks every extracted task's bytes and modes and emits the exact native case plan. Keep its digest in independent reviewer custody before execution. [Preparation and evidence auditor](../../scripts/v2/m17_archive_native.py)
 
+Immediately before launch, the reviewer can inspect the planned task from the pinned Linux Harbor interpreter. Repeat with the case ID and a new report path for each extraction.
+
+```bash
+python -B -m scripts.v2.m17_archive_native preflight \
+  --plan "$ARCHIVE_NATIVE_PLAN" --plan-sha256 "$ARCHIVE_NATIVE_PLAN_SHA256" \
+  --case researchlab/oracle --output "$DETACHED_PREFLIGHT_REPORT"
+```
+
+The preflight rechecks every extracted file and POSIX mode against the plan, validates the installed Harbor parser, and reproduces the native task checksum, Harbor content hash and phase identities. Store its report outside the task copies. It supplies a point-in-time host and input observation. The independent launch observer still records checkout availability at execution and the runner still supplies the native Docker trial evidence.
+
 Launch each task through its documented standalone reviewer command from the plan's exact extraction path. The independently controlled launch observer inspects the effective input and import roots and records whether the source checkout is available. It verifies the exact extraction inventory at launch. The launch record uses `v2-m17-archive-native-launch-v1` with `plan_sha256`, `archive_sha256`, `case_id`, `runtime`, `checkout_inputs_available`, `inventory_sha256`, `working_directory`, and `observed_at`. The archive-native tool consumes this reviewer-owned evidence. Actual launch observation and Docker execution are supplied by the reviewer and task runner.
 
 Run `python -B -m scripts.v2.m17_archive_native audit --help` with the pinned plan and independently issued observation index. Use `v2-m17-archive-native-observations-v1` with `plan_sha256` and `cases` keyed by the eight environment and agent pairs. Each includes a hash-bound `launch` reference and a `native` object shaped like an M15 case receipt. The audit checks that the raw original trial and its native lock name the exact fresh extraction, then reuses independent acceptance for the exact grade, separate verifier, replay receipt, and scoped teardown checks. It rejects any reuse of original or replay trials or Docker project scopes across the reviewer runs and the audited M15 campaign. [Native receipt fields](m15-baseline-campaign.md)
