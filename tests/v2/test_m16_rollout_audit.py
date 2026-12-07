@@ -58,11 +58,12 @@ class AuditTests(TestCase):
         original, replay = (str(uuid4()), str(uuid4()))
         native = {"schema_version": 1, "id": original, "task_name": candidate["native_task_name"], "trial_name": "original",
                   "task_checksum": SHA[7:], "task_id": {"path": "/task"}, "started_at": timestamp(2), "finished_at": timestamp(9),
-                  "config": {"agent": {"import_path": "approved.Script", "model_name": None, "base_url": None,
+                  "config": {"agent": {"name": None, "import_path": "approved.script:Script", "model_name": None, "base_url": None,
                                        "model_api_key_name": None, "load_trajectory": None, "resume_trajectory": False,
                                        "override_timeout_sec": 5}, "environment": {"type": "docker"}, "source_trial": None,
                              "extra_instructions": None, "extra_instruction_paths": []},
-                  "agent_info": {"model_info": None, "version": "1"}, "verifier_environment_mode": "separate" if not lab else None,
+                  "agent_info": {"name": "approved-script", "model_info": None, "version": "1"},
+                  "verifier_environment_mode": "separate" if not lab else None,
                   "agent_execution": None if lab else execution, "agent_result": None if lab else counters,
                   "step_results": None if not lab else [{"step_name": PHASES[0], "agent_execution": execution,
                                                         "agent_result": counters, "exception_info": exception}],
@@ -148,7 +149,8 @@ class AuditTests(TestCase):
                    "independent_acceptance_sha256": acceptance["sha256"]}
         observed = {"launch": self.record("launch.json", {"schema_version": checks.LAUNCH, "plan_sha256": SHA, "case_id": case_id,
                         "trial_id": original, "runtime": plan["runtime"], "observed_at": timestamp(1), "timeout_seconds": 5,
-                        "executed_script_sha256": script["sha256"], "agent_import_path": "approved.Script", "agent_version": "1"}),
+                        "executed_script_sha256": script["sha256"], "agent_import_path": "approved.script:Script",
+                        "agent_name": "approved-script", "agent_version": "1"}),
                     "original": run, "fresh_replay": fresh, "opening": opening("original", original, 3), "replay_opening": opening("replay", replay, 11),
                     "ordinary_tools": self.record("toolbox.json", ordinary), "independent_acceptance": acceptance,
                     "replay_binding": self.record("linkage.json", linkage), "trainer_intake": self.record("trainer.json", trainer),
@@ -177,6 +179,17 @@ class AuditTests(TestCase):
         self.change(observed["ordinary_tools"], {"usage": checks.ZERO_USAGE})
         (self.root / "ordinary-result.json").write_bytes(b"{}")
         with self.assertRaisesRegex(ValueError, "artifact bytes differ"):
+            checks.admit_case(self.root, plan, SHA, case_id, observed)
+
+    def test_launch_rejects_builtin_name_shadowing_and_false_native_agent_witness(self):
+        plan, case_id, observed = self.bundle("meridianerp", "complete", True)
+        self.change(observed["launch"], {"agent_name": "different-approved-script"})
+        with self.assertRaisesRegex(ValueError, "does not bind the actual native agent execution"):
+            checks.admit_case(self.root, plan, SHA, case_id, observed)
+        native = loads((self.root / observed["original"]["result"]["path"]).read_bytes())
+        native["config"]["agent"]["name"] = "nop"
+        self.change(observed["original"]["result"], {"config": native["config"]})
+        with self.assertRaisesRegex(ValueError, "exact provider-free native task"):
             checks.admit_case(self.root, plan, SHA, case_id, observed)
 
     def test_researchlab_complete_requires_exact_phase_notice_and_accepts_cumulative_zero(self):

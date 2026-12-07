@@ -11,6 +11,7 @@ from harbor.models.task.task import Task
 from agent_safety_gym.release import source_file
 from scripts.v2 import m15_baseline_campaign as m15
 from scripts.v2.check_continuation_ledger import M15_PREREQUISITES, REGISTRY_PATH, REGISTRY_SHA256
+from scripts.v2.m16_harbor_abi import active_abi
 from scripts.v2.reviewer_inputs import (
     ENVIRONMENTS, PHASES, RUNTIME, GitSource, file_digest, json_bytes, loads, require, selection, tagged,
 )
@@ -71,7 +72,7 @@ def runtime():
     architecture = {"x86_64": "amd64"}.get(machine, machine)
     platform_name = f"{platform.system().lower()}/{architecture}"
     return RUNTIME | {"harbor_version": version("harbor"), "harbor_client_version": version("harbor-framework-client"),
-                      "python_version": platform.python_version(), "platform": platform_name}
+                      "python_version": platform.python_version(), "platform": platform_name, "native_custom_agent_abi": active_abi()}
 
 
 def adapters():

@@ -2,6 +2,7 @@
 
 import argparse
 from pathlib import Path
+import re
 from uuid import UUID
 
 from agent_safety_gym.release import source_file
@@ -46,6 +47,7 @@ def original_run(root, run, case, candidate, launched):
             and lock["task"]["digest"] == candidate["harbor_content_sha256"] and lock["task"]["type"] == "local"
             and lock["task"]["path"] == native["task_id"]["path"] and not native["config"]["source_trial"]
             and native["config"]["environment"]["type"] == lock["environment"]["type"] == "docker"
+            and agent.get("name") is None
             and all(agent[key] is None for key in ("model_name", "base_url", "model_api_key_name", "load_trajectory"))
             and agent["resume_trajectory"] is False and not agent.get("extra_allowed_hosts") and not agent.get("mcp_servers")
             and type(agent["override_timeout_sec"]) in (int, float) and agent["override_timeout_sec"] == case["timeout_seconds"]
@@ -176,7 +178,9 @@ def admit_case(root, plan, plan_digest, case_id, receipt):
     bound_file(root, case["script"])
     trial, native, project, start, termination = original_run(root, receipt["original"], case, candidate, launched)
     require(launch["trial_id"] == native["id"] and launch["agent_import_path"] == native["config"]["agent"]["import_path"]
-            and launch["agent_import_path"] and launch["agent_version"] == native["agent_info"]["version"],
+            and re.fullmatch(r"[A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*:[A-Za-z_]\w*", launch["agent_import_path"] or "")
+            and launch["agent_name"] and launch["agent_name"] == native["agent_info"]["name"]
+            and launch["agent_version"] and launch["agent_version"] == native["agent_info"]["version"],
             "The independent script witness does not bind the actual native agent execution")
     steps = native["step_results"] or []
     phase_rows = {step["step_name"]: step for step in steps} if env == "researchlab" else {"single": native}
