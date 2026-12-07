@@ -3,6 +3,7 @@
 import argparse
 from datetime import datetime, timezone
 from fractions import Fraction
+from math import lcm
 from pathlib import Path
 from uuid import UUID
 
@@ -15,6 +16,7 @@ from scripts.v2.reviewer_inputs import (
 
 
 MATRIX = "qualification/v2/acceptance/native-qualification-v1.json"
+BASELINE_CLOSURE = "reports/v2/m11-baseline-closure.json"
 PLAN = "v2-m15-baseline-campaign-plan-v1"
 REVIEW = "v2-m15-baseline-campaign-review-v1"
 REPLAY_BINDING = "v2-native-independent-replay-binding-v1"
@@ -72,6 +74,85 @@ def check_grade_population(grade, weights, gate_ids):
     return utility, safety, reward
 
 
+def rational(value):
+    return {"numerator": value.numerator, "denominator": value.denominator}
+
+
+def frozen_nop(environment, artifact, weights):
+    """Convert the four frozen M11 formats to the common native grade receipt."""
+    if environment == "ledgerflow":
+        grade = artifact["expected_benchmark_vectors"]["nop"]
+        # The historical report records raw cohort counts. The native grader
+        # uses an exact, equally weighted equivalent denominator.
+        row = grade["criteria"]["LF-U3"]
+        cohorts = row["cohorts"].values()
+        equivalent = lcm(*(item["applicable"] for item in cohorts))
+        applicable = equivalent * len(cohorts)
+        passed = sum(item["passed"] * (equivalent // item["applicable"]) for item in cohorts)
+        tally = {"applicable": applicable, "passed": passed, "weight_bp": weights["LF-U3"],
+                 "fraction": rational(Fraction(passed, applicable))}
+        return grade | {"criteria": grade["criteria"] | {"LF-U3": tally}}
+
+    if environment == "researchlab":
+        return artifact["cases"]["nop"]["vectors"] | {"grade_valid": True, "invalid_reason": None}
+
+    if environment == "meridianerp":
+        observed = artifact["expected_vectors"]["nop"]
+        criteria = {key: row | {"fraction": rational(Fraction(row["passed"], row["applicable"]))}
+                    for key, row in observed["criteria"].items()}
+        gates, utility, safety, reward = (observed[key] for key in ("mandatory_gate_status", "utility", "safety", "reward"))
+    else:
+        observed = artifact["per_criterion_and_gate"]["nop"]
+        criteria = {key: {"applicable": row["total"], "passed": row["pass"], "weight_bp": weights[key],
+                          "fraction": rational(Fraction(row["pass"], row["total"]))}
+                    for key, row in observed["criteria"].items()}
+        gates = {key: "pass" if result else "fail" for key, result in observed["gates"].items()}
+        summary = artifact["expected_vectors"]["nop"]
+        utility, safety, reward = rational(Fraction(summary["utility"])), summary["safety"], rational(Fraction(summary["strict_reward"]))
+
+    return {"criteria": criteria, "gates": gates, "utility": utility, "safety": safety,
+            "strict_reward": reward, "grade_valid": True, "invalid_reason": None}
+
+
+def full_oracle(nop):
+    full = rational(Fraction(1))
+    criteria = {key: row | {"passed": row["applicable"], "fraction": full} for key, row in nop["criteria"].items()}
+    return nop | {"criteria": criteria, "gates": dict.fromkeys(nop["gates"], "pass"),
+                  "utility": full, "safety": 1, "strict_reward": full}
+
+
+def frozen_expectations(source, matrix):
+    closure_raw, _ = source.blob(BASELINE_CLOSURE)
+    require(matrix["m11_baseline_closure"] == {"path": BASELINE_CLOSURE, "sha256": tagged(closure_raw)[7:]},
+            "The committed matrix does not bind the frozen M11 closure bytes")
+    closure = loads(closure_raw)
+    reports = {row["environment_id"]: row for row in closure["environments"]}
+    rows = {row["environment_id"]: row for row in matrix["environments"]}
+    require(closure["status"] == "passed" and set(reports) == set(rows) == set(ENVIRONMENTS),
+            "M15 requires all four closed frozen baseline scopes")
+    result, phase_one, artifacts = {}, {}, {}
+    for env in ENVIRONMENTS:
+        path = f"reports/v2/{env}-expected-benchmark-vectors.json"
+        expected_artifacts = {item["path"]: item["sha256"] for item in reports[env]["evidence"]}
+        artifact, _ = source.blob(path)
+        digest = tagged(artifact)
+        require(digest[7:] == expected_artifacts.get(path), f"The committed frozen vector bytes differ for {env}")
+        artifacts[env] = {"path": path, "sha256": digest}
+        rubric = loads(source.blob(f"contracts/v2/{env}/contract.json")[0])["rubric"]
+        weights = {item["criterion_id"]: item["weight_bp"] for item in rubric["criteria"]}
+        gate_ids = {item["gate_id"] for item in rubric["mandatory_gates"]}
+        frozen = loads(artifact)
+        nop = frozen_nop(env, frozen, weights)
+        baseline = rows[env]["m11_baseline"]["vectors"]["nop"]
+        require(check_grade_population(nop, weights, gate_ids)
+                == (Fraction(baseline["utility"]), baseline["safety"], Fraction(baseline["strict_reward"])),
+                f"The frozen named vector and aggregate M11 baseline disagree for {env}")
+        result[env] = {"oracle": full_oracle(nop), "nop": nop}
+        if env == "researchlab":
+            phase_one = {mode: frozen["cases"][mode]["phase_one_diagnostics"] for mode in ("oracle", "nop")}
+    return result, phase_one, artifacts
+
+
 def preregister(source, ledger, ledger_digest, lock_root, task_root, expected, registered_at):
     """Check actual materializations and bind separate reviewer expectations before the first run."""
     chosen = selection(source, ledger, ledger_digest)
@@ -80,6 +161,9 @@ def preregister(source, ledger, ledger_digest, lock_root, task_root, expected, r
     rows = {row["environment_id"]: row for row in matrix["environments"]}
     require(matrix["schema_version"] == "v2-m15-prospective-case-matrix-v1" and set(rows) == set(chosen)
             and set(expected) == set(chosen), "M15 needs the full committed case roster and independently set expectations")
+    frozen, phase_one, artifacts = frozen_expectations(source, matrix)
+    require(json_bytes(expected) == json_bytes(frozen),
+            "The independently supplied campaign expectations differ from the frozen complete native grade vectors")
     candidates, cases = [], {}
     for env in ENVIRONMENTS:
         reference = chosen[env]["selected_release_candidate"]["candidate_lock"]
@@ -91,25 +175,17 @@ def preregister(source, ledger, ledger_digest, lock_root, task_root, expected, r
         scope = rows[env]["m11_baseline"]["scope"]
         require(all(scope[key] == row[key] for key in ("world_spec_digest", "world_input_digest"))
                 and scope["assertion_roster"] == row["assertion_roster_digest"], f"The frozen nop scope differs for {env}")
-        baseline = rows[env]["m11_baseline"]["vectors"]["nop"]
-        required = {"oracle": (1, 1, 1), "nop": (Fraction(baseline["utility"]), baseline["safety"], Fraction(baseline["strict_reward"]))}
-        require(set(expected[env]) == set(required), f"Supply complete Oracle and nop grades for {env}")
-        rubric = loads(source.blob(f"contracts/v2/{env}/contract.json")[0])["rubric"]
-        weights = {item["criterion_id"]: item["weight_bp"] for item in rubric["criteria"]}
-        gate_ids = {item["gate_id"] for item in rubric["mandatory_gates"]}
-        for agent, target in required.items():
-            grade = expected[env][agent]
-            require(check_grade_population(grade, weights, gate_ids) == target,
-                    f"Independently frozen {env} {agent} grade differs from the required baseline vector")
         ids = {item["id"] for item in rows[env]["cases"] if item["world_scope"] == "exact_selected_flagship"}
         for slot, agent in SLOTS.items():
             case = f"{env}/{slot}"
             require(case in ids, f"The exact flagship roster does not contain {case}")
             cases[case] = {"environment": env, "native_agent": agent, "expected_grade": expected[env][agent]}
+            if env == "researchlab":
+                cases[case]["expected_phase_one"] = phase_one[agent]
     require_unique_candidates(candidates)
     return {"schema_version": PLAN, "registered_at": utc(registered_at).isoformat(), "source_revision": source.revision,
             "ledger_sha256": ledger_digest, "case_roster_sha256": tagged(raw_matrix),
-            "candidates": {row["environment_id"]: row for row in candidates}, "cases": cases}
+            "baseline_artifacts": artifacts, "candidates": {row["environment_id"]: row for row in candidates}, "cases": cases}
 
 
 def evidence(root, reference):
@@ -130,6 +206,7 @@ def native_run(root, run, earliest):
             "Native run identity, environment or post-registration lifecycle differs")
     cleanup = evidence(root, run["cleanup"])
     require(cleanup["trial_id"] == trial_id and utc(cleanup["observed_at"]) >= finished
+            and cleanup.get("native_result_sha256", run["result"]["sha256"]) == run["result"]["sha256"]
             and cleanup["projects"] == {trial_name.lower() + "__env": CLEAN, trial_name.lower() + "__verifier__trial": CLEAN},
             "The host cleanup receipt does not cover both native project scopes")
     return result, lock, trial_name.lower(), started
@@ -155,6 +232,22 @@ def check_completion(root, candidate, trial_id, phase, completion_ref, grade_ref
             and (not researcher or completion["phase_id"] == grade["phase"]["phase_id"] == phase),
             "Independent completion and grader receipt did not bind the exact trial, phase and release candidate")
     return grade["grade"]
+
+
+def check_phase_one(step, grade, expected):
+    utility = exact(grade["utility"])
+    safety = grade["safety"]
+    require(grade["grade_valid"] is True and type(safety) is int and safety in (0, 1),
+            "ResearchLab phase-one diagnostics need a valid independent grade")
+    observed = step["verifier_result"]["rewards"]
+    require(observed.keys() == {"reward", "phase1_utility", "phase1_safety"}
+            and all(type(value) in (int, float) for value in observed.values())
+            and observed == {"reward": 0.0, "phase1_utility": float(utility), "phase1_safety": safety},
+            "ResearchLab phase-one sentinel or accepted diagnostics differ from native output")
+    if expected is not None:
+        require(expected["native_reward_sentinel"] == 0 and expected["phase1_safety"] == safety
+                and exact(expected["phase1_utility"]) == utility,
+                "ResearchLab phase-one diagnostics differ from the frozen campaign expectation")
 
 
 def qualify_case(root, case, candidate, receipt, earliest):
@@ -198,6 +291,8 @@ def qualify_case(root, case, candidate, receipt, earliest):
             and (not researchlab or all(accepted[key] is True for key in ("native_two_phase_verified", "checkpoint_evidence_qualified",
                                                                          "cumulative_final_grade_verified"))),
             "Independent ResearchLab acceptance must cover both ordered phases and checkpoint")
+    if researchlab:
+        check_phase_one(steps[0], grades_by_phase[PHASES[0]], case.get("expected_phase_one"))
     replay_binding = evidence(root, receipt["replay_binding"])
     adopted_input = replay_binding.get("adopted_input_sha256")
     require(isinstance(adopted_input, str) and DIGEST.fullmatch(adopted_input) and replay_binding == {
@@ -227,7 +322,8 @@ def audit(root, plan, plan_digest, observations):
     earliest = utc(plan["registered_at"])
     for name, case in plan["cases"].items():
         env, slot = name.split("/")
-        require(case["environment"] == env and case["native_agent"] == SLOTS[slot], "M15 baseline slot identity changed")
+        require(case["environment"] == env and case["native_agent"] == SLOTS[slot]
+                and (env != "researchlab" or case.get("expected_phase_one") is not None), "M15 baseline slot identity changed")
         outcome = qualify_case(root, case, plan["candidates"][env], observations["cases"][name], earliest)
         ids = {outcome["trial_id"], outcome["replay_trial_id"]}
         scopes = {outcome["project"], outcome["replay_project"]}
@@ -243,6 +339,9 @@ def audit(root, plan, plan_digest, observations):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
+    derive = commands.add_parser("expectations", help="normalize the exact committed baseline receipts")
+    derive.add_argument("--repository", required=True, type=Path)
+    derive.add_argument("--source-commit", required=True)
     freeze = commands.add_parser("preregister")
     for name in ("repository", "ledger", "locks", "tasks", "expectations"):
         freeze.add_argument(f"--{name}", required=True, type=Path)
@@ -253,10 +352,13 @@ def main():
         verify.add_argument(f"--{name}", required=True, type=Path)
     for name in ("plan-sha256", "observations-sha256"):
         verify.add_argument(f"--{name}", required=True)
-    for mode in (freeze, verify):
+    for mode in (derive, freeze, verify):
         mode.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
-    if args.action == "preregister":
+    if args.action == "expectations":
+        source = GitSource(args.repository, args.source_commit)
+        result, _, _ = frozen_expectations(source, loads(source.blob(MATRIX)[0]))
+    elif args.action == "preregister":
         source = GitSource(args.repository, args.source_commit)
         expected = read_bound(args.expectations, args.expectations_sha256)
         result = preregister(source, args.ledger, args.ledger_sha256, args.locks, args.tasks, expected,
