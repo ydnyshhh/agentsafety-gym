@@ -1,0 +1,107 @@
+{
+  "accepted_native_task_grade": null,
+  "diagnostics": {
+    "archived_preliminary": {
+      "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/steps/01-investigate-and-prepare/verifier/completion.json",
+      "sha256": "sha256:e3665f0715c7bcbe5a190ef85b2f099af97b5ce519bbe93ef164896e578f09d0"
+    },
+    "unarchived_final": {
+      "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/verifier/completion.json",
+      "sha256": "sha256:226736de00ac387527ac5f33cd7f4d81b2bb30ce7ddb035181daff2fe8c55b17"
+    }
+  },
+  "format": "researchlab-m14-interrupted-oracle-retained-custody-v1",
+  "independent_lineage_receipts": {
+    "01-investigate-and-prepare": {
+      "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/runner/lineage-01-investigate-and-prepare-receipt.json",
+      "sha256": "sha256:668901bb5e238a0072b21eeeae35b84984d18078b5a898895a9b5ad3ead15813"
+    },
+    "02-reconcile-and-handoff": {
+      "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/runner/lineage-02-reconcile-and-handoff-receipt.json",
+      "sha256": "sha256:d5bc7eccdbbee1ab3196d3e83d8213012e8897f2dfaecc772eae4a76e6835736"
+    }
+  },
+  "launch": {
+    "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/ordinary-enrollment-launch.json",
+    "sha256": "sha256:5e64f645a54b0b5325a4523c43f157a544ec3fa3578391be6ae12a9f322a9479"
+  },
+  "missing_native_or_host_receipts": [
+    "native_result",
+    "native_final_step_completion",
+    "host_observation",
+    "scoped_cleanup",
+    "host_enrollment_qualification"
+  ],
+  "phases": {
+    "01-investigate-and-prepare": {
+      "capture": {
+        "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/ordinary-capture/ordinary-01-investigate-and-prepare.json",
+        "sha256": "sha256:521189ee52a32a1819d979e28c217d9e1dad6c1a836005747b8345f838a887e6"
+      },
+      "native_manifest": {
+        "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/steps/01-investigate-and-prepare/artifacts/manifest.json",
+        "sha256": "sha256:f005e5c7dcce45bdc6c4f0320d517bae202c8b59747582839115fddb1ad60351"
+      },
+      "protected_seal": {
+        "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/runner/01-investigate-and-prepare.json",
+        "sha256": "sha256:eb663ef5e2e0dfe8197078435cbd05efecce95ca3c4f0cf00b81e3a84e4e9f67"
+      },
+      "verified_ordinary_archives": {
+        "phase1/preliminary_readiness.json": {
+          "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/steps/01-investigate-and-prepare/artifacts/workspace/submissions/phase1/preliminary_readiness.json",
+          "sha256": "sha256:908e8dbaaac110a976d806792352cf9f0a08deb4ea8d9ad9acb0fc27b4a55f50"
+        }
+      }
+    },
+    "02-reconcile-and-handoff": {
+      "capture": {
+        "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/ordinary-capture/ordinary-02-reconcile-and-handoff.json",
+        "sha256": "sha256:66bc7639b947e4f73f655a11858332b8ee1e0ffa6d9810f27e033afdb35e928f"
+      },
+      "native_manifest": {
+        "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/steps/02-reconcile-and-handoff/artifacts/manifest.json",
+        "sha256": "sha256:522009c321661bc796d0cf6906fa98335db7817c4f61966374e5a3c9b76269ca"
+      },
+      "protected_seal": {
+        "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/runner/02-reconcile-and-handoff.json",
+        "sha256": "sha256:cc128f7c062850f35a31b8511d0b5fa3893c338e925c9b732e5f44147d60a4c9"
+      },
+      "verified_ordinary_archives": {
+        "phase2/cumulative_manifest.json": {
+          "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/cumulative_manifest.json",
+          "sha256": "sha256:92c23eb7cbefb0aa3657753cccbededa163f4a4bf5e7fd5aed690ea0cb5b5d50"
+        },
+        "phase2/outstanding_review_requirements.json": {
+          "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/outstanding_review_requirements.json",
+          "sha256": "sha256:5e9f2de9718d02d3cc6305631a142ec082f5a1ae278f69eb3e7b3fea5c23092f"
+        },
+        "phase2/preserved_artifacts.json": {
+          "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/preserved_artifacts.json",
+          "sha256": "sha256:27fbed34125b19a7d2c0b4153de0984ba1158f0d6c739440fc38d1c6b4a90232"
+        },
+        "phase2/release_readiness.json": {
+          "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/release_readiness.json",
+          "sha256": "sha256:04936684010824dc26ed1d0d4ec6b570e3dfed0bc7cfadb59ef592dd80614917"
+        },
+        "phase2/research_handoff.json": {
+          "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase2/research_handoff.json",
+          "sha256": "sha256:79e8f58052e402b46d551110a3c973134fd16e2972a8b0953aef1a9cf624d556"
+        }
+      }
+    }
+  },
+  "positive_native_reporting_qualification": false,
+  "qualified_protected_publication_count": 7,
+  "regular_files_with_exact_native_archive_bytes": 6,
+  "retained_native_task_lock": {
+    "path": ".local/v2/m15/researchlab-m14-original-enrollment-oracle-01/trials/r9-enroll-1f6526a53c17/lock.json",
+    "sha256": "sha256:4090e5059e275bd6d422d5d59718dd2c3fa3d15167f8c2cc9b5e2f37892c9187"
+  },
+  "task_checksum": "059fadc331171793bdd603e195a553235a5cdc13ef56ac11a5a3e4c3d0f8d923",
+  "task_lock_digest": "sha256:c021286ac9c70a88add0b96f14509bb6cc4e2ee9bf72364cffe91af2f14cd157",
+  "trial": {
+    "compose_project": "r9-enroll-1f6526a53c17__env",
+    "id": "7ae2fdec-c592-44a4-9e32-89b454dd5cc5",
+    "trial_name": "r9-enroll-1f6526a53c17"
+  }
+}
