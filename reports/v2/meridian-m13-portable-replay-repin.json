@@ -1,0 +1,31 @@
+{
+  "schema_version": "meridian-m13-portable-replay-repin-v1",
+  "qualified_parent": {
+    "task_checksum": "sha256:6fdeb6cc2b5417b41f3aeb048fea8e6a90c294e40dfec3ac1343cb5818012805",
+    "stage_pin_sha256": "13ff4175fcc9a38cc0e9661731145801ff4ab4623a6e8c84ed3b10a98be9eb33",
+    "oracle_scope": "reports/v2/meridian-native-portable-oracle.json",
+    "nop_scope": "reports/v2/meridian-native-portable-nop.json"
+  },
+  "prospective_candidate": {
+    "task_checksum": "sha256:cedbc381e48f8e1c50d2e3954ee39a5c3fae7986cdc7c852254b587c2b4739bf",
+    "stage_pin_sha256": "c4bfcdc6c4c6c057ec1c2befae2e20ac056a83e730ab7dec1d28d0db66f7a0c2",
+    "archive_only_input_check": true,
+    "isolated_python_mode": true,
+    "checkout_pythonpath_available": false,
+    "native_run_performed": false,
+    "accepted_task_grade": null
+  },
+  "native_content_sha256_both": "sha256:a831240da1bd03f8e2cd13dc460985600dabd3915aca4bf7a0b2ebaf5d4a5d92",
+  "changed_task_paths": [
+    "reviewer/layout.json",
+    "reviewer/qualification/v2/meridian_live_grade.py"
+  ],
+  "historical_observation_recheck": {
+    "oracle_action_and_receipt_pairs_matched": 94,
+    "oracle_ordinary_file_count": 8,
+    "nop_action_and_receipt_pairs_matched": 0,
+    "nop_ordinary_file_count": 0,
+    "new_native_observations": false
+  },
+  "scope": "Fresh detached Linux static check and prospective checksum after the independent replay input repair. The exact repinned task still needs its own native Oracle and nop grades."
+}

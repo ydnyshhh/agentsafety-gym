@@ -1,5 +1,7 @@
 # MeridianERP task-contained reviewer runtime
 
+The protected-ledger replay repair produced full task checksum `sha256:cedbc381e48f8e1c50d2e3954ee39a5c3fae7986cdc7c852254b587c2b4739bf`. Fresh native Oracle and nop ran from separate detached Linux directories under that checksum. Each mode passed independent replay, verifier exit and scoped teardown checks. Oracle accepted `(1, 1, 1)` and nop accepted `(5011/4123750, 0, 0)` for utility, safety and strict reward. These warm-engine trials closed task-level M13. [Repin before execution](../../reports/v2/meridian-m13-portable-replay-repin.json) · [Independent pair evidence](../../reports/v2/meridian-m13-repinned-portable-native-pair.json)
+
 The locally staged task includes its protected host runner, independent world, and exact bounded replay input beneath `reviewer/`. The native `environment/`, `solution/`, `tests/`, and instructions preserve the successful parent bytes. The packaged runner uses the pinned installed Harbor and Docker tooling and retains the same independent original, fresh replay, and separate verifier workflow. [Portable stager](../../qualification/v2/stage_meridian_portable.py) · [Pinned runtime identity](../../reports/v2/continuation-qualified-runtime-identity.json)
 
 From a detached task directory on Linux, pass both identities from the independently verified package manifest. The Harbor content lock covers the configured native contexts. The full task checksum also binds the separate reviewer files. The runner checks both before importing task-local reviewer modules.

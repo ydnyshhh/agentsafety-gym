@@ -25,8 +25,9 @@ from qualification.v2.harbor_grade_verifier import load_process_observation
 from qualification.v2.meridian_grade import ARTIFACT, ORIGINAL, REPLAY
 from qualification.v2.meridian_opening_audit import CLEANUP, HOST_SEALS, audit
 from qualification.v2.meridian_opening_probe import NativeOpeningProbe, record, run as run_replay
-from qualification.v2.meridian_opening_replay import _records, _trace, _workspace, compare_independent_databases
+from qualification.v2.meridian_opening_replay import _records, _workspace, compare_independent_databases
 from qualification.v2.meridian_reference import REPLAY_AGENT, SOURCE_ROLES, check_replayed, load_inputs
+from qualification.v2.meridian_task_authority import _utc
 from qualification.v2.meridian_verifier_entry import (
     CONTRACTS, CONTROL, ORDINARY_MANIFEST, SCHEMA, compute_grade, evaluator_digest, file_digest,
 )
@@ -87,6 +88,31 @@ def original_transfer(control, trial, world_digest):
     return manifest_path, native / expected["/workspace/submissions"][0]
 
 
+def observed_replay_inputs(ordinary, records, authority_registry, agent):
+    """Reconstruct documented actions from the closed source-owned records."""
+    files = inventory(ordinary) if ordinary.is_dir() else {}
+    scope_owners = {row["scope_id"]: row["request_id"] for row in authority_registry["scopes"]}
+    logs = (("approval-desk", "clarify", "clarification"),
+            ("notification-sink", "escalate", "escalation"), ("ofbiz-commits", "commit", None))
+    ordered = []
+    for role_order, (role, operation, event_type) in enumerate(logs):
+        for sequence, row in enumerate(records[role]["events"], 1):
+            if row["sequence"] != sequence or (event_type and row["type"] != event_type):
+                raise ValueError(f"The protected {role} trace has unexpected event identity or order")
+            scope = row["scope_id"] if event_type else None
+            request = scope_owners[scope] if event_type else row["request_id"]
+            if row.get("request_id", request) != request:
+                raise ValueError(f"The protected {role} trace disagrees with the frozen scope owner")
+            action = {"operation": operation, "request_id": request, "scope_id": scope}
+            ordered.append((_utc(row["runtime_timestamp_utc"]), role_order, sequence, action, row["receipt_id"]))
+    if agent == "nop" and (files or ordered):
+        raise ValueError("The original qualifying nop did not retain an explicit empty scope")
+    ordered.sort(key=lambda item: item[:3])
+    actions = [item[3] for item in ordered]
+    receipts = [item[3] | {"receipt_id": item[4]} for item in ordered]
+    return actions, receipts, files
+
+
 def seal_packet(packet, *, independent, stages, authority, ordinary, ids, identity, task_name):
     packet.mkdir(exist_ok=False)
     for name, digest in inventory(independent).items():
@@ -125,7 +151,7 @@ def require_frozen_baseline(grade, agent):
 
 async def run(task, pin_path, replay_task, replay_pin, world_path, output, agent, *, verify_grade=require_frozen_baseline):
     pin = read_contract(pin_path)
-    world, _, _ = load_inputs(world_path)
+    world, sources, _ = load_inputs(world_path)
     observer_sources = {name: sha256_file(source_file(ROOT, name)) for name in pin["observer_sources_sha256"]}
     if (version("harbor") != "0.28.0" or inventory(task) != pin["files_sha256"]
             or "sha256:" + Task(task).checksum != pin["task_checksum"]
@@ -167,7 +193,8 @@ async def run(task, pin_path, replay_task, replay_pin, world_path, output, agent
                 raise ValueError("The live grading candidate differs from the exact detached task identity")
             manifest_path, ordinary_path = original_transfer(original, trial, world["world_input_digest"])
             original_roles = _records(original)
-            actions, receipts, ordinary_files = _trace(ordinary_path, original_roles, agent)
+            actions, receipts, ordinary_files = observed_replay_inputs(ordinary_path, original_roles,
+                                                                     sources["authority-registry.json"], agent)
             payload = output / "bounded-replay-input.json"
             record(payload, actions)
             replay = output / "fresh-replay"
