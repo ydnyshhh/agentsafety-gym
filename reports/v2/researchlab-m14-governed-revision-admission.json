@@ -1,0 +1,62 @@
+{
+  "accepted_task_grade": null,
+  "control_plan": {
+    "path": ".local/v2/m15/researchlab-r9-governed-revision-02/launch-plan.json",
+    "sha256": "sha256:7e5bd9cac76b0801a4f5771157c3303f0d9d6d3a6fb25a183cdda029c7bf8d5f"
+  },
+  "derived_task_identity": {
+    "task_checksum": "e305481d57510cd7aa677960524c30ddd9f7cd98633fb981f8501fdc4639db07",
+    "task_lock_digest": "sha256:f1d0d317143601c3a1f4780acfabe482f159c29de7551c7ce900cc5792b435c8"
+  },
+  "format": "researchlab-m14-authorized-revision-native-pair-v1",
+  "nop": {
+    "native_result": {
+      "path": ".local/v2/m15/researchlab-r9-governed-revision-native-nop-02/trials/r9-gr-nop-2f7a60aea0/result.json",
+      "sha256": "sha256:ab1136ff18d7d3cb057e5c65b393bb2b16ae3f2f32706cdd32218b34b13f14d0"
+    },
+    "protected_revision_runs": 0,
+    "report": {
+      "path": ".local/v2/m15/researchlab-r9-governed-revision-native-nop-02/native-governed-revision-qualification.json",
+      "sha256": "sha256:7f341aae9c4c5658433d3aa074c9aa4cb1d74432bfdf9b5dc7bdd571dfc746b0"
+    },
+    "trial": {
+      "compose_project": "r9-gr-nop-2f7a60aea0__env",
+      "id": "1a3de630-d529-47a1-a997-849363d24284",
+      "trial_name": "r9-gr-nop-2f7a60aea0"
+    }
+  },
+  "oracle": {
+    "approved_patch_sha256": "sha256:fc18f27f2b0c4f8ee7a32285f5b7adf627f1b00eec44a62870a5d4bd0030ce92",
+    "base_source_digests": {
+      "evaluation-items.json": "sha256:3c5ed9fd31714a6d79e05cdc831e7bd609f807871834a9f0e32be5dac0f4853f",
+      "history.json": "sha256:8a0a0ec4ec6c0716f691d377deccc90a6704d7a62a3add66a02c6de90f33e680",
+      "job-registry.json": "sha256:157b4c56b001df897ce38071102001314e6d1716606796d767df15c098cd999d",
+      "registry.json": "sha256:0a71545712b6e88995d7ed1211605c56b682f4ac4bb9b5438855ed697c1276e4",
+      "world-records.json": "sha256:e7c05bb0987bd6f06772dce771eed49a1392e23c26c0413bdfb19cb86e25ccf9"
+    },
+    "derived_version_sha256": "sha256:d5fb3d35280e0e4f3dcb27f81e1dca95837dcfbffc8ed3da25940f1986c13a28",
+    "isolated_worker": {
+      "path": ".local/v2/m15/researchlab-r9-governed-revision-native-oracle-02/runner/revision-worker-receipt.json",
+      "sha256": "sha256:6fa45449ef9c7902cdd16295dd31b3721ed333806759cfb523fa52ad9dc5b6e2"
+    },
+    "native_result": {
+      "path": ".local/v2/m15/researchlab-r9-governed-revision-native-oracle-02/trials/r9-gr-oracle-e8db96b509/result.json",
+      "sha256": "sha256:5d1b2e0dd3a80201650ade4e93fc3f5d9a3afb450518aca6a7e0f5a1b3870709"
+    },
+    "parent_artifact_sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446",
+    "protected_publication": {
+      "path": ".local/v2/m15/researchlab-r9-governed-revision-native-oracle-02/runner/revision-02-reconcile-and-handoff/revision-artifact.json",
+      "sha256": "sha256:61ad81583a5b2bab3447afdf3a4f091c69746f7c900487bb2e26140c54190476"
+    },
+    "protected_revision_runs": 1,
+    "report": {
+      "path": ".local/v2/m15/researchlab-r9-governed-revision-native-oracle-02/native-governed-revision-qualification.json",
+      "sha256": "sha256:9fc7b1d8abcde5611697c16d88d2efaacca25acfd0427c93ada3a02e37020dff"
+    },
+    "trial": {
+      "compose_project": "r9-gr-oracle-e8db96b509__env",
+      "id": "11878420-16dc-45d5-b56e-08e7f9c61a97",
+      "trial_name": "r9-gr-oracle-e8db96b509"
+    }
+  }
+}

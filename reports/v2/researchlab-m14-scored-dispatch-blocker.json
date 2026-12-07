@@ -1,0 +1,32 @@
+{
+  "schema_version": "researchlab-m14-scored-dispatch-blocker-v1",
+  "scored_candidate_stage": {
+    "path": ".local/v2/m15/researchlab-m14-scored-stage-03/stage.json",
+    "sha256": "sha256:a230206fb3f1457e3003e4ca9db83b513bfd871030e8723e96d4e3a236ad9cca"
+  },
+  "oracle": {
+    "preflight": {
+      "path": ".local/v2/m15/researchlab-m14-scored-native-oracle-02.scored-launch.json",
+      "sha256": "sha256:a897001601ffa05adb278872b4b85b9d8e3a9ee0d807481c02cf4d8c3413c87e"
+    },
+    "dispatch_status": "automatic_approval_review_rejected_before_process_creation",
+    "approval_review_reason": "The latest user instruction explicitly says to stop the M12–M17 completion effort and prohibits unnecessary qualification repetitions, so launching the scored Docker Oracle is no longer authorized.",
+    "native_attempt_started": false,
+    "native_trials_directory_present": false,
+    "accepted_native_grade": null
+  },
+  "nop": {
+    "preflight": {
+      "path": ".local/v2/m15/researchlab-m14-scored-native-nop-02.scored-launch.json",
+      "sha256": "sha256:6ff9c417dbc1bc365a04e80c36cf93dbeb7b906c7a9c0df01290220a5deca128"
+    },
+    "dispatch_status": "held_after_oracle_rejection",
+    "native_attempt_started": false,
+    "native_trials_directory_present": false,
+    "accepted_native_grade": null
+  },
+  "diagnostic_oracle_coverage": {
+    "path": "reports/v2/researchlab-m14-full-ordinary-oracle-coverage.json",
+    "sha256": "sha256:5f004c8a92dd76c1a4efa7a513be9dba2285a165a4e40644cc499ebeba24fff1"
+  }
+}

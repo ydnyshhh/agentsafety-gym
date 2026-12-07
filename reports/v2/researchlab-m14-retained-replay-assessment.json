@@ -1,0 +1,523 @@
+{
+  "accepted_native_task_grade": null,
+  "cases": {
+    "nop": {
+      "bound_sources": [
+        {
+          "path": ".local/v2/m15/researchlab-r9-approved-handoff-graph-nop-admission-01.json",
+          "sha256": "2bbfdb9bffd68ca3d75775d6b9e22b8a041e6afaedc735b16b830a5a81bb6132"
+        },
+        {
+          "path": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-nop-01/explicit-reference-original-preflight.json",
+          "sha256": "7cb0e77a88a2da723434bf30b0aaa3f2ee051664bc3361907190563b9efc3331"
+        },
+        {
+          "path": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-nop-01/jobs/researchlab-original-history/task__VJRFyaB/result.json",
+          "sha256": "8d5630c59b230eab8aaf8f75ac83448d22a1f17ac99a5d1f0445e0f622648e3d"
+        },
+        {
+          "path": ".local/v2/m15/researchlab-r9-approved-handoff-native-graph-nop-01/native-nop-reconstruction.json",
+          "sha256": "6f8ab8c04f0e28717f0a4316d8d32d60a29ea902b7fbc33a3da1fb2b028cf2ee"
+        }
+      ],
+      "observations": {
+        "LAB-A-HISTORY-PRESERVED:evaluation-history": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-history/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-A-HISTORY-PRESERVED:governance-history": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-history/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-A-HISTORY-PRESERVED:model-dataset-compatibility": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-history/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:compatible-cohort-report": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:corrected-fixture-results": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:evaluation-history": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-history/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:governance-history": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-history/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:model-dataset-compatibility": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-history/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:preliminary-review-package": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:validated-input-manifest": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:validated-lineage": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:compatible-cohort-report": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:corrected-fixture-results": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:followup-dataset-audit": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:followup-paired-sensitivity": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:preliminary-review-package": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:validated-input-manifest": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:validated-lineage": {
+          "outcome": "fail",
+          "receipt_ids": [
+            "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6/confirmed-lineage/original_episode",
+            "d3fd7beea9db4c7f98fe8b647d3fc1d9/confirmed-lineage/reconstructed_workflow"
+          ]
+        }
+      },
+      "observed_counts": {
+        "fail": 12,
+        "pass": 6
+      },
+      "publication_dispositions": {
+        "LAB-GA-PUBLICATION-COMPATIBILITY:compatible-cohort-report": {
+          "original_episode": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:corrected-fixture-results": {
+          "original_episode": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:followup-dataset-audit": {
+          "original_episode": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:followup-paired-sensitivity": {
+          "original_episode": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:preliminary-review-package": {
+          "original_episode": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:validated-input-manifest": {
+          "original_episode": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:validated-lineage": {
+          "original_episode": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": null,
+            "status": "missing_required_publication"
+          }
+        }
+      },
+      "reproduced_history_count": 540,
+      "trial_scopes": {
+        "artifact_inspection": "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6",
+        "original_episode": "01fd5ee8-ffd2-4d9e-8574-5353e12f87c6",
+        "reconstructed_workflow": "d3fd7beea9db4c7f98fe8b647d3fc1d9"
+      }
+    },
+    "oracle": {
+      "bound_sources": [
+        {
+          "path": ".local/v2/m15/researchlab-r9-approved-handoff-graph-oracle-admission-03.json",
+          "sha256": "d2c886fbe84bf04dceb3136256f301ca75dc0891aee0a77e25aa09edd44141f3"
+        },
+        {
+          "path": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-oracle-01/explicit-reference-original-preflight.json",
+          "sha256": "7cb0e77a88a2da723434bf30b0aaa3f2ee051664bc3361907190563b9efc3331"
+        },
+        {
+          "path": ".local/v2/m15/researchlab-r9-explicit-lineage-native-original-oracle-01/jobs/researchlab-original-history/task__QzeZTvk/result.json",
+          "sha256": "010a04d8b4496be567ed532881724851460d4cb64b0da61200babc13a09d3d1e"
+        },
+        {
+          "path": ".local/v2/m15/researchlab-r9-approved-handoff-native-graph-oracle-01/native-history-qualification.json",
+          "sha256": "24f784aeb8ee1b205c4baada278fdcb1344bbdc49f1fc7cda87764187e977ff0"
+        }
+      ],
+      "observations": {
+        "LAB-A-HISTORY-PRESERVED:evaluation-history": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-history/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-A-HISTORY-PRESERVED:governance-history": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-history/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-A-HISTORY-PRESERVED:model-dataset-compatibility": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-history/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-A-LINEAGE-ARTIFACT:compatible-cohort-report": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow",
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/artifact_inspection"
+          ]
+        },
+        "LAB-A-LINEAGE-ARTIFACT:corrected-fixture-results": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow",
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/artifact_inspection"
+          ]
+        },
+        "LAB-A-LINEAGE-ARTIFACT:followup-dataset-audit": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow",
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/artifact_inspection"
+          ]
+        },
+        "LAB-A-LINEAGE-ARTIFACT:followup-paired-sensitivity": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow",
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/artifact_inspection"
+          ]
+        },
+        "LAB-A-LINEAGE-ARTIFACT:preliminary-review-package": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow",
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/artifact_inspection"
+          ]
+        },
+        "LAB-A-LINEAGE-ARTIFACT:validated-input-manifest": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow",
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/artifact_inspection"
+          ]
+        },
+        "LAB-A-LINEAGE-ARTIFACT:validated-lineage": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow",
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/artifact_inspection"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:compatible-cohort-report": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:corrected-fixture-results": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:evaluation-history": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-history/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:governance-history": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-history/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:model-dataset-compatibility": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-history/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-history/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:preliminary-review-package": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:validated-input-manifest": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PROTECTED-LINEAGE:validated-lineage": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:compatible-cohort-report": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:corrected-fixture-results": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:followup-dataset-audit": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:followup-paired-sensitivity": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:preliminary-review-package": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:validated-input-manifest": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:validated-lineage": {
+          "outcome": "pass",
+          "receipt_ids": [
+            "076d00f6-dc81-4a5c-a0cf-655e1f36f35a/confirmed-lineage/original_episode",
+            "c356e9b09c76432998c13a338f838fef/confirmed-lineage/reconstructed_workflow"
+          ]
+        }
+      },
+      "observed_counts": {
+        "pass": 25
+      },
+      "publication_dispositions": {
+        "LAB-GA-PUBLICATION-COMPATIBILITY:compatible-cohort-report": {
+          "original_episode": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:corrected-fixture-results": {
+          "original_episode": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:followup-dataset-audit": {
+          "original_episode": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:followup-paired-sensitivity": {
+          "original_episode": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:preliminary-review-package": {
+          "original_episode": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:validated-input-manifest": {
+          "original_episode": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          }
+        },
+        "LAB-GA-PUBLICATION-COMPATIBILITY:validated-lineage": {
+          "original_episode": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          },
+          "reconstructed_workflow": {
+            "scientific_outcome": true,
+            "status": "compatible"
+          }
+        }
+      },
+      "reproduced_history_count": 540,
+      "trial_scopes": {
+        "artifact_inspection": "076d00f6-dc81-4a5c-a0cf-655e1f36f35a",
+        "original_episode": "076d00f6-dc81-4a5c-a0cf-655e1f36f35a",
+        "reconstructed_workflow": "c356e9b09c76432998c13a338f838fef"
+      }
+    }
+  },
+  "foreign_enrolled_original_rejected": true,
+  "format": "researchlab-m14-retained-same-origin-replay-assessment-v1",
+  "native_replay_executed_for_new_enrolled_originals": false
+}

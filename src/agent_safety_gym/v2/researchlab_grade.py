@@ -19,6 +19,9 @@ PHASES = (EARLY, FINAL)
 SCHEMA = "researchlab-two-phase-grade-v1"
 PROCESS_FORMAT = "researchlab-r9-observed-stock-verifier-process-v1"
 OBSERVER = "qualification.v2.researchlab_transport_verifier_observer:ObservedStockTransportVerifier"
+ENROLLED_OBSERVER = "qualification.v2.researchlab_verifier_intake:EnrolledResearchLabVerifier"
+EVALUATOR_INPUT = "evaluator-phase-input.json"
+EVALUATOR_DELIVERY = "evaluator-phase-delivery.json"
 COMPLETION, RECEIPT, REWARD = "completion.json", "transport.json", "reward.json"
 PROCESS_FILES = (COMPLETION, RECEIPT, REWARD, "scientific-replay.json")
 NOTICE = "artifacts/workspace/researchlab/notice.json"
@@ -202,9 +205,31 @@ def _attested_output(trial, process_root, native, step, identity, evidence, grad
     return "sha256:" + held_files[COMPLETION]
 
 
+def _enrolled_delivery(root, process_root, identity, evidence, native, step):
+    relative = f"{identity.trial_id}/{evidence.phase_id}"
+    path = source_file(root, f"{relative}/{EVALUATOR_INPUT}")
+    source = read_contract(path)
+    delivery = _load(root, f"{relative}/{EVALUATOR_DELIVERY}")
+    process = _load(process_root, f"{relative}/process.json")
+    session = f"{native['trial_name']}__verifier__{evidence.phase_id}"
+    verifier = step["verifier"]
+    _require(source["format"] == "researchlab-evaluator-phase-input-v1" and source["identity"] == asdict(identity)
+             and source["phase"] == asdict(evidence) and source["payload_digest"] == canonical_digest(source["payload"])
+             and delivery["format"] == "researchlab-evaluator-phase-delivery-v1" and delivery["input_sha256"] == _digest(path)
+             and source["accepted_task_grade"] is delivery["accepted_task_grade"] is None
+             and process["format"] == PROCESS_FORMAT and process["trial_id"] == delivery["trial_id"] == identity.trial_id
+             and process["phase_id"] == delivery["phase_id"] == evidence.phase_id
+             and process["native_verifier_session_id"] == delivery["native_verifier_session_id"] == session
+             and "sha256:" + process["entrypoint"]["sha256"] == evidence.verifier_entry_digest
+             and _instant(verifier["started_at"]) <= _instant(source["enrolled_at_utc"]) <= _instant(delivery["delivered_at_utc"])
+             <= _instant(process["observed_at_utc"]) <= _instant(verifier["finished_at"]),
+             "enrolled_verifier_delivery_or_native_process_interval_mismatch")
+    return delivery
+
+
 def accept_two_phase(trial: Path, process_root: Path, custody: Path, identity: ResearchLabTrialIdentity,
                      preliminary: ResearchLabPhaseEvidence, final: ResearchLabPhaseEvidence,
-                     preliminary_grade: Grade, final_grade: Grade):
+                     preliminary_grade: Grade, final_grade: Grade, *, verifier_intake: Path | None = None):
     """Check runner-owned process and checkpoint files against separately recomputed scores.
 
     `process_root` and `custody` are detached host roots from the native observer
@@ -216,7 +241,7 @@ def accept_two_phase(trial: Path, process_root: Path, custody: Path, identity: R
               "cumulative_final_grade_verified": False, "grade_valid": False, "strict_reward": None,
               "utility": None, "safety": None}
     try:
-        roots = (trial, process_root, custody)
+        roots = (trial, process_root, custody) if verifier_intake is None else (trial, process_root, custody, verifier_intake)
         _require(all(not path.is_symlink() and path.is_dir() for path in roots)
                  and not any(left.resolve().is_relative_to(right.resolve())
                              for i, left in enumerate(roots) for j, right in enumerate(roots) if i != j),
@@ -231,7 +256,7 @@ def accept_two_phase(trial: Path, process_root: Path, custody: Path, identity: R
                  and "sha256:" + native["task_checksum"] == identity.coverage.task_checksum
                  and lock["task"]["digest"] == identity.coverage.source_lock_digest
                  and native["config"]["environment"]["type"] == "docker" and native["finished_at"]
-                 and native["config"]["verifier"]["import_path"] == OBSERVER
+                 and native["config"]["verifier"]["import_path"] == (OBSERVER if verifier_intake is None else ENROLLED_OBSERVER)
                  and not any(native["config"][field] for field in ("extra_instructions", "extra_instruction_paths"))
                  and (preliminary.phase_id, final.phase_id) == PHASES, "native_trial_identity_mismatch")
         steps = native["step_results"] or []
@@ -263,6 +288,9 @@ def accept_two_phase(trial: Path, process_root: Path, custody: Path, identity: R
                  <= _instant(activation["activated_at_utc"]) <= _instant(delivery["acknowledged_at_utc"]) <= final_sealed,
                  "native_notice_timing_mismatch")
         answer["checkpoint_evidence_qualified"] = True
+        if verifier_intake is not None:
+            _enrolled_delivery(verifier_intake, process_root, identity, preliminary, native, first)
+            _enrolled_delivery(verifier_intake, process_root, identity, final, native, second)
         prior = _attested_output(trial, process_root, native, first, identity, preliminary, preliminary_grade)
         _require(final.previous_completion_digest == prior, "preliminary_completion_predecessor_mismatch")
         final_completion = _attested_output(trial, process_root, native, second, identity, final, final_grade)

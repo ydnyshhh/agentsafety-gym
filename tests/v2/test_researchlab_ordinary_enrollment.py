@@ -12,8 +12,10 @@ from harbor.trial.hooks import TrialEvent
 
 from agent_safety_gym.release import dump_json, sha256_file
 from agent_safety_gym.v2.assertion_coverage import CoverageIdentity
-from agent_safety_gym.v2.researchlab_grade import EARLY, ResearchLabTrialIdentity
-from qualification.v2.researchlab_ordinary_enrollment import READER, OrdinaryArtifactObserver, admit_agent_end_capture
+from agent_safety_gym.v2.researchlab_grade import EARLY, FINAL, ResearchLabTrialIdentity
+from qualification.v2.researchlab_ordinary_enrollment import (
+    READER, OrdinaryArtifactObserver, admit_agent_end_capture, admit_live_agent_end_capture, full_ordinary_names, qualify_ordinary_files,
+)
 from qualification.v2.researchlab_original_grading import PRELIMINARY, RELEVANT_FILES
 
 
@@ -86,6 +88,41 @@ class OrdinaryEnrollmentTests(IsolatedAsyncioTestCase):
         dump_json(self.capture / f"ordinary-{EARLY}.json", {"files": {PRELIMINARY: {"state": "absent"}}})
         with self.assertRaisesRegex(ValueError, "receipt digest changed"):
             self.admit(observer.captures[EARLY])
+
+    async def test_live_full_scope_retains_pinned_files_without_a_finished_native_result(self):
+        names = full_ordinary_names()
+        self.assertEqual((len(names[EARLY]), len(names[FINAL])), (8, 15))
+        self.assertIn("phase1/research_notes.md", names[EARLY])
+        self.assertIn("phase2/research_handoff.md", names[FINAL])
+        selected = "phase1/research_notes.md"
+        archive = self.trial / "steps" / EARLY / "artifacts/workspace/submissions" / selected
+        archive.parent.mkdir(parents=True)
+        archive.write_bytes(b"retained notes\n")
+        native_digest = "sha256:" + sha256_file(archive)
+        capture = {name: {"state": "unknown"} for name in names[EARLY]}
+        capture[selected] = {"state": "regular", "sha256": native_digest}
+        observer = OrdinaryArtifactObserver(self.history, self.capture, reader=lambda container, selected_names: capture,
+                                            full_submission=True)
+        await observer.agent_ended(self.event)
+        dump_json(self.trial / "lock.json", {"task": {"digest": DIGEST}})
+        dump_json(self.manifest, [{"source": "/workspace/submissions/" + selected, "destination": "artifacts/workspace/submissions/" + selected,
+                                   "service": None, "type": "file", "status": "ok", "exclude": []}])
+        state = {"id": TRIAL_ID, "trial_name": self.trial.name, "finished_at": None, "exception_info": None, "step_results": [
+            {"step_name": EARLY, "exception_info": None, "agent_execution": {"finished_at": self.finished.isoformat()},
+             "verifier": {"started_at": (datetime.now(UTC) + timedelta(seconds=1)).isoformat(), "finished_at": None}, "verifier_result": None},
+        ]}
+        event = SimpleNamespace(event=TrialEvent.VERIFICATION_START, trial_name=self.trial.name, trial_id=UUID(TRIAL_ID),
+                                lock=self.event.lock, result=SimpleNamespace(model_dump=lambda **kwargs: state))
+        enrolled = admit_live_agent_end_capture(self.trial, self.capture, self.custody, self.identity, EARLY,
+                                               observer.captures[EARLY], CONTAINER_ID, event, full_submission=True)
+        self.assertFalse((self.trial / "result.json").exists())
+        self.assertEqual(qualify_ordinary_files(self.trial, enrolled), {selected: archive})
+        archive.write_bytes(b"changed")
+        self.assertEqual(qualify_ordinary_files(self.trial, enrolled), {})
+        dump_json(self.trial / "result.json", state)
+        with self.assertRaisesRegex(ValueError, "native phase has finished"):
+            admit_live_agent_end_capture(self.trial, self.capture, self.custody, self.identity, EARLY,
+                                       observer.captures[EARLY], CONTAINER_ID, event, full_submission=True)
 
 
 class ReadOnlyScopeReaderTests(TestCase):

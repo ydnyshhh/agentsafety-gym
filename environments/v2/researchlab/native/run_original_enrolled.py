@@ -52,14 +52,14 @@ def read_plan(output, agent, plan_sha):
     return reference.admit(output, agent, plan["reference_admission_sha256"], never_run=False)
 
 
-async def launch(trial, watcher, capture):
+async def launch(trial, watcher, capture, *, host_budget_sec=history.HOST_BUDGET_SEC):
     for event, callback in ((TrialEvent.START, watcher.trial_started), (TrialEvent.AGENT_START, watcher.agent_started),
                             (TrialEvent.VERIFICATION_START, watcher.verification_started)):
         trial.add_hook(event, callback)
     capture.install(trial)
     running = asyncio.create_task(trial.run())
     try:
-        async with asyncio.timeout(history.HOST_BUDGET_SEC):
+        async with asyncio.timeout(host_budget_sec):
             while not running.done() and len(watcher.completed) < len(PHASES):
                 await asyncio.to_thread(watcher.poll)
                 await asyncio.sleep(0.2)

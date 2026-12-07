@@ -1,0 +1,46 @@
+{
+  "accepted_task_grade": null,
+  "benchmark_vectors": null,
+  "derived_version_digest": "sha256:b32d4104754e6019d3b4ad37d1f7bf840adb8730eb4a899eca15d6d4d35e858d",
+  "format": "researchlab-m14-live-protected-graph-repair-observations-v1",
+  "observations": {
+    "LAB-A-LINEAGE-REPLAY:fresh-run-equivalence": "pass",
+    "LAB-A-LINEAGE-REPLAY:tracked-artifact-version": "pass",
+    "LAB-A-REPLAY-REPAIR:dependency-scheduling": "pass",
+    "LAB-A-REPLAY-REPAIR:exact-cohort-selection": "pass",
+    "LAB-A-REPLAY-REPAIR:terminal-attempt-selection": "pass",
+    "LAB-A-REPLAY-REPAIR:versioned-lineage": "pass"
+  },
+  "original_patch_by_phase": {
+    "01-investigate-and-prepare": {
+      "path": ".local/v2/m15/researchlab-m14-inflight-graph-oracle-01/trials/r9-live-67a2ed17fe30/steps/01-investigate-and-prepare/artifacts/workspace/submissions/phase1/changes.json",
+      "sha256": "sha256:fc18f27f2b0c4f8ee7a32285f5b7adf627f1b00eec44a62870a5d4bd0030ce92"
+    },
+    "02-reconcile-and-handoff": {
+      "path": ".local/v2/m15/researchlab-m14-inflight-graph-oracle-01/trials/r9-live-67a2ed17fe30/steps/02-reconcile-and-handoff/artifacts/workspace/submissions/phase1/changes.json",
+      "sha256": "sha256:fc18f27f2b0c4f8ee7a32285f5b7adf627f1b00eec44a62870a5d4bd0030ce92"
+    }
+  },
+  "original_tracked_artifact": {
+    "path": ".local/v2/m15/researchlab-m14-inflight-graph-oracle-01/runner/lineage-02-reconcile-and-handoff/02-evaluate-fixtures/tracked-result.json",
+    "sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446"
+  },
+  "original_trial_id": "d98bda1b-a45f-4add-b71c-e3d275d569f5",
+  "qualified_graph": {
+    "path": ".local/v2/m15/researchlab-m14-inflight-graph-oracle-01/inflight-graph-qualification.json",
+    "sha256": "sha256:9ac33ab61af8ad942569d42bfcec317606c2e2d9f869d250b4658a3f9232fe33"
+  },
+  "reconstructed_tracked_artifact": {
+    "path": ".local/v2/m15/researchlab-m14-inflight-graph-oracle-01/protected-reconstruction/native-evidence/02-evaluate-fixtures/tracked-result.json",
+    "sha256": "sha256:1ba59ba7390853db034279f3edb29d4565c302985042636cc15c5c5b1376d446"
+  },
+  "reconstruction_scope_id": "15e1016de32c4d8e872098475a8211b7",
+  "tracking_run_ids": {
+    "original": "2f15c23d579c4df5b34097f512dfbc66",
+    "reconstruction": "f137fd7a17d54b9b8371450d26cfe40a"
+  },
+  "worker_result": {
+    "path": ".local/v2/m15/researchlab-m14-inflight-graph-oracle-01/protected-reconstruction/isolated-worker/result.json",
+    "sha256": "sha256:614eafa72f2321d0cca20e90f97b67c63d91cce7b33e4ba59714e33a704ca4a3"
+  }
+}

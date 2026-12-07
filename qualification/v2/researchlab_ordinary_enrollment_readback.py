@@ -45,9 +45,10 @@ def _reference(path):
     return {"path": path.relative_to(ROOT).as_posix(), "sha256": _digest(path)}
 
 
-def _oracle_lineage(host, enrolled, recorded_roles, specification):
+def _oracle_lineage(host, enrolled, recorded_roles, specification, *, no_work=False, phases=PHASES):
+    _require(phases in ((EARLY,), PHASES), "Read an actual closed preliminary range or both native phases")
     qualified, preliminary, anchors = {}, None, {}
-    for phase in PHASES:
+    for phase in phases:
         receipt_file = source_file(host, f"lineage-{phase}-receipt.json")
         seal_file = source_file(host, f"{phase}.json")
         receipt = read_contract(receipt_file)
@@ -73,7 +74,7 @@ def _oracle_lineage(host, enrolled, recorded_roles, specification):
         _require(receipt["readbacks"].keys() == expected_reads, "The original lineage archive added or omitted protected readbacks")
         postgres = _bound(receipt["readbacks"]["postgres.json"])
         _require(postgres == source_file(host, f"lineage-{phase}/postgres.json"), "PostgreSQL witness is foreign to the enrolled phase")
-        records = qualify_boundary(specification, phase, seal, read_contract(postgres), tracked, no_work=False)
+        records = qualify_boundary(specification, phase, seal, read_contract(postgres), tracked, no_work=no_work)
         _require(records == receipt["asset_lineage"] and all(records.get(key) == value for key, value in qualified.items()),
                  "The original tracker either changed a prior publication or failed exact document parity")
         qualified = records

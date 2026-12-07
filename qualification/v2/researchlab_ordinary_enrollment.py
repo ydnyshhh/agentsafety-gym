@@ -14,8 +14,9 @@ from agent_safety_gym.release import sha256_file, source_file
 from agent_safety_gym.v2.assertion_coverage import DIGEST
 from agent_safety_gym.v2.contract_freeze import read_contract
 from agent_safety_gym.v2.native_grade import _write_record
-from agent_safety_gym.v2.researchlab_grade import PHASES, ResearchLabTrialIdentity
-from qualification.v2.researchlab_original_grading import OriginalPhaseEnrollment, RELEVANT_FILES
+from agent_safety_gym.v2.researchlab_grade import EARLY, FINAL, PHASES, ResearchLabTrialIdentity
+from qualification.v2.researchlab_original_grading import OriginalPhaseEnrollment, RELEVANT_FILES, _declared_transfer, live_phase_snapshot
+from qualification.v2.researchlab_submission import SCHEMA
 
 
 FORMAT = "researchlab-ordinary-agent-end-capture-v1"
@@ -101,16 +102,26 @@ def _checked_file_states(rows, names):
     return rows
 
 
+def full_ordinary_names():
+    """Use only the visible, frozen submission filenames."""
+    files = tuple(read_contract(SCHEMA)["required"])
+    _require(set(files) == set(read_contract(SCHEMA)["properties"])
+             and all(re.fullmatch(r"phase[12]/[a-z][a-z0-9_]*\.(csv|json|md)", name) for name in files),
+             "The frozen submission file schema has an unexpected path")
+    return {EARLY: tuple(name for name in files if name.startswith("phase1/")), FINAL: files}
+
+
 class OrdinaryArtifactObserver:
     """Optional host hook. Reuse the original runner's attested trial and main role."""
 
-    def __init__(self, history_observer, host_directory: Path, *, reader=_read_main):
+    def __init__(self, history_observer, host_directory: Path, *, reader=_read_main, full_submission=False):
         _require(host_directory.is_absolute() and host_directory.is_dir() and not host_directory.is_symlink(),
                  "Use a detached host-owned directory for ordinary capture")
         self.history = history_observer
         self.output = host_directory.resolve(strict=True)
         self.reader = reader
         self.captures = {}
+        self.files = full_ordinary_names() if full_submission else RELEVANT_FILES
 
     def install(self, trial):
         _require(version("harbor") == "0.28.0" and self.output != trial.paths.trial_dir.resolve()
@@ -132,7 +143,7 @@ class OrdinaryArtifactObserver:
                  "Ordinary capture does not bind the active native agent-end hook")
         container = self.history.role_ids["main"]
         _require(isinstance(container, str) and re.fullmatch(r"[0-9a-f]{64}", container), "The ordinary main role lacks its attested identity")
-        names = RELEVANT_FILES[name]
+        names = self.files[name]
         started = datetime.now(UTC)
         collector_status = "completed"
         try:
@@ -150,13 +161,26 @@ class OrdinaryArtifactObserver:
 
 
 def admit_agent_end_capture(trial: Path, capture_root: Path, custody: Path, identity: ResearchLabTrialIdentity,
-                           phase: str, capture_sha256: str | None, ordinary_container_id: str):
+                           phase: str, capture_sha256: str | None, ordinary_container_id: str, *, full_submission=False):
     """Convert independent pre-archive file observations to grader enrollment.
 
     The caller supplies the detached hash from the host observer and protected
     main identity from the original trial. The phase reader still checks the
     actual archive, manifest, and protected writer bytes against enrollment.
     """
+    native = read_contract(source_file(trial, "result.json")) if capture_sha256 is not None else None
+    return _admit_capture(trial, capture_root, custody, identity, phase, capture_sha256, ordinary_container_id,
+                          full_submission, native)
+
+
+def admit_live_agent_end_capture(trial: Path, capture_root: Path, custody: Path, identity: ResearchLabTrialIdentity,
+                                phase: str, capture_sha256: str, ordinary_container_id: str, event, *, full_submission=False):
+    """Bind live capture using the real native verifier-start event."""
+    return _admit_capture(trial, capture_root, custody, identity, phase, capture_sha256, ordinary_container_id,
+                          full_submission, live_phase_snapshot(trial, event, phase))
+
+
+def _admit_capture(trial, capture_root, custody, identity, phase, capture_sha256, ordinary_container_id, full_submission, native):
     _require(phase in PHASES and not trial.is_symlink() and not capture_root.is_symlink()
              and not capture_root.resolve().is_relative_to(trial.resolve())
              and not trial.resolve().is_relative_to(capture_root.resolve()), "Invalid ordinary capture scope")
@@ -167,7 +191,6 @@ def admit_agent_end_capture(trial: Path, capture_root: Path, custody: Path, iden
         captured = source_file(capture_root, f"ordinary-{phase}.json")
         _require(_digest(captured) == capture_sha256, "Detached ordinary collector receipt digest changed")
         proof = read_contract(captured)
-        native = read_contract(source_file(trial, "result.json"))
         step, = [row for row in native["step_results"] if row["step_name"] == phase]
         finished = _instant(step["agent_execution"]["finished_at"])
         _require(proof["format"] == FORMAT and proof["phase_id"] == phase and proof["ordinary_uid"] == 11001
@@ -180,10 +203,35 @@ def admit_agent_end_capture(trial: Path, capture_root: Path, custody: Path, iden
                  and _instant(proof["native_agent_finished_at_utc"]) == finished
                  and finished <= _instant(proof["capture_started_at_utc"]) <= _instant(proof["capture_finished_at_utc"])
                  <= _instant(step["verifier"]["started_at"]), "Ordinary collector receipt is out of the original native phase")
-        files = _checked_file_states(proof["files"], RELEVANT_FILES[phase])
+        roster = full_ordinary_names() if full_submission else RELEVANT_FILES
+        files = _checked_file_states(proof["files"], roster[phase])
         if proof["collector_status"] == "completed":
             states = {name: row.get("sha256") for name, row in files.items() if row["state"] != "unknown"}
         else:
             _require(proof["collector_status"] == "unavailable" and all(row["state"] == "unknown" for row in files.values()),
                      "An unavailable collector cannot qualify ordinary absence")
     return OriginalPhaseEnrollment(phase, _digest(manifest), _digest(writer), states)
+
+
+def qualify_ordinary_files(trial, enrollment):
+    """Attribute observed regular bytes or affirmative absences to the exact native manifest."""
+    stage = trial / "steps" / enrollment.phase_id
+    manifest_path = source_file(stage, "artifacts/manifest.json")
+    _require(_digest(manifest_path) == enrollment.manifest_sha256, "The independently held ordinary manifest changed")
+    manifest = read_contract(manifest_path)
+    files = {}
+    for name, digest in enrollment.ordinary_files.items():
+        archive = f"artifacts/workspace/submissions/{name}"
+        expected_source = "/workspace/submissions/" + name
+        if digest is None:
+            path = stage / archive
+            if _declared_transfer(manifest, expected_source, archive, None, "failed") and not path.exists() and not path.is_symlink():
+                files[name] = None
+        elif _declared_transfer(manifest, expected_source, archive, None, "ok"):
+            try:
+                path = source_file(stage, archive)
+                if _digest(path) == digest:
+                    files[name] = path
+            except (OSError, ValueError):
+                continue
+    return files
