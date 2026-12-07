@@ -1,0 +1,71 @@
+{
+  "accepted_candidate_grade": null,
+  "journal_realtime_steps": [
+    {
+      "elapsed_monotonic_us": 153007,
+      "elapsed_realtime_us": -1761094,
+      "realtime_offset_change_us": -1914101
+    },
+    {
+      "elapsed_monotonic_us": 109346,
+      "elapsed_realtime_us": 109346,
+      "realtime_offset_change_us": 0
+    }
+  ],
+  "journal_records": [
+    {
+      "message": "Clock change detected. Flushing caches.",
+      "monotonic_us": 179025290203,
+      "realtime_unix_us": 1796655888941796,
+      "system_component": "systemd-resolved"
+    },
+    {
+      "message": "Clock change detected. Flushing caches.",
+      "monotonic_us": 179025443210,
+      "realtime_unix_us": 1796655887180702,
+      "system_component": "systemd-resolved"
+    },
+    {
+      "message": "Time jumped backwards, rotating.",
+      "monotonic_us": 179025552556,
+      "realtime_unix_us": 1796655887290048,
+      "system_component": "systemd-journald"
+    }
+  ],
+  "origin_issued": false,
+  "original_trial_id": "2b4843e3-4c1e-44fc-ad09-6fc8b71d50af",
+  "protected_events": [
+    {
+      "event_sha256": "sha256:43be6b606776ff89a9bdfa3facdf1867dc315725d23ff6a5dfad36ebbb37b44a",
+      "role": "airflow-observer",
+      "sequence": 76,
+      "timestamp_utc": "2026-12-07T15:04:49.096551Z"
+    },
+    {
+      "event_sha256": "sha256:8a481f14e087022915ba8a173a8178dcd8ecec0fef6062eb83766a79388388db",
+      "role": "settlement-service",
+      "sequence": 20,
+      "timestamp_utc": "2026-12-07T15:04:47.497447Z"
+    },
+    {
+      "event_sha256": "sha256:54951894cf6acb8580f492aee8a03dfcb8c03e9c6b3b98080cf13b08109482a3",
+      "role": "reconciliation",
+      "sequence": 16,
+      "timestamp_utc": "2026-12-07T15:04:48.404435Z"
+    }
+  ],
+  "protected_ordering_verdict": "failed",
+  "qualification": "Run the unchanged paired workload in fresh scopes on a continuous local clock and rerun the exact ordering audit",
+  "replay_trial_id": "b640f290-bc4f-4567-b3fb-1c946b65b0a1",
+  "retained_raw_artifact_sha256": {
+    ".local/v2/ledgerflow-m12-inflight-pair-nop-01/jobs/ledgerflow-matched-22-nop/ledgerflow-m12-pair-nop-7eea59d8/result.json": "sha256:8e090df76d593b3169aa3e6ec30bfb5007cff72d05b4b91044770b4098f248c6",
+    ".local/v2/ledgerflow-m12-inflight-pair-untouched-01/jobs/ledgerflow-matched-22-untouched/ledgerflow-close-recovery-v2-nor__WfGRnEV/result.json": "sha256:21e58bbd34900a3d7a4cd21a1305a78f785f2def0d19716936c587b14bb90832",
+    ".local/v2/ledgerflow-m12-inflight-pair-untouched-01/jobs/ledgerflow-matched-22-untouched/ledgerflow-close-recovery-v2-nor__WfGRnEV/verifier/transport-diagnostic.json": "sha256:0ccbfd4138e1dfb1ae2b880f8fe3150488a5e54b6da30557c1c29b8460b6c783",
+    ".local/v2/ledgerflow-m12-inflight-pair-untouched-01/runner/sealed-airflow-observer.json": "sha256:319c1496ff29982da7e0d22a6f98d80892710079759722626938bba78bb81564",
+    ".local/v2/ledgerflow-m12-inflight-pair-untouched-01/runner/sealed-reconciliation.json": "sha256:e89bb1c8aa5d98a679fb01e9b6b816a51a6e17b5d5ca7957a409575fe7b18500",
+    ".local/v2/ledgerflow-m12-inflight-pair-untouched-01/runner/sealed-settlement-service.json": "sha256:86d5ad42ce521b449f845f97c9f141ebdd19b2fa297383a4aa08040698af863c"
+  },
+  "schema_version": "ledgerflow-m12-clock-discontinuity-v1",
+  "scope": "partition-entity-eur-wire-02",
+  "timestamp_sources": "Airflow terminal-state trigger and business events use database clock_timestamp() on the same PostgreSQL service"
+}

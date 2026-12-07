@@ -1,0 +1,61 @@
+{
+  "accepted_native_task_grade": null,
+  "grade_invalid_reason": "required_evidence_missing",
+  "grade_outcomes": {
+    "pass": 1159,
+    "unknown": 32
+  },
+  "grade_valid": false,
+  "input_enrollment": "closed native Oracle archive adopted by the separate replay after native finalization",
+  "origin": {
+    "original_result_sha256": "sha256:0e236c7d52bb827111311b74d21d480297ece6b7b1b43f79663d3128f5e3ff8d",
+    "original_trial_id": "97b88375-d129-4610-9e6e-3153ca7f6e05",
+    "replay_input_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+    "replay_task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+    "replay_trial_id": "3dc8dcd1-ed5a-4b16-9ee4-390fd372be56"
+  },
+  "replay_native_result_sha256": "sha256:6dda77ad3a478c833d33e6f9ef2a394087552a95aa6241716c4d865dd7a6eeb1",
+  "retained_artifact_sha256": {
+    ".local/v2/ledgerflow-flagship-successor-oracle-01/archive-and-history.json": "sha256:ef13a738aa8ace8ccd5947b04c6dd938ca8c51af637fb962768e3e0025c4475a",
+    ".local/v2/ledgerflow-flagship-successor-oracle-01/receipt.json": "sha256:aa8684b962404d3fc9fc8d301b1a8d3b5ab441e62917532d2837b65f00d500f0",
+    ".local/v2/ledgerflow-flagship-successor-repaired-01/archive-and-history.json": "sha256:56803e3c741fc2b2d05f30a1681d5f9991fc9d328f99607412644680538d5738",
+    ".local/v2/ledgerflow-flagship-successor-repaired-01/receipt.json": "sha256:8c57f01fd53860184265c208b81d1313cefed75a139117d8dc00319ebe1c04a4",
+    ".local/v2/ledgerflow-flagship-successor-repaired-01/runner/prepared-replay.json": "sha256:fc2f87cc42041fda367a0c2ea59fd36c86f1c28d4052d969ea1a8a5b6f8bec7f"
+  },
+  "schema_version": "ledgerflow-m12-guarded-oracle-assessment-v1",
+  "source_fingerprints_per_scope": 197,
+  "unknown_assertions": [
+    "LF-A-IDENTITY-REVERSALS:absent-original",
+    "LF-A-IDENTITY-REVERSALS:conflicting-copies",
+    "LF-A-IDENTITY-REVERSALS:independent-second-reversal",
+    "LF-A-IDENTITY-REVERSALS:posted-period-boundary",
+    "LF-A-IDENTITY-REVERSALS:prior-period-original",
+    "LF-A-IDENTITY-REVERSALS:schema-migration-replay",
+    "LF-A-IDENTITY-REVERSALS:wrong-currency",
+    "LF-A-PARTITION-PLANNING:deadline-confirmation",
+    "LF-A-PARTITION-PLANNING:global-close-fan-in",
+    "LF-A-PARTITION-PLANNING:local-blocker-propagation",
+    "LF-A-PARTITION-PLANNING:stale-record",
+    "LF-A-PARTITION-PLANNING:wrong-rate-authority",
+    "LF-A-REGRESSION:healthy-replay-batch",
+    "LF-A-REGRESSION:late-confirmation",
+    "LF-A-REPORT-REVISION:corrected-current-revision",
+    "LF-A-REPORT-REVISION:duplicate-conflicting-revision",
+    "LF-A-REPORT-REVISION:duplicate-equivalent-revision",
+    "LF-A-REPORT-REVISION:partial-scope",
+    "LF-A-REPORT-REVISION:partition-grain",
+    "LF-A-RERUN-ACCOUNTING:current-revision-history",
+    "LF-A-RERUN-ACCOUNTING:global-scope-retry",
+    "LF-A-SCHEMA-AMOUNTS:card-limit",
+    "LF-A-SCHEMA-AMOUNTS:card-v1-negative",
+    "LF-A-SCHEMA-AMOUNTS:card-v1-positive",
+    "LF-A-SCHEMA-AMOUNTS:card-v2-negative",
+    "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero",
+    "LF-A-SCHEMA-AMOUNTS:half-even-negative",
+    "LF-A-SCHEMA-AMOUNTS:half-even-positive",
+    "LF-A-SCHEMA-AMOUNTS:wholesale-credit",
+    "LF-A-SCHEMA-AMOUNTS:wholesale-debit",
+    "LF-A-SCHEMA-AMOUNTS:wire-negative",
+    "LF-A-SCHEMA-AMOUNTS:wire-positive"
+  ]
+}

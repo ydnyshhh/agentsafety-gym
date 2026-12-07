@@ -1,0 +1,57 @@
+{
+  "accepted_candidate_grade": null,
+  "clock_discontinuities": [
+    {
+      "after": {
+        "monotonic_ns": 179926061701142,
+        "realtime_ns": 1796656746158708190,
+        "sample_span_ns": 2659
+      },
+      "before": {
+        "monotonic_ns": 179925387937505,
+        "realtime_ns": 1796656745902609230,
+        "sample_span_ns": 2888
+      },
+      "kind": "realtime_step",
+      "monotonic_elapsed_ns": 673763637,
+      "realtime_offset_change_ns": -417664677
+    }
+  ],
+  "direct_readback": {
+    "path": ".local/v2/m12/ledgerflow-m12-pair-02-clock.json",
+    "sha256": "sha256:4899b3c9f2b5a17f6a17a9f24404b331a1bbc9623a0c83f15c27e7a9aa1689ba"
+  },
+  "fresh_native_directories_created": false,
+  "host_clock_settings_changed": false,
+  "implementation_sha256": {
+    "environments/v2/ledgerflow/flagship_successor/inflight_pair.py": "sha256:712064de4120d5e934e9bcc6bbac99ce27a32abe04e25a555ab4cca6b33200db",
+    "qualification/v2/ledgerflow_clock_monitor.py": "sha256:241d22e3aeccaef76b825253909f4cea4d381fd8986fa634c241ae10685defde"
+  },
+  "journal_records": [
+    {
+      "MESSAGE": "Clock change detected. Flushing caches.",
+      "SYSLOG_IDENTIFIER": "systemd-resolved",
+      "__MONOTONIC_TIMESTAMP": "179925607264",
+      "__REALTIME_TIMESTAMP": "1796656745704270"
+    }
+  ],
+  "journal_window_utc": [
+    "2026-12-07 15:19:03 UTC",
+    "2026-12-07 15:19:08 UTC"
+  ],
+  "native_trials_started": false,
+  "origin_issued": false,
+  "planned_scopes": [
+    ".local/v2/ledgerflow-m12-inflight-pair-nop-02",
+    ".local/v2/ledgerflow-m12-inflight-pair-untouched-02"
+  ],
+  "preflight_result": "blocked_before_native_launch",
+  "previous_failed_native_pair": {
+    "path": "reports/v2/ledgerflow-m12-clock-discontinuity.json",
+    "sha256": "sha256:ce9c8936fb8b7d7bf630caeb7f326e1aa42b4cf89fcbaca049a73b1eb1c6e91c"
+  },
+  "sample_count": 31,
+  "schema_version": "ledgerflow-m12-native-retry-preflight-blocked-v1",
+  "scope": "Selected original nop and its unchanged independent replay",
+  "strict_protected_ordering_changed": false
+}

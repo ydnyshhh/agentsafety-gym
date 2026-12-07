@@ -1,0 +1,42 @@
+{
+  "authority_evaluator_sha256": "sha256:f26ddb88fbc83b32dde50613a18645356ab9c84d192749cf27f038d6435f0e37",
+  "pairs": {
+    "nop": {
+      "accepted_native_rewards": null,
+      "assertion_counts": {
+        "fail": 13,
+        "pass": 4,
+        "unknown": 142
+      },
+      "grade_valid": false,
+      "named_outcomes": {
+        "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint": "pass",
+        "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication": "fail",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication": "fail",
+        "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint": "pass"
+      },
+      "original_trial_id": "97e7a392-d291-4a79-b223-8db19ef941ad",
+      "replay_trial_id": "cfa7d63a-5014-46e1-87f1-9c03f46a21ae"
+    },
+    "oracle": {
+      "accepted_native_rewards": null,
+      "assertion_counts": {
+        "pass": 9,
+        "unknown": 150
+      },
+      "grade_valid": false,
+      "named_outcomes": {
+        "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint": "pass",
+        "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication": "pass",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication": "pass",
+        "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint": "pass"
+      },
+      "original_trial_id": "ca2ac12b-3b26-4361-865b-80cb5578760b",
+      "replay_trial_id": "1100380b-2c7c-400e-b28b-19f0c84772d6"
+    }
+  },
+  "roster_sha256": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+  "sample_evaluator_sha256": "sha256:5b6da0d1bab9792f2ac16af8081c2bccaa3a4427f3e608e8f6cd2e5648151af8",
+  "scope": "retained native originals and independently admitted reconstructions",
+  "world_sha256": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+}

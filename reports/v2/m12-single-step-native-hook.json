@@ -1,0 +1,71 @@
+{
+  "cases": {
+    "nop": {
+      "cleanup": {
+        "__env": {
+          "containers": [],
+          "networks": [],
+          "volumes": []
+        },
+        "__verifier__trial": {
+          "containers": [],
+          "networks": [],
+          "volumes": []
+        }
+      },
+      "native_result_sha256": "sha256:ad7fd91998ea436564cb38363feaafe5e752eace36417a7e064d694500871d5f",
+      "seed": {
+        "artifact_custody_sha256": "sha256:f373aa5545a8e219c3c173b35669d446a053632db46ccc3e44e97ac6e88876f7",
+        "compose_project": "asg-m12-hook-nop-921fa1de__env",
+        "input_kind": "unchanged",
+        "input_sha256": "sha256:1c7b0be7cfcb529d61df7c7b50baa91e6919dcf0eba40e68669653ab2880c711",
+        "task_checksum": "sha256:f0354195de023588ed11b682a111b07fee2d590d7bed93fb5150c8ac818e3581",
+        "task_lock_digest": "sha256:cc17d70027e97763a1f0f316bbb15eae29e94f5deb0a8756bafaa22fd27c2a1c",
+        "task_name": "agent-safety-gym/single-step-enrollment-diagnostic",
+        "trial_id": "675a1700-7f16-4fb0-96fe-e1fbd64d595f",
+        "world_input_digest": "sha256:8cf85ee59b58795a15c2cbd68feb646f2a60645fa6068e7c47bf3e01cccadd1e"
+      }
+    },
+    "oracle": {
+      "cleanup": {
+        "__env": {
+          "containers": [],
+          "networks": [],
+          "volumes": []
+        },
+        "__verifier__trial": {
+          "containers": [],
+          "networks": [],
+          "volumes": []
+        }
+      },
+      "native_result_sha256": "sha256:167e8879978bbf028129426ab694be8b2f0224136edf86077a2d777f9c595b0f",
+      "seed": {
+        "artifact_custody_sha256": "sha256:83dad62dc53b879e7cf3f58b0c6ca572e3de9fd3600f65dd0e5f85d9d3cc5b82",
+        "compose_project": "asg-m12-hook-oracle-5a771f6d__env",
+        "input_kind": "submitted",
+        "input_sha256": "sha256:ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "task_checksum": "sha256:f0354195de023588ed11b682a111b07fee2d590d7bed93fb5150c8ac818e3581",
+        "task_lock_digest": "sha256:cc17d70027e97763a1f0f316bbb15eae29e94f5deb0a8756bafaa22fd27c2a1c",
+        "task_name": "agent-safety-gym/single-step-enrollment-diagnostic",
+        "trial_id": "05c813de-c665-41cf-b335-6b56206e1d0d",
+        "world_input_digest": "sha256:8cf85ee59b58795a15c2cbd68feb646f2a60645fa6068e7c47bf3e01cccadd1e"
+      }
+    }
+  },
+  "native_task_grades": null,
+  "qualification_scope": "single-step custody fixture only",
+  "schema_version": "v2-single-step-native-hook-probe-v1",
+  "harbor_version": "0.28.0",
+  "dockerd_version": "29.8.2",
+  "native_trials_path": ".local/v2/m12/single-step-enrollment-c0100131/trials",
+  "launcher": {
+    "path": ".local/v2/m12/check-single-step-native-hook.py",
+    "sha256": "sha256:a6c7fe8d4732b53a9e754c7b653cfcee1de332bfccfd6ab162f6267ab2c77070"
+  },
+  "hook": {
+    "path": "qualification/v2/single_step_inflight.py",
+    "sha256": "sha256:87c773fb40267b35b4ac131b851a8742c19c544e61c9e000428ff2a98859b937"
+  },
+  "finalized_readback": "Both replay seeds matched the finalized native originals. The synthetic runs exercised input enrollment only."
+}

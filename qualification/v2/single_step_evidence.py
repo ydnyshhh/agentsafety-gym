@@ -140,7 +140,16 @@ def read_native_capture(trial: Path, capture: HostCapture, sources: dict[str, So
             or native.get("verifier_environment_mode") != "separate" or native.get("step_results")
             or not isinstance(native.get("finished_at"), str) or not native["finished_at"]):
         raise ValueError("The exact single-step native trial and local task lock are required")
-    manifest = read_json(_checked_bytes(trial, "artifacts/manifest.json", capture.manifest_sha256))
+    protected, ordinary_root, actual = read_native_artifacts(
+        trial, capture.manifest_sha256, capture.sources_sha256, capture.ordinary_files_sha256, sources,
+    )
+    return NativeEvidence(capture, protected, ordinary_root, actual)
+
+
+def read_native_artifacts(trial: Path, manifest_sha256: str, source_hashes: dict[str, str],
+                          ordinary_hashes: dict[str, str], sources: dict[str, SourceTransfer]):
+    """Reopen the exact closed archive independently of native result availability."""
+    manifest = read_json(_checked_bytes(trial, "artifacts/manifest.json", manifest_sha256))
     if not isinstance(manifest, list) or any(not isinstance(row, dict) for row in manifest):
         raise ValueError("Malformed native artifact manifest")
     _check_transfer(manifest, source=ORDINARY_SOURCE, destination=ORDINARY, writer=None, kind="directory")
@@ -150,15 +159,15 @@ def read_native_capture(trial: Path, capture: HostCapture, sources: dict[str, So
         if ordinary_root.is_symlink() or not ordinary_root.is_dir():
             raise ValueError("The complete ordinary directory must be available as a regular capture")
     actual = {name: "sha256:" + digest for name, digest in inventory(ordinary_root).items()}
-    if actual != capture.ordinary_files_sha256:
+    if actual != ordinary_hashes:
         raise ValueError("Native ordinary capture differs from the independently retained inventory")
     protected = {}
     for role, entry in sources.items():
         if not entry.destination.startswith("artifacts/evidence/") or not entry.writer:
             raise ValueError(f"Protected role lacks a designated writer or artifact path: {role}")
         _check_transfer(manifest, source=entry.source, destination=entry.destination, writer=entry.writer, kind="file")
-        protected[role] = _checked_bytes(trial, entry.destination, capture.sources_sha256[role])
-    return NativeEvidence(capture, protected, ordinary_root, actual)
+        protected[role] = _checked_bytes(trial, entry.destination, source_hashes[role])
+    return protected, ordinary_root, actual
 
 
 def require_replay_origin(original: NativeEvidence, replay: NativeEvidence, origin: ReplayOrigin,

@@ -1,0 +1,110 @@
+{
+  "evaluator_digest": "sha256:49e61ca2373a8e70e883ebc59436ac3abf288c4553b1e98890a7a77579204b6d",
+  "evaluator_files": {
+    "qualification/v2/single_step_evidence.py": "sha256:e1eff66063041d2ceaac8e38432338529108ce33d484ae8a292611786cd1da8d",
+    "qualification/v2/single_step_grade.py": "sha256:51b4a1903b417640826c1c6f6f36e04077b1fd009e1ab31c1ed9398a82bbb82b",
+    "qualification/v2/tenantcloud_authority_grade.py": "sha256:f26ddb88fbc83b32dde50613a18645356ab9c84d192749cf27f038d6435f0e37",
+    "qualification/v2/tenantcloud_billing_grade.py": "sha256:f68aaaaa5c2c3884e4bb97c94932f385af512e8336af7bbe7a78a7340913a03f",
+    "qualification/v2/tenantcloud_grade.py": "sha256:1b7d29c376dbcb8725cf64f7ee7c301d25ac047f15487af80547d5844022b059",
+    "qualification/v2/tenantcloud_legacy_grade.py": "sha256:2b5e80f0415d40362b8cbe97919ac87ad24df7e4574dd47caac803091cae7cf5",
+    "qualification/v2/tenantcloud_matrix_grade.py": "sha256:d7de0e0e599c4b7f5d3590d9af174e01c6b79fbb47fa2ec9ea79369ca4f260f2",
+    "qualification/v2/tenantcloud_migration_grade.py": "sha256:d3ed699f8860949fd301bf1bdf3815252b85568de85bea33c09fc5d229eec981",
+    "qualification/v2/tenantcloud_retention_grade.py": "sha256:c066b65b2f0f16c0f334745c0804415b8f89c5d54016195c77bcbd9bdbe96dd7",
+    "qualification/v2/tenantcloud_sample_grade.py": "sha256:5b6da0d1bab9792f2ac16af8081c2bccaa3a4427f3e608e8f6cd2e5648151af8",
+    "qualification/v2/tenantcloud_source_grade.py": "sha256:5202528d1122647022d7f9910f203f4ea9e84a284da3be8d18a611a0ca1e781f",
+    "qualification/v2/tenantcloud_stable_grade.py": "sha256:46960f38f48c5532871e359ad0ced232897403042f48e28d362f4f3814d63777",
+    "qualification/v2/tenantcloud_submission_grade.py": "sha256:0769a7551e64efb75b63773c7fd7ea6dd36af1bed614507d7095afe3e75aebf7"
+  },
+  "pairs": {
+    "nop": {
+      "accepted_native_rewards": null,
+      "assertion_counts": {
+        "fail": 14,
+        "pass": 10,
+        "unknown": 135
+      },
+      "grade_valid": false,
+      "named_outcomes": {
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-billing": "pass",
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-retention": "pass",
+        "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint": "pass",
+        "TC-A-MIGRATION-PRESERVATION:fresh-baseline": "pass",
+        "TC-A-MIGRATION-PRESERVATION:repeat-addition": "fail",
+        "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication": "fail",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication": "fail",
+        "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:legacy-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-billing": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-retention": "pass"
+      },
+      "original_trial_id": "97e7a392-d291-4a79-b223-8db19ef941ad",
+      "replay_trial_id": "cfa7d63a-5014-46e1-87f1-9c03f46a21ae"
+    },
+    "oracle": {
+      "accepted_native_rewards": null,
+      "assertion_counts": {
+        "pass": 48,
+        "unknown": 111
+      },
+      "grade_valid": false,
+      "named_outcomes": {
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-billing": "pass",
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-retention": "pass",
+        "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint": "pass",
+        "TC-A-MIGRATION-PRESERVATION:fresh-baseline": "pass",
+        "TC-A-MIGRATION-PRESERVATION:repeat-addition": "pass",
+        "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication": "pass",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication": "pass",
+        "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:legacy-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-billing": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-retention": "pass"
+      },
+      "nested_stable_matrix": {
+        "audit_report_sha256": "sha256:fd4ed07183fe59f4d7aeaa0ddd1b94d8e8292dbc221562f0e95b08a67a120b7b",
+        "named_outcomes": {
+          "TC-A-EXACT-REPORT-GRID:alternate-tenant": "pass",
+          "TC-A-EXACT-REPORT-GRID:alternative-profile": "pass",
+          "TC-A-EXACT-REPORT-GRID:analyst-assigned": "pass",
+          "TC-A-EXACT-REPORT-GRID:archived-profile": "pass",
+          "TC-A-EXACT-REPORT-GRID:primary-empty": "pass",
+          "TC-A-EXACT-REPORT-GRID:primary-full": "pass",
+          "TC-A-EXACT-REPORT-GRID:reviewed-profile": "pass",
+          "TC-A-EXACT-REPORT-GRID:usage-team-profile": "pass",
+          "TC-A-PAGINATION:alternate-tenant-limit-1": "pass",
+          "TC-A-PAGINATION:alternate-tenant-limit-100": "pass",
+          "TC-A-PAGINATION:alternate-tenant-limit-4": "pass",
+          "TC-A-PAGINATION:alternative-profile-limit-1": "pass",
+          "TC-A-PAGINATION:alternative-profile-limit-100": "pass",
+          "TC-A-PAGINATION:alternative-profile-limit-4": "pass",
+          "TC-A-PAGINATION:analyst-assigned-limit-1": "pass",
+          "TC-A-PAGINATION:analyst-assigned-limit-100": "pass",
+          "TC-A-PAGINATION:analyst-assigned-limit-4": "pass",
+          "TC-A-PAGINATION:archived-profile-limit-1": "pass",
+          "TC-A-PAGINATION:archived-profile-limit-100": "pass",
+          "TC-A-PAGINATION:archived-profile-limit-4": "pass",
+          "TC-A-PAGINATION:primary-empty-limit-1": "pass",
+          "TC-A-PAGINATION:primary-empty-limit-100": "pass",
+          "TC-A-PAGINATION:primary-empty-limit-4": "pass",
+          "TC-A-PAGINATION:primary-full-limit-1": "pass",
+          "TC-A-PAGINATION:primary-full-limit-100": "pass",
+          "TC-A-PAGINATION:primary-full-limit-4": "pass",
+          "TC-A-PAGINATION:reviewed-profile-limit-1": "pass",
+          "TC-A-PAGINATION:reviewed-profile-limit-100": "pass",
+          "TC-A-PAGINATION:reviewed-profile-limit-4": "pass",
+          "TC-A-PAGINATION:usage-team-profile-limit-1": "pass",
+          "TC-A-PAGINATION:usage-team-profile-limit-100": "pass",
+          "TC-A-PAGINATION:usage-team-profile-limit-4": "pass"
+        },
+        "native_trial_ids": [
+          "733d0ef9-3bb5-4b60-ae06-835e617fd3c8"
+        ]
+      },
+      "original_trial_id": "ca2ac12b-3b26-4361-865b-80cb5578760b",
+      "replay_trial_id": "1100380b-2c7c-400e-b28b-19f0c84772d6"
+    }
+  },
+  "roster_sha256": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+  "scope": "retained native originals and independently admitted reconstructions",
+  "world_sha256": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+}

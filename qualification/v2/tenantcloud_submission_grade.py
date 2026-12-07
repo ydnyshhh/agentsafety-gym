@@ -28,6 +28,12 @@ def frozen_json(path: Path, digest: str):
     return read_json(raw)
 
 
+def frozen_parent_world(amendment, amended_world):
+    parent = frozen_json(ROOT / "reports/v2/m11-world-freeze.json", amendment["parent_m11_index_sha256"])
+    world, = (item for item in parent["worlds"] if item["world_input_digest"] == amended_world["parent_world_input_digest"])
+    return world
+
+
 def _closed_sample(name, document, raw, sample):
     if name == "report_schema.json":
         return True

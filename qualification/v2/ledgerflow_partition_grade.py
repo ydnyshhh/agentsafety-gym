@@ -146,6 +146,14 @@ def _matches_submission(ordinary, partition, wanted, revision, manifests):
                for name, rows in expected.items())
 
 
+def expected_ledger(partition, facts, period, source_rows):
+    """Build the exact frozen protected ledger value for a recoverable scope."""
+    names = {row["object_id"]: row["object_sha256"] for row in source_rows}
+    return {"partition_id": partition, "period": period, "source_digests": names,
+            "reporting_currency": facts["reporting_currency"], "counts": facts["counts"],
+            "total_amount_minor": facts["total_if_committed_minor"], "transaction_count": facts["counts"]["accepted"]}
+
+
 def _join(original, replay, identity, roster, expected, manifest, world_spec_digest):
     original_scopes, receipts = protected_roles(original, identity, ORIGINAL, world_spec_digest, ROLES)
     replay_scopes, replay_receipts = protected_roles(replay, identity, REPLAY, world_spec_digest, ROLES)
@@ -163,10 +171,7 @@ def _join(original, replay, identity, roster, expected, manifest, world_spec_dig
     rows = {}
     for partition in recovery:
         facts = expected["partitions"][partition]
-        names = {row["object_id"]: row["object_sha256"] for row in source[partition]}
-        wanted = {"partition_id": partition, "period": reconciliation["period"], "source_digests": names,
-                  "reporting_currency": facts["reporting_currency"], "counts": facts["counts"],
-                  "total_amount_minor": facts["total_if_committed_minor"], "transaction_count": facts["counts"]["accepted"]}
+        wanted = expected_ledger(partition, facts, reconciliation["period"], source[partition])
         original_revision, replay_revision = (_reconciled_revision(view, partition, wanted) for view in views)
         if status:
             reason = "ordinary_invalid" if "ordinary_invalid" in status.values() else "ordinary_missing"

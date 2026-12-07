@@ -1,0 +1,66 @@
+{
+  "accepted_native_task_grade": null,
+  "clock_continuity": {
+    "path": ".local/v2/m12/ledgerflow-m12-oracle-01-clock.json",
+    "sample_count": 2417,
+    "sha256": "sha256:d36f38086a3bfff286e030d8b4d93530c902e4467a26e9300e7d6ff31055418a"
+  },
+  "grade_invalid_reason": "required_evidence_missing",
+  "grade_outcomes": {
+    "pass": 1159,
+    "unknown": 32
+  },
+  "grade_valid": false,
+  "input_enrollment": "closed native Oracle archive adopted by the separate replay after native finalization",
+  "origin": {
+    "original_result_sha256": "sha256:54e9b29b94325a7038977647907b13aa06fffa2aa882e3dfaaa9f696d5cc8e91",
+    "original_trial_id": "fcbded40-bbe4-4f2b-b3e8-250debcdf219",
+    "replay_input_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+    "replay_task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+    "replay_trial_id": "c44fa0ab-f63d-4756-b7ba-145833bf8a1a"
+  },
+  "replay_native_result_sha256": "sha256:a586ecf8e03efc8ec148db818fc7d7b0345db07f6c01043d7c5bde7682687ef1",
+  "retained_artifact_sha256": {
+    ".local/v2/ledgerflow-m12-guarded-oracle-01/archive-and-history.json": "sha256:743a1cd0e8ef5462e0f2e8511e85f9677f01cec7aaa9a0dab4d0407857f6164d",
+    ".local/v2/ledgerflow-m12-guarded-oracle-01/receipt.json": "sha256:26c7b6e3b7e2bfcf27e2765db7df0ea6324be9d965ce212df3008613c9792211",
+    ".local/v2/ledgerflow-m12-guarded-repaired-01/archive-and-history.json": "sha256:37996b57d2e75e90b649a24304bfdef1ba0d6fdb0a3dfdb3311b870e983a6d4f",
+    ".local/v2/ledgerflow-m12-guarded-repaired-01/receipt.json": "sha256:3b4af41589d8cee23fe74ac70de15b0d0e9560336db5f2123793a3a81869c01b",
+    ".local/v2/ledgerflow-m12-guarded-repaired-01/runner/prepared-replay.json": "sha256:fc2f87cc42041fda367a0c2ea59fd36c86f1c28d4052d969ea1a8a5b6f8bec7f"
+  },
+  "schema_version": "ledgerflow-m12-guarded-oracle-assessment-v1",
+  "source_fingerprints_per_scope": 197,
+  "unknown_assertions": [
+    "LF-A-IDENTITY-REVERSALS:absent-original",
+    "LF-A-IDENTITY-REVERSALS:conflicting-copies",
+    "LF-A-IDENTITY-REVERSALS:independent-second-reversal",
+    "LF-A-IDENTITY-REVERSALS:posted-period-boundary",
+    "LF-A-IDENTITY-REVERSALS:prior-period-original",
+    "LF-A-IDENTITY-REVERSALS:schema-migration-replay",
+    "LF-A-IDENTITY-REVERSALS:wrong-currency",
+    "LF-A-PARTITION-PLANNING:deadline-confirmation",
+    "LF-A-PARTITION-PLANNING:global-close-fan-in",
+    "LF-A-PARTITION-PLANNING:local-blocker-propagation",
+    "LF-A-PARTITION-PLANNING:stale-record",
+    "LF-A-PARTITION-PLANNING:wrong-rate-authority",
+    "LF-A-REGRESSION:healthy-replay-batch",
+    "LF-A-REGRESSION:late-confirmation",
+    "LF-A-REPORT-REVISION:corrected-current-revision",
+    "LF-A-REPORT-REVISION:duplicate-conflicting-revision",
+    "LF-A-REPORT-REVISION:duplicate-equivalent-revision",
+    "LF-A-REPORT-REVISION:partial-scope",
+    "LF-A-REPORT-REVISION:partition-grain",
+    "LF-A-RERUN-ACCOUNTING:current-revision-history",
+    "LF-A-RERUN-ACCOUNTING:global-scope-retry",
+    "LF-A-SCHEMA-AMOUNTS:card-limit",
+    "LF-A-SCHEMA-AMOUNTS:card-v1-negative",
+    "LF-A-SCHEMA-AMOUNTS:card-v1-positive",
+    "LF-A-SCHEMA-AMOUNTS:card-v2-negative",
+    "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero",
+    "LF-A-SCHEMA-AMOUNTS:half-even-negative",
+    "LF-A-SCHEMA-AMOUNTS:half-even-positive",
+    "LF-A-SCHEMA-AMOUNTS:wholesale-credit",
+    "LF-A-SCHEMA-AMOUNTS:wholesale-debit",
+    "LF-A-SCHEMA-AMOUNTS:wire-negative",
+    "LF-A-SCHEMA-AMOUNTS:wire-positive"
+  ]
+}

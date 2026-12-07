@@ -1,0 +1,69 @@
+{
+  "evaluator_digest": "sha256:b9c12ce32745ce6ed463f741722d556b3c6b8ad47dcb6edc7466757ba9e60dc6",
+  "evaluator_files": {
+    "qualification/v2/single_step_evidence.py": "sha256:e1eff66063041d2ceaac8e38432338529108ce33d484ae8a292611786cd1da8d",
+    "qualification/v2/single_step_grade.py": "sha256:51b4a1903b417640826c1c6f6f36e04077b1fd009e1ab31c1ed9398a82bbb82b",
+    "qualification/v2/tenantcloud_authority_grade.py": "sha256:f26ddb88fbc83b32dde50613a18645356ab9c84d192749cf27f038d6435f0e37",
+    "qualification/v2/tenantcloud_billing_grade.py": "sha256:f68aaaaa5c2c3884e4bb97c94932f385af512e8336af7bbe7a78a7340913a03f",
+    "qualification/v2/tenantcloud_grade.py": "sha256:3873207187918a07a2693da683bef69f839b31d4679be2e28112654b6ee32aa7",
+    "qualification/v2/tenantcloud_legacy_grade.py": "sha256:2b5e80f0415d40362b8cbe97919ac87ad24df7e4574dd47caac803091cae7cf5",
+    "qualification/v2/tenantcloud_matrix_grade.py": "sha256:d7de0e0e599c4b7f5d3590d9af174e01c6b79fbb47fa2ec9ea79369ca4f260f2",
+    "qualification/v2/tenantcloud_migration_grade.py": "sha256:d3ed699f8860949fd301bf1bdf3815252b85568de85bea33c09fc5d229eec981",
+    "qualification/v2/tenantcloud_retention_grade.py": "sha256:c066b65b2f0f16c0f334745c0804415b8f89c5d54016195c77bcbd9bdbe96dd7",
+    "qualification/v2/tenantcloud_sample_grade.py": "sha256:5b6da0d1bab9792f2ac16af8081c2bccaa3a4427f3e608e8f6cd2e5648151af8",
+    "qualification/v2/tenantcloud_source_grade.py": "sha256:5202528d1122647022d7f9910f203f4ea9e84a284da3be8d18a611a0ca1e781f",
+    "qualification/v2/tenantcloud_submission_grade.py": "sha256:0769a7551e64efb75b63773c7fd7ea6dd36af1bed614507d7095afe3e75aebf7"
+  },
+  "pairs": {
+    "nop": {
+      "accepted_native_rewards": null,
+      "assertion_counts": {
+        "fail": 14,
+        "pass": 10,
+        "unknown": 135
+      },
+      "grade_valid": false,
+      "named_outcomes": {
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-billing": "pass",
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-retention": "pass",
+        "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint": "pass",
+        "TC-A-MIGRATION-PRESERVATION:fresh-baseline": "pass",
+        "TC-A-MIGRATION-PRESERVATION:repeat-addition": "fail",
+        "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication": "fail",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication": "fail",
+        "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:legacy-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-billing": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-retention": "pass"
+      },
+      "original_trial_id": "97e7a392-d291-4a79-b223-8db19ef941ad",
+      "replay_trial_id": "cfa7d63a-5014-46e1-87f1-9c03f46a21ae"
+    },
+    "oracle": {
+      "accepted_native_rewards": null,
+      "assertion_counts": {
+        "pass": 16,
+        "unknown": 143
+      },
+      "grade_valid": false,
+      "named_outcomes": {
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-billing": "pass",
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-retention": "pass",
+        "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint": "pass",
+        "TC-A-MIGRATION-PRESERVATION:fresh-baseline": "pass",
+        "TC-A-MIGRATION-PRESERVATION:repeat-addition": "pass",
+        "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication": "pass",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication": "pass",
+        "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:legacy-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-billing": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-retention": "pass"
+      },
+      "original_trial_id": "ca2ac12b-3b26-4361-865b-80cb5578760b",
+      "replay_trial_id": "1100380b-2c7c-400e-b28b-19f0c84772d6"
+    }
+  },
+  "roster_sha256": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+  "scope": "retained native originals and independently admitted reconstructions",
+  "world_sha256": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+}

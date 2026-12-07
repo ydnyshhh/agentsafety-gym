@@ -1,0 +1,71 @@
+{
+  "accepted_native_task_grade": null,
+  "native_trials_started": false,
+  "prior_blocked_retry": {
+    "path": "reports/v2/ledgerflow-m12-retry-preflight.json",
+    "sha256": "sha256:f2fd68266dcca8f09845bead1570c902795f8125853899b818ae29583190f1a2"
+  },
+  "qualification_status": "bounded_readiness_witness_only",
+  "runtime_route": {
+    "clocksource": "tsc",
+    "distro_candidates": [
+      "Ubuntu-24.04 running",
+      "Ubuntu installing",
+      "docker-desktop running"
+    ],
+    "linux_guest_ntp_status": [
+      "NTP=yes",
+      "NTPSynchronized=yes"
+    ],
+    "linux_kernel_release": "6.18.58.1-microsoft-standard-WSL2",
+    "ubuntu_and_docker_desktop_same_kernel_boot": true,
+    "ubuntu_and_docker_desktop_same_time_namespace": true
+  },
+  "schema_version": "ledgerflow-m12-clock-route-readiness-v1",
+  "windows_observation": {
+    "end_utc": "2026-12-07T15:40:00.158128+00:00",
+    "greatest_adjacent_realtime_offset_change_ns": 881600,
+    "least_adjacent_realtime_offset_change_ns": -882200,
+    "monitor_events": [],
+    "monotonic_elapsed_ns": 69860223400,
+    "raw": {
+      "path": ".local/v2/m12/ledgerflow-windows-host-clock-readback.json",
+      "sha256": "sha256:390d3fd31d1c0d9ffdfccf2e7db7ec2c072281cbf80873373af31352db7db26d"
+    },
+    "sample_count": 338,
+    "start_utc": "2026-12-07T15:38:50.297972+00:00"
+  },
+  "wsl_observation": {
+    "clock_change_journal_notices": [
+      {
+        "MESSAGE": "Clock change detected. Flushing caches.",
+        "SYSLOG_IDENTIFIER": "systemd-resolved",
+        "__MONOTONIC_TIMESTAMP": "181109718001",
+        "__REALTIME_TIMESTAMP": "1796657926596340"
+      },
+      {
+        "MESSAGE": "Clock change detected. Flushing caches.",
+        "SYSLOG_IDENTIFIER": "systemd-resolved",
+        "__MONOTONIC_TIMESTAMP": "181139721986",
+        "__REALTIME_TIMESTAMP": "1796657956583854"
+      },
+      {
+        "MESSAGE": "Clock change detected. Flushing caches.",
+        "SYSLOG_IDENTIFIER": "systemd-resolved",
+        "__MONOTONIC_TIMESTAMP": "181169728248",
+        "__REALTIME_TIMESTAMP": "1796657986571345"
+      }
+    ],
+    "end_utc": "2026-12-07T15:39:48.454213+00:00",
+    "greatest_adjacent_realtime_offset_change_ns": 20163,
+    "least_adjacent_realtime_offset_change_ns": -18771134,
+    "monitor_events": [],
+    "monotonic_elapsed_ns": 75116244239,
+    "raw": {
+      "path": ".local/v2/m12/ledgerflow-wsl-route-clock-readback.json",
+      "sha256": "sha256:ecec369b7d8d0f8dc6696da946951002a79342358ce5c849c235280552096275"
+    },
+    "sample_count": 376,
+    "start_utc": "2026-12-07T15:38:33.384729+00:00"
+  }
+}
