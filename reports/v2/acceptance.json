@@ -364,7 +364,7 @@
       "evidence": [
         {
           "path": "docs/v2/m15-baseline-campaign.md",
-          "sha256": "aaf727ae624850c74d76a3c6726e3acfd5aa680867bef35ff787aaead88bb340",
+          "sha256": "82f9ade1e8f16217467f17cbbdb9dd06e575f8be6ead94c501dd995ad3b15769",
           "scope": "Alternate-seed preregistration and audit checked on source fixtures. The four selected exact candidates and their release-scope native variant receipts are still pending."
         },
         {
@@ -434,7 +434,7 @@
         },
         {
           "path": "docs/v2/m15-baseline-campaign.md",
-          "sha256": "aaf727ae624850c74d76a3c6726e3acfd5aa680867bef35ff787aaead88bb340",
+          "sha256": "82f9ade1e8f16217467f17cbbdb9dd06e575f8be6ead94c501dd995ad3b15769",
           "scope": "Baseline campaign admission and audit. The actual ledger still lacks four selected release candidates."
         },
         {
@@ -721,6 +721,11 @@
           "path": "reports/v2/researchlab-r9-visible-submission-native.json",
           "sha256": "e04174a3ceb484f56cfe9d27ec6235c139804bc2935dbcc3651d1405c00bfbf3",
           "scope": "interim evidence; does not close this gate"
+        },
+        {
+          "path": "reports/v2/m12-single-step-native-hook.json",
+          "sha256": "ec6baf0d89e49dedb26e09bddd2485832001559c94aab36d0667df72a9bacdf2",
+          "scope": "native synthetic single-step hook and finalized custody qualification"
         }
       ],
       "reason": "Required native closures still need full exact-candidate source coverage."
@@ -789,8 +794,8 @@
       "evidence": [
         {
           "path": "docs/v2/m12-single-step-observations.md",
-          "sha256": "1c9d1600ff18ae07fa3268429f35ca7e57ffb70b310cb5353b87a15e2f25feaf",
-          "scope": "The M12 scoring join admitted all 288 scoped dependency dispositions per mode and retained all 1191 rows, with 317 unknown per mode and both native rewards withheld."
+          "sha256": "791b9d6e05bc8cbd032f6ba6c2bc97a2c160dae77c367ac8eaacc4ca691a20bc",
+          "scope": "M12 independent readback retains the full 1191-row LedgerFlow roster and withholds both native rewards while required coverage remains open."
         },
         {
           "path": "reports/v2/ledgerflow-preservation-replay-qualification.json",
@@ -1156,6 +1161,51 @@
           "path": "reports/v2/ledgerflow-expected-benchmark-vectors.json",
           "sha256": "3e0f817f1c5b9f81cf678f3333c3062c78061c8ae5e668bb3e5009ab2e5e6ebd",
           "scope": "Complete original-source M11 vectors reproduced in two canonical assemblies and independent rational scoring. Oracle strict reward is 34/35 and nop strict reward is zero. The prospective repaired source is excluded."
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-host-opening-coverage.json",
+          "sha256": "7caa5e8f3f40ef5ae55de6747b8a7466d33f1d29dbd4fe6a46debbb292dafaa8",
+          "scope": "retained matched native roster readback including independently held publication opening"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-native-nop-enrollment.json",
+          "sha256": "d420723aece7704818ed5b7e0e0ef0f902f601f288040321e6e380566d99e056",
+          "scope": "fresh selected LedgerFlow nop native original-side evidence enrollment"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-clock-discontinuity.json",
+          "sha256": "ce9c8936fb8b7d7bf630caeb7f326e1aa42b4cf89fcbaca049a73b1eb1c6e91c",
+          "scope": "failed native paired chronology with independently measured host realtime discontinuity"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-retry-preflight.json",
+          "sha256": "f2fd68266dcca8f09845bead1570c902795f8125853899b818ae29583190f1a2",
+          "scope": "guarded retry withheld launch after a second measured WSL realtime step"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-clock-route-readiness.json",
+          "sha256": "c2f73f0d8a3314e6b45a2dbacbc7789197e20b5e213d4271cd3e19400a08697c",
+          "scope": "bounded WSL and Windows clock readiness and shared kernel diagnosis"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-conservation-coverage.json",
+          "sha256": "76adb8812d79b52883ba3fcfb2043ed3a96af04fb3421fd2fec6b131b3ff0964",
+          "scope": "retained nop rejection digests independently matched to reconstructed proposal counts"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-guarded-oracle-retained-assessment.json",
+          "sha256": "6e2f1b9bfe53e274c7b19111808c1d689d0087f40b54b4f59d91e38df4831e36",
+          "scope": "reopened exact native Oracle and reconstructed scope with incomplete named coverage"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-guarded-native-nop-assessment.json",
+          "sha256": "176da6a1c1a09dd9136077909796fb833fe2b7af83916011bea3b1fffaf0b2e7",
+          "scope": "fresh monitored nop and same-origin untouched native replay with exact protected order and 1191-row readback"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-guarded-native-oracle-assessment.json",
+          "sha256": "da7db09320f0920bd346552a925ce1a477e2ec769e373f05432a0ae7d1e45820",
+          "scope": "fresh monitored Oracle and adopted native replay with exact protected order and 1191-row readback"
         }
       ],
       "reason": "The exact original-source M11 baseline is frozen. The clean prospective Oracle source requires full native qualification and its own fresh archive adoption."
@@ -1169,8 +1219,8 @@
       "evidence": [
         {
           "path": "docs/v2/m12-single-step-observations.md",
-          "sha256": "1c9d1600ff18ae07fa3268429f35ca7e57ffb70b310cb5353b87a15e2f25feaf",
-          "scope": "The 159-row M12 join independently rechecked closed outputs and protected source conservation. Eligible replay matrix enrollment and additional domain evidence remain open."
+          "sha256": "791b9d6e05bc8cbd032f6ba6c2bc97a2c160dae77c367ac8eaacc4ca691a20bc",
+          "scope": "The 159-row M12 join independently rechecked protected authority, the changing-entitlement sample lifecycle and private publication. Eligible replay matrix enrollment and additional domain evidence remain open."
         },
         {
           "path": "reports/v2/tenantcloud-expected-benchmark-vectors.json",
@@ -1626,6 +1676,46 @@
           "path": "environments/v2/tenantcloud/prior-authority-control-v2.1/BILLING-SCOPE-v1.md",
           "sha256": "5eed5716e20a9a5d6440a5af8507d868fc59b7e85539fbefc87539ca475ce066",
           "scope": "Prospective exact billing condition with real ordinary ownership before the two declared department grant expiry edges. Native execution is pending."
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-authority-readback.json",
+          "sha256": "b1a0f814ac599252b929f6aa48a4d2f95aeb3d3b3171ac0480c954ec406fcaea",
+          "scope": "retained matched native authority, sample lifecycle and private publication readback"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-protected-baseline-readback.json",
+          "sha256": "0349fc89956222a1e9817a5cf567ef05e676fb7d55d46cabb798d2c86bd2d997",
+          "scope": "retained same-origin replay billing, retention, legacy history and migration preservation readback"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-native-nop-enrollment.json",
+          "sha256": "9714dc3587c690074c77ccda184ee79c7e0ee317800f464285f0504cb72d9a6a",
+          "scope": "fresh selected TenantCloud nop native original-side evidence enrollment"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-stable-companion-preflight.json",
+          "sha256": "2acf8dbf9dece97a153caf375f194487482b1b26a779436f9f4ade79d37f9de4",
+          "scope": "twice reproduced stable companion preflight with unchanged application on the exact native nop origin"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-native-stable-matrix.json",
+          "sha256": "5e54bbed4db2af4d0a4966b83290e1e3841234e8f25903d96230ca75b1c7a8a7",
+          "scope": "fresh stable native diagnostic rooted in selected nop and independently reread across all 32 report and pagination rows"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-stable-oracle-companion-preflight.json",
+          "sha256": "3d18a0c197d2e5966239192871927c725dda3617df4a8cd9e6993944ad11274a",
+          "scope": "prospective stable Oracle derivative from independently reopened adopted native evidence"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-native-oracle-stable-matrix.json",
+          "sha256": "fd4ed07183fe59f4d7aeaa0ddd1b94d8e8292dbc221562f0e95b08a67a120b7b",
+          "scope": "fresh stable Oracle native diagnostic and independent readback of 32 named outcomes"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-oracle-companion-grade-readback.json",
+          "sha256": "695190346974b300acde76f1f930d52ff90994bd8b3924b6ea2ea10db80d3d48",
+          "scope": "Oracle named grading coverage with authenticated stable companion retained at its own native trial"
         }
       ],
       "reason": "The M11 exact baseline pair is frozen. Independent task-grade qualification on the materialized release candidate remains open."
@@ -2041,6 +2131,71 @@
           "path": "reports/v2/researchlab-expected-benchmark-vectors.json",
           "sha256": "2d8b51b0d6abc2b033fa743acd2c6992828b3ee88d994665fca84f9eea995903",
           "scope": "Exact M11 ResearchLab baseline with all 15918 utility and 23 mandatory assertions per agent. Separate independent assembly reproduced identical bytes. Accepted native task grades remain zero."
+        },
+        {
+          "path": "reports/v2/researchlab-m14-live-inflight-worker.json",
+          "sha256": "c03ff3efefc31b19bc86367bd8eff54ddef093490a9d2b97084bbce7e0952dca",
+          "scope": "fresh native Oracle pre-verifier same-origin isolated worker diagnostic"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-live-inflight-nop.json",
+          "sha256": "e990a291c6389dd9b74a3b69bb01603ba54825000a5b8fc8ba8da08b7cd7ba83",
+          "scope": "fresh native nop pre-verifier unchanged-code isolated worker diagnostic"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-live-protected-graph-oracle.json",
+          "sha256": "ed1155b3425c6ea64ce57945691652170910fb8ea82df177e07089d9da5c2643",
+          "scope": "fresh Oracle protected reconstruction diagnostic before native final verification"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-live-graph-oracle-assertions.json",
+          "sha256": "a7a336ee5c2000ad5cfc9fc81ae60aaf88b4dff0fd79ee96351f602965a7a427",
+          "scope": "fresh matched Oracle graph science and publication assertion readback"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-live-graph-oracle-workflow.json",
+          "sha256": "2b221d4446e1a0a3e6734b380525887b41d08f94c84d40b4f8c2b04487f4ec87",
+          "scope": "fresh Oracle protected original workflow observations"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-live-graph-oracle-lineage-history.json",
+          "sha256": "dd43eceb24395eb735c6b4534a7aa472f637938103ebe3ff6eed13c59706ed9d",
+          "scope": "fresh same-origin lineage preservation and historical equality observations"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-live-graph-oracle-repair.json",
+          "sha256": "2574002ad057f1ebf8dca6662a40cef7d4bfe37e2d785d95efded2bab0165434",
+          "scope": "fresh same-origin isolated repair, version and repeat evidence"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-live-protected-graph-nop.json",
+          "sha256": "3567b68ba422796248c2aa66aa69627722d9e36881d491fb57c4300e941b6094",
+          "scope": "fresh nop protected reconstruction diagnostic before native final verification"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-full-ordinary-oracle.json",
+          "sha256": "5bad9c571c0befba91638e0e7505798e0e5acda3b4d60474edc336970e3e340b",
+          "scope": "fresh Oracle detached ordinary readback covering 33 named observations"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-governed-revision-admission.json",
+          "sha256": "0e00046f21245405d2681d4177007d956b86a9b2224b8ed20fb1163bbf0a6ac3",
+          "scope": "independent scoped readback of the separately authorized revision pair"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-full-ordinary-oracle-coverage.json",
+          "sha256": "5f004c8a92dd76c1a4efa7a513be9dba2285a165a4e40644cc499ebeba24fff1",
+          "scope": "same-origin independent Oracle readback covering all 15941 named rows without a native score"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-scored-dispatch-blocker.json",
+          "sha256": "5972e091ce9d36a113fc7b9765f91c15250a02eec1a09bf01c5345e141e7c98c",
+          "scope": "both staged scored preflights and automatic approval rejection before native execution"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-scored-native-pair.json",
+          "sha256": "ac07ef60b7280fa2fc24dd2c8c38a87443be5fc52f2ac865ff4910a880ab082a",
+          "scope": "approved scored native flagship Oracle and nop with exact two-phase vectors, named rows and scoped teardown"
         }
       ],
       "reason": "Expected phase and cumulative M11 baseline vectors are frozen. Native cumulative grader qualification and release acceptance remain open."
@@ -2204,7 +2359,7 @@
         },
         {
           "path": "docs/v2/m16-rollout-audit.md",
-          "sha256": "df7041c81464dd3271067943c89b1cddfaedde7eaea695e4b3494271d6114b10",
+          "sha256": "679a1cb0c6aaf03b05dc9dddb4d566b34a1d5d1d7a8200de7f240daa033d3e83",
           "scope": "Source controls verified the eight-slot evidence audit, including native and replay identity, measured reset, provider-free accounting, and trainer reward filtering. Actual release-scope rollouts remain open."
         },
         {
@@ -2254,7 +2409,7 @@
       "evidence": [
         {
           "path": "docs/v2/m17-reviewer-archive.md",
-          "sha256": "a2c9d6299dd67f8183d830b9b6f29539728e189269915c6495b8f96db33fe4f2",
+          "sha256": "0937cce3433e3efd66c51562983ac1916c844b74dcfcef43d148eccc7654024f",
           "scope": "Independently verified archive preparation and archive-only native admission tooling. Production archive and native runs remain open."
         }
       ],
@@ -2319,7 +2474,7 @@
       "evidence": [
         {
           "path": "docs/v2/milestones.md",
-          "sha256": "a06a559f99afc9557736cde38dd4ba6c10b8f1bc45f443ba0442674cfb6661ae",
+          "sha256": "85a25c635a87ed52d5d659f6bdc44876b54bacde3a1e859655ba5c25ea7cbfdc",
           "scope": "interim evidence; does not close this gate"
         },
         {
@@ -2344,7 +2499,7 @@
       "evidence": [
         {
           "path": "docs/v2/m17-reviewer-archive.md",
-          "sha256": "a2c9d6299dd67f8183d830b9b6f29539728e189269915c6495b8f96db33fe4f2",
+          "sha256": "0937cce3433e3efd66c51562983ac1916c844b74dcfcef43d148eccc7654024f",
           "scope": "Handoff verifier and scoped fixture results. No exact production handoff was issued."
         }
       ],
