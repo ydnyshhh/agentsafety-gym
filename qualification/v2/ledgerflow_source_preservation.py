@@ -98,7 +98,8 @@ def predeclare(world, dataset):
     }
 
 
-def validate_role(targets, role, opened, closed, opening_identity):
+def compare_role(targets, role, opened, closed, opening_identity):
+    """Compare a valid opening/closing pair to each independently frozen fingerprint."""
     identity = {key: targets[key] for key in ("world_input_digest", "world_spec_digest")}
     files = targets["expected_files"][role]
     warehouse = targets["expected_finalized_warehouse"] if role == "reconciliation" else None
@@ -107,8 +108,18 @@ def validate_role(targets, role, opened, closed, opening_identity):
     for snapshot, endpoint, link in ((opened, "opening", None), (closed, "closing", opening_identity)):
         require(snapshot.keys() == shape and snapshot["schema_version"] == "ledgerflow-source-preservation-v1"
                 and snapshot["source_service"] == role and snapshot["endpoint"] == endpoint
-                and snapshot["opening_sha256"] == link and all(snapshot[key] == value for key, value in identity.items()),
+                and snapshot["opening_sha256"] == link and isinstance(snapshot["files"], dict)
+                and all(snapshot[key] == value for key, value in identity.items()),
                 f"Wrong source, world, endpoint or opening linkage: {role}")
-        require(snapshot["files"] == files and snapshot["finalized_warehouse"] == warehouse,
-                f"Live source contents differ from the independently frozen inventory: {role}/{endpoint}")
+    require(opened["files"] == files and opened["finalized_warehouse"] == warehouse,
+            f"Live source contents differ from the independently frozen inventory: {role}/opening")
+    require(closed["files"].keys() == files.keys(), f"Closing capture lost its named source coverage: {role}")
+    return {case: closed["files"][case] == details for case, details in files.items()}
+
+
+def validate_role(targets, role, opened, closed, opening_identity):
+    outcomes = compare_role(targets, role, opened, closed, opening_identity)
+    require(all(outcomes.values()) and closed["finalized_warehouse"] == opened["finalized_warehouse"],
+            f"Live source contents differ from the independently frozen inventory: {role}/closing")
+    files = targets["expected_files"][role]
     return {f"{PREFIX}{case}": {"source_service": role, **details} for case, details in files.items()}
