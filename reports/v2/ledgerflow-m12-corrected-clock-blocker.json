@@ -1,0 +1,54 @@
+{
+  "accepted_native_task_grade": null,
+  "candidate_task_lock_sha256": "sha256:d576566c07502d60f91224721f0eadfca10e7ad0f06cede0320cebd528d86c76",
+  "corrected_nop_preflight": {
+    "native_launch_monotonic_ns": null,
+    "original_scope_created": false,
+    "raw_path": ".local/v2/m12/ledgerflow-m12-corrected-history-01-clock.json",
+    "raw_sha256": "sha256:002a7b10a0a506cb73235c7b95762141de5889a06112b6fbcaf4409aea504cb0",
+    "realtime_offset_change_ns": -135639921,
+    "replay_scope_created": false,
+    "sample_count": 8,
+    "step_observation_separation_ns": 388440647
+  },
+  "host_clock_or_runtime_settings_changed": false,
+  "independent_read_only_observations": [
+    {
+      "raw_path": ".local/v2/m12/ledgerflow-corrected-passive-samples-02.json",
+      "raw_sha256": "sha256:5457292abb2e1ceb0ba2af200c0b9a703a9acd7acf7ee889663a29f51cad6c23",
+      "realtime_offset_changes_ns": [-131102209],
+      "sample_count": 22
+    },
+    {
+      "journal_notices": [
+        {"monotonic_us": 193083512290, "realtime_us": 1796669872400396},
+        {"monotonic_us": 193113520159, "realtime_us": 1796669902280541},
+        {"monotonic_us": 193143593892, "realtime_us": 1796669932218945}
+      ],
+      "journal_source": "systemd-resolved: Clock change detected. Flushing caches.",
+      "monotonic_elapsed_ns": 100041750730,
+      "raw_path": ".local/v2/m12/ledgerflow-corrected-shared-clock-trace-03.json",
+      "raw_sha256": "sha256:1c2d89696a80fe50ec6e51d800bd58ee5c01a4bf1877ec36ce3fe0749a9cca5a",
+      "realtime_offset_changes_ns": [-152584078, -127723672, -135310030],
+      "sample_count": 500
+    }
+  ],
+  "qualification_status": "blocked_before_native_launch",
+  "recovery_requirement": "Qualify a native Linux Docker route with stable observed UTC ordering and read-only clock monitoring for the entire original, replay and custody audit. The installed endpoints share the same Windows-hosted WSL runtime. A switch among advertised clocksources would change host-wide configuration and its effect on wall-clock corrections is unverified.",
+  "runtime_route": {
+    "available_clocksources": ["tsc", "hyperv_clocksource_tsc_page", "hyperv_clocksource_msr", "acpi_pm"],
+    "clocksource": "tsc",
+    "configured_docker_contexts": {
+      "default": "unix:///var/run/docker.sock",
+      "desktop-linux": "npipe:////./pipe/dockerDesktopLinuxEngine"
+    },
+    "docker_operating_system": "Docker Desktop (containerized)",
+    "independent_linux_endpoint_configured": false,
+    "kernel_release": "6.18.58.1-microsoft-standard-WSL2",
+    "systemd_timesyncd_active": true,
+    "ubuntu_and_docker_desktop_same_kernel_boot": true,
+    "ubuntu_and_docker_desktop_same_time_namespace": true
+  },
+  "schema_version": "ledgerflow-m12-corrected-clock-blocker-v1",
+  "step_guard_threshold_ns": 100000000
+}

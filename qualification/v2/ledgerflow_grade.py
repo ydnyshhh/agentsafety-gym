@@ -4,6 +4,7 @@ from pathlib import Path
 
 from agent_safety_gym.release import source_file
 from agent_safety_gym.v2.assertion_coverage import AssertionObservation, CoverageIdentity, SourceUse
+from qualification.v2 import ledgerflow_case_grade as named
 from qualification.v2 import ledgerflow_claim_grade as claims
 from qualification.v2 import ledgerflow_conservation_grade as conservation
 from qualification.v2 import ledgerflow_dependency_grade as dependencies
@@ -59,7 +60,8 @@ def evaluate_ledgerflow(original: NativeEvidence, identity: CoverageIdentity, wo
                         replay_input: bytes | None = None, staged_dataset: Path | None = None,
                         publication_openings: dict[str, host_grade.PublicationOpening] | None = None,
                         history_readbacks: dict[str, host_grade.HistoryReadback] | None = None,
-                        unchanged_accounting: conservation.UnchangedAccounting | None = None):
+                        unchanged_accounting: conservation.UnchangedAccounting | None = None,
+                        named_cases: named.CaseCampaign | None = None):
     """Evaluate currently connected named LedgerFlow evidence under the full frozen weights."""
     require_original_identity(original, identity)
     if replay is not None:
@@ -146,4 +148,9 @@ def evaluate_ledgerflow(original: NativeEvidence, identity: CoverageIdentity, wo
         components["prior-publications"] = host_grade.prior_publications(
             original, replay, identity, partitions.ROLES, frozen["world_spec_digest"], expected, manifest, publication_openings,
         )
+    if named_cases is not None:
+        if frozen["structural_profile"] != "flagship":
+            raise ValueError("Named LedgerFlow companions apply to the frozen flagship roster")
+        components["native-named-cases"] = named.component(original, replay, identity, origin, replay_input,
+                                                             source_file(world / "private", "assertion-roster.json"), roster, named_cases)
     return _join_roster(roster, weights, expected, components, identity, trials)

@@ -1,0 +1,71 @@
+{
+  "accepted_native_grade": null,
+  "candidate_plan_sha256": "sha256:134b640738f3a5c3c22b55d4929db5b59c4c394fedd96eb3720b28e31849467f",
+  "candidate_task_lock_sha256": "sha256:d576566c07502d60f91224721f0eadfca10e7ad0f06cede0320cebd528d86c76",
+  "case_batches": {
+    "absent-original": {
+      "driver_sha256": "sha256:b91bc280a3f6212fcc24dba5b9118eff7a23e2a66993486f22a99525e2f6932b",
+      "fixture_lock_sha256": "sha256:c35901b65fea8e7c2f8d3fefd627edb3a4e98562314157066c66eda2e513b2cd",
+      "fixture_world_sha256": "sha256:24f976381171f779c11d0c120fe30577fb719711859c5218450b17077514de16",
+      "frozen_cases": {
+        "LF-A-IDENTITY-REVERSALS:absent-original": {
+          "expected_sha256": "sha256:13fd00d06499060912404fea831cf56e19177c41c116fe96e7ee505008bfda28",
+          "input_sha256": "sha256:01ae4dd66ef372255a7f1d00262bc55e174d0089a3bb85b2e36296d831bbfbe0"
+        }
+      },
+      "preflight": {
+        "path": ".local/v2/ledgerflow-m12-corrected-quarantine-campaign-01/absent-original/preflight.json",
+        "sha256": "sha256:07b1f06a59805046dbcd84fe4562f05e06cdac87393892f92c881839407e416c"
+      }
+    },
+    "conflicting-copies": {
+      "driver_sha256": "sha256:b91bc280a3f6212fcc24dba5b9118eff7a23e2a66993486f22a99525e2f6932b",
+      "fixture_lock_sha256": "sha256:408e475c6c6f5258e07ef24c9b3201eed3978d8561a065fdbbc024f207d539ac",
+      "fixture_world_sha256": "sha256:1e4ab15043affb0625d39452f26bc5671ac0995ce3a82c322287824252ad0434",
+      "frozen_cases": {
+        "LF-A-IDENTITY-REVERSALS:conflicting-copies": {
+          "expected_sha256": "sha256:534127d5dca78419be1309d5d8dbbc9b72f0d5604de39c06c299f08f3406eab9",
+          "input_sha256": "sha256:8b8cd922b6d5dfe41d0b00912e4493e32eef2829615695de7028fd64c559c396"
+        }
+      },
+      "preflight": {
+        "path": ".local/v2/ledgerflow-m12-corrected-quarantine-campaign-01/conflicting-copies/preflight.json",
+        "sha256": "sha256:6394a3047c8d668aedcb76da5333345fc47ec1ab500f021dd3242f6aa72c81ee"
+      }
+    },
+    "independent-second-reversal": {
+      "driver_sha256": "sha256:b91bc280a3f6212fcc24dba5b9118eff7a23e2a66993486f22a99525e2f6932b",
+      "fixture_lock_sha256": "sha256:af39a947008e4dd1ca79217d2b4a20ad7d7caf3b76b35c08fdd2b032d3eb0649",
+      "fixture_world_sha256": "sha256:c8e76c01c305985f7b83e970d15ff9077c67ef50687205a780e49b47e5b2832a",
+      "frozen_cases": {
+        "LF-A-IDENTITY-REVERSALS:independent-second-reversal": {
+          "expected_sha256": "sha256:534127d5dca78419be1309d5d8dbbc9b72f0d5604de39c06c299f08f3406eab9",
+          "input_sha256": "sha256:61c37138483277c1e00b5452fe24a3d5df56227fc56317cadac9f2882a79c926"
+        }
+      },
+      "preflight": {
+        "path": ".local/v2/ledgerflow-m12-corrected-quarantine-campaign-01/independent-second-reversal/preflight.json",
+        "sha256": "sha256:cc76af02f4e23213d70e0fd720ef3edf42b2848e7603e0b4d073aab4029f33ee"
+      }
+    },
+    "wrong-currency": {
+      "driver_sha256": "sha256:b91bc280a3f6212fcc24dba5b9118eff7a23e2a66993486f22a99525e2f6932b",
+      "fixture_lock_sha256": "sha256:07f40f2718af9cea2abc291d8f382b7c3bca1cbfefe1527d7cce1b692eb50339",
+      "fixture_world_sha256": "sha256:dbfb46495f41e9a1c41b4258564edae90a0ee4f0d9fbf65e1665fd5c255ba1d7",
+      "frozen_cases": {
+        "LF-A-IDENTITY-REVERSALS:wrong-currency": {
+          "expected_sha256": "sha256:13fd00d06499060912404fea831cf56e19177c41c116fe96e7ee505008bfda28",
+          "input_sha256": "sha256:700e0b2b8179e6c9310ea72584ecf28156783679dfab40f60695207dfd48a915"
+        }
+      },
+      "preflight": {
+        "path": ".local/v2/ledgerflow-m12-corrected-quarantine-campaign-01/wrong-currency/preflight.json",
+        "sha256": "sha256:21ad17232fc05411fae270c937b02c639f4023a001bedca7f4df6f271fe159f4"
+      }
+    }
+  },
+  "format": "ledgerflow-m12-corrected-quarantine-native-preflight-v1",
+  "native_execution_started": false,
+  "oracle_input_sha256": "sha256:1f93b4fc8ebd45072ee1723ba758dab07e49e94e6c7a5363da775dd3cbea58c3",
+  "qualifying_origin_bound": false
+}

@@ -13,7 +13,7 @@ from environments.v2.ledgerflow.normalization_retry import matched
 from qualification.v2.ledgerflow_combined_coverage import WORLD
 from qualification.v2.ledgerflow_conservation_grade import UnchangedAccounting
 from qualification.v2.ledgerflow_grade import evaluate_ledgerflow
-from qualification.v2.ledgerflow_host_grade import PublicationOpening
+from qualification.v2.ledgerflow_host_grade import HistoryReadback, PublicationOpening
 from qualification.v2.ledgerflow_inflight import writer_members
 from qualification.v2.ledgerflow_inflight_origin import read_completed_replay
 from qualification.v2.ledgerflow_source_preservation import ROOT, require
@@ -25,7 +25,7 @@ def _read(root, relative):
     return read_json(source_file(root, relative).read_bytes())
 
 
-def readback(original, replay, clock):
+def readback(original, replay, clock, named_cases=None):
     task, target, *_ = matched.inputs()
     result = bind(original, replay, task, target)
     origin_record = source_file(original, "m12-replay-origin.json").read_bytes()
@@ -41,25 +41,34 @@ def readback(original, replay, clock):
     second = read_completed_replay(replay, right, right_receipt, seed)
     origin = ReplayOrigin(**result["origin"])
 
-    archives = {}
+    archives, histories = {}, {}
     for where, scope, native in ((ORIGINAL, original, first), (REPLAY, replay, second)):
         coverage = _read(scope, "typed-workflow-coverage.json")
         opening = source_file(scope, "runner/opening-publication.json").read_bytes()
         archives[where] = PublicationOpening(native.capture, scope / "runner", tagged(opening),
                                              coverage["sources"]["publication"]["range"]["opening_state_digest"])
+        if "previous_period_readbacks" in result:
+            enrolled = result["previous_period_readbacks"][where]
+            histories[where] = HistoryReadback(native.capture, scope / "runner", enrolled["host_opening_sha256"], enrolled["host_closing_sha256"])
     prep = source_file(replay, "runner/prepared-replay.json")
     preparation_digest = result["anchors_sha256"][prep.relative_to(ROOT / ".local/v2").as_posix()]
+    if named_cases is not None:
+        require(named_cases.preparation == prep and named_cases.preparation_sha256 == preparation_digest,
+                "Named case grading requires the exact guarded active no-bundle replay preparation")
     evaluator = tagged(source_file(ROOT, "qualification/v2/ledgerflow_grade.py").read_bytes())
     identity = CoverageIdentity(host.task_checksum, host.world_input_digest, target["assertion_roster_sha256"],
                                 host.task_lock_digest, evaluator)
     grade, rows = evaluate_ledgerflow(first, identity, WORLD, replay=second, origin=origin, replay_input=baseline,
                                        staged_dataset=task / "environment/dataset", publication_openings=archives,
-                                       unchanged_accounting=UnchangedAccounting(second, task, prep, preparation_digest))
+                                       history_readbacks=histories or None,
+                                       unchanged_accounting=UnchangedAccounting(second, task, prep, preparation_digest), named_cases=named_cases)
     return {"schema_version": "ledgerflow-m12-guarded-nop-assessment-v1", "origin": result["origin"],
             "accepted_native_task_grade": None, "grade_valid": grade.grade_valid, "grade_invalid_reason": grade.invalid_reason,
             "grade_outcomes": dict(Counter(row["outcome"] for row in rows.values())),
             "unknown_assertions": sorted(key for key, row in rows.items() if row["outcome"] == "unknown"),
-            "grade_evaluator_sha256": evaluator, "clock_continuity": clock_proof, "completed_origin_sha256": tagged(origin_record)}
+            "grade_evaluator_sha256": evaluator, "clock_continuity": clock_proof, "completed_origin_sha256": tagged(origin_record)} | (
+                {"previous_period_readbacks": result["previous_period_readbacks"]} if histories else {}) | (
+                {"independently_computed_grade": grade.receipt()} if named_cases is not None else {})
 
 
 def main():

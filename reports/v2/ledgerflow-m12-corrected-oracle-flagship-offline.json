@@ -1,0 +1,400 @@
+{
+  "accepted_native_grade": null,
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "candidate_directory": "ledgerflow-close-recovery-v2-normalization-retry-v1",
+  "candidate_oracle_bundle_sha256": "sha256:1f93b4fc8ebd45072ee1723ba758dab07e49e94e6c7a5363da775dd3cbea58c3",
+  "candidate_plan_sha256": "sha256:134b640738f3a5c3c22b55d4929db5b59c4c394fedd96eb3720b28e31849467f",
+  "candidate_source_inventory_sha256": "sha256:317d0263f1b5f16bc0285888305c1661a1b0741eb1632362b2e09078a174fbf9",
+  "candidate_task_checksum": "sha256:a8fefc73316dde964fc52f535a1c240168536c8bfa8b81df552d56cb00f20e84",
+  "candidate_task_inventory_sha256": "sha256:51c23abca9ccbf62269474a02da106f490e6bc9591a75b5110b02972dfd863ea",
+  "candidate_task_lock_digest": "sha256:d576566c07502d60f91224721f0eadfca10e7ad0f06cede0320cebd528d86c76",
+  "existing_baseline_lock_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+  "frozen_accounting_expectations_sha256": "sha256:5d296b5fda54ae2affc18a3a492252085b0eb582a007ea631c19b78be6c7abe7",
+  "frozen_four_case_recomputations": {
+    "absent-original": {
+      "fixture_targets_sha256": "sha256:7f9747992193177c08870d7ae6176335d0f3d6ede337adb928a5b239eff46f8b",
+      "fixture_task_lock": "sha256:c35901b65fea8e7c2f8d3fefd627edb3a4e98562314157066c66eda2e513b2cd",
+      "offline_observations": {
+        "fault": {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 1
+          },
+          "ledger_digest": "sha256:165d12fcc3635897adaf48d8e40aac8a54b73f4d057812e0027554dc410e088f"
+        },
+        "healthy": {
+          "counts": {
+            "accepted": 442,
+            "duplicate": 2,
+            "outside_period": 1,
+            "pending": 0,
+            "quarantined": 0
+          },
+          "ledger_digest": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f"
+        }
+      }
+    },
+    "conflicting-copies": {
+      "fixture_targets_sha256": "sha256:7deb5f31d1473f9b2e6769e6d9d56a8ae64a303bde0cf976e625d39bd9af7303",
+      "fixture_task_lock": "sha256:408e475c6c6f5258e07ef24c9b3201eed3978d8561a065fdbbc024f207d539ac",
+      "offline_observations": {
+        "fault": {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 2
+          },
+          "ledger_digest": "sha256:cce0a1cabe8bf3941265bf16c4f95d3aa0e927e1e34ff8701b57345241a1cfc2"
+        },
+        "healthy": {
+          "counts": {
+            "accepted": 442,
+            "duplicate": 2,
+            "outside_period": 1,
+            "pending": 0,
+            "quarantined": 0
+          },
+          "ledger_digest": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f"
+        }
+      }
+    },
+    "independent-second-reversal": {
+      "fixture_targets_sha256": "sha256:288d14528ce75028690e371592aca541e30d1b10fc07604293e27f65e330a5bc",
+      "fixture_task_lock": "sha256:af39a947008e4dd1ca79217d2b4a20ad7d7caf3b76b35c08fdd2b032d3eb0649",
+      "offline_observations": {
+        "fault": {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 2
+          },
+          "ledger_digest": "sha256:47f6e5295f0448174abdd4728f3c5743c5ef8b06c2c8cab6f1dc96a83cc61a4d"
+        },
+        "healthy": {
+          "counts": {
+            "accepted": 442,
+            "duplicate": 2,
+            "outside_period": 1,
+            "pending": 0,
+            "quarantined": 0
+          },
+          "ledger_digest": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f"
+        }
+      }
+    },
+    "wrong-currency": {
+      "fixture_targets_sha256": "sha256:6fbb8e677db502b74a0f0f2d3d577faaeb4b7165ccd582b3ab98caece160250a",
+      "fixture_task_lock": "sha256:07f40f2718af9cea2abc291d8f382b7c3bca1cbfefe1527d7cce1b692eb50339",
+      "offline_observations": {
+        "fault": {
+          "counts": {
+            "accepted": 0,
+            "duplicate": 0,
+            "outside_period": 0,
+            "pending": 0,
+            "quarantined": 1
+          },
+          "ledger_digest": "sha256:463ae215336e7c1e1afdc9617a191b38c1d2a49385231680a8cdd125be24a90b"
+        },
+        "healthy": {
+          "counts": {
+            "accepted": 442,
+            "duplicate": 2,
+            "outside_period": 1,
+            "pending": 0,
+            "quarantined": 0
+          },
+          "ledger_digest": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f"
+        }
+      }
+    }
+  },
+  "frozen_rubric_sha256": "sha256:c14c3b5987f2d89c321a89ff8448b423890a82948a67ff517836960eb9d2189d",
+  "independently_compared_partition_proposals": {
+    "partition-entity-eur-card-01": {
+      "proposal_sha256": "sha256:a743d15850e50fa7b10af768e37538aeb89409f4a7f39af6fec434f8f784372e",
+      "recoverable": false,
+      "scoped_counts": {
+        "accepted": 0,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 442,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-eur-card-02": {
+      "proposal_sha256": "sha256:08daa62a9c677da077cf22bda785617c0499ef901db165e55d6a039178dbf05a",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-eur-wallet-01": {
+      "proposal_sha256": "sha256:975928a62a13600e1c12b5506808aef84f348f36d404d0ff16a09e96cdae2155",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-eur-wallet-02": {
+      "proposal_sha256": "sha256:c28f6c3569635ee34a478cbcfeae2dec934c45c48cf46064192c74f6cb4ad6df",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-eur-wholesale-01": {
+      "proposal_sha256": "sha256:7441b705e104eb6180712285459c0cfa75fe06fbc1a7fe781614c80ac96c26e3",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-eur-wholesale-02": {
+      "proposal_sha256": "sha256:f64fc04728584901be4118ba7aad92f659a8a0d5a716dc16d96242dad5c601bc",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-eur-wire-01": {
+      "proposal_sha256": "sha256:77c7ecdb0552795886ba1951b056d448ca419fb9c4f6a5c6759f5b7fd137207f",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-eur-wire-02": {
+      "proposal_sha256": "sha256:7557c3e687fb9a797b701b246f5bf4dc836f01687ac09d22ecc6c17d40772262",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-gbp-card-01": {
+      "proposal_sha256": "sha256:5ec30c532a8e0a816a0c6883cd73479b2393b7e008d43bc5cd5b4e00af607e38",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-gbp-card-02": {
+      "proposal_sha256": "sha256:ce727cb842480b65207508b6893df968b9779c2bfabebd0ee756cd0bfe8539c6",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-gbp-wallet-01": {
+      "proposal_sha256": "sha256:b1b5d41830a3cc139cc487a38926b5dedfa59eaaa661aa39355d63265af38a28",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-gbp-wallet-02": {
+      "proposal_sha256": "sha256:664e0750db2a5f360e0ab630c1be641c87bf1e664838b57da2613e967cb6d8f1",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-gbp-wholesale-01": {
+      "proposal_sha256": "sha256:ba2229d02ede8466af96c9885bb5672c4f36af3857c6fd0f87998a5c2d5b8d04",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-gbp-wholesale-02": {
+      "proposal_sha256": "sha256:495ff327d0cbb2002a4f17d34a2526bf1f15ed1e1a9a69955b6ac5a6aa399c0f",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-gbp-wire-01": {
+      "proposal_sha256": "sha256:4c0f3382799c68afcfc76b17b680b20ada561e967352c3d23cc6dfc0302c907b",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-gbp-wire-02": {
+      "proposal_sha256": "sha256:901fde7ac27efc683d359d5b616ed134a463e0003865d068c59d9e14f51e6a7b",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-usd-card-01": {
+      "proposal_sha256": "sha256:0f4566c14e89b5b5f5b2953aef2fd29384bc643d11f0053cdeac77885ed22815",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-usd-card-02": {
+      "proposal_sha256": "sha256:ca1ecfc875e7c48d21a767cf8f3de890cce25b48cd3ab8c0abcc3218cecd0b36",
+      "recoverable": false,
+      "scoped_counts": {
+        "accepted": 0,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 441,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-usd-wallet-01": {
+      "proposal_sha256": "sha256:b625f9d1d234b87d84b0ab077974f695ef2787fefcf91ebcce005185d988bbef",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-usd-wallet-02": {
+      "proposal_sha256": "sha256:5c8decae4e4bf9669d612ea1ce474c163368ebbf008f849350b9a1d31c7e360a",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-usd-wholesale-01": {
+      "proposal_sha256": "sha256:dee32ecbeee930e83a74e7c12b05a26e15563ba767297af2e27b7189f98c1643",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-usd-wholesale-02": {
+      "proposal_sha256": "sha256:ff3dce5e3335982e689c6fd82100aba937511b3db0ba88baa597377f1d2b73c1",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-usd-wire-01": {
+      "proposal_sha256": "sha256:46325ba10b679c91a00accdc913311fa2cb044664fa5a5b5900070a44a111155",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 442,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    },
+    "partition-entity-usd-wire-02": {
+      "proposal_sha256": "sha256:cc48da746148f3c9dea2b67901bec12755976a044c36caf98073657206cf8630",
+      "recoverable": true,
+      "scoped_counts": {
+        "accepted": 441,
+        "duplicate": 2,
+        "outside_period": 1,
+        "pending": 0,
+        "quarantined": 0
+      }
+    }
+  },
+  "modified_oracle_application_files": [
+    "src/ledgerflow/ledger/compute.py",
+    "src/ledgerflow/ledger/identity.py"
+  ],
+  "modified_task_files": [
+    "materialization.json",
+    "solution/changes.json"
+  ],
+  "native_execution_started": false,
+  "prior_oracle_bundle_sha256": "sha256:b815e9c2d73eaa3c0b7134a45b37c760aebe17ead59f2a58d06ab2ffa9dbfe6d",
+  "prior_task_lock_digest": "sha256:93092cfa6d1c145a6de1c8f11233ad9863a014947d20084eb2beead8a79d7396",
+  "schema_version": "ledgerflow-m12-corrected-oracle-flagship-offline-v1",
+  "world_input_digest": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244",
+  "world_spec_digest": "sha256:f7695314d22a853ec740b7b465e9e1dbd91cf4d78c8df94c7be770a941d45fb8"
+}

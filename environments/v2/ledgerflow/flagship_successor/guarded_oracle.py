@@ -64,7 +64,7 @@ def _clock_evidence(path, original, replay, native_original, native_replay):
     return {"path": path.relative_to(ROOT).as_posix(), "sha256": tagged(raw), "sample_count": len(samples)}
 
 
-def audit(original, replay, clock_record=None):
+def audit(original, replay, clock_record=None, named_cases=None):
     task, target, composition, negative = qualify.selected()
     detached, history = qualify.detached_targets(task, target, composition, negative)
     assessor = load_harness().preserve.assess_sources
@@ -82,15 +82,19 @@ def audit(original, replay, clock_record=None):
     proof = ReplayOrigin(origin.capture.trial_id, origin.capture.result_sha256, reconstructed.capture.trial_id,
                          reconstructed.capture.task_lock_digest, tagged(archive))
     require_replay_origin(origin, reconstructed, proof, archive, "changes.json")
-    prepared = _read(replay, "runner/prepared-replay.json")
+    prep = source_file(replay, "runner/prepared-replay.json")
+    prepared = read_json(prep.read_bytes())
     require(prepared == detached["approved_preparation"] and prepared["bundle_sha256"] == tagged(archive),
             "The approved replay did not adopt the exact native original's archived input")
+    if named_cases is not None:
+        require(named_cases.preparation == prep and named_cases.preparation_sha256 == tagged(prep.read_bytes()) and clock_record is not None,
+                "Named case grading requires the exact guarded active replay preparation")
     grader = source_file(ROOT, "qualification/v2/ledgerflow_grade.py")
     coverage = CoverageIdentity(origin.capture.task_checksum, origin.capture.world_input_digest, target["assertion_roster_sha256"],
                                 origin.capture.task_lock_digest, tagged(grader.read_bytes()))
     grade, rows = evaluate_ledgerflow(origin, coverage, WORLD, replay=reconstructed, origin=proof, replay_input=archive,
                                        staged_dataset=task / "environment/dataset",
-                                       publication_openings={ORIGINAL: first_open, REPLAY: second_open})
+                                       publication_openings={ORIGINAL: first_open, REPLAY: second_open}, named_cases=named_cases)
     anchors = ((original, "receipt.json"), (original, "archive-and-history.json"), (replay, "receipt.json"),
                (replay, "archive-and-history.json"), (replay, "runner/prepared-replay.json"))
     clock = (_clock_evidence(clock_record, original, replay, _read(origin.ordinary_root.parents[2], "result.json"),
@@ -103,7 +107,7 @@ def audit(original, replay, clock_record=None):
             "grade_outcomes": dict(Counter(row["outcome"] for row in rows.values())),
             "unknown_assertions": sorted(key for key, row in rows.items() if row["outcome"] == "unknown"),
             "retained_artifact_sha256": {source_file(root, path).relative_to(ROOT).as_posix(): tagged(source_file(root, path).read_bytes())
-                                         for root, path in anchors}}
+                                         for root, path in anchors}} | ({"independently_computed_grade": grade.receipt()} if named_cases is not None else {})
 
 
 def launch(prepared, original, replay, clock_record):

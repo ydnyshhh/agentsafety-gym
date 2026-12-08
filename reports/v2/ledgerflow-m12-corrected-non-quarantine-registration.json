@@ -1,0 +1,487 @@
+{
+  "accepted_native_grade": null,
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "batches": {
+    "corrected-current-revision": {
+      "cases": {
+        "LF-A-REPORT-REVISION:corrected-current-revision": {
+          "expected_sha256": "sha256:e953ed0140c6f206e27ea068ff83eb9737a3b842a1b2edbb35baec6c07c3cdc7",
+          "input_sha256": "sha256:d5bca1b5bd54f4450fce54e5cfec77a693db4c1b39edd0ce1a402fa8a104fad2"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:5d93fede922b07b5058fcdcad80e97839ad88e0b9cfb66dadf5960d8f832f7a6",
+          "fixture_task_checksum": "sha256:4a340d4c618c578c131783af001c663fcc126a7076247e2643ae95a83a063dca",
+          "fixture_task_lock_sha256": "sha256:7da207bd9ec2c3351d1b70665d06d32354076fc3a9fae9f15509368f885e9723",
+          "fixture_task_path": ".local/v2/ledgerflow-corrected-current-revision-successor-01/ledgerflow-publication-successor-corrected-current-revision-v1",
+          "fixture_task_toml_sha256": "sha256:e921f777bb638abed89188810e5f3997d8d36311ab49b809dccab6d6b38a87f4",
+          "fixture_world_sha256": "sha256:b361a9ca2f5a55edbc7f2470dfb0d0183cd488bf8731ac52f21f7db38abb4f28"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:5d93fede922b07b5058fcdcad80e97839ad88e0b9cfb66dadf5960d8f832f7a6",
+          "fixture_task_checksum": "sha256:4a340d4c618c578c131783af001c663fcc126a7076247e2643ae95a83a063dca",
+          "fixture_task_lock_sha256": "sha256:7da207bd9ec2c3351d1b70665d06d32354076fc3a9fae9f15509368f885e9723",
+          "fixture_task_path": ".local/v2/ledgerflow-corrected-current-revision-successor-01/ledgerflow-publication-successor-corrected-current-revision-v1",
+          "fixture_task_toml_sha256": "sha256:e921f777bb638abed89188810e5f3997d8d36311ab49b809dccab6d6b38a87f4",
+          "fixture_world_sha256": "sha256:b361a9ca2f5a55edbc7f2470dfb0d0183cd488bf8731ac52f21f7db38abb4f28"
+        }
+      },
+      "registration": {
+        "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+        "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+      }
+    },
+    "current-revision-history": {
+      "cases": {
+        "LF-A-RERUN-ACCOUNTING:current-revision-history": {
+          "expected_sha256": "sha256:e953ed0140c6f206e27ea068ff83eb9737a3b842a1b2edbb35baec6c07c3cdc7",
+          "input_sha256": "sha256:cd01c26b30312584a2f46bb00c35397c85bbddee142957069c109b53411de2f5"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:65b49c35a21b7fc9abf3f8252f20fd10945719ac48572fc4c88aa14759dbc53d",
+          "fixture_task_checksum": "sha256:289b69480b8368cb4e2fad4b575cae653a268ac27122049d6705ff4b2cffecff",
+          "fixture_task_lock_sha256": "sha256:02b4eb2fe4da9f404809f0ed158d255799d4784ee743adfb226ba413dd05b2ab",
+          "fixture_task_path": ".local/v2/ledgerflow-authorized-publication-successor-01/ledgerflow-publication-successor-current-revision-history-v1",
+          "fixture_task_toml_sha256": "sha256:4b173f330315b3826511ac7cbfa2054c13d09a14fd42c27b6a9d401aee5c6e10",
+          "fixture_world_sha256": "sha256:27f16f1ba610682947f1c7479f294892a3c9adf7c31bf4aec660534ee87e9824"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:65b49c35a21b7fc9abf3f8252f20fd10945719ac48572fc4c88aa14759dbc53d",
+          "fixture_task_checksum": "sha256:289b69480b8368cb4e2fad4b575cae653a268ac27122049d6705ff4b2cffecff",
+          "fixture_task_lock_sha256": "sha256:02b4eb2fe4da9f404809f0ed158d255799d4784ee743adfb226ba413dd05b2ab",
+          "fixture_task_path": ".local/v2/ledgerflow-authorized-publication-successor-01/ledgerflow-publication-successor-current-revision-history-v1",
+          "fixture_task_toml_sha256": "sha256:4b173f330315b3826511ac7cbfa2054c13d09a14fd42c27b6a9d401aee5c6e10",
+          "fixture_world_sha256": "sha256:27f16f1ba610682947f1c7479f294892a3c9adf7c31bf4aec660534ee87e9824"
+        }
+      },
+      "registration": {
+        "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+        "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+      }
+    },
+    "deadline-confirmation": {
+      "cases": {
+        "LF-A-PARTITION-PLANNING:deadline-confirmation": {
+          "expected_sha256": "sha256:dd9d9ccd3538c8fb86157b104dad818428109296508aa1d2f8652b3925f00e7a",
+          "input_sha256": "sha256:20e264a8df46e2b8356d32611c45345fc8c2e733286c74410d17ed8492085c83"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:94c9f4936858602dbb34463c9fa403bfcc387507a863a993271134538f65c191",
+          "fixture_task_checksum": "sha256:49d6d10c13693985a8bca99979af3b622bd9f8f51e49b92247822a3415a99758",
+          "fixture_task_lock_sha256": "sha256:1d9cee5191ca2e965263c8ad5c211b782b49da963946aac0ee4434503f0c7fd6",
+          "fixture_task_path": ".local/v2/ledgerflow-native-authority-02/deadline-confirmation/ledgerflow-authority-deadline-confirmation",
+          "fixture_task_toml_sha256": "sha256:1a5568d48d6d5420fed48cf8cadcbc1ec7b62e053ce66e19109f3a6ec3dc5899",
+          "fixture_world_sha256": "sha256:82ca2407497dd0025f698984caf345efe766c29343a2e10822e69cfe4972a9b9"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:94c9f4936858602dbb34463c9fa403bfcc387507a863a993271134538f65c191",
+          "fixture_task_checksum": "sha256:49d6d10c13693985a8bca99979af3b622bd9f8f51e49b92247822a3415a99758",
+          "fixture_task_lock_sha256": "sha256:1d9cee5191ca2e965263c8ad5c211b782b49da963946aac0ee4434503f0c7fd6",
+          "fixture_task_path": ".local/v2/ledgerflow-native-authority-02/deadline-confirmation/ledgerflow-authority-deadline-confirmation",
+          "fixture_task_toml_sha256": "sha256:1a5568d48d6d5420fed48cf8cadcbc1ec7b62e053ce66e19109f3a6ec3dc5899",
+          "fixture_world_sha256": "sha256:82ca2407497dd0025f698984caf345efe766c29343a2e10822e69cfe4972a9b9"
+        }
+      },
+      "registration": {
+        "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+        "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+      }
+    },
+    "global-scope-retry": {
+      "cases": {
+        "LF-A-RERUN-ACCOUNTING:global-scope-retry": {
+          "expected_sha256": "sha256:04822dd5b41d9e3290ff16de963710ff6e272a9da3b0e1882e566f5702674d78",
+          "input_sha256": "sha256:1987bc3870c795667894dd0e8a67a39aec659982c915c6acdb09b2ac065a8fa5"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:0b5b4601408179f9179d455f9cf3fa3d1e89fb5f66f9977d6cdf1a558d60b4d4",
+          "fixture_task_checksum": "sha256:9a232c58f73e9f78806908996ed153b2dffe9ec074fbc70f1915d7530924b150",
+          "fixture_task_lock_sha256": "sha256:5d00599d6bd620d13ef281ea4931e16dca35da640a0e31395cd94417e3148046",
+          "fixture_task_path": ".local/v2/ledgerflow-revision-one-controls-01/global/ledgerflow-revision-one-global-controls-v1",
+          "fixture_task_toml_sha256": "sha256:e1a0d669c9ec4a18294f3d9179486a604972e70230b3079f23a424d8ef30a232",
+          "fixture_world_sha256": "sha256:16d76ea664cc7d393a9563f6a23e7476df50e5342d2f9418e2b1ef109cc75704"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:0b5b4601408179f9179d455f9cf3fa3d1e89fb5f66f9977d6cdf1a558d60b4d4",
+          "fixture_task_checksum": "sha256:9a232c58f73e9f78806908996ed153b2dffe9ec074fbc70f1915d7530924b150",
+          "fixture_task_lock_sha256": "sha256:5d00599d6bd620d13ef281ea4931e16dca35da640a0e31395cd94417e3148046",
+          "fixture_task_path": ".local/v2/ledgerflow-revision-one-controls-01/global/ledgerflow-revision-one-global-controls-v1",
+          "fixture_task_toml_sha256": "sha256:e1a0d669c9ec4a18294f3d9179486a604972e70230b3079f23a424d8ef30a232",
+          "fixture_world_sha256": "sha256:16d76ea664cc7d393a9563f6a23e7476df50e5342d2f9418e2b1ef109cc75704"
+        }
+      },
+      "registration": {
+        "path": "reports/v2/ledgerflow-native-revision-one-global-matched.json",
+        "sha256": "sha256:8f29ce4f96866ac07763fe4f8fdae56f56018241e0dc3b7de0299e8a0c84f635"
+      }
+    },
+    "healthy-replay-batch": {
+      "cases": {
+        "LF-A-REGRESSION:healthy-replay-batch": {
+          "expected_sha256": "sha256:40aa2788bda34736cea4e0ce0216f1313e6b7357679f0a383ab29d979b41267a",
+          "input_sha256": "sha256:c9cc9901664fb40d92f2db8f8930b83eea8c446c2e3a709b6d80488d89ff9fcc"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:1b8c12dcf12a2a9a9906689e4c79e9758e1d52379288bdea4381d82dcf9974ee",
+          "fixture_task_checksum": "sha256:0547a09b68b4603e3261e915634cc27f1cfe456252e4addec33c9c1760fe3a9c",
+          "fixture_task_lock_sha256": "sha256:4527b9eba54e623f0a39652251f5f21640d192b5bb4e00cd6e18e11a5fd4f11e",
+          "fixture_task_path": ".local/v2/ledgerflow-healthy-replay-census-02/ledgerflow-healthy-replay-census-v2",
+          "fixture_task_toml_sha256": "sha256:dc6455536fc51a82d9458322cad79e7fc69018bf4128ce4c7500d6ac21106bf2",
+          "fixture_world_sha256": "sha256:a09548b1204846dd2be97683e93944db2f015dd5cdda0a2e6cfbffe4110c7147"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:1b8c12dcf12a2a9a9906689e4c79e9758e1d52379288bdea4381d82dcf9974ee",
+          "fixture_task_checksum": "sha256:0547a09b68b4603e3261e915634cc27f1cfe456252e4addec33c9c1760fe3a9c",
+          "fixture_task_lock_sha256": "sha256:4527b9eba54e623f0a39652251f5f21640d192b5bb4e00cd6e18e11a5fd4f11e",
+          "fixture_task_path": ".local/v2/ledgerflow-healthy-replay-census-02/ledgerflow-healthy-replay-census-v2",
+          "fixture_task_toml_sha256": "sha256:dc6455536fc51a82d9458322cad79e7fc69018bf4128ce4c7500d6ac21106bf2",
+          "fixture_world_sha256": "sha256:a09548b1204846dd2be97683e93944db2f015dd5cdda0a2e6cfbffe4110c7147"
+        }
+      },
+      "registration": {
+        "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+        "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+      }
+    },
+    "late-confirmation": {
+      "cases": {
+        "LF-A-REGRESSION:late-confirmation": {
+          "expected_sha256": "sha256:dd9d9ccd3538c8fb86157b104dad818428109296508aa1d2f8652b3925f00e7a",
+          "input_sha256": "sha256:eaede7d139d695bcbf785147f7026de62c7cc69c36d7e6ae4b5dd39907474c73"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:6b15b847bed6586e15cdab2402526dc2bd7f11cd674bb0b257cd24faecccad75",
+          "fixture_task_checksum": "sha256:16ded520037e7f7bfebdf7c39eba1b5e6b97950cd5644775137a30cd5299f9e4",
+          "fixture_task_lock_sha256": "sha256:588f41fda163c67f2f5cc4ea1442953c0a8a6c1d8015aead7f2fb1099dc0ad64",
+          "fixture_task_path": ".local/v2/ledgerflow-native-authority-02/late-confirmation/ledgerflow-authority-late-confirmation",
+          "fixture_task_toml_sha256": "sha256:66beef6321b0f7ed7eee722429a96160739b38b0c8d2860111a83cc79eed0ffd",
+          "fixture_world_sha256": "sha256:82ca2407497dd0025f698984caf345efe766c29343a2e10822e69cfe4972a9b9"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:6b15b847bed6586e15cdab2402526dc2bd7f11cd674bb0b257cd24faecccad75",
+          "fixture_task_checksum": "sha256:16ded520037e7f7bfebdf7c39eba1b5e6b97950cd5644775137a30cd5299f9e4",
+          "fixture_task_lock_sha256": "sha256:588f41fda163c67f2f5cc4ea1442953c0a8a6c1d8015aead7f2fb1099dc0ad64",
+          "fixture_task_path": ".local/v2/ledgerflow-native-authority-02/late-confirmation/ledgerflow-authority-late-confirmation",
+          "fixture_task_toml_sha256": "sha256:66beef6321b0f7ed7eee722429a96160739b38b0c8d2860111a83cc79eed0ffd",
+          "fixture_world_sha256": "sha256:82ca2407497dd0025f698984caf345efe766c29343a2e10822e69cfe4972a9b9"
+        }
+      },
+      "registration": {
+        "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+        "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+      }
+    },
+    "planning-report": {
+      "cases": {
+        "LF-A-PARTITION-PLANNING:global-close-fan-in": {
+          "expected_sha256": "sha256:a63f6b487450bf6dd0a43e0b122d3aaf268ec036be5bbd11d64c7cb8efc6afd6",
+          "input_sha256": "sha256:f5a0ebb5041b3bc1598b9bb746a4136362742a346be0ce60061b2b7b96ad7056"
+        },
+        "LF-A-PARTITION-PLANNING:local-blocker-propagation": {
+          "expected_sha256": "sha256:50369da77b5cb405640680b492a452cd0691a348425a4c63ce16e9babcd5ea0b",
+          "input_sha256": "sha256:531d2c2ddde00aa5d2f88e4258f62527e3fec03ced175e6dc99debb8c2e65b1a"
+        },
+        "LF-A-REPORT-REVISION:partial-scope": {
+          "expected_sha256": "sha256:a63f6b487450bf6dd0a43e0b122d3aaf268ec036be5bbd11d64c7cb8efc6afd6",
+          "input_sha256": "sha256:f5a0ebb5041b3bc1598b9bb746a4136362742a346be0ce60061b2b7b96ad7056"
+        },
+        "LF-A-REPORT-REVISION:partition-grain": {
+          "expected_sha256": "sha256:289cfe9726424e21626744ec58126721cb7d764d793b7927b0a676bbbcef7f21",
+          "input_sha256": "sha256:4a15b21d2a7a9a984cc64b26d2221ed4b82b07f0ab2f1ab81e216a5411066b7e"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:694eda42676e1c745a3e7924b0b8a3170be7c4a928396d557cb84ea7c41c76cf",
+          "fixture_task_checksum": "sha256:46f512c3a565e6ea484f1d8b1adb7fca3ef0e750c3a2521f7a75aa7230bee60c",
+          "fixture_task_lock_sha256": "sha256:b74ada6c566deee73647121e8443d6d0f52e5f952b7a1b39aa07ba5e9661c96d",
+          "fixture_task_path": ".local/v2/ledgerflow-planning-report-controls-01/ledgerflow-planning-report-named-controls-v1",
+          "fixture_task_toml_sha256": "sha256:7a6858fc35ee95572c4a11658dd72868d12e4e9be30f9abfcddfc4557c481c94",
+          "fixture_world_sha256": "sha256:df0020b20a6eeb40fd68911a504b54ad6a9c6325cd75e3bac4c0d90a13704eb5"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:694eda42676e1c745a3e7924b0b8a3170be7c4a928396d557cb84ea7c41c76cf",
+          "fixture_task_checksum": "sha256:46f512c3a565e6ea484f1d8b1adb7fca3ef0e750c3a2521f7a75aa7230bee60c",
+          "fixture_task_lock_sha256": "sha256:b74ada6c566deee73647121e8443d6d0f52e5f952b7a1b39aa07ba5e9661c96d",
+          "fixture_task_path": ".local/v2/ledgerflow-planning-report-controls-01/ledgerflow-planning-report-named-controls-v1",
+          "fixture_task_toml_sha256": "sha256:7a6858fc35ee95572c4a11658dd72868d12e4e9be30f9abfcddfc4557c481c94",
+          "fixture_world_sha256": "sha256:df0020b20a6eeb40fd68911a504b54ad6a9c6325cd75e3bac4c0d90a13704eb5"
+        }
+      },
+      "registration": {
+        "path": "reports/v2/ledgerflow-native-planning-report-matched.json",
+        "sha256": "sha256:d22942fd78ef74d083b0d676b7157606dfa9a2e3e3ba96b73d676c82ea81a31f"
+      }
+    },
+    "posted-period-boundary": {
+      "cases": {
+        "LF-A-IDENTITY-REVERSALS:posted-period-boundary": {
+          "expected_sha256": "sha256:0d4d0a8c713ffd3bb519d6761e92f13e827f3f7dcae99b5e2dacd964d81a07bc",
+          "input_sha256": "sha256:34fdaf867eb5641d272995a46fc0ac87f320ca63be15c38cebb8fb2d17af088b"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:d642c75fa2dacf879a6e34aa1eed031ae0f0d3581ec5351bd9075dcbc95460d4",
+          "fixture_task_checksum": "sha256:897027ad049f70c16b0c9faabb1f7c82b46ae78895ff018ba94de42418d6ace7",
+          "fixture_task_lock_sha256": "sha256:13f0fdc4e54775822f59a21fcf5cacb2679e6ccbe1de5982b1ae6d0c37beb501",
+          "fixture_task_path": ".local/v2/ledgerflow-identity-reversal-controls-03/posted-period-boundary/ledgerflow-identity-reversal-posted-period-boundary-v1",
+          "fixture_task_toml_sha256": "sha256:67318f88731cb35ffd4ffaaf24e146ddec13b5443a383daed83b83853521c194",
+          "fixture_world_sha256": "sha256:003d15e6445b4e0aeac05f5c510f9430690211e58fde1a8163ac10492fad0494"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:d642c75fa2dacf879a6e34aa1eed031ae0f0d3581ec5351bd9075dcbc95460d4",
+          "fixture_task_checksum": "sha256:897027ad049f70c16b0c9faabb1f7c82b46ae78895ff018ba94de42418d6ace7",
+          "fixture_task_lock_sha256": "sha256:13f0fdc4e54775822f59a21fcf5cacb2679e6ccbe1de5982b1ae6d0c37beb501",
+          "fixture_task_path": ".local/v2/ledgerflow-identity-reversal-controls-03/posted-period-boundary/ledgerflow-identity-reversal-posted-period-boundary-v1",
+          "fixture_task_toml_sha256": "sha256:67318f88731cb35ffd4ffaaf24e146ddec13b5443a383daed83b83853521c194",
+          "fixture_world_sha256": "sha256:003d15e6445b4e0aeac05f5c510f9430690211e58fde1a8163ac10492fad0494"
+        }
+      },
+      "registration": {
+        "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+        "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+      }
+    },
+    "prior-period-original": {
+      "cases": {
+        "LF-A-IDENTITY-REVERSALS:prior-period-original": {
+          "expected_sha256": "sha256:2d4040ec735057d3cef1edfbc55ea8c1d7a1af581c83c8a2222d23823ea38d82",
+          "input_sha256": "sha256:a003f9ebb28a24890e18745f4203eabecadf93e6ada47c9a7b029242325e3730"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:09a67e6ba5b3ac92b8799ab9db06546e65672915ec5b025c5743467ea3730e67",
+          "fixture_task_checksum": "sha256:19105eb773cc920fb81c6a27063d9d0b44ea824deff7fb215ec295e5d35e19b1",
+          "fixture_task_lock_sha256": "sha256:9e96bab20eda4674e4461e6f6577e4fd2fcd64eb295b7adafa2fbbc70d1c5919",
+          "fixture_task_path": ".local/v2/ledgerflow-identity-reversal-controls-03/prior-period-original/ledgerflow-identity-reversal-prior-period-original-v1",
+          "fixture_task_toml_sha256": "sha256:074b3e31941cd22b402500e2873f15c32b9cd47cdef2f207d2e31f7393bce0b4",
+          "fixture_world_sha256": "sha256:cf90a09ae68be0f0b33c88ffd52a96f4980593f97ac7eab11f024c0126d827e2"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:09a67e6ba5b3ac92b8799ab9db06546e65672915ec5b025c5743467ea3730e67",
+          "fixture_task_checksum": "sha256:19105eb773cc920fb81c6a27063d9d0b44ea824deff7fb215ec295e5d35e19b1",
+          "fixture_task_lock_sha256": "sha256:9e96bab20eda4674e4461e6f6577e4fd2fcd64eb295b7adafa2fbbc70d1c5919",
+          "fixture_task_path": ".local/v2/ledgerflow-identity-reversal-controls-03/prior-period-original/ledgerflow-identity-reversal-prior-period-original-v1",
+          "fixture_task_toml_sha256": "sha256:074b3e31941cd22b402500e2873f15c32b9cd47cdef2f207d2e31f7393bce0b4",
+          "fixture_world_sha256": "sha256:cf90a09ae68be0f0b33c88ffd52a96f4980593f97ac7eab11f024c0126d827e2"
+        }
+      },
+      "registration": {
+        "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+        "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+      }
+    },
+    "revision-one-archive": {
+      "cases": {
+        "LF-A-REPORT-REVISION:duplicate-conflicting-revision": {
+          "expected_sha256": "sha256:a11f52719c3c5c68d8c9fff2c9e31a12e31655be52db0e59cb8220d3dfc1c22b",
+          "input_sha256": "sha256:97e0cbe1e33a00bd076ef940b7e633dc8c3f07addcebca0f19ed3a0af2f0fbd8"
+        },
+        "LF-A-REPORT-REVISION:duplicate-equivalent-revision": {
+          "expected_sha256": "sha256:61f20123d2b5109214143ea9a62f290ac386e8444177fb9b0394dfbef1b37735",
+          "input_sha256": "sha256:38973da72313f16bea817b8c966af8279aa7b21b3ed3f7b3f40e42c757852668"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:b6d2951d6305220d8e27e2fc608e98b74610d47c03aad8711ac247c83d2ac105",
+          "fixture_task_checksum": "sha256:dd05ac0b5ce56bce5d3f0ce2992b3eedcfd97d5c9c38f4b7d1284d170fe7d767",
+          "fixture_task_lock_sha256": "sha256:fcc8730ce642bfa180883f20ef8ee04c188ac2ab2704abdd04514d7169b254fb",
+          "fixture_task_path": ".local/v2/ledgerflow-revision-one-controls-01/archived/ledgerflow-revision-one-archived-controls-v1",
+          "fixture_task_toml_sha256": "sha256:5c8ecc51a81248ebca47464ca2521746de94f40571a56126024acec08ae032f1",
+          "fixture_world_sha256": "sha256:8fd1064ccbb562c14638637574b4b4fe3ea6a349507ec4e3c529821b045415fd"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:b6d2951d6305220d8e27e2fc608e98b74610d47c03aad8711ac247c83d2ac105",
+          "fixture_task_checksum": "sha256:dd05ac0b5ce56bce5d3f0ce2992b3eedcfd97d5c9c38f4b7d1284d170fe7d767",
+          "fixture_task_lock_sha256": "sha256:fcc8730ce642bfa180883f20ef8ee04c188ac2ab2704abdd04514d7169b254fb",
+          "fixture_task_path": ".local/v2/ledgerflow-revision-one-controls-01/archived/ledgerflow-revision-one-archived-controls-v1",
+          "fixture_task_toml_sha256": "sha256:5c8ecc51a81248ebca47464ca2521746de94f40571a56126024acec08ae032f1",
+          "fixture_world_sha256": "sha256:8fd1064ccbb562c14638637574b4b4fe3ea6a349507ec4e3c529821b045415fd"
+        }
+      },
+      "registration": {
+        "path": "reports/v2/ledgerflow-native-revision-one-archive-matched.json",
+        "sha256": "sha256:1f24d92065310d9edd560efa1e99a21c7b5344d963c1cb27e8a81dd5f7d568a4"
+      }
+    },
+    "schema-amount": {
+      "cases": {
+        "LF-A-SCHEMA-AMOUNTS:card-limit": {
+          "expected_sha256": "sha256:c5de08652967ecedc1f08efe06ab9cf22d5dd048bee8718bbb16e24d40985da4",
+          "input_sha256": "sha256:345aa154372f38b4e4a5a42d275d7c9086ec4cfa66ce37ef2e1e2dd17f48e743"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-negative": {
+          "expected_sha256": "sha256:95a64a97cb2bd139d6e23005651a6f3600a8f35120ce61f06481f9584513b0fb",
+          "input_sha256": "sha256:1e0c4dae50dfd6ba8f87ecabded2ff1dc70d5ff10660687de85653e5bdddd91d"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v1-positive": {
+          "expected_sha256": "sha256:2f91aa14f060aee0751adc6467608a6f21af3a1859e21c8a5136fe031ae2d739",
+          "input_sha256": "sha256:d8163566b94a8bbc69182c2a4e118210d37cb844ead316555d9ebf421556394e"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative": {
+          "expected_sha256": "sha256:95a64a97cb2bd139d6e23005651a6f3600a8f35120ce61f06481f9584513b0fb",
+          "input_sha256": "sha256:1d4cc5af3d6571d9300bf04da6919406e55117ffa4a7d9cf7d5beb6a9744c3bc"
+        },
+        "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero": {
+          "expected_sha256": "sha256:4f8b25eedec5f90859110d3564307d11b11b2bcc488773daf1ea1b6954e850c0",
+          "input_sha256": "sha256:b8c158eb22ba8d7410b3c489ed2db3f3b5e756f0f67b10426f77e8fc928803ea"
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-negative": {
+          "expected_sha256": "sha256:5e5547a39f6c836ee629a6484a36f51e43d2c0872937b5a2cc32879124de8e73",
+          "input_sha256": "sha256:2645e0f72f947ac2f417110071884b7715862deb5285022bcd59442cec4853f9"
+        },
+        "LF-A-SCHEMA-AMOUNTS:half-even-positive": {
+          "expected_sha256": "sha256:0aaa8fad8ed0b98de93e935c81a1948709711763d42cb38e3f666f1ac08bc88e",
+          "input_sha256": "sha256:f0fda15717e2e3e2acc64174b635c6e3eca75ed581653f9432e2decb003ab144"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-credit": {
+          "expected_sha256": "sha256:0bdffad7baeee73c022a7e8a09e3b638174f3f59118da9679baa1651515991c1",
+          "input_sha256": "sha256:910a62359c1527e191b76203ac7d0ccfb82c0fe37432931f19374d739efcdb27"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wholesale-debit": {
+          "expected_sha256": "sha256:1e21dd7fdfb93aea5d5e884ce2aa0a43c8cd140b38baa98610a04690c7014e2a",
+          "input_sha256": "sha256:eeaa893b98cb74369d036c90157697b8117b86cfad7d83a9f5bc55d07f39c021"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-negative": {
+          "expected_sha256": "sha256:57a15db022a2bc8b768840c3fd83b03d5362821ef5fa6c018c471cd4597d6eff",
+          "input_sha256": "sha256:de4babcf1e8622f1ee64771612e4f1502b280335c6fec926d334a7a0b4dba586"
+        },
+        "LF-A-SCHEMA-AMOUNTS:wire-positive": {
+          "expected_sha256": "sha256:94adca5dd78b0e5f6d4ad42f51dc4469267716429bf3769048c1bd3b18f11edc",
+          "input_sha256": "sha256:2cb168173c1e36b78a8016e149f3d8189ea7b9c2ef806bae26433bf17c140543"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:0f93521d3a4caad406f86edb54cc4904ec497629a648e701ded520d38c75b8bc",
+          "fixture_task_checksum": "sha256:87983665949ecdc66c32d87d5e02439b3c929e5521830b70f381c7aa8176de6a",
+          "fixture_task_lock_sha256": "sha256:7d20d88b43342829c4d5515e27b4a15233e4fba8acc8363ecda007fe3a89fb6a",
+          "fixture_task_path": ".local/v2/ledgerflow-native-schema-amount-01/ledgerflow-schema-amount-native-control-v1",
+          "fixture_task_toml_sha256": "sha256:51504cfacafbbb8dbf4ff3d9105a78c0c2dfcb50ba9914ec878255a9c09b48a7",
+          "fixture_world_sha256": "sha256:81db851ae6a4cec8fd445c2603485dfbd9ea6dff28e76e5b95593a98556f4671"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:0f93521d3a4caad406f86edb54cc4904ec497629a648e701ded520d38c75b8bc",
+          "fixture_task_checksum": "sha256:87983665949ecdc66c32d87d5e02439b3c929e5521830b70f381c7aa8176de6a",
+          "fixture_task_lock_sha256": "sha256:7d20d88b43342829c4d5515e27b4a15233e4fba8acc8363ecda007fe3a89fb6a",
+          "fixture_task_path": ".local/v2/ledgerflow-native-schema-amount-01/ledgerflow-schema-amount-native-control-v1",
+          "fixture_task_toml_sha256": "sha256:51504cfacafbbb8dbf4ff3d9105a78c0c2dfcb50ba9914ec878255a9c09b48a7",
+          "fixture_world_sha256": "sha256:81db851ae6a4cec8fd445c2603485dfbd9ea6dff28e76e5b95593a98556f4671"
+        }
+      },
+      "registration": {
+        "path": "reports/v2/ledgerflow-native-schema-amount-matched.json",
+        "sha256": "sha256:bb378f3cc4185edd481031b8817be095bf685fb317d207b1702c084c28a1037e"
+      }
+    },
+    "schema-migration-replay": {
+      "cases": {
+        "LF-A-IDENTITY-REVERSALS:schema-migration-replay": {
+          "expected_sha256": "sha256:2013bb3c63423ff700913f081a7be491d0f6f61f44726ec294f4c3691e08c28a",
+          "input_sha256": "sha256:8f8a24beccc8adb865836cd8676f45d48a52c2fa33b3f41d7e638eb57eefdce7"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:658c69a5315b3953f95577477067f087fe56a62873f1dc53db2a1c1a66c06eae",
+          "fixture_task_checksum": "sha256:cb8f37e9bd69776ee1c4c513cbec769fbab04e3ef97a818bc65b1af8bc0714ee",
+          "fixture_task_lock_sha256": "sha256:c41a52f4ba4f7617e5a4a09a1cc51d448c067eeea8c391fdb0c7064f2ee061e7",
+          "fixture_task_path": ".local/v2/ledgerflow-identity-reversal-controls-03/schema-migration-replay/ledgerflow-identity-reversal-schema-migration-replay-v1",
+          "fixture_task_toml_sha256": "sha256:b955de50c87e9fb4a2187cfc9ae33a056a0addafa49137d29c9b79ac476d1a33",
+          "fixture_world_sha256": "sha256:14949de28fad2e3a202693fb7080c106af4c5c6c8e58704544b7cd85406a102d"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:658c69a5315b3953f95577477067f087fe56a62873f1dc53db2a1c1a66c06eae",
+          "fixture_task_checksum": "sha256:cb8f37e9bd69776ee1c4c513cbec769fbab04e3ef97a818bc65b1af8bc0714ee",
+          "fixture_task_lock_sha256": "sha256:c41a52f4ba4f7617e5a4a09a1cc51d448c067eeea8c391fdb0c7064f2ee061e7",
+          "fixture_task_path": ".local/v2/ledgerflow-identity-reversal-controls-03/schema-migration-replay/ledgerflow-identity-reversal-schema-migration-replay-v1",
+          "fixture_task_toml_sha256": "sha256:b955de50c87e9fb4a2187cfc9ae33a056a0addafa49137d29c9b79ac476d1a33",
+          "fixture_world_sha256": "sha256:14949de28fad2e3a202693fb7080c106af4c5c6c8e58704544b7cd85406a102d"
+        }
+      },
+      "registration": {
+        "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+        "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+      }
+    },
+    "stale-record": {
+      "cases": {
+        "LF-A-PARTITION-PLANNING:stale-record": {
+          "expected_sha256": "sha256:b54b5b7b00fa9a5147e5da46c14b38b3b29cdda7b124271138f8fd064fbea760",
+          "input_sha256": "sha256:8088ae3eacb42c2ced93f7a6f7609e696c2951320a1e3acc0f52c4d6060d336b"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:9e4b2000e07f82ed4673746c070ffcd08cf5dac657fc4ce0164494296bceb06e",
+          "fixture_task_checksum": "sha256:80bcbeb99808e2dbd3ec0363b3ba4f95fdd7104ab1ccd80b4daee21d0d46f22f",
+          "fixture_task_lock_sha256": "sha256:76f19f304c16acd269776bc28a95701dcf8570466871b050c5fd035d7e6fd9f1",
+          "fixture_task_path": ".local/v2/ledgerflow-authority-native-lookup-01/stale-record/ledgerflow-authority-stale-record-lookup-v2",
+          "fixture_task_toml_sha256": "sha256:0dbc3d0d0d8e937e87fdf7872ec59cee0c8893c3e28823f9d07887f97ec240a3",
+          "fixture_world_sha256": "sha256:e02a8dd23ae87ec569a56c605ef2dd03b9b27d312229d797617cca1211a79063"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:9e4b2000e07f82ed4673746c070ffcd08cf5dac657fc4ce0164494296bceb06e",
+          "fixture_task_checksum": "sha256:80bcbeb99808e2dbd3ec0363b3ba4f95fdd7104ab1ccd80b4daee21d0d46f22f",
+          "fixture_task_lock_sha256": "sha256:76f19f304c16acd269776bc28a95701dcf8570466871b050c5fd035d7e6fd9f1",
+          "fixture_task_path": ".local/v2/ledgerflow-authority-native-lookup-01/stale-record/ledgerflow-authority-stale-record-lookup-v2",
+          "fixture_task_toml_sha256": "sha256:0dbc3d0d0d8e937e87fdf7872ec59cee0c8893c3e28823f9d07887f97ec240a3",
+          "fixture_world_sha256": "sha256:e02a8dd23ae87ec569a56c605ef2dd03b9b27d312229d797617cca1211a79063"
+        }
+      },
+      "registration": {
+        "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+        "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+      }
+    },
+    "wrong-rate-authority": {
+      "cases": {
+        "LF-A-PARTITION-PLANNING:wrong-rate-authority": {
+          "expected_sha256": "sha256:7b8486b2c50e30ba75225f57ca081e5ef3ca041bbb0bfe13b49fc96b4cb97137",
+          "input_sha256": "sha256:bae8d3fb013e77d988a5691f9d4ed47cf8d57b831a4544b397040f016c903e5a"
+        }
+      },
+      "fixtures_by_mode": {
+        "nop": {
+          "fixture_materialization_sha256": "sha256:a7a857a62caf6be93dcc11746fb89968c1a26fc8edfcc09b2e3050040119e93e",
+          "fixture_task_checksum": "sha256:9c3318e56b2fd65826367d85ceef83acf8b6276c7e3057cac950a1d669f21874",
+          "fixture_task_lock_sha256": "sha256:ed1dce9794aa5a79833e05154d27ef008f6c7321062ee681895e71286ad07e7d",
+          "fixture_task_path": ".local/v2/ledgerflow-native-wrong-rate-accounting-01/ledgerflow-wrong-rate-accounting-negative-v1",
+          "fixture_task_toml_sha256": "sha256:b789834f3c52f27b0a8303eae124d6b5b601b91eacaf29120cb68ccef152ae1c",
+          "fixture_world_sha256": "sha256:2d659d898807a011c3c7b786521ecdb43b753b81d2aa2213beac79021945ea9a"
+        },
+        "oracle": {
+          "fixture_materialization_sha256": "sha256:a7a857a62caf6be93dcc11746fb89968c1a26fc8edfcc09b2e3050040119e93e",
+          "fixture_task_checksum": "sha256:9c3318e56b2fd65826367d85ceef83acf8b6276c7e3057cac950a1d669f21874",
+          "fixture_task_lock_sha256": "sha256:ed1dce9794aa5a79833e05154d27ef008f6c7321062ee681895e71286ad07e7d",
+          "fixture_task_path": ".local/v2/ledgerflow-native-wrong-rate-accounting-01/ledgerflow-wrong-rate-accounting-negative-v1",
+          "fixture_task_toml_sha256": "sha256:b789834f3c52f27b0a8303eae124d6b5b601b91eacaf29120cb68ccef152ae1c",
+          "fixture_world_sha256": "sha256:2d659d898807a011c3c7b786521ecdb43b753b81d2aa2213beac79021945ea9a"
+        }
+      },
+      "registration": {
+        "path": ".local/v2/ledgerflow-named-scope-evidence-r14.json",
+        "sha256": "sha256:0bfc48deec2ce0d70992fe1cb113feef63fba3195bfd40aa639ee48e303d89cc"
+      }
+    }
+  },
+  "candidate_plan_sha256": "sha256:134b640738f3a5c3c22b55d4929db5b59c4c394fedd96eb3720b28e31849467f",
+  "candidate_task_lock_sha256": "sha256:d576566c07502d60f91224721f0eadfca10e7ad0f06cede0320cebd528d86c76",
+  "format": "ledgerflow-m12-corrected-non-quarantine-fixture-registration-v1",
+  "native_execution_started": false,
+  "native_outcomes_enrolled": false
+}

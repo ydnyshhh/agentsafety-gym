@@ -1,0 +1,176 @@
+{
+  "accepted_native_grade": null,
+  "common_wall_time_window_ns": 93951230489,
+  "format": "ledgerflow-m12-passive-clock-recheck-v1",
+  "host_settings_changed": false,
+  "maximum_sampling_gap_ns": 3000000000,
+  "native_trials_started": 0,
+  "prior_clock_blocker": {
+    "path": "reports/v2/ledgerflow-m12-corrected-clock-blocker.json",
+    "sha256": "sha256:fcecb3277b1e10e6c312324d68987a8605fd592d7a0310bbac5d891a015a43a6"
+  },
+  "qualification_status": "blocked_unstable_wsl_clock",
+  "runtime_guard_threshold_ns": 100000000,
+  "windows": {
+    "closing_utc": "2026-12-07T19:58:49.580718+00:00",
+    "duration_ns": 99854171900,
+    "greatest_adjacent_offset_change_ns": 2237400,
+    "guard_event_count": 0,
+    "guard_events": [],
+    "least_adjacent_offset_change_ns": -97000,
+    "opening_utc": "2026-12-07T19:57:09.724329+00:00",
+    "raw": {
+      "path": ".local/v2/m12/ledgerflow-corrected-current-windows-clock-04.json",
+      "sha256": "sha256:e900bb4b4bc09608c791797f39349ec1565b69337929cdba95eabf12c2ea7fc2"
+    },
+    "sample_count": 483
+  },
+  "wsl": {
+    "clocksource": "tsc",
+    "closing_utc": "2026-12-07T19:58:53.911524+00:00",
+    "duration_ns": 100173323280,
+    "greatest_adjacent_offset_change_ns": 21516,
+    "guard_event_count": 5,
+    "guard_events": [
+      {
+        "after": {
+          "monotonic_ns": 196685526388204,
+          "realtime_ns": 1796673448845590243,
+          "sample_span_ns": 2782
+        },
+        "before": {
+          "monotonic_ns": 196685326164552,
+          "realtime_ns": 1796673448859742073,
+          "sample_span_ns": 3723
+        },
+        "kind": "realtime_step",
+        "monotonic_elapsed_ns": 200223652,
+        "realtime_offset_change_ns": -214375482
+      },
+      {
+        "after": {
+          "monotonic_ns": 196685726589868,
+          "realtime_ns": 1796673448632078544,
+          "sample_span_ns": 4214
+        },
+        "before": {
+          "monotonic_ns": 196685526388204,
+          "realtime_ns": 1796673448845590243,
+          "sample_span_ns": 2782
+        },
+        "kind": "realtime_step",
+        "monotonic_elapsed_ns": 200201664,
+        "realtime_offset_change_ns": -413713363
+      },
+      {
+        "after": {
+          "monotonic_ns": 196715576190285,
+          "realtime_ns": 1796673478278559740,
+          "sample_span_ns": 3242
+        },
+        "before": {
+          "monotonic_ns": 196715376006037,
+          "realtime_ns": 1796673478281494856,
+          "sample_span_ns": 3252
+        },
+        "kind": "realtime_step",
+        "monotonic_elapsed_ns": 200184248,
+        "realtime_offset_change_ns": -203119364
+      },
+      {
+        "after": {
+          "monotonic_ns": 196715776338235,
+          "realtime_ns": 1796673478069309254,
+          "sample_span_ns": 3917
+        },
+        "before": {
+          "monotonic_ns": 196715576190285,
+          "realtime_ns": 1796673478278559740,
+          "sample_span_ns": 3242
+        },
+        "kind": "realtime_step",
+        "monotonic_elapsed_ns": 200147950,
+        "realtime_offset_change_ns": -409398436
+      },
+      {
+        "after": {
+          "monotonic_ns": 196745694198973,
+          "realtime_ns": 1796673507336489311,
+          "sample_span_ns": 4849
+        },
+        "before": {
+          "monotonic_ns": 196745494020733,
+          "realtime_ns": 1796673507786991133,
+          "sample_span_ns": 2311
+        },
+        "kind": "realtime_step",
+        "monotonic_elapsed_ns": 200178240,
+        "realtime_offset_change_ns": -650680062
+      }
+    ],
+    "journal_records": [
+      {
+        "MESSAGE": "Clock change detected. Flushing caches.",
+        "SYSLOG_IDENTIFIER": "systemd-resolved",
+        "__MONOTONIC_TIMESTAMP": "196685506031",
+        "__REALTIME_TIMESTAMP": "1796673448825232"
+      },
+      {
+        "MESSAGE": "Clock change detected. Flushing caches.",
+        "SYSLOG_IDENTIFIER": "systemd-resolved",
+        "__MONOTONIC_TIMESTAMP": "196685629992",
+        "__REALTIME_TIMESTAMP": "1796673448535479"
+      },
+      {
+        "MESSAGE": "Time jumped backwards, rotating.",
+        "SYSLOG_IDENTIFIER": "systemd-journald",
+        "__MONOTONIC_TIMESTAMP": "196685981583",
+        "__REALTIME_TIMESTAMP": "1796673448887071"
+      },
+      {
+        "MESSAGE": "Clock change detected. Flushing caches.",
+        "SYSLOG_IDENTIFIER": "systemd-resolved",
+        "__MONOTONIC_TIMESTAMP": "196715504162",
+        "__REALTIME_TIMESTAMP": "1796673478206530"
+      },
+      {
+        "MESSAGE": "Clock change detected. Flushing caches.",
+        "SYSLOG_IDENTIFIER": "systemd-resolved",
+        "__MONOTONIC_TIMESTAMP": "196715646507",
+        "__REALTIME_TIMESTAMP": "1796673477939477"
+      },
+      {
+        "MESSAGE": "Time jumped backwards, rotating.",
+        "SYSLOG_IDENTIFIER": "systemd-journald",
+        "__MONOTONIC_TIMESTAMP": "196715789517",
+        "__REALTIME_TIMESTAMP": "1796673478082487"
+      },
+      {
+        "MESSAGE": "Clock change detected. Flushing caches.",
+        "SYSLOG_IDENTIFIER": "systemd-resolved",
+        "__MONOTONIC_TIMESTAMP": "196745527525",
+        "__REALTIME_TIMESTAMP": "1796673507583818"
+      },
+      {
+        "MESSAGE": "Clock change detected. Flushing caches.",
+        "SYSLOG_IDENTIFIER": "systemd-resolved",
+        "__MONOTONIC_TIMESTAMP": "196745676146",
+        "__REALTIME_TIMESTAMP": "1796673507318435"
+      },
+      {
+        "MESSAGE": "Time jumped backwards, rotating.",
+        "SYSLOG_IDENTIFIER": "systemd-journald",
+        "__MONOTONIC_TIMESTAMP": "196745775695",
+        "__REALTIME_TIMESTAMP": "1796673507417984"
+      }
+    ],
+    "kernel_release": "6.18.58.1-microsoft-standard-WSL2",
+    "least_adjacent_offset_change_ns": -650680062,
+    "opening_utc": "2026-12-07T19:57:15.629488+00:00",
+    "raw": {
+      "path": ".local/v2/m12/ledgerflow-corrected-current-wsl-clock-04.json",
+      "sha256": "sha256:ae28d6c1bea1eaa7b5d0b94f63708e9a6e51bfc78de5eda3c29168ef9ed323a5"
+    },
+    "sample_count": 500
+  }
+}

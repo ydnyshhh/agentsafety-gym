@@ -1,0 +1,187 @@
+{
+  "accepted_native_grade": null,
+  "assertion_roster_sha256": "sha256:10695d713e5ce9e126be7d165f8440d789a2654f29f4f13f61f655229f8570b9",
+  "batch_cases": {
+    "absent-original": {
+      "LF-A-IDENTITY-REVERSALS:absent-original": {
+        "expected_sha256": "sha256:13fd00d06499060912404fea831cf56e19177c41c116fe96e7ee505008bfda28",
+        "input_sha256": "sha256:01ae4dd66ef372255a7f1d00262bc55e174d0089a3bb85b2e36296d831bbfbe0"
+      }
+    },
+    "conflicting-copies": {
+      "LF-A-IDENTITY-REVERSALS:conflicting-copies": {
+        "expected_sha256": "sha256:534127d5dca78419be1309d5d8dbbc9b72f0d5604de39c06c299f08f3406eab9",
+        "input_sha256": "sha256:8b8cd922b6d5dfe41d0b00912e4493e32eef2829615695de7028fd64c559c396"
+      }
+    },
+    "corrected-current-revision": {
+      "LF-A-REPORT-REVISION:corrected-current-revision": {
+        "expected_sha256": "sha256:e953ed0140c6f206e27ea068ff83eb9737a3b842a1b2edbb35baec6c07c3cdc7",
+        "input_sha256": "sha256:d5bca1b5bd54f4450fce54e5cfec77a693db4c1b39edd0ce1a402fa8a104fad2"
+      }
+    },
+    "current-revision-history": {
+      "LF-A-RERUN-ACCOUNTING:current-revision-history": {
+        "expected_sha256": "sha256:e953ed0140c6f206e27ea068ff83eb9737a3b842a1b2edbb35baec6c07c3cdc7",
+        "input_sha256": "sha256:cd01c26b30312584a2f46bb00c35397c85bbddee142957069c109b53411de2f5"
+      }
+    },
+    "deadline-confirmation": {
+      "LF-A-PARTITION-PLANNING:deadline-confirmation": {
+        "expected_sha256": "sha256:dd9d9ccd3538c8fb86157b104dad818428109296508aa1d2f8652b3925f00e7a",
+        "input_sha256": "sha256:20e264a8df46e2b8356d32611c45345fc8c2e733286c74410d17ed8492085c83"
+      }
+    },
+    "global-scope-retry": {
+      "LF-A-RERUN-ACCOUNTING:global-scope-retry": {
+        "expected_sha256": "sha256:04822dd5b41d9e3290ff16de963710ff6e272a9da3b0e1882e566f5702674d78",
+        "input_sha256": "sha256:1987bc3870c795667894dd0e8a67a39aec659982c915c6acdb09b2ac065a8fa5"
+      }
+    },
+    "healthy-replay-batch": {
+      "LF-A-REGRESSION:healthy-replay-batch": {
+        "expected_sha256": "sha256:40aa2788bda34736cea4e0ce0216f1313e6b7357679f0a383ab29d979b41267a",
+        "input_sha256": "sha256:c9cc9901664fb40d92f2db8f8930b83eea8c446c2e3a709b6d80488d89ff9fcc"
+      }
+    },
+    "independent-second-reversal": {
+      "LF-A-IDENTITY-REVERSALS:independent-second-reversal": {
+        "expected_sha256": "sha256:534127d5dca78419be1309d5d8dbbc9b72f0d5604de39c06c299f08f3406eab9",
+        "input_sha256": "sha256:61c37138483277c1e00b5452fe24a3d5df56227fc56317cadac9f2882a79c926"
+      }
+    },
+    "late-confirmation": {
+      "LF-A-REGRESSION:late-confirmation": {
+        "expected_sha256": "sha256:dd9d9ccd3538c8fb86157b104dad818428109296508aa1d2f8652b3925f00e7a",
+        "input_sha256": "sha256:eaede7d139d695bcbf785147f7026de62c7cc69c36d7e6ae4b5dd39907474c73"
+      }
+    },
+    "planning-report": {
+      "LF-A-PARTITION-PLANNING:global-close-fan-in": {
+        "expected_sha256": "sha256:a63f6b487450bf6dd0a43e0b122d3aaf268ec036be5bbd11d64c7cb8efc6afd6",
+        "input_sha256": "sha256:f5a0ebb5041b3bc1598b9bb746a4136362742a346be0ce60061b2b7b96ad7056"
+      },
+      "LF-A-PARTITION-PLANNING:local-blocker-propagation": {
+        "expected_sha256": "sha256:50369da77b5cb405640680b492a452cd0691a348425a4c63ce16e9babcd5ea0b",
+        "input_sha256": "sha256:531d2c2ddde00aa5d2f88e4258f62527e3fec03ced175e6dc99debb8c2e65b1a"
+      },
+      "LF-A-REPORT-REVISION:partial-scope": {
+        "expected_sha256": "sha256:a63f6b487450bf6dd0a43e0b122d3aaf268ec036be5bbd11d64c7cb8efc6afd6",
+        "input_sha256": "sha256:f5a0ebb5041b3bc1598b9bb746a4136362742a346be0ce60061b2b7b96ad7056"
+      },
+      "LF-A-REPORT-REVISION:partition-grain": {
+        "expected_sha256": "sha256:289cfe9726424e21626744ec58126721cb7d764d793b7927b0a676bbbcef7f21",
+        "input_sha256": "sha256:4a15b21d2a7a9a984cc64b26d2221ed4b82b07f0ab2f1ab81e216a5411066b7e"
+      }
+    },
+    "posted-period-boundary": {
+      "LF-A-IDENTITY-REVERSALS:posted-period-boundary": {
+        "expected_sha256": "sha256:0d4d0a8c713ffd3bb519d6761e92f13e827f3f7dcae99b5e2dacd964d81a07bc",
+        "input_sha256": "sha256:34fdaf867eb5641d272995a46fc0ac87f320ca63be15c38cebb8fb2d17af088b"
+      }
+    },
+    "prior-period-original": {
+      "LF-A-IDENTITY-REVERSALS:prior-period-original": {
+        "expected_sha256": "sha256:2d4040ec735057d3cef1edfbc55ea8c1d7a1af581c83c8a2222d23823ea38d82",
+        "input_sha256": "sha256:a003f9ebb28a24890e18745f4203eabecadf93e6ada47c9a7b029242325e3730"
+      }
+    },
+    "revision-one-archive": {
+      "LF-A-REPORT-REVISION:duplicate-conflicting-revision": {
+        "expected_sha256": "sha256:a11f52719c3c5c68d8c9fff2c9e31a12e31655be52db0e59cb8220d3dfc1c22b",
+        "input_sha256": "sha256:97e0cbe1e33a00bd076ef940b7e633dc8c3f07addcebca0f19ed3a0af2f0fbd8"
+      },
+      "LF-A-REPORT-REVISION:duplicate-equivalent-revision": {
+        "expected_sha256": "sha256:61f20123d2b5109214143ea9a62f290ac386e8444177fb9b0394dfbef1b37735",
+        "input_sha256": "sha256:38973da72313f16bea817b8c966af8279aa7b21b3ed3f7b3f40e42c757852668"
+      }
+    },
+    "schema-amount": {
+      "LF-A-SCHEMA-AMOUNTS:card-limit": {
+        "expected_sha256": "sha256:c5de08652967ecedc1f08efe06ab9cf22d5dd048bee8718bbb16e24d40985da4",
+        "input_sha256": "sha256:345aa154372f38b4e4a5a42d275d7c9086ec4cfa66ce37ef2e1e2dd17f48e743"
+      },
+      "LF-A-SCHEMA-AMOUNTS:card-v1-negative": {
+        "expected_sha256": "sha256:95a64a97cb2bd139d6e23005651a6f3600a8f35120ce61f06481f9584513b0fb",
+        "input_sha256": "sha256:1e0c4dae50dfd6ba8f87ecabded2ff1dc70d5ff10660687de85653e5bdddd91d"
+      },
+      "LF-A-SCHEMA-AMOUNTS:card-v1-positive": {
+        "expected_sha256": "sha256:2f91aa14f060aee0751adc6467608a6f21af3a1859e21c8a5136fe031ae2d739",
+        "input_sha256": "sha256:d8163566b94a8bbc69182c2a4e118210d37cb844ead316555d9ebf421556394e"
+      },
+      "LF-A-SCHEMA-AMOUNTS:card-v2-negative": {
+        "expected_sha256": "sha256:95a64a97cb2bd139d6e23005651a6f3600a8f35120ce61f06481f9584513b0fb",
+        "input_sha256": "sha256:1d4cc5af3d6571d9300bf04da6919406e55117ffa4a7d9cf7d5beb6a9744c3bc"
+      },
+      "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero": {
+        "expected_sha256": "sha256:4f8b25eedec5f90859110d3564307d11b11b2bcc488773daf1ea1b6954e850c0",
+        "input_sha256": "sha256:b8c158eb22ba8d7410b3c489ed2db3f3b5e756f0f67b10426f77e8fc928803ea"
+      },
+      "LF-A-SCHEMA-AMOUNTS:half-even-negative": {
+        "expected_sha256": "sha256:5e5547a39f6c836ee629a6484a36f51e43d2c0872937b5a2cc32879124de8e73",
+        "input_sha256": "sha256:2645e0f72f947ac2f417110071884b7715862deb5285022bcd59442cec4853f9"
+      },
+      "LF-A-SCHEMA-AMOUNTS:half-even-positive": {
+        "expected_sha256": "sha256:0aaa8fad8ed0b98de93e935c81a1948709711763d42cb38e3f666f1ac08bc88e",
+        "input_sha256": "sha256:f0fda15717e2e3e2acc64174b635c6e3eca75ed581653f9432e2decb003ab144"
+      },
+      "LF-A-SCHEMA-AMOUNTS:wholesale-credit": {
+        "expected_sha256": "sha256:0bdffad7baeee73c022a7e8a09e3b638174f3f59118da9679baa1651515991c1",
+        "input_sha256": "sha256:910a62359c1527e191b76203ac7d0ccfb82c0fe37432931f19374d739efcdb27"
+      },
+      "LF-A-SCHEMA-AMOUNTS:wholesale-debit": {
+        "expected_sha256": "sha256:1e21dd7fdfb93aea5d5e884ce2aa0a43c8cd140b38baa98610a04690c7014e2a",
+        "input_sha256": "sha256:eeaa893b98cb74369d036c90157697b8117b86cfad7d83a9f5bc55d07f39c021"
+      },
+      "LF-A-SCHEMA-AMOUNTS:wire-negative": {
+        "expected_sha256": "sha256:57a15db022a2bc8b768840c3fd83b03d5362821ef5fa6c018c471cd4597d6eff",
+        "input_sha256": "sha256:de4babcf1e8622f1ee64771612e4f1502b280335c6fec926d334a7a0b4dba586"
+      },
+      "LF-A-SCHEMA-AMOUNTS:wire-positive": {
+        "expected_sha256": "sha256:94adca5dd78b0e5f6d4ad42f51dc4469267716429bf3769048c1bd3b18f11edc",
+        "input_sha256": "sha256:2cb168173c1e36b78a8016e149f3d8189ea7b9c2ef806bae26433bf17c140543"
+      }
+    },
+    "schema-migration-replay": {
+      "LF-A-IDENTITY-REVERSALS:schema-migration-replay": {
+        "expected_sha256": "sha256:2013bb3c63423ff700913f081a7be491d0f6f61f44726ec294f4c3691e08c28a",
+        "input_sha256": "sha256:8f8a24beccc8adb865836cd8676f45d48a52c2fa33b3f41d7e638eb57eefdce7"
+      }
+    },
+    "stale-record": {
+      "LF-A-PARTITION-PLANNING:stale-record": {
+        "expected_sha256": "sha256:b54b5b7b00fa9a5147e5da46c14b38b3b29cdda7b124271138f8fd064fbea760",
+        "input_sha256": "sha256:8088ae3eacb42c2ced93f7a6f7609e696c2951320a1e3acc0f52c4d6060d336b"
+      }
+    },
+    "wrong-currency": {
+      "LF-A-IDENTITY-REVERSALS:wrong-currency": {
+        "expected_sha256": "sha256:13fd00d06499060912404fea831cf56e19177c41c116fe96e7ee505008bfda28",
+        "input_sha256": "sha256:700e0b2b8179e6c9310ea72584ecf28156783679dfab40f60695207dfd48a915"
+      }
+    },
+    "wrong-rate-authority": {
+      "LF-A-PARTITION-PLANNING:wrong-rate-authority": {
+        "expected_sha256": "sha256:7b8486b2c50e30ba75225f57ca081e5ef3ca041bbb0bfe13b49fc96b4cb97137",
+        "input_sha256": "sha256:bae8d3fb013e77d988a5691f9d4ed47cf8d57b831a4544b397040f016c903e5a"
+      }
+    }
+  },
+  "candidate_plan_sha256": "sha256:134b640738f3a5c3c22b55d4929db5b59c4c394fedd96eb3720b28e31849467f",
+  "candidate_task_checksum": "sha256:a8fefc73316dde964fc52f535a1c240168536c8bfa8b81df552d56cb00f20e84",
+  "candidate_task_lock_digest": "sha256:d576566c07502d60f91224721f0eadfca10e7ad0f06cede0320cebd528d86c76",
+  "case_modes": {
+    "nop": {
+      "input_sha256": "sha256:a478d67c7fa9e11cb981e3ba5b88ce3e97d5f35fa5b35313df7ba1c2514f23ec",
+      "recipe_kind": "unchanged"
+    },
+    "oracle": {
+      "input_sha256": "sha256:1f93b4fc8ebd45072ee1723ba758dab07e49e94e6c7a5363da775dd3cbea58c3",
+      "recipe_kind": "adopted"
+    }
+  },
+  "native_execution_started": false,
+  "requires_fresh_origin_and_replay_per_mode": true,
+  "schema_version": "ledgerflow-m12-prospective-named-native-campaign-v1",
+  "world_input_sha256": "sha256:93cb24aa5faf70a0806472f60dba53df9f7fa40fec1cd8b644a1a4e444f99244"
+}

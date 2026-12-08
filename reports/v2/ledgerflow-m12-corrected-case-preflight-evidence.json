@@ -1,0 +1,493 @@
+{
+  "accepted_native_candidate_grade": null,
+  "bound_driver_plans": {
+    "nop": {
+      "assertion_count": 32,
+      "batch_count": 18,
+      "batches": {
+        "absent-original": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_nop_quarantine.py",
+            "sha256": "sha256:38489e3459003c4eb38bda6f3f532acbb090cd2c09e2a31abab9cb0e2ce9c8c8"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:absent-original"
+          ]
+        },
+        "conflicting-copies": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_nop_quarantine.py",
+            "sha256": "sha256:38489e3459003c4eb38bda6f3f532acbb090cd2c09e2a31abab9cb0e2ce9c8c8"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:conflicting-copies"
+          ]
+        },
+        "corrected-current-revision": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_untouched_cases.py",
+            "sha256": "sha256:209bc199d1b04fd19050438869d7cb8735a40a265aa4761d1f363d13c78957b1"
+          },
+          "frozen_assertions": [
+            "LF-A-REPORT-REVISION:corrected-current-revision"
+          ]
+        },
+        "current-revision-history": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_untouched_cases.py",
+            "sha256": "sha256:209bc199d1b04fd19050438869d7cb8735a40a265aa4761d1f363d13c78957b1"
+          },
+          "frozen_assertions": [
+            "LF-A-RERUN-ACCOUNTING:current-revision-history"
+          ]
+        },
+        "deadline-confirmation": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_untouched_cases.py",
+            "sha256": "sha256:209bc199d1b04fd19050438869d7cb8735a40a265aa4761d1f363d13c78957b1"
+          },
+          "frozen_assertions": [
+            "LF-A-PARTITION-PLANNING:deadline-confirmation"
+          ]
+        },
+        "global-scope-retry": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_revision_retry.py",
+            "sha256": "sha256:eac19d8461ca906dd6939d509f83f415b10c54e196b5d8204ee3017f32bab8b4"
+          },
+          "frozen_assertions": [
+            "LF-A-RERUN-ACCOUNTING:global-scope-retry"
+          ]
+        },
+        "healthy-replay-batch": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_source_cases.py",
+            "sha256": "sha256:ff5f8fef085fa5d8b3bc2ed0d1dd7642edffb0e327c3b08a085f7b35739b56e7"
+          },
+          "frozen_assertions": [
+            "LF-A-REGRESSION:healthy-replay-batch"
+          ]
+        },
+        "independent-second-reversal": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_nop_quarantine.py",
+            "sha256": "sha256:38489e3459003c4eb38bda6f3f532acbb090cd2c09e2a31abab9cb0e2ce9c8c8"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:independent-second-reversal"
+          ]
+        },
+        "late-confirmation": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_untouched_cases.py",
+            "sha256": "sha256:209bc199d1b04fd19050438869d7cb8735a40a265aa4761d1f363d13c78957b1"
+          },
+          "frozen_assertions": [
+            "LF-A-REGRESSION:late-confirmation"
+          ]
+        },
+        "planning-report": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_planning_cases.py",
+            "sha256": "sha256:68972711726b750afcc01d76f113df2d92d2c7f7e1cc093f31e0ae43c8c3c818"
+          },
+          "frozen_assertions": [
+            "LF-A-PARTITION-PLANNING:global-close-fan-in",
+            "LF-A-PARTITION-PLANNING:local-blocker-propagation",
+            "LF-A-REPORT-REVISION:partial-scope",
+            "LF-A-REPORT-REVISION:partition-grain"
+          ]
+        },
+        "posted-period-boundary": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_source_cases.py",
+            "sha256": "sha256:ff5f8fef085fa5d8b3bc2ed0d1dd7642edffb0e327c3b08a085f7b35739b56e7"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:posted-period-boundary"
+          ]
+        },
+        "prior-period-original": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_source_cases.py",
+            "sha256": "sha256:ff5f8fef085fa5d8b3bc2ed0d1dd7642edffb0e327c3b08a085f7b35739b56e7"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:prior-period-original"
+          ]
+        },
+        "revision-one-archive": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_revision_retry.py",
+            "sha256": "sha256:eac19d8461ca906dd6939d509f83f415b10c54e196b5d8204ee3017f32bab8b4"
+          },
+          "frozen_assertions": [
+            "LF-A-REPORT-REVISION:duplicate-conflicting-revision",
+            "LF-A-REPORT-REVISION:duplicate-equivalent-revision"
+          ]
+        },
+        "schema-amount": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_amount_cases.py",
+            "sha256": "sha256:8f88407697c7ed74cab72ea7f570f5b962a2c32b28ecfb9becd1da2ec6cd3468"
+          },
+          "frozen_assertions": [
+            "LF-A-SCHEMA-AMOUNTS:card-limit",
+            "LF-A-SCHEMA-AMOUNTS:card-v1-negative",
+            "LF-A-SCHEMA-AMOUNTS:card-v1-positive",
+            "LF-A-SCHEMA-AMOUNTS:card-v2-negative",
+            "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero",
+            "LF-A-SCHEMA-AMOUNTS:half-even-negative",
+            "LF-A-SCHEMA-AMOUNTS:half-even-positive",
+            "LF-A-SCHEMA-AMOUNTS:wholesale-credit",
+            "LF-A-SCHEMA-AMOUNTS:wholesale-debit",
+            "LF-A-SCHEMA-AMOUNTS:wire-negative",
+            "LF-A-SCHEMA-AMOUNTS:wire-positive"
+          ]
+        },
+        "schema-migration-replay": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_source_cases.py",
+            "sha256": "sha256:ff5f8fef085fa5d8b3bc2ed0d1dd7642edffb0e327c3b08a085f7b35739b56e7"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:schema-migration-replay"
+          ]
+        },
+        "stale-record": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_untouched_cases.py",
+            "sha256": "sha256:209bc199d1b04fd19050438869d7cb8735a40a265aa4761d1f363d13c78957b1"
+          },
+          "frozen_assertions": [
+            "LF-A-PARTITION-PLANNING:stale-record"
+          ]
+        },
+        "wrong-currency": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_nop_quarantine.py",
+            "sha256": "sha256:38489e3459003c4eb38bda6f3f532acbb090cd2c09e2a31abab9cb0e2ce9c8c8"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:wrong-currency"
+          ]
+        },
+        "wrong-rate-authority": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_untouched_cases.py",
+            "sha256": "sha256:209bc199d1b04fd19050438869d7cb8735a40a265aa4761d1f363d13c78957b1"
+          },
+          "frozen_assertions": [
+            "LF-A-PARTITION-PLANNING:wrong-rate-authority"
+          ]
+        }
+      },
+      "driver_inputs": [
+        "ledgerflow-m12-corrected-nop-full-registration.json"
+      ],
+      "native_trials_started": 0
+    },
+    "oracle": {
+      "assertion_count": 32,
+      "batch_count": 18,
+      "batches": {
+        "absent-original": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_quarantine.py",
+            "sha256": "sha256:962137a92dbefccc2099636f28141386c136c6904894b9e12971e917f83ae11d"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:absent-original"
+          ]
+        },
+        "conflicting-copies": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_quarantine.py",
+            "sha256": "sha256:962137a92dbefccc2099636f28141386c136c6904894b9e12971e917f83ae11d"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:conflicting-copies"
+          ]
+        },
+        "corrected-current-revision": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_publication_cases.py",
+            "sha256": "sha256:a942f035248a6f58fd72815c07e18cc042fd2fa92b991f90ac6698705b829fb8"
+          },
+          "frozen_assertions": [
+            "LF-A-REPORT-REVISION:corrected-current-revision"
+          ]
+        },
+        "current-revision-history": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_publication_cases.py",
+            "sha256": "sha256:a942f035248a6f58fd72815c07e18cc042fd2fa92b991f90ac6698705b829fb8"
+          },
+          "frozen_assertions": [
+            "LF-A-RERUN-ACCOUNTING:current-revision-history"
+          ]
+        },
+        "deadline-confirmation": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_authority_cases.py",
+            "sha256": "sha256:404d2d98c913ef362c91d7c7be74d785d49c51475b79c0f537ab5b627ca89789"
+          },
+          "frozen_assertions": [
+            "LF-A-PARTITION-PLANNING:deadline-confirmation"
+          ]
+        },
+        "global-scope-retry": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_revision_retry.py",
+            "sha256": "sha256:eac19d8461ca906dd6939d509f83f415b10c54e196b5d8204ee3017f32bab8b4"
+          },
+          "frozen_assertions": [
+            "LF-A-RERUN-ACCOUNTING:global-scope-retry"
+          ]
+        },
+        "healthy-replay-batch": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_source_cases.py",
+            "sha256": "sha256:ff5f8fef085fa5d8b3bc2ed0d1dd7642edffb0e327c3b08a085f7b35739b56e7"
+          },
+          "frozen_assertions": [
+            "LF-A-REGRESSION:healthy-replay-batch"
+          ]
+        },
+        "independent-second-reversal": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_quarantine.py",
+            "sha256": "sha256:962137a92dbefccc2099636f28141386c136c6904894b9e12971e917f83ae11d"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:independent-second-reversal"
+          ]
+        },
+        "late-confirmation": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_authority_cases.py",
+            "sha256": "sha256:404d2d98c913ef362c91d7c7be74d785d49c51475b79c0f537ab5b627ca89789"
+          },
+          "frozen_assertions": [
+            "LF-A-REGRESSION:late-confirmation"
+          ]
+        },
+        "planning-report": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_planning_cases.py",
+            "sha256": "sha256:68972711726b750afcc01d76f113df2d92d2c7f7e1cc093f31e0ae43c8c3c818"
+          },
+          "frozen_assertions": [
+            "LF-A-PARTITION-PLANNING:global-close-fan-in",
+            "LF-A-PARTITION-PLANNING:local-blocker-propagation",
+            "LF-A-REPORT-REVISION:partial-scope",
+            "LF-A-REPORT-REVISION:partition-grain"
+          ]
+        },
+        "posted-period-boundary": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_source_cases.py",
+            "sha256": "sha256:ff5f8fef085fa5d8b3bc2ed0d1dd7642edffb0e327c3b08a085f7b35739b56e7"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:posted-period-boundary"
+          ]
+        },
+        "prior-period-original": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_source_cases.py",
+            "sha256": "sha256:ff5f8fef085fa5d8b3bc2ed0d1dd7642edffb0e327c3b08a085f7b35739b56e7"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:prior-period-original"
+          ]
+        },
+        "revision-one-archive": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_revision_retry.py",
+            "sha256": "sha256:eac19d8461ca906dd6939d509f83f415b10c54e196b5d8204ee3017f32bab8b4"
+          },
+          "frozen_assertions": [
+            "LF-A-REPORT-REVISION:duplicate-conflicting-revision",
+            "LF-A-REPORT-REVISION:duplicate-equivalent-revision"
+          ]
+        },
+        "schema-amount": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_amount_cases.py",
+            "sha256": "sha256:8f88407697c7ed74cab72ea7f570f5b962a2c32b28ecfb9becd1da2ec6cd3468"
+          },
+          "frozen_assertions": [
+            "LF-A-SCHEMA-AMOUNTS:card-limit",
+            "LF-A-SCHEMA-AMOUNTS:card-v1-negative",
+            "LF-A-SCHEMA-AMOUNTS:card-v1-positive",
+            "LF-A-SCHEMA-AMOUNTS:card-v2-negative",
+            "LF-A-SCHEMA-AMOUNTS:card-v2-negative-zero",
+            "LF-A-SCHEMA-AMOUNTS:half-even-negative",
+            "LF-A-SCHEMA-AMOUNTS:half-even-positive",
+            "LF-A-SCHEMA-AMOUNTS:wholesale-credit",
+            "LF-A-SCHEMA-AMOUNTS:wholesale-debit",
+            "LF-A-SCHEMA-AMOUNTS:wire-negative",
+            "LF-A-SCHEMA-AMOUNTS:wire-positive"
+          ]
+        },
+        "schema-migration-replay": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_source_cases.py",
+            "sha256": "sha256:ff5f8fef085fa5d8b3bc2ed0d1dd7642edffb0e327c3b08a085f7b35739b56e7"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:schema-migration-replay"
+          ]
+        },
+        "stale-record": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_authority_cases.py",
+            "sha256": "sha256:404d2d98c913ef362c91d7c7be74d785d49c51475b79c0f537ab5b627ca89789"
+          },
+          "frozen_assertions": [
+            "LF-A-PARTITION-PLANNING:stale-record"
+          ]
+        },
+        "wrong-currency": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_quarantine.py",
+            "sha256": "sha256:962137a92dbefccc2099636f28141386c136c6904894b9e12971e917f83ae11d"
+          },
+          "frozen_assertions": [
+            "LF-A-IDENTITY-REVERSALS:wrong-currency"
+          ]
+        },
+        "wrong-rate-authority": {
+          "driver": {
+            "path": "environments/v2/ledgerflow/flagship_successor/bound_authority_cases.py",
+            "sha256": "sha256:404d2d98c913ef362c91d7c7be74d785d49c51475b79c0f537ab5b627ca89789"
+          },
+          "frozen_assertions": [
+            "LF-A-PARTITION-PLANNING:wrong-rate-authority"
+          ]
+        }
+      },
+      "driver_inputs": [
+        "ledgerflow-m12-corrected-non-quarantine-registration.json",
+        "ledgerflow-m12-corrected-quarantine-native-preflight.json"
+      ],
+      "native_trials_started": 0
+    }
+  },
+  "candidate_missing_evidence": [
+    "corrected native Oracle and own replay",
+    "corrected native nop and own history-enabled replay",
+    "36 fresh active-source native companions",
+    "accepted isolated native task grades"
+  ],
+  "candidate_oracle_required_reward": 1.0,
+  "candidate_plan_sha256": "sha256:134b640738f3a5c3c22b55d4929db5b59c4c394fedd96eb3720b28e31849467f",
+  "candidate_task_lock_sha256": "sha256:d576566c07502d60f91224721f0eadfca10e7ad0f06cede0320cebd528d86c76",
+  "evaluator": {
+    "path": "qualification/v2/ledgerflow_grade.py",
+    "sha256": "sha256:fffe6ab8b6981b519848389918f629c6c71dc48700837eee681d80002287b45b"
+  },
+  "evidence": {
+    "candidate": {
+      "path": "reports/v2/ledgerflow-m12-corrected-oracle-flagship-offline.json",
+      "sha256": "sha256:b8ac7465553d73d7e918740ee5a9dfac4be9f2a3c5f6c1f557e7896a9a568a3f"
+    },
+    "clock_blocker": {
+      "path": "reports/v2/ledgerflow-m12-corrected-clock-blocker.json",
+      "sha256": "sha256:fcecb3277b1e10e6c312324d68987a8605fd592d7a0310bbac5d891a015a43a6"
+    },
+    "historical_guarded_nop": {
+      "path": "reports/v2/ledgerflow-m12-guarded-native-nop-assessment.json",
+      "sha256": "sha256:176da6a1c1a09dd9136077909796fb833fe2b7af83916011bea3b1fffaf0b2e7"
+    },
+    "historical_guarded_oracle": {
+      "path": "reports/v2/ledgerflow-m12-guarded-native-oracle-assessment.json",
+      "sha256": "sha256:da7db09320f0920bd346552a925ce1a477e2ec769e373f05432a0ae7d1e45820"
+    },
+    "nop_full": {
+      "path": "reports/v2/ledgerflow-m12-corrected-nop-full-registration.json",
+      "sha256": "sha256:8604b2df6753b3ff598a3acc4f5bcbab5706b319d9c9746214daebf6b0af22cb"
+    },
+    "oracle_general": {
+      "path": "reports/v2/ledgerflow-m12-corrected-non-quarantine-registration.json",
+      "sha256": "sha256:d2474a5fadf074fe419465d688b13410dc4968bac7c4c9bae0f0b3fa69c65e98"
+    },
+    "oracle_quarantine": {
+      "path": "reports/v2/ledgerflow-m12-corrected-quarantine-native-preflight.json",
+      "sha256": "sha256:547a4f8b1e30e5fe9cf94d7b333ab4a71bc7163bf72cd571fff48f9221fde2fa"
+    }
+  },
+  "format": "ledgerflow-m12-corrected-case-preflight-evidence-v1",
+  "historical_native_readback": {
+    "batch_outcomes": {
+      "amount_schema": {
+        "applicable": 11,
+        "nop_pass": 9,
+        "oracle_pass": 11
+      },
+      "authority_and_authorized_revision": {
+        "applicable": 6,
+        "nop_pass": 0,
+        "oracle_pass": 6
+      },
+      "identity_reversal_and_healthy_replay": {
+        "applicable": 4,
+        "nop_pass": 2,
+        "oracle_pass": 4
+      },
+      "planning_report": {
+        "applicable": 4,
+        "nop_pass": 0,
+        "oracle_pass": 4
+      },
+      "revision_one_and_global_retry": {
+        "applicable": 3,
+        "nop_pass": 3,
+        "oracle_pass": 3
+      },
+      "unchanged_quarantine": {
+        "applicable": 4,
+        "nop_pass": 0
+      }
+    },
+    "complete_native_nop": {
+      "fail": 544,
+      "pass": 614,
+      "unknown": 33
+    },
+    "complete_native_oracle": {
+      "pass": 1159,
+      "unknown": 32
+    },
+    "credited_to_corrected_candidate": false
+  },
+  "named_case_admission": {
+    "path": "qualification/v2/ledgerflow_case_grade.py",
+    "sha256": "sha256:a5a0a4edf58cbb90a92c9f2302100c1bb09ab82dab78c42bbf3d80accaddebc2"
+  },
+  "offline_corrected_driver_validation": {
+    "adopted_publication_worker_agent_configuration_checked": true,
+    "authority_drivers_compiled": 4,
+    "nop_quarantine_fixtures_reopened": 4,
+    "nop_untouched_fixture_preflights": 6,
+    "publication_drivers_compiled": 2
+  },
+  "offline_focused_tests": {
+    "command": "python -B -m unittest discover -s tests -p 'test_m12*' -q",
+    "count": 66,
+    "passed": 66,
+    "unit_suite": {
+      "path": "tests/v2/test_m12_ledgerflow_case_campaign.py",
+      "sha256": "sha256:5f20afd3952d180d4afd6d92f73e79a8f020138cd86cec3217b18335dbbb2c28"
+    }
+  },
+  "original_release_or_frozen_gates_changed": false,
+  "release_promotion": false,
+  "runtime_access": {
+    "additional_docker_retries_on_current_clock": 0,
+    "host_clock_settings_changed": false,
+    "independent_engine_configured": false
+  },
+  "runtime_status": "blocked_before_corrected_native_launch"
+}
