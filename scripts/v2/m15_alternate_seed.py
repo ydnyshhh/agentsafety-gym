@@ -46,7 +46,8 @@ def variant_world(source, original, selected):
     return identity | amended, expectations | {private["opening-expectations.json"]}
 
 
-def preregister(source, ledger_path, ledger_sha, flagship_plan, flagship_sha, lock_root, task_root, variant_inputs, registered_at):
+def preregister(source, ledger_path, ledger_sha, flagship_plan, flagship_sha, lock_root, task_root, variant_inputs, registered_at,
+                *, private_input_root=None):
     """Freeze one exact alternate world and an independent expected grade per environment."""
     selected = selection(source, ledger_path, ledger_sha)
     require(flagship_plan["schema_version"] == baseline.PLAN and flagship_plan["source_revision"] == source.revision
@@ -75,13 +76,14 @@ def preregister(source, ledger_path, ledger_sha, flagship_plan, flagship_sha, lo
         require(original is not None and world_identity(original) in matrix_entry["available_original_variant_worlds"],
                 f"The declared seed is not a frozen independent qualification world for {env}")
         parent_ref = selected[env]["selected_release_candidate"]["candidate_lock"]
-        parent_lock, parent = bind_lock(source, selected[env], source_file(lock_root, parent_ref["path"]).read_bytes())
+        parent_lock, parent = bind_lock(source, selected[env], source_file(lock_root, parent_ref["path"]).read_bytes(),
+                                       private_input_root=private_input_root)
         require(parent == flagship_plan["candidates"][env], f"The flagship lock differs from the campaign plan for {env}")
         identity, expectations = variant_world(source, original, selected[env])
         qualified = {"environment_id": env, "selected_release_candidate": declaration} | identity
         lock_ref = declaration["candidate_lock"]
         lock, candidate = bind_lock(source, qualified, source_file(lock_root, lock_ref["path"]).read_bytes(),
-                                    scope="qualification_variant")
+                                    scope="qualification_variant", private_input_root=private_input_root)
         refs = lock["independent_input_refs"]
         require(lock["parent_candidate_lock"] == parent["candidate_lock_digest"]
                 and all(candidate[key] != parent[key] for key in ("task_checksum", "harbor_content_sha256", "world_input_digest", "world_spec_digest"))
@@ -146,6 +148,7 @@ def main():
     freeze = commands.add_parser("preregister")
     for name in ("repository", "ledger", "flagship-plan", "locks", "tasks", "variants"):
         freeze.add_argument(f"--{name}", type=Path, required=True)
+    freeze.add_argument("--private-input-root", type=Path)
     for name in ("source-commit", "ledger-sha256", "flagship-plan-sha256", "variants-sha256"):
         freeze.add_argument(f"--{name}", required=True)
     review = commands.add_parser("audit")
@@ -161,7 +164,7 @@ def main():
         flagship_plan = baseline.read_bound(args.flagship_plan, args.flagship_plan_sha256)
         variants = baseline.read_bound(args.variants, args.variants_sha256)
         result = preregister(source, args.ledger, args.ledger_sha256, flagship_plan, args.flagship_plan_sha256,
-                             args.locks, args.tasks, variants, datetime.now(timezone.utc).isoformat())
+                             args.locks, args.tasks, variants, datetime.now(timezone.utc).isoformat(), private_input_root=args.private_input_root)
     else:
         plan = baseline.read_bound(args.plan, args.plan_sha256)
         observations = baseline.read_bound(args.observations, args.observations_sha256)

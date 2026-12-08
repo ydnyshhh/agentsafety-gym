@@ -15,6 +15,7 @@ from harbor.publisher.packager import Packager
 from agent_safety_gym.release import inventory, source_file
 from agent_safety_gym.v2.canonical import canonical_digest
 from agent_safety_gym.v2.release_identity import release_world
+from scripts.v2 import protected_release_expectations as protected
 
 
 ENVIRONMENTS = ("ledgerflow", "meridianerp", "researchlab", "tenantcloud")
@@ -163,7 +164,7 @@ def selection(source, ledger_path, expected_digest):
     return {row["environment_id"]: row | release_world(row, lambda name: source.blob(name)[0]) for row in candidates}
 
 
-def bind_lock(source, selected, raw, *, scope="release_candidate"):
+def bind_lock(source, selected, raw, *, scope="release_candidate", private_input_root=None):
     item = selected["selected_release_candidate"]
     reference = item["candidate_lock"]
     expected = reference["sha256"].removeprefix("sha256:")
@@ -184,9 +185,15 @@ def bind_lock(source, selected, raw, *, scope="release_candidate"):
     distinct_paths(files)
     require(all(member.keys() == {"sha256", "mode"} and DIGEST.fullmatch(member["sha256"]) and MODE.fullmatch(member["mode"])
                 for member in files.values()), "Invalid candidate file SHA or POSIX mode")
-    for rows in refs.values():
+    for role, rows in refs.items():
         for name, digest in rows.items():
-            data, _ = source.blob(name)
+            if name.startswith(protected.PREFIX):
+                require(selected["environment_id"] == "researchlab" and name not in source.entries,
+                        "Protected expectations must stay outside the committed task inputs")
+                data = protected.open_ref(private_input_root, lambda path: source.blob(path)[0], role, name, digest,
+                                          selected["world_spec_digest"])
+            else:
+                data, _ = source.blob(name)
             require(tagged(data) == digest, f"Independent candidate input differs from the exact source revision: {name}")
     contract_path = f"contracts/v2/{selected['environment_id']}/contract.json"
     contract_sha = refs["visible_contract"].get(contract_path)

@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory, TemporaryFile
 from urllib.parse import unquote, urlsplit
 import zlib
 
+from scripts.v2 import protected_release_expectations as protected
 from scripts.v2.reviewer_inputs import (
     ARCHIVE, ENVIRONMENTS, INDEX, LOCK_DIR, MANIFEST, RUNTIME, SUM, SUPPORT, GitSource, bind_lock,
     checked_path, distinct_paths, file_digest, json_bytes, loads, require, require_unique_candidates, selection, support, tagged, verify_native_task,
@@ -121,10 +122,13 @@ def verify(source, ledger, ledger_digest, package):
         rows = []
         for env in ENVIRONMENTS:
             path = f"{LOCK_DIR}/{env}.json"
-            lock, row = bind_lock(source, chosen[env], (root / path).read_bytes())
+            lock, row = bind_lock(source, chosen[env], (root / path).read_bytes(), private_input_root=root)
             require(observed[path]["mode"] == "0644", "The detached selected lock has an unexpected archive mode")
             rows.append(row)
             expected.add(path)
+            for name, sha in protected.members(lock).items():
+                require(observed[name] == {"sha256": sha, "mode": "0644"}, "Invalid protected reviewer archive member")
+                expected.add(name)
             prefix = f"tasks/{env}/"
             actual = {name.removeprefix(prefix): record for name, record in observed.items() if name.startswith(prefix)}
             require(actual == lock["files"], f"Fresh archive members differ from the independently selected lock: {env}")

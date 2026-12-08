@@ -14,6 +14,7 @@ from harbor.publisher.packager import Packager
 from agent_safety_gym.release import inventory, sha256_file, source_file
 from agent_safety_gym.v2.canonical import canonical_digest
 from agent_safety_gym.v2.contract_freeze import read_contract
+from scripts.v2 import protected_release_expectations as protected
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -27,7 +28,7 @@ def git(*args):
                           check=True, text=True, timeout=30).stdout.rstrip("\n")
 
 
-def hashed_sources(declaration):
+def hashed_sources(declaration, private_input_root=None):
     references = declaration["independent_input_refs"]
     if references.keys() != ROLES:
         raise ValueError("Declare every independent input role explicitly")
@@ -38,14 +39,21 @@ def hashed_sources(declaration):
         checked[role] = {}
         for row in rows:
             relative = row["path"]
-            actual = "sha256:" + sha256_file(source_file(ROOT, relative))
+            if relative.startswith(protected.PREFIX):
+                if git("ls-files", "--", relative):
+                    raise ValueError("A protected expectation cannot live in the source inventory")
+                protected.open_ref(private_input_root, lambda name: source_file(ROOT, name).read_bytes(), role, relative,
+                                   row["sha256"], declaration["world_spec_digest"])
+                actual = row["sha256"]
+            else:
+                actual = "sha256:" + sha256_file(source_file(ROOT, relative))
             if actual != row["sha256"]:
                 raise ValueError(f"Pinned bytes differ for {role}: {relative}")
             checked[role][relative] = actual
     return checked
 
 
-def pin(candidate: Path, declaration: dict, *, require_clean=False):
+def pin(candidate: Path, declaration: dict, *, require_clean=False, private_input_root=None):
     """Return a detached scope lock without changing the Harbor task checksum."""
     head = git("rev-parse", "HEAD")
     tree = git("rev-parse", "HEAD^{tree}")
@@ -57,7 +65,9 @@ def pin(candidate: Path, declaration: dict, *, require_clean=False):
         raise ValueError("Declare the exact world identity and the qualification scope")
     if scope in {"release_candidate", "qualification_variant"} and not require_clean:
         raise ValueError("A release candidate or qualification variant requires a clean committed checkout")
-    independent = hashed_sources(declaration)
+    if private_input_root is not None and private_input_root.resolve().is_relative_to(candidate.resolve()):
+        raise ValueError("Protect the independent input outside the materialized task")
+    independent = hashed_sources(declaration, private_input_root)
     native = Task(candidate)
     config = native.config
     if config.task.name != declaration["native_task_name"]:
@@ -96,11 +106,12 @@ def main():
     parser.add_argument("declaration", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--require-clean", action="store_true")
+    parser.add_argument("--private-input-root", type=Path)
     args = parser.parse_args()
     candidate = args.candidate.resolve(strict=True)
     if args.output.resolve().is_relative_to(candidate):
         parser.error("Keep the detached lock outside the materialized Harbor task")
-    result = pin(candidate, read_contract(args.declaration), require_clean=args.require_clean)
+    result = pin(candidate, read_contract(args.declaration), require_clean=args.require_clean, private_input_root=args.private_input_root)
     with args.output.open("x", encoding="utf-8", newline="\n") as stream:
         json.dump(result, stream, indent=2, sort_keys=True, allow_nan=False)
         stream.write("\n")

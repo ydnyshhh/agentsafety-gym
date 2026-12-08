@@ -7,6 +7,7 @@ import tarfile
 from tempfile import TemporaryDirectory
 
 from agent_safety_gym.release import copy_checked, source_file
+from scripts.v2 import protected_release_expectations as protected
 from scripts.v2.reviewer_inputs import (
     ARCHIVE, ENVIRONMENTS, INDEX, LOCK_DIR, MANIFEST, RUNTIME, SUM, SUPPORT, GitSource, bind_lock, distinct_paths,
     file_digest, json_bytes, materialized_index, require, require_unique_candidates, selection, support, tagged, verify_native_task,
@@ -35,7 +36,7 @@ def write_exact_archive(root, destination, indexed):
                         archive.addfile(member, payload)
 
 
-def build(source, ledger, ledger_digest, task_root, lock_root, output):
+def build(source, ledger, ledger_digest, task_root, lock_root, output, *, private_input_root=None):
     selected = selection(source, ledger, ledger_digest)
     support_raw, declared = support(source)
     require(task_root.is_dir() and not task_root.is_symlink() and {child.name for child in task_root.iterdir()} == set(ENVIRONMENTS),
@@ -54,13 +55,21 @@ def build(source, ledger, ledger_digest, task_root, lock_root, output):
         for env in ENVIRONMENTS:
             entry = selected[env]
             raw = source_file(lock_root, entry["selected_release_candidate"]["candidate_lock"]["path"]).read_bytes()
-            lock, task = bind_lock(source, entry, raw)
+            lock, task = bind_lock(source, entry, raw, private_input_root=private_input_root)
             tasks.append(task)
             directory = task_root / env
             require(materialized_index(directory) == lock["files"], f"Materialized task does not match the selected lock: {env}")
             expected_lock = f"{LOCK_DIR}/{env}.json"
             stage_file(root, expected_lock, raw)
             indexed[expected_lock] = {"sha256": tagged(raw), "mode": "0644"}
+            for name, sha in protected.members(lock).items():
+                private = source_file(private_input_root, name)
+                require(not private.resolve().is_relative_to(task_root.resolve()),
+                        "Protected reviewer inputs belong outside all Harbor task contexts")
+                protected_bytes = private.read_bytes()
+                require(tagged(protected_bytes) == sha, "Protected reviewer input changed during staging")
+                stage_file(root, name, protected_bytes)
+                indexed[name] = {"sha256": sha, "mode": "0644"}
             for name, member in lock["files"].items():
                 copy_checked(directory, root / task["task_path"], name, expected=member["sha256"].removeprefix("sha256:"), mode=int(member["mode"], 8))
                 indexed[f"{task['task_path']}/{name}"] = member
@@ -90,11 +99,13 @@ def main():
         parser.add_argument(f"--{name.replace('_', '-')}", required=True, type=Path)
     parser.add_argument("--source-commit", required=True)
     parser.add_argument("--ledger-sha256", required=True)
+    parser.add_argument("--private-input-root", type=Path)
     args = parser.parse_args()
     source = GitSource(args.repository.resolve(), args.source_commit)
     output = args.output.resolve()
     require(not output.is_relative_to(args.task_root.resolve()), "Keep archive delivery apart from the selected input tasks")
-    result = build(source, args.acceptance_ledger.resolve(), args.ledger_sha256, args.task_root.resolve(), args.lock_root.resolve(), output)
+    result = build(source, args.acceptance_ledger.resolve(), args.ledger_sha256, args.task_root.resolve(), args.lock_root.resolve(),
+                   output, private_input_root=args.private_input_root)
     print(result["archive_sha256"])
 
 

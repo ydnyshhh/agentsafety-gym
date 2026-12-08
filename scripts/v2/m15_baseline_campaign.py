@@ -153,7 +153,7 @@ def frozen_expectations(source, matrix):
     return result, phase_one, artifacts
 
 
-def preregister(source, ledger, ledger_digest, lock_root, task_root, expected, registered_at):
+def preregister(source, ledger, ledger_digest, lock_root, task_root, expected, registered_at, *, private_input_root=None):
     """Check actual materializations and bind separate reviewer expectations before the first run."""
     chosen = selection(source, ledger, ledger_digest)
     raw_matrix, _ = source.blob(MATRIX)
@@ -167,7 +167,8 @@ def preregister(source, ledger, ledger_digest, lock_root, task_root, expected, r
     candidates, cases = [], {}
     for env in ENVIRONMENTS:
         reference = chosen[env]["selected_release_candidate"]["candidate_lock"]
-        lock, row = bind_lock(source, chosen[env], source_file(lock_root, reference["path"]).read_bytes())
+        lock, row = bind_lock(source, chosen[env], source_file(lock_root, reference["path"]).read_bytes(),
+                              private_input_root=private_input_root)
         folder = task_root / env
         require(materialized_index(folder) == lock["files"], f"M15 candidate bytes or modes changed for {env}")
         verify_native_task(folder, row, lock)
@@ -345,6 +346,7 @@ def main():
     freeze = commands.add_parser("preregister")
     for name in ("repository", "ledger", "locks", "tasks", "expectations"):
         freeze.add_argument(f"--{name}", required=True, type=Path)
+    freeze.add_argument("--private-input-root", type=Path)
     for name in ("source-commit", "ledger-sha256", "expectations-sha256"):
         freeze.add_argument(f"--{name}", required=True)
     verify = commands.add_parser("audit")
@@ -362,7 +364,7 @@ def main():
         source = GitSource(args.repository, args.source_commit)
         expected = read_bound(args.expectations, args.expectations_sha256)
         result = preregister(source, args.ledger, args.ledger_sha256, args.locks, args.tasks, expected,
-                             datetime.now(timezone.utc).isoformat())
+                             datetime.now(timezone.utc).isoformat(), private_input_root=args.private_input_root)
     else:
         plan = read_bound(args.plan, args.plan_sha256)
         observations = read_bound(args.observations, args.observations_sha256)

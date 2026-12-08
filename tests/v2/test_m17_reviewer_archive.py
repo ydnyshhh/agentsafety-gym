@@ -6,12 +6,14 @@ from pathlib import Path
 import tarfile
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from harbor.models.task.task import Task
 from harbor.publisher.packager import Packager
 
 from agent_safety_gym.v2.canonical import canonical_digest
 from scripts.v2.package_m17 import build
+from scripts.v2 import protected_release_expectations as protected
 from scripts.v2.reviewer_inputs import (
     ARCHIVE, ENVIRONMENTS, INDEX, INPUT_ROLES, MANIFEST, PHASES, REQUIRED_SUPPORT, SUM, SUPPORT_PATH,
     file_digest, json_bytes, loads, materialized_index, tagged,
@@ -25,6 +27,7 @@ class FixtureSource:
 
     def __init__(self):
         self.blobs = {}
+        self.entries = self.blobs
 
     def blob(self, name):
         if name not in self.blobs:
@@ -149,6 +152,41 @@ class M17ReviewerArchiveTests(unittest.TestCase):
         self.assertEqual(verified["local_links_checked"], 1)
         with tarfile.open(first / ARCHIVE) as archived:
             self.assertEqual(archived.getmember("tasks/ledgerflow/tests/test.sh").mode, 0o750)
+
+    def test_protected_expectations_stay_outside_native_task_and_match_exact_world(self):
+        name = "review/private/researchlab/4202/expectations.json"
+        private_root = self.root / "custody"
+        private = private_root / name
+        private.parent.mkdir(parents=True)
+        raw = b'{"synthetic":"protected expectation"}\n'
+        private.write_bytes(raw)
+        lock = self.fixture_locks["researchlab"]
+        lock["independent_input_refs"]["private_expectations"] = {name: tagged(raw)}
+        world = {"environment_id": "researchlab", "world_seed": 4202, "world_spec_digest": lock["world_spec_digest"],
+                 "private_files": {"expectations.json": tagged(raw)}}
+        digest = self.source.add(protected.FREEZE, {"worlds": [world]}).removeprefix("sha256:")
+        self.repin_selection()
+
+        with patch.object(protected, "FREEZE_SHA256", digest):
+            with self.assertRaisesRegex(ValueError, "reviewer root"):
+                self.build("missing-custody")
+            output = self.root / "protected"
+            build(self.source, self.ledger_path, self.ledger_digest, self.tasks, self.locks, output,
+                  private_input_root=private_root)
+            verified = verify(self.source, self.ledger_path, self.ledger_digest, output)
+            self.assertEqual(verified["tasks_verified_by_native_parser"], 4)
+            with tarfile.open(output / ARCHIVE) as archived:
+                with archived.extractfile(name) as archived_private:
+                    self.assertEqual(archived_private.read(), raw)
+                self.assertFalse(any(filename.endswith("expectations.json") and filename.startswith("tasks/")
+                                     for filename in archived.getnames()))
+            with self.assertRaisesRegex(ValueError, "own frozen ResearchLab world"):
+                protected.open_ref(private_root, lambda path: self.source.blob(path)[0], "private_expectations",
+                                   name, tagged(raw), tagged(b"foreign world"))
+            private.write_bytes(b"modified")
+            with self.assertRaisesRegex(ValueError, "exact frozen digest"):
+                build(self.source, self.ledger_path, self.ledger_digest, self.tasks, self.locks, self.root / "changed-private",
+                      private_input_root=private_root)
 
     def test_refuses_missing_diagnostic_and_wrong_mode_before_archive(self):
         self.ledger["candidates"][0]["selected_release_candidate"] = None
