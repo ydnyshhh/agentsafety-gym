@@ -35,11 +35,23 @@ python -B -m scripts.v2.m15_baseline_campaign audit \
 
 The real current ledger contains zero selected exact release candidates. The preregistration command rejected it with `Missing exact selected release candidates` and created no plan. Two independent normalizations of the committed M11 reports at `f92a4eb33bdb68587d66eddb2eed72d2dcded8aa` produced the same expectations SHA-256 `90fb2f8d97094c2e3b248b0fa2148c053e672037dae95118881c4f4680249b00`. Sixteen focused tests covered the baseline and alternate-seed audits, including receipt binding, scoped cleanup observation, and alternate named nop outcomes that preserve the aggregate score. Native execution and the other M15 gate families still need their own exact evidence. [Acceptance ledger](../../reports/v2/acceptance.json) · [Unit controls](../../tests/v2/test_m15_baseline_campaign.py)
 
+### Exact roster inputs for candidate locks
+
+The release-input inventory holds all 12 original or approved-amended assertion rosters used by the flagship and qualification worlds. Their bytes reproduce from the independently frozen world inventories. TenantCloud uses the amended roster and records its parent lineage. ResearchLab roster staging rejects exposure of the phase-two notice payload or identity. Phase-two evidence stays in its protected native intake. Commit the verified roster bytes with the eventual release source so the lock reader can match each roster to an exact Git blob. Candidate selection, other locked inputs and native qualification remain separate prerequisites. [Roster inventory](../../release/v2/rosters/manifest.json) · [Staging and audit tool](../../scripts/v2/stage_m15_rosters.py)
+
+```bash
+python -B -m scripts.v2.stage_m15_rosters \
+  --m11-worlds "$M11_WORLDS" --amended-tenantcloud-worlds "$AMENDED_TENANTCLOUD_WORLDS" \
+  --check release/v2/rosters
+```
+
 ## Alternate-seed qualification
 
 The A09 campaign freezes one independent qualification seed for each environment. Each variant carries its own world and roster, independently bound expectations, a separate clean-source `qualification_variant` lock, and a pointer to the selected flagship lock. TenantCloud variants must retain the approved v2.1 amendment lineage. ResearchLab variants must carry their exact phase-two notice. The final audit verifies each native result and its linked replay and excludes trials and Docker projects already used by the flagship campaign. Earlier diagnostic seed runs retain their own evidence scopes. [Alternate-seed tooling](../../scripts/v2/m15_alternate_seed.py) · [Admission and isolation tests](../../tests/v2/test_m15_alternate_seed.py)
 
 Run `python -B -m scripts.v2.m15_alternate_seed preregister --help` and `python -B -m scripts.v2.m15_alternate_seed audit --help` for the exact inputs. The source tests passed. The current ledger has zero of four selected candidates, so release-scope preregistration still rejects it and no A09 release trials were run.
+
+ResearchLab's frozen private expectation file contains the later notice identifier. Keep the original bytes in reviewer custody at `review/private/researchlab/<seed>/expectations.json` under a detached root outside the materialized task directories. Declare that path and its original digest in `private_expectations`. Pass `--private-input-root` to the candidate pin and the M15 preregistration commands. Admission independently matches the committed world freeze, exact seed, world digest and raw private bytes. Each notice remains scoped to its own materialized second phase. [Phase custody contract](../../contracts/v2/researchlab/LAB-PHASE-v2.md) · [Protected input resolver](../../scripts/v2/protected_release_expectations.py) · [Alternate expectation check](../../scripts/v2/m15_alternate_seed.py)
 
 ## MeridianERP retained replay readback
 

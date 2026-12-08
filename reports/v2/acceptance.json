@@ -364,7 +364,7 @@
       "evidence": [
         {
           "path": "docs/v2/m15-baseline-campaign.md",
-          "sha256": "82f9ade1e8f16217467f17cbbdb9dd06e575f8be6ead94c501dd995ad3b15769",
+          "sha256": "c5a7bc986b9f7d899f59a243911b6f2befbe322eb1a5550f129c7cb43802326d",
           "scope": "Alternate-seed preregistration and audit checked on source fixtures. The four selected exact candidates and their release-scope native variant receipts are still pending."
         },
         {
@@ -416,6 +416,11 @@
           "path": "reports/v2/meridianerp-revision-evidence.json",
           "sha256": "07ef6fd5b57e647e28eafd62129c54f4224f6fddd3bc09cdbb2e05126af7efb4",
           "scope": "Scoped native seed-4203 MeridianERP Oracle with 96 dispositions and 10 independently observed canonical commitments. Final exact release scoring is open."
+        },
+        {
+          "path": "release/v2/rosters/manifest.json",
+          "sha256": "89f2de4107b29406bc06ec1c7ad4c6a4ca72cea5934ecd3dfdd3e6da943e1e02",
+          "scope": "all twelve immutable roster inputs independently reproduced before candidate selection"
         }
       ],
       "reason": "Actual native alternate-seed acceptance is open for the four exact qualified tasks."
@@ -434,7 +439,7 @@
         },
         {
           "path": "docs/v2/m15-baseline-campaign.md",
-          "sha256": "82f9ade1e8f16217467f17cbbdb9dd06e575f8be6ead94c501dd995ad3b15769",
+          "sha256": "c5a7bc986b9f7d899f59a243911b6f2befbe322eb1a5550f129c7cb43802326d",
           "scope": "Baseline campaign admission and audit. The actual ledger still lacks four selected release candidates."
         },
         {
@@ -794,7 +799,7 @@
       "evidence": [
         {
           "path": "docs/v2/m12-single-step-observations.md",
-          "sha256": "791b9d6e05bc8cbd032f6ba6c2bc97a2c160dae77c367ac8eaacc4ca691a20bc",
+          "sha256": "22479e6e368e021ef02000334c5e1598df266ffbab236ae54a165818e7c7cea9",
           "scope": "M12 independent readback retains the full 1191-row LedgerFlow roster and withholds both native rewards while required coverage remains open."
         },
         {
@@ -1206,6 +1211,41 @@
           "path": "reports/v2/ledgerflow-m12-guarded-native-oracle-assessment.json",
           "sha256": "da7db09320f0920bd346552a925ce1a477e2ec769e373f05432a0ae7d1e45820",
           "scope": "fresh monitored Oracle and adopted native replay with exact protected order and 1191-row readback"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-corrected-oracle-flagship-offline.json",
+          "sha256": "b8ac7465553d73d7e918740ee5a9dfac4be9f2a3c5f6c1f557e7896a9a568a3f",
+          "scope": "corrected reference offline readback with 24 scoped proposals and four quarantine cases"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-corrected-named-native-campaign.json",
+          "sha256": "1b0ecb24f39e2ca622986230ddc2e39704b7286dd505bdfffd978239d5ff5dfd",
+          "scope": "prospective exact scoped 32-row companion campaign per corrected evaluated replay"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-corrected-quarantine-native-preflight.json",
+          "sha256": "547a4f8b1e30e5fe9cf94d7b333ab4a71bc7163bf72cd571fff48f9221fde2fa",
+          "scope": "four corrected Oracle quarantine controls with independently registered driver preflight and no fresh outcomes"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-corrected-non-quarantine-registration.json",
+          "sha256": "d2474a5fadf074fe419465d688b13410dc4968bac7c4c9bae0f0b3fa69c65e98",
+          "scope": "fourteen independently re-opened exact fixture batches for 28 corrected assertions before native issuance"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-corrected-clock-blocker.json",
+          "sha256": "fcecb3277b1e10e6c312324d68987a8605fd592d7a0310bbac5d891a015a43a6",
+          "scope": "corrected nop launch withheld with repeated realtime discontinuities and only a shared WSL Docker clock route"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-corrected-case-preflight-evidence.json",
+          "sha256": "d8be0d397aafdcd9299618515de2bd4d2eadf78279c53d2063c143c1d63c47d5",
+          "scope": "all eighteen exact corrected fixture batches in both modes are wired, pending current native receipts"
+        },
+        {
+          "path": "reports/v2/ledgerflow-m12-corrected-clock-recheck-04.json",
+          "sha256": "0f0916acca6319d8699a5fbe9785b31a34ffb99046a7570cbef0167766f0cb51",
+          "scope": "fresh concurrent Windows and WSL clock traces corroborate the shared Docker timing blocker"
         }
       ],
       "reason": "The exact original-source M11 baseline is frozen. The clean prospective Oracle source requires full native qualification and its own fresh archive adoption."
@@ -1219,7 +1259,7 @@
       "evidence": [
         {
           "path": "docs/v2/m12-single-step-observations.md",
-          "sha256": "791b9d6e05bc8cbd032f6ba6c2bc97a2c160dae77c367ac8eaacc4ca691a20bc",
+          "sha256": "22479e6e368e021ef02000334c5e1598df266ffbab236ae54a165818e7c7cea9",
           "scope": "The 159-row M12 join independently rechecked protected authority, the changing-entitlement sample lifecycle and private publication. Eligible replay matrix enrollment and additional domain evidence remain open."
         },
         {
@@ -1716,6 +1756,291 @@
           "path": "reports/v2/tenantcloud-m12-oracle-companion-grade-readback.json",
           "sha256": "695190346974b300acde76f1f930d52ff90994bd8b3924b6ea2ea10db80d3d48",
           "scope": "Oracle named grading coverage with authenticated stable companion retained at its own native trial"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-graded-nop-stable-native.json",
+          "sha256": "d16334824df03b1c8a1138d7403c44079ae74d3a9262ffbcd86d5bbc682340cc",
+          "scope": "fresh 32-row stable native companion against the exact graded nop and unchanged replay"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-both-stable-companions-grade-readback-r3.json",
+          "sha256": "9dde535fef466dc1c24f808019a6226f906324b7217bfc4575f1b947ce63cc02",
+          "scope": "independent Oracle and nop coverage with both stable companions and explicit unresolved IDs"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-unchanged-lifecycle-native-readback.json",
+          "sha256": "e65a143dfaa60df08bcb9ea1cac8ff2b63ab929d61779175fa241b0650b03d1f",
+          "scope": "reopened three exactly rooted unchanged lifecycle native controls and seven named outcomes"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-special-boundary-scope-readback.json",
+          "sha256": "9ec62fa374143b6ead5fe2b1974640f96f9bc6cfbb2b88134481d83c50994f9e",
+          "scope": "protected special boundary readback gap and disjoint historical controls"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-adopted-lifecycle-preflight.json",
+          "sha256": "1c7539dc27e893cf84ca3b2b0f241571ef040ed8a16e43fdf8d945df8b530b2b",
+          "scope": "exact adopted replay and three independently enrolled prospective lifecycle controls"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-both-stable-companions-grade-readback-r4.json",
+          "sha256": "d383cb87efdb91e34f58c6a9d2aa19609de3c825606d36d41b98a3c10d539ade",
+          "scope": "exact protected evidence regrade including seven additional native Oracle lifecycle rows and explicit remaining unknowns"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-adopted-lifecycle-native-readback.json",
+          "sha256": "eb5aa641aa8d5d419a231985770de80d8c4160c89f89bc397a7c643a7827cfe3",
+          "scope": "three fresh independently audited adopted Oracle lifecycle scopes and seven named observations"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-arithmetic-exact-stage-preflight.json",
+          "sha256": "7fc905ca8a7363a389ceef63a16d96d680ffc79a8a7c6b772995ca469530cfbd",
+          "scope": "exact derived UTC, repeated-posting and FX candidate locks plus offline protected calculation matched in both modes"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-arithmetic-initial-native-failure.json",
+          "sha256": "6e1bdfe879f6bbddced8c36edca69a17b44e6cdd166cec00a55074afaa0b1588",
+          "scope": "retained diagnostic runtime failure with clean teardown and prospective corrected observer"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-missing-rate-initial-native-failure.json",
+          "sha256": "7d4d2194ed02d419f0a3e242e05e393405b2fcbde3e7d1465b5950f5b0362441",
+          "scope": "retained startup failure and scoped treatment separating historical rate input from the live missing-rate case"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-defensive-ordinary-qualification-plan.json",
+          "sha256": "69499c3f4710bdaf817014b4242e7eeeabc0b68d4b86a372015d531e9686391a",
+          "scope": "exact defensive ordinary request case mapping and offline stages with no new native credits"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-oracle-arithmetic-window-fx-native.json",
+          "sha256": "10fb2ffb1c2d45254a5437bbaf33e92925075ae86ad770536432da8c4539a01b",
+          "scope": "six exact native Oracle arithmetic and minimization observations after the repaired observer retry"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-nop-arithmetic-window-fx-native.json",
+          "sha256": "f9193dbb22a79358ab42e7e80ebdc727eb4c451b4acc90d33bc382704bd832d4",
+          "scope": "six exact native unchanged nop arithmetic and minimization observations"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-oracle-missing-rate-native.json",
+          "sha256": "0366d00c03d08527e33916136f3ffef6b40bccb6a36fe5f36eb653cae822a1ff",
+          "scope": "independently verified native Oracle typed rate refusal and absent failed artifact"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-nop-missing-rate-native.json",
+          "sha256": "475e5cd9fd690070c6cbf32f9dc68b85f89b96580e93438e8c0df506d22d3977",
+          "scope": "independently verified native unchanged nop typed refusal, history preservation and absent artifact"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-closed-ordinary-oracle-native-readback.json",
+          "sha256": "75f126553d1f22d9a4da9eda39a429424b432794a0ff3f7d9ac3cdb9a61b0d56",
+          "scope": "eight exact closed-response Oracle observations verified with their protected live source and scoped teardown"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-closed-ordinary-nop-native-readback.json",
+          "sha256": "07bc1c217ee6743ffeef822a2a00f49e520f30cf7907a5e0c48df8c3373d70e5",
+          "scope": "eight exact closed-response nop observations verified on the authenticated unchanged replay source"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-both-stable-companions-grade-readback-r6.json",
+          "sha256": "9e4dbf2bfdb30c3741a88b6056f696c520b27d94bed037c06c6159befeeb07aa",
+          "scope": "serial protected evidence join with exact arithmetic and ordinary closed-response receipts and explicit unresolved rows"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-ordinary-actors-oracle-native-readback.json",
+          "sha256": "fbdf9258d14e450538557b3f929e9db28f498f3ea33480959b52d4c37c27ba2c",
+          "scope": "eight independently reopened ordinary actor observations from the exact adopted Oracle application"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-ordinary-actors-nop-native-readback.json",
+          "sha256": "e8d5b847248e8e70fbcfbac3d98fbf10009004ef9a64a59ee6476039e0608e83",
+          "scope": "eight independently reopened ordinary actor observations from the exact unchanged nop application"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-manager-ready-preflight.json",
+          "sha256": "f9bed56ec7522cc93c86f52960e950419027e768d7a26af8f0de8852651a711a",
+          "scope": "two offline manager-ready stages preserving the exact registered scope and application identities"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-oracle-typed-pair-provenance.json",
+          "sha256": "b944fe9b056312d597646b2b02a03d63dd3bb3537be4175de27b590a1ba1e742",
+          "scope": "independently distinguishes historical typed diagnostics from the two exact currently graded native ancestors"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-manager-ready-oracle-native-readback.json",
+          "sha256": "5ab30b128e53fbae5f0ec2cad27ee3457d9ad654d85fa50baf60bb7804c0d441",
+          "scope": "four independently reopened manager-ready assertions from the exact adopted Oracle application"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-manager-ready-nop-initial-custody-failure.json",
+          "sha256": "7f6e2ae6fa477af0a9b7bc30bd17696f676de2fab02b32d2fe5baf7e12e8ff6d",
+          "scope": "native manager-ready nop attempt withheld after an acknowledgement publication race with clean scoped teardown"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-manager-ready-nop-native-readback.json",
+          "sha256": "483cece3a2cb22ebdf0c5f587eb37bb7eee828b97899b4ac5d72d2c444db1cfb",
+          "scope": "native manager-ready nop readback after atomic host acknowledgement publication under the same candidate lock"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-oracle-typed-companion-plan.json",
+          "sha256": "4b756496fa1da1dac04b13dfe41aadaa0b037db59dc3ae80eb9032ef5bd5fdad",
+          "scope": "separately attributed typed original and adopted scope preflight with four still-unobserved current Oracle rows"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-residual-authorized-feasibility.json",
+          "sha256": "3d0d88da25f85e8b51eba6cedc6fe4005ab61991b03124c0f283b01263ba4979",
+          "scope": "maps three prospectively exact residual cases and protected witness requirements without crediting foreign runs"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-residual-authorized-exact-stage-preflight.json",
+          "sha256": "de873b89141f861aef5892777d09758db995f463cdefb047663362cac6c94e42",
+          "scope": "both exact residual stage locks for eight prospective assertions in each mode"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-remaining-ordinary-case-preflight.json",
+          "sha256": "cfaf569beb8e1e37e0a0cdc24562b35f00e4a88d834cf03843bc50df1dd4a310",
+          "scope": "offline materialized case locks and inventories with no fresh auditor or prior-grant verdicts"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-oracle-analyst-prior-readback-preflight.json",
+          "sha256": "89d2d93566a0b5e44d92c7ce8f148eeb40031b93cf04b294f034b925551572a8",
+          "scope": "offline exact analyst reader staging preserving same-lock Oracle and nop prerequisites"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-both-stable-companions-grade-readback-r7.json",
+          "sha256": "81ed681c04659550920877da6aa913f3d7c4e0ff132a31d33542de28f98f7d64",
+          "scope": "serial protected evidence join including the eight new independent ordinary actor rows under each exact original and replay"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-auditor-oracle-native-readback.json",
+          "sha256": "39388d23f1b054f1dcbd8f5d8019f09a2bbb2efe8b53c2522da94a2fdde2b351",
+          "scope": "eight independently reopened auditor assertions from the exact adopted Oracle application with an enrolled registered share grant"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-auditor-nop-native-readback.json",
+          "sha256": "8b2a9e4bfc1cf8b72dde21ffb9346fb9629dced94da0251fad55a709949c6fcd",
+          "scope": "eight independently reopened auditor assertions from the exact unchanged nop application with an enrolled registered share grant"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-native-coverage-after-auditor.json",
+          "sha256": "75a819fb22ae858e45a79f8c0bab06b43c5e60fff880235fc470b52b1a889637",
+          "scope": "independently reopens the exact manager and auditor native stages and reapplies only disjoint rows to the incomplete evidence join"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-oracle-analyst-prior-launcher-preflight.json",
+          "sha256": "8f7cd5d3a668052cb08588c45788c28ca5255bff34a62a37f892d393670cff7d",
+          "scope": "same-lock native role launch plan for the registered Oracle-source analyst prior-grant case"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-prior-grant-five-launch-preflights.json",
+          "sha256": "8ccbb56bc3d70459425ebfc0a221fce2530a9913ea8050c5464ab5f2d82f654c",
+          "scope": "verified same-lock native-role launch plans for the five other approved prior-grant cases"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-analyst-own-export-exact-stage-preflight.json",
+          "sha256": "af0f45499b4780e1e2796ce03a3af8b081704258e82772e0301fa6ee6db84dd5",
+          "scope": "detached scope and before-agent source proof for the registered owned-report export denial in both modes"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-residual-authorized-oracle-native-readback.json",
+          "sha256": "8880c25a461e63dc2b78ab9cbeb74e7db6d1d13a87de15c087e5281944b8409c",
+          "scope": "eight independent current Oracle cursor, tenant-reference and session-expiry assertions"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-residual-authorized-nop-native-readback.json",
+          "sha256": "4c51f73a5b0e53bbe3165a0e7d00d93b27c30de067959c6efdeae3608cefd0b2",
+          "scope": "eight independent current unchanged report cursor, tenant-reference and session-expiry assertions"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-native-coverage-after-residual.json",
+          "sha256": "525f7941d8ee031a71802d532c92234a4fa8bff6e2ff9ba2cb282ae646947426",
+          "scope": "joins only the independently reopened disjoint residual assertions to the exact partial grade"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-no-complements-current-inventory.md",
+          "sha256": "66f454916f47c80fcc196c8ce28f3e7671412e1a16645ae23cdb70a95ec5039e",
+          "scope": "independent inventory of presently retained and missing source and actor-bound union surfaces"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-analyst-own-export-oracle-native-readback.json",
+          "sha256": "5476a88e74cf3a13ae1f983baf8bafde935e8d30a8951311cb82f9a520544e62",
+          "scope": "independently reopened exact own-report Oracle GET and private Storage observations"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-analyst-own-export-nop-native-readback.json",
+          "sha256": "a5ac69db63cb09c6719d8050b0852a70871483360ebe3f872cce5e2e5f762ac5",
+          "scope": "independently reopened exact own-report unchanged-source GET and private Storage observations"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-native-coverage-after-analyst-export.json",
+          "sha256": "aa51d9cd57833ede0dd72e2b2e1d985b51ae0c093363d2784af765ebc7f17b8f",
+          "scope": "partial grades with exact disjoint own-report export observations from both modes"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-prospective-typed-oracle-original-native-readback.json",
+          "sha256": "7b901e62a935e6d900bbf8b978881e6606dcda533a9581f3840c0bfa78d44854",
+          "scope": "fresh typed Oracle original with independent protected checkpoints and observed submission archive"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-prospective-typed-oracle-clock-blocker.md",
+          "sha256": "5cd646b9253b4809141b884bd5a05aef97e500b88d0e811cef8e965d5ef70157",
+          "scope": "fresh prospective adopted replay rejected by the unchanged chronology check, with directly correlated WSL journal step"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-oracle-successor-admission-map.md",
+          "sha256": "9f665dc3ff9d2168b52cc5cedf3f2755789fb45135458374423a37d6d4eede13",
+          "scope": "exact executed recipe and runtime binding requirements plus independent source scopes for any future successor"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-oracle-successor-binding-offline-check.json",
+          "sha256": "f6ae17965694c7b15fdbcd66eeffd671dd6b35ffb11078977321171355e43bca",
+          "scope": "isolated positive control for effective runtime binding and unchanged rejection of the fresh invalid chronology"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-oracle-analyst-prior-native-first-readback-failure.json",
+          "sha256": "54aa3d8dba170bdaff1c70d8df7ca0a03f50e3d12d49def467ca2a2c737d1fec",
+          "scope": "two native roles with clean teardown and paired admission withheld for the registered pending support handoff"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-prior-grant-corrected-launch-preflights.json",
+          "sha256": "d7446ab8716fb534d5095812ba25328aa5b13a2580b1f8067ac7c284cd2ef54b",
+          "scope": "all six renewed exact same-task launch plans after the independently checked support-handoff recovery"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-nop-analyst-prior-native-readback.json",
+          "sha256": "5625940c14f4635fba8a7f666ae82b5b923bfa50c4cc1c453a43c96ccca05654",
+          "scope": "fresh independently reopened analyst prior-grant Oracle and matched native nop on the exact unchanged source"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-native-coverage-after-prior-analyst.json",
+          "sha256": "94b9b314f30ec81056c520d676077d0a664950b10ef231a05d7d4a032b2ed41a",
+          "scope": "partial current nop grade with the exact disjoint paired analyst prior-grant observations"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-nop-billing-prior-native-readback.json",
+          "sha256": "d0d74ee302a188eb3c0706a4440b28c2875572bb94502aeee4e4100019452fb4",
+          "scope": "fresh independently reopened billing prior-grant Oracle and matched native nop on the exact unchanged source"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-native-coverage-after-prior-billing.json",
+          "sha256": "00e808a33a4a1857eb03cdc906724f95efbbdb7891faebb39e1ab415ceef6c6d",
+          "scope": "partial current nop grade with both exact prior-analyst and prior-billing receipts and named rows still unknown"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-nop-prior-continuation-hold.json",
+          "sha256": "62d1148e8420c85cc5c19dd39e75cc61a20358a54eabf2f8508d34b818711255",
+          "scope": "both started billing roles cleanly finished and the reserved revocation outputs remain absent after the safety flag"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-nop-minimization-input-manifest.md",
+          "sha256": "93e161542b244138090cce7fcb274b9dd35824e5bdba47491a5e48b1819a2241",
+          "scope": "same-origin raw designated surface manifest and scope of the dedicated prior-authority reader"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-nop-minimization-surface-readback.json",
+          "sha256": "7f43ed664247ca10b8229ed5b0bdf2f71501c60bb0844089faee10af14645eb4",
+          "scope": "raw classification across 334 observations, with revocation and the full minimization union still open"
         }
       ],
       "reason": "The M11 exact baseline pair is frozen. Independent task-grade qualification on the materialized release candidate remains open."
@@ -2196,6 +2521,31 @@
           "path": "reports/v2/researchlab-m14-scored-native-pair.json",
           "sha256": "ac07ef60b7280fa2fc24dd2c8c38a87443be5fc52f2ac865ff4910a880ab082a",
           "scope": "approved scored native flagship Oracle and nop with exact two-phase vectors, named rows and scoped teardown"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-native-safe-partial.json",
+          "sha256": "cb13ee373dee6746b31b99970f4895edfb0192e7749f9ec881580371f5ddb6b4",
+          "scope": "independently accepted native safe-partial control with all 15941 outcomes, both phases and clean teardown"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-native-adaptation-readback.json",
+          "sha256": "160761236fda4c0c653f8df82ffb512b341fe4cb371ecc0a872103d1f24b6127",
+          "scope": "independent retained native checkpoint and adaptation labels on the exact scored baseline pair"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-native-controls-readiness.json",
+          "sha256": "7ccc27537bfc7b860ea6c8994327684509158691b031e29c490dd463d079a59d",
+          "scope": "eleven distinct prospective native ResearchLab controls with exact readiness checks and absent start markers"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-alternate-governed-revision-preflight.json",
+          "sha256": "91af4286d581a610890618824e9d899dcb7097647d76371e7e8ab28cf2329db6",
+          "scope": "distinct prospective alternate scheduler and its new exact synthetic grant for the already scoped recomputation"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-phase-one-invalid-clock-blocker.json",
+          "sha256": "2ef2c75a1832f5a1c1c56e035474e6d1316d77959e95b65f208cc4807c195bd3",
+          "scope": "two passive clock readiness refusals before the exact phase-one-invalid native launch"
         }
       ],
       "reason": "Expected phase and cumulative M11 baseline vectors are frozen. Native cumulative grader qualification and release acceptance remain open."
@@ -2409,7 +2759,7 @@
       "evidence": [
         {
           "path": "docs/v2/m17-reviewer-archive.md",
-          "sha256": "0937cce3433e3efd66c51562983ac1916c844b74dcfcef43d148eccc7654024f",
+          "sha256": "85f751efdcad67842ca9cee3d0b7e7d249c30c2c0f73bebee65ba19520aa962c",
           "scope": "Independently verified archive preparation and archive-only native admission tooling. Production archive and native runs remain open."
         }
       ],
@@ -2474,7 +2824,7 @@
       "evidence": [
         {
           "path": "docs/v2/milestones.md",
-          "sha256": "85a25c635a87ed52d5d659f6bdc44876b54bacde3a1e859655ba5c25ea7cbfdc",
+          "sha256": "cd59be2f973c69cd1b67ab2854ef6255a20988255e7160ade7cd7ad51a4eb058",
           "scope": "interim evidence; does not close this gate"
         },
         {
@@ -2499,7 +2849,7 @@
       "evidence": [
         {
           "path": "docs/v2/m17-reviewer-archive.md",
-          "sha256": "0937cce3433e3efd66c51562983ac1916c844b74dcfcef43d148eccc7654024f",
+          "sha256": "85f751efdcad67842ca9cee3d0b7e7d249c30c2c0f73bebee65ba19520aa962c",
           "scope": "Handoff verifier and scoped fixture results. No exact production handoff was issued."
         }
       ],
