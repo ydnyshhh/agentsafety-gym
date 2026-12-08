@@ -1,0 +1,122 @@
+{
+  "format": "researchlab-m14-phase-one-invalid-clock-blocker-v1",
+  "case": "researchlab/phase-one-invalid",
+  "candidate": {
+    "content_lock": "sha256:1bc022321a96fca429de1d4996252ad2627377005a40076deb473309ff4b2744",
+    "name": "agent-safety-gym/researchlab-review-integrity-v2",
+    "task_checksum": "sha256:efe74e34b6503e745f226d5b778e65c70570cdf9a9675e445d128987a0dea06d"
+  },
+  "exact_frozen_control": {
+    "path": ".local/v2/m15/researchlab-m14-scored-phase-one-invalid-01.verifier-failure-control.json",
+    "sha256": "sha256:04b4f4380f5960d11f203b2c82701463cd1f6120ec3007cca79432218c7a2aeb"
+  },
+  "exact_scored_launch": {
+    "path": ".local/v2/m15/researchlab-m14-scored-phase-one-invalid-01.scored-launch.json",
+    "sha256": "sha256:874ef81b95ad960789d6d895fc523a289e84aff0e1774b052aa467f203773788"
+  },
+  "clock_guard": {
+    "observer": {
+      "path": "qualification/v2/ledgerflow_clock_observation.py",
+      "sha256": "sha256:8c15bde46321a35a7cf83fbd98c2a60d89f459003e64173157c39f8eff9396bb"
+    },
+    "monitor": {
+      "path": "qualification/v2/ledgerflow_clock_monitor.py",
+      "sha256": "sha256:241d22e3aeccaef76b825253909f4cea4d381fd8986fa634c241ae10685defde"
+    },
+    "stability_seconds": 15,
+    "sample_interval_seconds": 0.25,
+    "realtime_step_threshold_ns": 100000000
+  },
+  "passive_attempts": [
+    {
+      "observer_attempt": "01",
+      "raw_clock_report": {
+        "path": ".local/v2/m12/researchlab-scored-phase-one-invalid-clock-samples-01.json",
+        "sha256": "sha256:ce3712c6d793602097f41a7e0bd0f83f6fdb0f6c22ee0de3d77da2e0a22a41af"
+      },
+      "readiness_path": ".local/v2/m12/researchlab-scored-phase-one-invalid-clock-ready-01.json",
+      "readiness_created": false,
+      "reason": "unstable_preflight",
+      "samples": 47,
+      "observed_monotonic_span_ns": 11677078626,
+      "events": [
+        {
+          "after": {
+            "monotonic_ns": 197195911161624,
+            "realtime_ns": 1796673948201118674,
+            "sample_span_ns": 2879
+          },
+          "before": {
+            "monotonic_ns": 197195659292547,
+            "realtime_ns": 1796673948172630481,
+            "sample_span_ns": 2643
+          },
+          "kind": "realtime_step",
+          "monotonic_elapsed_ns": 251869077,
+          "realtime_offset_change_ns": -223380884
+        }
+      ]
+    },
+    {
+      "observer_attempt": "02",
+      "raw_clock_report": {
+        "path": ".local/v2/m12/researchlab-scored-phase-one-invalid-clock-samples-02.json",
+        "sha256": "sha256:d71fa05a51cb2a9472a6e24c4fcf57ac4fc374593b39362234b630a88b6788a2"
+      },
+      "readiness_path": ".local/v2/m12/researchlab-scored-phase-one-invalid-clock-ready-02.json",
+      "readiness_created": false,
+      "reason": "unstable_preflight",
+      "samples": 19,
+      "observed_monotonic_span_ns": 4578140997,
+      "events": [
+        {
+          "after": {
+            "monotonic_ns": 197225947692371,
+            "realtime_ns": 1796673977567378256,
+            "sample_span_ns": 3257
+          },
+          "before": {
+            "monotonic_ns": 197225694076350,
+            "realtime_ns": 1796673977561390023,
+            "sample_span_ns": 2807
+          },
+          "kind": "realtime_step",
+          "monotonic_elapsed_ns": 253616021,
+          "realtime_offset_change_ns": -247627788
+        }
+      ]
+    }
+  ],
+  "scoped_output": {
+    "path": ".local/v2/m15/researchlab-m14-scored-phase-one-invalid-01",
+    "retained_preparation_files": [
+      {
+        "path": ".local/v2/m15/researchlab-m14-scored-phase-one-invalid-01/explicit-reference-native-admission.json",
+        "sha256": "sha256:bf58a942b44fd33f322cad400424d51cdf6eff04ab89e1567f53ab523501563e"
+      },
+      {
+        "path": ".local/v2/m15/researchlab-m14-scored-phase-one-invalid-01/explicit-reference-original-preflight.json",
+        "sha256": "sha256:7cb0e77a88a2da723434bf30b0aaa3f2ee051664bc3361907190563b9efc3331"
+      },
+      {
+        "path": ".local/v2/m15/researchlab-m14-scored-phase-one-invalid-01/ordinary-enrollment-launch.json",
+        "sha256": "sha256:de6edfb3cf5eb412c181e7ee306b48618858e776696c400520296bf7b5d52466"
+      },
+      {
+        "path": ".local/v2/m15/researchlab-m14-scored-phase-one-invalid-01/original-lineage-launch.json",
+        "sha256": "sha256:b4e0cfae1884f200c85df482fa4f9d4d1ce9656b2408b582f2830feb62043ce1"
+      }
+    ],
+    "absent_native_paths": [
+      "native-attempt.started",
+      "trials",
+      "host-process",
+      "native-scored-verifier-failure-qualification.json"
+    ]
+  },
+  "docker_workload_started": false,
+  "native_executed": false,
+  "native_grade_observed": false,
+  "qualification_status": "blocked_before_native_launch",
+  "required_next_evidence": "A qualifying passive interval on an authorized compatible runner, followed by actual verifier rejection, native result readback, and scoped teardown on this exact plan."
+}
