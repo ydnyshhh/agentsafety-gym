@@ -1,0 +1,147 @@
+{
+  "accepted_native_grade": null,
+  "affected_gate_ids": [
+    "V2-A23",
+    "V2-A24",
+    "V2-A26"
+  ],
+  "clock_events": [
+    {
+      "after": {
+        "monotonic_ns": 233299183646688,
+        "realtime_ns": 1796713553817423716,
+        "sample_span_ns": 2411
+      },
+      "before": {
+        "monotonic_ns": 233298983317825,
+        "realtime_ns": 1796713554241670827,
+        "sample_span_ns": 2316
+      },
+      "kind": "realtime_step",
+      "monotonic_elapsed_ns": 200328863,
+      "realtime_offset_change_ns": -624575974
+    },
+    {
+      "after": {
+        "monotonic_ns": 233299383972624,
+        "realtime_ns": 1796713553045331126,
+        "sample_span_ns": 1406
+      },
+      "before": {
+        "monotonic_ns": 233299183646688,
+        "realtime_ns": 1796713553817423716,
+        "sample_span_ns": 2411
+      },
+      "kind": "realtime_step",
+      "monotonic_elapsed_ns": 200325936,
+      "realtime_offset_change_ns": -972418526
+    },
+    {
+      "after": {
+        "monotonic_ns": 233329219853642,
+        "realtime_ns": 1796713582207130049,
+        "sample_span_ns": 1872
+      },
+      "before": {
+        "monotonic_ns": 233329015086047,
+        "realtime_ns": 1796713582676444121,
+        "sample_span_ns": 3342
+      },
+      "kind": "realtime_step",
+      "monotonic_elapsed_ns": 204767595,
+      "realtime_offset_change_ns": -674081667
+    },
+    {
+      "after": {
+        "monotonic_ns": 233329420201786,
+        "realtime_ns": 1796713581419230681,
+        "sample_span_ns": 1809
+      },
+      "before": {
+        "monotonic_ns": 233329219853642,
+        "realtime_ns": 1796713582207130049,
+        "sample_span_ns": 1872
+      },
+      "kind": "realtime_step",
+      "monotonic_elapsed_ns": 200348144,
+      "realtime_offset_change_ns": -988247512
+    },
+    {
+      "after": {
+        "monotonic_ns": 233359144528157,
+        "realtime_ns": 1796713610547690767,
+        "sample_span_ns": 3544
+      },
+      "before": {
+        "monotonic_ns": 233358940068525,
+        "realtime_ns": 1796713610939097029,
+        "sample_span_ns": 2867
+      },
+      "kind": "realtime_step",
+      "monotonic_elapsed_ns": 204459632,
+      "realtime_offset_change_ns": -595865894
+    },
+    {
+      "after": {
+        "monotonic_ns": 233359344751378,
+        "realtime_ns": 1796713609758463948,
+        "sample_span_ns": 2000
+      },
+      "before": {
+        "monotonic_ns": 233359144528157,
+        "realtime_ns": 1796713610547690767,
+        "sample_span_ns": 3544
+      },
+      "kind": "realtime_step",
+      "monotonic_elapsed_ns": 200223221,
+      "realtime_offset_change_ns": -989450040
+    },
+    {
+      "after": {
+        "monotonic_ns": 233389280588958,
+        "realtime_ns": 1796713638072300906,
+        "sample_span_ns": 1641
+      },
+      "before": {
+        "monotonic_ns": 233389080434422,
+        "realtime_ns": 1796713639494147384,
+        "sample_span_ns": 1725
+      },
+      "kind": "realtime_step",
+      "monotonic_elapsed_ns": 200154536,
+      "realtime_offset_change_ns": -1622001014
+    }
+  ],
+  "closing_utc": "2026-12-08T07:07:26.349644+00:00",
+  "duration_ns": 99841213680,
+  "format": "agentsafety-gym-v2-shared-runner-clock-recheck-v1",
+  "host_settings_changed": false,
+  "kernel_backward_jump_timestamps_utc": [
+    "2026-12-08T07:05:53.081756+00:00",
+    "2026-12-08T07:06:21.356986+00:00",
+    "2026-12-08T07:06:49.794366+00:00",
+    "2026-12-08T07:07:18.132243+00:00"
+  ],
+  "maximum_sampling_gap_ns": 3000000000,
+  "native_trials_started": 0,
+  "opening_utc": "2026-12-08T07:05:52.975072+00:00",
+  "qualification_status": "blocked_unstable_wsl_clock",
+  "retained_raw_readback": {
+    "path": ".local/v2/m12/runner-current-passive-clock-01.json",
+    "sha256": "3438e99e7845746d6b7a5b1953e3d4b7ed9a166b499a776e2b5e9108dbfb5fba"
+  },
+  "runner": {
+    "docker_contexts": [
+      "default",
+      "desktop-linux"
+    ],
+    "docker_server_id_matches_across_contexts": true,
+    "github_repository_registered_self_hosted_runners": 0,
+    "harbor_distribution": "Ubuntu-24.04",
+    "kernel_release": "6.18.58.1-microsoft-standard-WSL2",
+    "wsl_boot_id_matches_docker_desktop": true
+  },
+  "runtime_guard_threshold_ns": 100000000,
+  "samples": 483,
+  "source_revision": "9aef50d0413a63204164dc3f53042f0ef8ea8c32"
+}

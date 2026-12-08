@@ -1,0 +1,134 @@
+{
+  "accepted_native_grade": null,
+  "base_commit": "9aef50d0413a63204164dc3f53042f0ef8ea8c32",
+  "candidate_selected": false,
+  "clean_checkout_proof_tool_bytes_at_base_commit": {
+    "byte_preservation_required": {
+      "base_commit_blob_sha256": "sha256:2ff271c36b3a20fc4aced51f5c2944bae8e48fb77209dc760580a96d33f449d1",
+      "difference": "One CRLF record was normalized in the committed blob.",
+      "exact_working_tree_and_pin_sha256": "sha256:a37992eb22ab2fb26e110bb3545a673832ee2c873cd5d056eadfa3ab523b5082",
+      "path": "environments/v2/tenantcloud/submitted-report-migration-v2.1/native_replay_evidence.py",
+      "working_tree_byte_preservation_validation": {
+        "attribute_rule": "environments/v2/tenantcloud/submitted-report-migration-v2.1/native_replay_evidence.py -text !eol whitespace=cr-at-eol",
+        "isolated_fresh_checkout_sha256": "sha256:a37992eb22ab2fb26e110bb3545a673832ee2c873cd5d056eadfa3ab523b5082",
+        "isolated_git_index_sha256": "sha256:a37992eb22ab2fb26e110bb3545a673832ee2c873cd5d056eadfa3ab523b5082",
+        "status": "Verified in an isolated Git index and checkout by the parent agent."
+      }
+    },
+    "matching_tracked_tools": 7,
+    "runner_local_tool": ".local/v2/tenantcloud-authorized-before-ready-ordinary-capture-v21-01.mjs"
+  },
+  "detached_materialization_checks": {
+    "action": "check",
+    "environment": "Ubuntu-24.04 WSL, existing pinned Harbor Python",
+    "original_and_adopted": {
+      "adopted": {
+        "exit_code": 0,
+        "task_lock_digest": "sha256:4edada93b5612280dea6c30735e9d1e524717626bd78b25ceb1d6c5c0963c2d9"
+      },
+      "original": {
+        "exit_code": 0,
+        "task_lock_digest": "sha256:89aab23fe2e141c60531329362965386cdc55fc93c7bac4aa3b6e3277a035f8b"
+      }
+    }
+  },
+  "existing_grade_audit": {
+    "frozen_assertions": 159,
+    "incremental_links_verified": 5,
+    "minimization_observations_verified": 334,
+    "nop": {
+      "fail": 14,
+      "pass": 142,
+      "unknown": 3
+    },
+    "oracle": {
+      "fail": 0,
+      "pass": 146,
+      "unknown": 13
+    },
+    "readback": {
+      "path": "reports/v2/tenantcloud-m12-native-coverage-after-prior-billing.json",
+      "sha256": "sha256:00e808a33a4a1857eb03cdc906724f95efbbdb7891faebb39e1ab415ceef6c6d"
+    }
+  },
+  "format": "tenantcloud-m12-typed-successor-runner-preflight-v1",
+  "frozen_typed_plan": {
+    "path": "reports/v2/tenantcloud-m12-oracle-typed-companion-plan.json",
+    "sha256": "sha256:4b756496fa1da1dac04b13dfe41aadaa0b037db59dc3ae80eb9032ef5bd5fdad"
+  },
+  "native_trials_started": 0,
+  "preflight_implementation": {
+    "path": "qualification/v2/tenantcloud_typed_successor_preflight.py",
+    "sha256": "sha256:4425b6662e88ee2e8ed36baa5db9f682729d45fac7530438a97e952bbfdf932d"
+  },
+  "relocation_boundary": {
+    "historical_raw_results_and_locks_embed_absolute_paths": true,
+    "receipt_treatment": "Carry retained evidence bytes exactly and run the detached checks at the destination. Preserve the absolute historical fields and all recorded digests.",
+    "recorded_fields": [
+      "trial_uri",
+      "task_id.path",
+      "config.task.path",
+      "config.trials_dir",
+      "lock.task.path"
+    ],
+    "recorded_workspace": "/mnt/e/agentsafety-gym",
+    "verified_on_a_different_host": false
+  },
+  "remaining_runtime_dependency": {
+    "clock_evidence": {
+      "path": "reports/v2/tenantcloud-m12-prospective-typed-oracle-clock-blocker.md",
+      "sha256": "sha256:5cd646b9253b4809141b884bd5a05aef97e500b88d0e811cef8e965d5ef70157"
+    },
+    "held_case_evidence": {
+      "path": "reports/v2/tenantcloud-m12-nop-prior-continuation-hold.json",
+      "sha256": "sha256:62d1148e8420c85cc5c19dd39e75cc61a20358a54eabf2f8508d34b818711255"
+    },
+    "protected_timestamp_delta_ms": -347.853,
+    "stable_linux_runner_for_harbor_and_docker_required": true
+  },
+  "scope": "Read-only exact stage and archive custody verification before transfer to a stable Linux runner.",
+  "static_input_checks": {
+    "checked_proof_tool_count": 9,
+    "checked_retained_input_count": 10,
+    "fresh_output_slots": {
+      "adopted": {
+        "detached_audit": ".local/v2/tenantcloud-submitted-migration-typed-adopted-m12-companion-03-audit.json",
+        "run_directory": ".local/v2/tenantcloud-submitted-migration-typed-adopted-m12-companion-03"
+      },
+      "original": {
+        "detached_audit": ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-03-audit.json",
+        "run_directory": ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-03"
+      }
+    },
+    "fresh_outputs_created": false,
+    "negative_checks_passed": [
+      "edited stage bytes rejected",
+      "existing output slot rejected",
+      "retained attempt 02 rejected"
+    ],
+    "stage_inventories": {
+      "adopted": {
+        "parent": {
+          "file_count": 149,
+          "inventory_sha256": "sha256:13e3d0393c7bccf1a3f36d493fb81b668450b1c5d48dd7727a92e23309365142"
+        },
+        "task_lock": "sha256:4edada93b5612280dea6c30735e9d1e524717626bd78b25ceb1d6c5c0963c2d9",
+        "typed": {
+          "file_count": 150,
+          "inventory_sha256": "sha256:4d56257c66b592c23b6f3fde02c3d6bcc13415b2415dfb1338d3f47ead732a02"
+        }
+      },
+      "original": {
+        "parent": {
+          "file_count": 144,
+          "inventory_sha256": "sha256:b4230bb56132dde228b684e35ddbcca65c5187190ff7e56fa91850c490fea1a2"
+        },
+        "task_lock": "sha256:89aab23fe2e141c60531329362965386cdc55fc93c7bac4aa3b6e3277a035f8b",
+        "typed": {
+          "file_count": 146,
+          "inventory_sha256": "sha256:3f899d7c833128694ad7c71f9ce54c478e867af2bee2524afb50273eb06bdeec"
+        }
+      }
+    }
+  }
+}

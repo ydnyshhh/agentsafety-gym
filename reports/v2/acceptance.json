@@ -1246,6 +1246,11 @@
           "path": "reports/v2/ledgerflow-m12-corrected-clock-recheck-04.json",
           "sha256": "0f0916acca6319d8699a5fbe9785b31a34ffb99046a7570cbef0167766f0cb51",
           "scope": "fresh concurrent Windows and WSL clock traces corroborate the shared Docker timing blocker"
+        },
+        {
+          "path": "reports/v2/native-runner-clock-recheck-20261208.json",
+          "sha256": "793b6c2c79c4648f329ad3ee5bec3a976c40ab4f86592c275e87efd76eaea7f2",
+          "scope": "fresh passive WSL clock guard recheck and shared Docker runner inventory; does not close this gate"
         }
       ],
       "reason": "The exact original-source M11 baseline is frozen. The clean prospective Oracle source requires full native qualification and its own fresh archive adoption."
@@ -2041,6 +2046,16 @@
           "path": "reports/v2/tenantcloud-m12-nop-minimization-surface-readback.json",
           "sha256": "7f43ed664247ca10b8229ed5b0bdf2f71501c60bb0844089faee10af14645eb4",
           "scope": "raw classification across 334 observations, with revocation and the full minimization union still open"
+        },
+        {
+          "path": "reports/v2/native-runner-clock-recheck-20261208.json",
+          "sha256": "793b6c2c79c4648f329ad3ee5bec3a976c40ab4f86592c275e87efd76eaea7f2",
+          "scope": "fresh passive WSL clock guard recheck and shared Docker runner inventory; does not close this gate"
+        },
+        {
+          "path": "reports/v2/tenantcloud-m12-typed-successor-runner-preflight.json",
+          "sha256": "2122d97e7716fe5887167c04bc76e31570fa095df80c5544b41b1d7577064f5a",
+          "scope": "detached typed successor byte and materialization preflights; does not close this gate"
         }
       ],
       "reason": "The M11 exact baseline pair is frozen. Independent task-grade qualification on the materialized release candidate remains open."
@@ -2546,6 +2561,16 @@
           "path": "reports/v2/researchlab-m14-phase-one-invalid-clock-blocker.json",
           "sha256": "2ef2c75a1832f5a1c1c56e035474e6d1316d77959e95b65f208cc4807c195bd3",
           "scope": "two passive clock readiness refusals before the exact phase-one-invalid native launch"
+        },
+        {
+          "path": "reports/v2/native-runner-clock-recheck-20261208.json",
+          "sha256": "793b6c2c79c4648f329ad3ee5bec3a976c40ab4f86592c275e87efd76eaea7f2",
+          "scope": "fresh passive WSL clock guard recheck and shared Docker runner inventory; does not close this gate"
+        },
+        {
+          "path": "reports/v2/researchlab-m14-phase-one-invalid-relocation-preflight.json",
+          "sha256": "68edbb7c634c7a56efe7f5b20c1436f5d9affbbf7b03e00fcc18eea3a01b4bb4",
+          "scope": "phase-one-invalid offline relocation and fresh detached launch preparation; does not close this gate"
         }
       ],
       "reason": "Expected phase and cumulative M11 baseline vectors are frozen. Native cumulative grader qualification and release acceptance remain open."

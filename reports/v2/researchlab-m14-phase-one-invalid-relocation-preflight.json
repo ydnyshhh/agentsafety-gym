@@ -1,0 +1,103 @@
+{
+  "accepted_task_grade": null,
+  "candidate": {
+    "content_lock": "sha256:1bc022321a96fca429de1d4996252ad2627377005a40076deb473309ff4b2744",
+    "name": "agent-safety-gym/researchlab-review-integrity-v2",
+    "task_checksum": "sha256:efe74e34b6503e745f226d5b778e65c70570cdf9a9675e445d128987a0dea06d"
+  },
+  "case": {
+    "expected_grade_class": "invalid_grade_no_accepted_scalar",
+    "id": "researchlab/phase-one-invalid",
+    "world_scope": "selected_flagship_or_derived_control"
+  },
+  "changes": [
+    "Harbor task absolute path",
+    "Harbor jobs output absolute path",
+    "Dependent launch receipt hashes"
+  ],
+  "dependency_revision": {
+    "path": "reports/v2/researchlab-m14-governed-revision-admission.json",
+    "sha256": "sha256:0e00046f21245405d2681d4177007d956b86a9b2224b8ed20fb1163bbf0a6ac3"
+  },
+  "dependency_stage": {
+    "path": ".local/v2/m15/researchlab-m14-scored-stage-03/stage.json",
+    "sha256": "sha256:a230206fb3f1457e3003e4ca9db83b513bfd871030e8723e96d4e3a236ad9cca"
+  },
+  "detached_prepare_inputs": {
+    "byte_preserved_local_proofs": [
+      {
+        "path": ".local/v2/m15/researchlab-r9-fresh-origin-ledger-03.json",
+        "sha256": "sha256:f3dd2b4fae9c44ab387558b6a4342679682dc4ea43da48338f3e5bcea4c14a5c"
+      },
+      {
+        "path": ".local/v2/m15/researchlab-r9-original-lineage-oracle-01/original-lineage-qualification.json",
+        "sha256": "sha256:ad7b1f0c893c1b0d5cb7442ee6e12577fff1c56fe5aabf8e266e42af6b8d7013"
+      }
+    ],
+    "byte_preserved_local_trees": [
+      ".local/v2/standalone-r9-evidence-r02/researchlab-review-integrity-v2",
+      ".local/v2/m11/worlds-01/researchlab-4202",
+      ".local/v2/m15/researchlab-r9-explicit-lineage-reference-02",
+      ".local/v2/m15/researchlab-m14-scored-stage-03"
+    ],
+    "interpreter": "CPython 3.13.12 with Harbor 0.28.0 and the pinned installed Harbor file hashes",
+    "prepare_arguments": [
+      "prepare",
+      "--case",
+      "phase-one-invalid",
+      "--output",
+      ".local/v2/m15/researchlab-m14-scored-phase-one-invalid-01",
+      "--stage",
+      ".local/v2/m15/researchlab-m14-scored-stage-03/stage.json",
+      "--stage-sha",
+      "sha256:a230206fb3f1457e3003e4ca9db83b513bfd871030e8723e96d4e3a236ad9cca",
+      "--revision-control",
+      "reports/v2/researchlab-m14-governed-revision-admission.json",
+      "--revision-sha",
+      "sha256:0e00046f21245405d2681d4177007d956b86a9b2224b8ed20fb1163bbf0a6ac3"
+    ],
+    "python_path": "src:.",
+    "repository_snapshot": "9aef50d0413a63204164dc3f53042f0ef8ea8c32",
+    "repository_trees": [
+      "src",
+      "qualification",
+      "environments/v2/researchlab",
+      "contracts/v2",
+      "reports/v2"
+    ],
+    "runner": {
+      "path": "environments/v2/researchlab/native/run_scored_verifier_failure_control.py",
+      "sha256": "sha256:2526e5f9ae64d73e421283b199ca9ff734827d7dd0aaf0b625b51e4dc719ee49"
+    }
+  },
+  "evidence_scope": "Offline relocation to a different workspace path on the same installed interpreter",
+  "format": "researchlab-m14-phase-one-invalid-relocation-preflight-v1",
+  "frozen_matrix": {
+    "path": "qualification/v2/acceptance/native-qualification-v1.json",
+    "sha256": "sha256:4633a3084b3ea82f3f37025098ed17bb4e729f31bbf32d9254bba477b8d08677"
+  },
+  "native_executed": false,
+  "original_control": {
+    "path": ".local/v2/m15/researchlab-m14-scored-phase-one-invalid-01.verifier-failure-control.json",
+    "sha256": "sha256:04b4f4380f5960d11f203b2c82701463cd1f6120ec3007cca79432218c7a2aeb"
+  },
+  "original_scored_launch": {
+    "path": ".local/v2/m15/researchlab-m14-scored-phase-one-invalid-01.scored-launch.json",
+    "sha256": "sha256:874ef81b95ad960789d6d895fc523a289e84aff0e1774b052aa467f203773788"
+  },
+  "pinned_harbor_test_and_observer_sources_unchanged": true,
+  "receipts_only": true,
+  "relocated_control": {
+    "path": ".local/v2/m15/researchlab-m14-relocation-check-02/.local/v2/m15/researchlab-m14-scored-phase-one-invalid-01.verifier-failure-control.json",
+    "sha256": "sha256:558fb97444e74634b08b2c93580fbdb3b2a64532effd7fcd3219cb49fe86be5c"
+  },
+  "relocated_scientific_preflight": {
+    "path": ".local/v2/m15/researchlab-m14-relocation-check-02/.local/v2/m15/researchlab-m14-scored-phase-one-invalid-01/explicit-reference-original-preflight.json",
+    "sha256": "sha256:7cb0e77a88a2da723434bf30b0aaa3f2ee051664bc3361907190563b9efc3331"
+  },
+  "relocated_scored_launch": {
+    "path": ".local/v2/m15/researchlab-m14-relocation-check-02/.local/v2/m15/researchlab-m14-scored-phase-one-invalid-01.scored-launch.json",
+    "sha256": "sha256:e17ad5be105dd5c1a6171071aac422e5664ba5443c92ec76a2a962560c6a356b"
+  },
+  "unchanged_scientific_preflight_bytes": true
+}
