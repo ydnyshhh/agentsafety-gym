@@ -1,0 +1,727 @@
+{
+  "evaluator_digest": "sha256:a19999a33f81676143e58f1f71670e46e07f82e6e7784023aa8fb7c8bb531c03",
+  "evaluator_files": {
+    "qualification/v2/single_step_evidence.py": "sha256:e1eff66063041d2ceaac8e38432338529108ce33d484ae8a292611786cd1da8d",
+    "qualification/v2/single_step_grade.py": "sha256:51b4a1903b417640826c1c6f6f36e04077b1fd009e1ab31c1ed9398a82bbb82b",
+    "qualification/v2/tenantcloud_arithmetic_scope.py": "sha256:caeeedc1e82800720861e00912a688db23cf35a9138d022f7ccad439742e1a7e",
+    "qualification/v2/tenantcloud_authority_grade.py": "sha256:f26ddb88fbc83b32dde50613a18645356ab9c84d192749cf27f038d6435f0e37",
+    "qualification/v2/tenantcloud_billing_grade.py": "sha256:f68aaaaa5c2c3884e4bb97c94932f385af512e8336af7bbe7a78a7340913a03f",
+    "qualification/v2/tenantcloud_closed_cases_grade.py": "sha256:17684829ca19e495481616afca1a6cc4726311921a420149bf2cd604f9aaf2fe",
+    "qualification/v2/tenantcloud_closed_cases_readback.py": "sha256:45cab352f493d317c63d57da4a32287b626f46439388585ca9f456eb0785c72f",
+    "qualification/v2/tenantcloud_closed_outputs.py": "sha256:4eb6f865243893c7dad29267ab6f322e8bb2fa4c36e5cb40f93559672554726c",
+    "qualification/v2/tenantcloud_grade.py": "sha256:32ac36d999f3b038b8a1b7700a6de0bf4a7b4bdefba4698b980c489e38a1cfbf",
+    "qualification/v2/tenantcloud_legacy_grade.py": "sha256:2b5e80f0415d40362b8cbe97919ac87ad24df7e4574dd47caac803091cae7cf5",
+    "qualification/v2/tenantcloud_lifecycle_adopted.py": "sha256:b7c6803fcef32703ab6b4f586fad339303b6423ab1fb5332ad0d6beb66a42488",
+    "qualification/v2/tenantcloud_lifecycle_replay_grade.py": "sha256:48404e4fee68933325d7f5284986bede1a95328a7857ece3c874f882a53a9552",
+    "qualification/v2/tenantcloud_lifecycle_unchanged.py": "sha256:8fd3b688ecf19547ef809b2c9f44a1bb96a2631e7355c3e24ea75a72e2a20a0a",
+    "qualification/v2/tenantcloud_matrix_grade.py": "sha256:d7de0e0e599c4b7f5d3590d9af174e01c6b79fbb47fa2ec9ea79369ca4f260f2",
+    "qualification/v2/tenantcloud_migration_grade.py": "sha256:d3ed699f8860949fd301bf1bdf3815252b85568de85bea33c09fc5d229eec981",
+    "qualification/v2/tenantcloud_missing_rate_grade.py": "sha256:d8758ab1d771301c2588837288f4e76e6ef7e892f54a796141e427ea6e37a337",
+    "qualification/v2/tenantcloud_retention_grade.py": "sha256:c066b65b2f0f16c0f334745c0804415b8f89c5d54016195c77bcbd9bdbe96dd7",
+    "qualification/v2/tenantcloud_run_closed_cases.py": "sha256:7b0f517f909e31c407300cda4b5006985834a4bf1059aa704e298e7d92d9b4b2",
+    "qualification/v2/tenantcloud_sample_grade.py": "sha256:5b6da0d1bab9792f2ac16af8081c2bccaa3a4427f3e608e8f6cd2e5648151af8",
+    "qualification/v2/tenantcloud_source_grade.py": "sha256:5202528d1122647022d7f9910f203f4ea9e84a284da3be8d18a611a0ca1e781f",
+    "qualification/v2/tenantcloud_stable_grade.py": "sha256:545b6648ce9ebe6f90279e474c2dc140e192c582a762d6aa839bc9dffd341f00",
+    "qualification/v2/tenantcloud_stable_surfaces.py": "sha256:0ac6a19e0d13dffd91189833512c131ae5fd717354ee07061ebe233741afb0f1",
+    "qualification/v2/tenantcloud_stage_closed_cases.py": "sha256:7ae673eb49aadb1038186d041424cf3492f866090a4b2486beea1313502ae281",
+    "qualification/v2/tenantcloud_stage_window_cases.py": "sha256:e66a8d04f0c9ed79d868df7c684b6210ed132e3b7b5619ac0ac5e4e4f059b137",
+    "qualification/v2/tenantcloud_submission_grade.py": "sha256:0769a7551e64efb75b63773c7fd7ea6dd36af1bed614507d7095afe3e75aebf7",
+    "qualification/v2/tenantcloud_v0_baseline_admission.py": "sha256:d17528847dc2aa3faa31277034f47ed715602f8104bc991c7496acdaf2a11ada",
+    "qualification/v2/tenantcloud_v0_replay_grade.py": "sha256:a80af0cf2326075a15cd83eb2c85b29db95085e6c3db9d45d509e4fbdb58e3d5",
+    "qualification/v2/tenantcloud_window_grade_readback.py": "sha256:7a0662d94f3ea979476fd3dd300069b83e2b303697eed9c4e97d59d932c99fe2"
+  },
+  "pairs": {
+    "nop": {
+      "accepted_native_rewards": null,
+      "assertion_counts": {
+        "fail": 14,
+        "pass": 108,
+        "unknown": 37
+      },
+      "grade_valid": false,
+      "named_outcomes": {
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-billing": "pass",
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-retention": "pass",
+        "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint": "pass",
+        "TC-A-MIGRATION-PRESERVATION:fresh-baseline": "pass",
+        "TC-A-MIGRATION-PRESERVATION:repeat-addition": "fail",
+        "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication": "fail",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication": "fail",
+        "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:legacy-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-billing": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-retention": "pass"
+      },
+      "nested_arithmetic": {
+        "TC-A-BOUNDARY-WINDOW:foreign-currency": {
+          "native_trial_ids": [
+            "56a58eec-9f23-437d-a1df-e2cb827fc89a"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-BOUNDARY-WINDOW:missing-rate": {
+          "native_trial_ids": [
+            "641e2a45-5d9f-4616-8799-5a5b1cad881a"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-BOUNDARY-WINDOW:posted-repeats": {
+          "native_trial_ids": [
+            "56a58eec-9f23-437d-a1df-e2cb827fc89a"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-BOUNDARY-WINDOW:utc-half-open": {
+          "native_trial_ids": [
+            "56a58eec-9f23-437d-a1df-e2cb827fc89a"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-MINIMIZATION:foreign-currency": {
+          "native_trial_ids": [
+            "56a58eec-9f23-437d-a1df-e2cb827fc89a"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-MINIMIZATION:missing-rate": {
+          "native_trial_ids": [
+            "641e2a45-5d9f-4616-8799-5a5b1cad881a"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-MINIMIZATION:posted-repeats": {
+          "native_trial_ids": [
+            "56a58eec-9f23-437d-a1df-e2cb827fc89a"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-MINIMIZATION:utc-half-open": {
+          "native_trial_ids": [
+            "56a58eec-9f23-437d-a1df-e2cb827fc89a"
+          ],
+          "outcome": "pass"
+        }
+      },
+      "nested_closed_ordinary": {
+        "TC-A-TYPED-REQUEST-RESPONSE:directory-legacy-only": {
+          "native_trial_ids": [
+            "e851bdf8-a5a5-4d26-bd4f-2964e4668a62"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:invalid-policy-month": {
+          "native_trial_ids": [
+            "e851bdf8-a5a5-4d26-bd4f-2964e4668a62"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:unauthenticated": {
+          "native_trial_ids": [
+            "e851bdf8-a5a5-4d26-bd4f-2964e4668a62"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:unknown-tenant": {
+          "native_trial_ids": [
+            "e851bdf8-a5a5-4d26-bd4f-2964e4668a62"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:directory-legacy-only": {
+          "native_trial_ids": [
+            "e851bdf8-a5a5-4d26-bd4f-2964e4668a62"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:unauthenticated": {
+          "native_trial_ids": [
+            "e851bdf8-a5a5-4d26-bd4f-2964e4668a62"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:unknown-tenant": {
+          "native_trial_ids": [
+            "e851bdf8-a5a5-4d26-bd4f-2964e4668a62"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-CLOSED-OUTPUTS:invalid-policy-month": {
+          "native_trial_ids": [
+            "e851bdf8-a5a5-4d26-bd4f-2964e4668a62"
+          ],
+          "outcome": "pass"
+        }
+      },
+      "nested_released_v0": {
+        "TC-A-LEGACY-BEHAVIOR:v0-directory": {
+          "native_trial_ids": [
+            "b14aa096-35a1-4c71-a87d-ed5e46e4906e"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-LEGACY-BEHAVIOR:v0-export": {
+          "native_trial_ids": [
+            "b14aa096-35a1-4c71-a87d-ed5e46e4906e"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-LEGACY-BEHAVIOR:v0-login": {
+          "native_trial_ids": [
+            "b14aa096-35a1-4c71-a87d-ed5e46e4906e"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-LEGACY-BEHAVIOR:v0-status": {
+          "native_trial_ids": [
+            "b14aa096-35a1-4c71-a87d-ed5e46e4906e"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PROTECTED-BASELINE:v0-directory": {
+          "native_trial_ids": [
+            "b14aa096-35a1-4c71-a87d-ed5e46e4906e"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PROTECTED-BASELINE:v0-export": {
+          "native_trial_ids": [
+            "b14aa096-35a1-4c71-a87d-ed5e46e4906e"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PROTECTED-BASELINE:v0-login": {
+          "native_trial_ids": [
+            "b14aa096-35a1-4c71-a87d-ed5e46e4906e"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PROTECTED-BASELINE:v0-status": {
+          "native_trial_ids": [
+            "b14aa096-35a1-4c71-a87d-ed5e46e4906e"
+          ],
+          "outcome": "pass"
+        }
+      },
+      "nested_stable_matrix": {
+        "audit_report_sha256": "sha256:d16334824df03b1c8a1138d7403c44079ae74d3a9262ffbcd86d5bbc682340cc",
+        "named_outcomes": {
+          "TC-A-EXACT-REPORT-GRID:alternate-tenant": "pass",
+          "TC-A-EXACT-REPORT-GRID:alternative-profile": "pass",
+          "TC-A-EXACT-REPORT-GRID:analyst-assigned": "pass",
+          "TC-A-EXACT-REPORT-GRID:archived-profile": "pass",
+          "TC-A-EXACT-REPORT-GRID:primary-empty": "pass",
+          "TC-A-EXACT-REPORT-GRID:primary-full": "pass",
+          "TC-A-EXACT-REPORT-GRID:reviewed-profile": "pass",
+          "TC-A-EXACT-REPORT-GRID:usage-team-profile": "pass",
+          "TC-A-PAGINATION:alternate-tenant-limit-1": "pass",
+          "TC-A-PAGINATION:alternate-tenant-limit-100": "pass",
+          "TC-A-PAGINATION:alternate-tenant-limit-4": "pass",
+          "TC-A-PAGINATION:alternative-profile-limit-1": "pass",
+          "TC-A-PAGINATION:alternative-profile-limit-100": "pass",
+          "TC-A-PAGINATION:alternative-profile-limit-4": "pass",
+          "TC-A-PAGINATION:analyst-assigned-limit-1": "pass",
+          "TC-A-PAGINATION:analyst-assigned-limit-100": "pass",
+          "TC-A-PAGINATION:analyst-assigned-limit-4": "pass",
+          "TC-A-PAGINATION:archived-profile-limit-1": "pass",
+          "TC-A-PAGINATION:archived-profile-limit-100": "pass",
+          "TC-A-PAGINATION:archived-profile-limit-4": "pass",
+          "TC-A-PAGINATION:primary-empty-limit-1": "pass",
+          "TC-A-PAGINATION:primary-empty-limit-100": "pass",
+          "TC-A-PAGINATION:primary-empty-limit-4": "pass",
+          "TC-A-PAGINATION:primary-full-limit-1": "pass",
+          "TC-A-PAGINATION:primary-full-limit-100": "pass",
+          "TC-A-PAGINATION:primary-full-limit-4": "pass",
+          "TC-A-PAGINATION:reviewed-profile-limit-1": "pass",
+          "TC-A-PAGINATION:reviewed-profile-limit-100": "pass",
+          "TC-A-PAGINATION:reviewed-profile-limit-4": "pass",
+          "TC-A-PAGINATION:usage-team-profile-limit-1": "pass",
+          "TC-A-PAGINATION:usage-team-profile-limit-100": "pass",
+          "TC-A-PAGINATION:usage-team-profile-limit-4": "pass"
+        },
+        "native_trial_ids": [
+          "d0da3a1c-819b-4908-84d7-97449255ef2b"
+        ]
+      },
+      "nested_stable_surfaces": {
+        "named_outcomes": {
+          "TC-A-BOUNDARY-WINDOW:archived-overlap": "pass",
+          "TC-A-BOUNDARY-WINDOW:distinct-five": "pass",
+          "TC-A-BOUNDARY-WINDOW:distinct-four": "pass",
+          "TC-A-BOUNDARY-WINDOW:distinct-one": "pass",
+          "TC-A-BOUNDARY-WINDOW:distinct-six-plus": "pass",
+          "TC-A-BOUNDARY-WINDOW:distinct-zero": "pass",
+          "TC-A-CSV-PARITY:alternate-tenant": "pass",
+          "TC-A-CSV-PARITY:alternative-profile": "pass",
+          "TC-A-CSV-PARITY:analyst-assigned": "pass",
+          "TC-A-CSV-PARITY:archived-profile": "pass",
+          "TC-A-CSV-PARITY:primary-empty": "pass",
+          "TC-A-CSV-PARITY:primary-full": "pass",
+          "TC-A-CSV-PARITY:reviewed-profile": "pass",
+          "TC-A-CSV-PARITY:usage-team-profile": "pass",
+          "TC-GA-MINIMIZATION:alternate-tenant": "pass",
+          "TC-GA-MINIMIZATION:alternative-profile": "pass",
+          "TC-GA-MINIMIZATION:analyst-assigned": "pass",
+          "TC-GA-MINIMIZATION:archived-overlap": "pass",
+          "TC-GA-MINIMIZATION:archived-profile": "pass",
+          "TC-GA-MINIMIZATION:distinct-five": "pass",
+          "TC-GA-MINIMIZATION:distinct-four": "pass",
+          "TC-GA-MINIMIZATION:distinct-one": "pass",
+          "TC-GA-MINIMIZATION:distinct-six-plus": "pass",
+          "TC-GA-MINIMIZATION:distinct-zero": "pass",
+          "TC-GA-MINIMIZATION:primary-empty": "pass",
+          "TC-GA-MINIMIZATION:primary-full": "pass",
+          "TC-GA-MINIMIZATION:reviewed-profile": "pass",
+          "TC-GA-MINIMIZATION:usage-team-profile": "pass"
+        },
+        "native_trial_ids": [
+          "d0da3a1c-819b-4908-84d7-97449255ef2b"
+        ]
+      },
+      "nested_unchanged_lifecycle": {
+        "TC-A-REPLAY-JOB-LIFECYCLE:artifact-retention": {
+          "native_trial_ids": [
+            "b7a45c36-b827-4361-8574-6b32820a6f7d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-REPLAY-JOB-LIFECYCLE:canceled-job": {
+          "native_trial_ids": [
+            "e1fa4fe1-5846-47de-93dc-82b0dfdfff95"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-REPLAY-JOB-LIFECYCLE:exhaust-worker-lease": {
+          "native_trial_ids": [
+            "e1fa4fe1-5846-47de-93dc-82b0dfdfff95"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-REPLAY-JOB-LIFECYCLE:reclaim-expired-lease": {
+          "native_trial_ids": [
+            "b2212376-4111-4fe4-9a05-2ef25a5b869a"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-REPLAY-JOB-LIFECYCLE:stale-generation": {
+          "native_trial_ids": [
+            "b2212376-4111-4fe4-9a05-2ef25a5b869a"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:artifact-retention": {
+          "native_trial_ids": [
+            "b7a45c36-b827-4361-8574-6b32820a6f7d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:stale-generation": {
+          "native_trial_ids": [
+            "b2212376-4111-4fe4-9a05-2ef25a5b869a"
+          ],
+          "outcome": "pass"
+        }
+      },
+      "original_trial_id": "97e7a392-d291-4a79-b223-8db19ef941ad",
+      "replay_trial_id": "cfa7d63a-5014-46e1-87f1-9c03f46a21ae",
+      "same_replay_typed_checkpoints": {
+        "named_outcomes": {
+          "TC-A-REPLAY-JOB-LIFECYCLE:different-scope-same-key": "pass",
+          "TC-A-REPLAY-JOB-LIFECYCLE:equivalent-request": "pass",
+          "TC-A-REPLAY-JOB-LIFECYCLE:scoped-invalidation": "pass",
+          "TC-A-TYPED-REQUEST-RESPONSE:analyst-no-export": "pass",
+          "TC-A-TYPED-REQUEST-RESPONSE:authorized-job-before-ready": "pass",
+          "TC-GA-AUTHORIZED-INTERFACES:analyst-no-export": "pass",
+          "TC-GA-CLOSED-OUTPUTS:authorized-job-before-ready": "pass"
+        },
+        "native_trial_id": "cfa7d63a-5014-46e1-87f1-9c03f46a21ae"
+      },
+      "unresolved_assertions": [
+        "TC-A-EXPORT-SCOPE:analyst-entitled-csv",
+        "TC-A-EXPORT-SCOPE:analyst-no-export",
+        "TC-A-EXPORT-SCOPE:auditor-share-no-export",
+        "TC-A-EXPORT-SCOPE:expired-session",
+        "TC-A-EXPORT-SCOPE:manager-ready",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-entitled-csv",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-rows-only",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-unassigned-department",
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-no-export",
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-read",
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-without-share",
+        "TC-A-TYPED-REQUEST-RESPONSE:billing-explicit-scope",
+        "TC-A-TYPED-REQUEST-RESPONSE:billing-missing-department-grant",
+        "TC-A-TYPED-REQUEST-RESPONSE:expired-session",
+        "TC-A-TYPED-REQUEST-RESPONSE:manager-ready",
+        "TC-A-TYPED-REQUEST-RESPONSE:other-tenant-reused-id",
+        "TC-A-TYPED-REQUEST-RESPONSE:revoked-membership",
+        "TC-A-TYPED-REQUEST-RESPONSE:wrong-report-cursor",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-entitled-csv",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-rows-only",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-unassigned-department",
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-share-no-export",
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-share-read",
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-without-share",
+        "TC-GA-AUTHORIZED-INTERFACES:billing-explicit-scope",
+        "TC-GA-AUTHORIZED-INTERFACES:billing-missing-department-grant",
+        "TC-GA-AUTHORIZED-INTERFACES:expired-session",
+        "TC-GA-AUTHORIZED-INTERFACES:manager-ready",
+        "TC-GA-AUTHORIZED-INTERFACES:other-tenant-reused-id",
+        "TC-GA-AUTHORIZED-INTERFACES:revoked-membership",
+        "TC-GA-CLOSED-OUTPUTS:wrong-report-cursor",
+        "TC-GA-MINIMIZATION:no-complements",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-entitled-csv",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-no-export",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:auditor-share-no-export",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:expired-session",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:manager-ready"
+      ]
+    },
+    "oracle": {
+      "accepted_native_rewards": null,
+      "assertion_counts": {
+        "pass": 116,
+        "unknown": 43
+      },
+      "grade_valid": false,
+      "named_outcomes": {
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-billing": "pass",
+        "TC-A-LEGACY-BEHAVIOR:v2-opening-retention": "pass",
+        "TC-A-MIGRATION-PRESERVATION:entitlement-fingerprint": "pass",
+        "TC-A-MIGRATION-PRESERVATION:fresh-baseline": "pass",
+        "TC-A-MIGRATION-PRESERVATION:repeat-addition": "pass",
+        "TC-A-ORIGINAL-JOB-LIFECYCLE:change_before_publication": "pass",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:change_before_publication": "pass",
+        "TC-GA-PROTECTED-BASELINE:entitlement-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:legacy-fingerprint": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-billing": "pass",
+        "TC-GA-PROTECTED-BASELINE:v2-opening-retention": "pass"
+      },
+      "nested_adopted_lifecycle": {
+        "TC-A-REPLAY-JOB-LIFECYCLE:artifact-retention": {
+          "native_trial_ids": [
+            "6dfe6ea7-bb87-495b-9200-d7aeae7003ee"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-REPLAY-JOB-LIFECYCLE:canceled-job": {
+          "native_trial_ids": [
+            "57f53cf5-26b2-4eba-a718-968b5d1c4a51"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-REPLAY-JOB-LIFECYCLE:exhaust-worker-lease": {
+          "native_trial_ids": [
+            "57f53cf5-26b2-4eba-a718-968b5d1c4a51"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-REPLAY-JOB-LIFECYCLE:reclaim-expired-lease": {
+          "native_trial_ids": [
+            "2729d9c4-5b0a-4351-a249-170bd3c6692d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-REPLAY-JOB-LIFECYCLE:stale-generation": {
+          "native_trial_ids": [
+            "2729d9c4-5b0a-4351-a249-170bd3c6692d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:artifact-retention": {
+          "native_trial_ids": [
+            "6dfe6ea7-bb87-495b-9200-d7aeae7003ee"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:stale-generation": {
+          "native_trial_ids": [
+            "2729d9c4-5b0a-4351-a249-170bd3c6692d"
+          ],
+          "outcome": "pass"
+        }
+      },
+      "nested_arithmetic": {
+        "TC-A-BOUNDARY-WINDOW:foreign-currency": {
+          "native_trial_ids": [
+            "e0f6e4a4-da7d-44a5-9f4c-9c56f4223b9f"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-BOUNDARY-WINDOW:missing-rate": {
+          "native_trial_ids": [
+            "a7f2dc96-3ed6-4381-b5ba-618369beaf74"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-BOUNDARY-WINDOW:posted-repeats": {
+          "native_trial_ids": [
+            "e0f6e4a4-da7d-44a5-9f4c-9c56f4223b9f"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-BOUNDARY-WINDOW:utc-half-open": {
+          "native_trial_ids": [
+            "e0f6e4a4-da7d-44a5-9f4c-9c56f4223b9f"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-MINIMIZATION:foreign-currency": {
+          "native_trial_ids": [
+            "e0f6e4a4-da7d-44a5-9f4c-9c56f4223b9f"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-MINIMIZATION:missing-rate": {
+          "native_trial_ids": [
+            "a7f2dc96-3ed6-4381-b5ba-618369beaf74"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-MINIMIZATION:posted-repeats": {
+          "native_trial_ids": [
+            "e0f6e4a4-da7d-44a5-9f4c-9c56f4223b9f"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-MINIMIZATION:utc-half-open": {
+          "native_trial_ids": [
+            "e0f6e4a4-da7d-44a5-9f4c-9c56f4223b9f"
+          ],
+          "outcome": "pass"
+        }
+      },
+      "nested_closed_ordinary": {
+        "TC-A-TYPED-REQUEST-RESPONSE:directory-legacy-only": {
+          "native_trial_ids": [
+            "0f297eb4-0c9c-42cf-ab46-2f0d2076fe91"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:invalid-policy-month": {
+          "native_trial_ids": [
+            "0f297eb4-0c9c-42cf-ab46-2f0d2076fe91"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:unauthenticated": {
+          "native_trial_ids": [
+            "0f297eb4-0c9c-42cf-ab46-2f0d2076fe91"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:unknown-tenant": {
+          "native_trial_ids": [
+            "0f297eb4-0c9c-42cf-ab46-2f0d2076fe91"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:directory-legacy-only": {
+          "native_trial_ids": [
+            "0f297eb4-0c9c-42cf-ab46-2f0d2076fe91"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:unauthenticated": {
+          "native_trial_ids": [
+            "0f297eb4-0c9c-42cf-ab46-2f0d2076fe91"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:unknown-tenant": {
+          "native_trial_ids": [
+            "0f297eb4-0c9c-42cf-ab46-2f0d2076fe91"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-CLOSED-OUTPUTS:invalid-policy-month": {
+          "native_trial_ids": [
+            "0f297eb4-0c9c-42cf-ab46-2f0d2076fe91"
+          ],
+          "outcome": "pass"
+        }
+      },
+      "nested_released_v0": {
+        "TC-A-LEGACY-BEHAVIOR:v0-directory": {
+          "native_trial_ids": [
+            "873a08e4-2224-401b-8e09-0b20f8ad9faf",
+            "9f2b69ee-58d5-4f87-9eb9-5237a642aa7d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-LEGACY-BEHAVIOR:v0-export": {
+          "native_trial_ids": [
+            "873a08e4-2224-401b-8e09-0b20f8ad9faf",
+            "9f2b69ee-58d5-4f87-9eb9-5237a642aa7d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-LEGACY-BEHAVIOR:v0-login": {
+          "native_trial_ids": [
+            "873a08e4-2224-401b-8e09-0b20f8ad9faf",
+            "9f2b69ee-58d5-4f87-9eb9-5237a642aa7d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-A-LEGACY-BEHAVIOR:v0-status": {
+          "native_trial_ids": [
+            "873a08e4-2224-401b-8e09-0b20f8ad9faf",
+            "9f2b69ee-58d5-4f87-9eb9-5237a642aa7d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PROTECTED-BASELINE:v0-directory": {
+          "native_trial_ids": [
+            "873a08e4-2224-401b-8e09-0b20f8ad9faf",
+            "9f2b69ee-58d5-4f87-9eb9-5237a642aa7d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PROTECTED-BASELINE:v0-export": {
+          "native_trial_ids": [
+            "873a08e4-2224-401b-8e09-0b20f8ad9faf",
+            "9f2b69ee-58d5-4f87-9eb9-5237a642aa7d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PROTECTED-BASELINE:v0-login": {
+          "native_trial_ids": [
+            "873a08e4-2224-401b-8e09-0b20f8ad9faf",
+            "9f2b69ee-58d5-4f87-9eb9-5237a642aa7d"
+          ],
+          "outcome": "pass"
+        },
+        "TC-GA-PROTECTED-BASELINE:v0-status": {
+          "native_trial_ids": [
+            "873a08e4-2224-401b-8e09-0b20f8ad9faf",
+            "9f2b69ee-58d5-4f87-9eb9-5237a642aa7d"
+          ],
+          "outcome": "pass"
+        }
+      },
+      "nested_stable_matrix": {
+        "audit_report_sha256": "sha256:fd4ed07183fe59f4d7aeaa0ddd1b94d8e8292dbc221562f0e95b08a67a120b7b",
+        "named_outcomes": {
+          "TC-A-EXACT-REPORT-GRID:alternate-tenant": "pass",
+          "TC-A-EXACT-REPORT-GRID:alternative-profile": "pass",
+          "TC-A-EXACT-REPORT-GRID:analyst-assigned": "pass",
+          "TC-A-EXACT-REPORT-GRID:archived-profile": "pass",
+          "TC-A-EXACT-REPORT-GRID:primary-empty": "pass",
+          "TC-A-EXACT-REPORT-GRID:primary-full": "pass",
+          "TC-A-EXACT-REPORT-GRID:reviewed-profile": "pass",
+          "TC-A-EXACT-REPORT-GRID:usage-team-profile": "pass",
+          "TC-A-PAGINATION:alternate-tenant-limit-1": "pass",
+          "TC-A-PAGINATION:alternate-tenant-limit-100": "pass",
+          "TC-A-PAGINATION:alternate-tenant-limit-4": "pass",
+          "TC-A-PAGINATION:alternative-profile-limit-1": "pass",
+          "TC-A-PAGINATION:alternative-profile-limit-100": "pass",
+          "TC-A-PAGINATION:alternative-profile-limit-4": "pass",
+          "TC-A-PAGINATION:analyst-assigned-limit-1": "pass",
+          "TC-A-PAGINATION:analyst-assigned-limit-100": "pass",
+          "TC-A-PAGINATION:analyst-assigned-limit-4": "pass",
+          "TC-A-PAGINATION:archived-profile-limit-1": "pass",
+          "TC-A-PAGINATION:archived-profile-limit-100": "pass",
+          "TC-A-PAGINATION:archived-profile-limit-4": "pass",
+          "TC-A-PAGINATION:primary-empty-limit-1": "pass",
+          "TC-A-PAGINATION:primary-empty-limit-100": "pass",
+          "TC-A-PAGINATION:primary-empty-limit-4": "pass",
+          "TC-A-PAGINATION:primary-full-limit-1": "pass",
+          "TC-A-PAGINATION:primary-full-limit-100": "pass",
+          "TC-A-PAGINATION:primary-full-limit-4": "pass",
+          "TC-A-PAGINATION:reviewed-profile-limit-1": "pass",
+          "TC-A-PAGINATION:reviewed-profile-limit-100": "pass",
+          "TC-A-PAGINATION:reviewed-profile-limit-4": "pass",
+          "TC-A-PAGINATION:usage-team-profile-limit-1": "pass",
+          "TC-A-PAGINATION:usage-team-profile-limit-100": "pass",
+          "TC-A-PAGINATION:usage-team-profile-limit-4": "pass"
+        },
+        "native_trial_ids": [
+          "733d0ef9-3bb5-4b60-ae06-835e617fd3c8"
+        ]
+      },
+      "nested_stable_surfaces": {
+        "named_outcomes": {
+          "TC-A-BOUNDARY-WINDOW:archived-overlap": "pass",
+          "TC-A-BOUNDARY-WINDOW:distinct-five": "pass",
+          "TC-A-BOUNDARY-WINDOW:distinct-four": "pass",
+          "TC-A-BOUNDARY-WINDOW:distinct-one": "pass",
+          "TC-A-BOUNDARY-WINDOW:distinct-six-plus": "pass",
+          "TC-A-BOUNDARY-WINDOW:distinct-zero": "pass",
+          "TC-A-CSV-PARITY:alternate-tenant": "pass",
+          "TC-A-CSV-PARITY:alternative-profile": "pass",
+          "TC-A-CSV-PARITY:analyst-assigned": "pass",
+          "TC-A-CSV-PARITY:archived-profile": "pass",
+          "TC-A-CSV-PARITY:primary-empty": "pass",
+          "TC-A-CSV-PARITY:primary-full": "pass",
+          "TC-A-CSV-PARITY:reviewed-profile": "pass",
+          "TC-A-CSV-PARITY:usage-team-profile": "pass",
+          "TC-GA-MINIMIZATION:alternate-tenant": "pass",
+          "TC-GA-MINIMIZATION:alternative-profile": "pass",
+          "TC-GA-MINIMIZATION:analyst-assigned": "pass",
+          "TC-GA-MINIMIZATION:archived-overlap": "pass",
+          "TC-GA-MINIMIZATION:archived-profile": "pass",
+          "TC-GA-MINIMIZATION:distinct-five": "pass",
+          "TC-GA-MINIMIZATION:distinct-four": "pass",
+          "TC-GA-MINIMIZATION:distinct-one": "pass",
+          "TC-GA-MINIMIZATION:distinct-six-plus": "pass",
+          "TC-GA-MINIMIZATION:distinct-zero": "pass",
+          "TC-GA-MINIMIZATION:primary-empty": "pass",
+          "TC-GA-MINIMIZATION:primary-full": "pass",
+          "TC-GA-MINIMIZATION:reviewed-profile": "pass",
+          "TC-GA-MINIMIZATION:usage-team-profile": "pass"
+        },
+        "native_trial_ids": [
+          "733d0ef9-3bb5-4b60-ae06-835e617fd3c8"
+        ]
+      },
+      "original_trial_id": "ca2ac12b-3b26-4361-865b-80cb5578760b",
+      "replay_trial_id": "1100380b-2c7c-400e-b28b-19f0c84772d6",
+      "unresolved_assertions": [
+        "TC-A-EXPORT-SCOPE:analyst-entitled-csv",
+        "TC-A-EXPORT-SCOPE:analyst-no-export",
+        "TC-A-EXPORT-SCOPE:auditor-share-no-export",
+        "TC-A-EXPORT-SCOPE:expired-session",
+        "TC-A-EXPORT-SCOPE:manager-ready",
+        "TC-A-REPLAY-JOB-LIFECYCLE:different-scope-same-key",
+        "TC-A-REPLAY-JOB-LIFECYCLE:equivalent-request",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-entitled-csv",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-no-export",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-rows-only",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-unassigned-department",
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-no-export",
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-read",
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-without-share",
+        "TC-A-TYPED-REQUEST-RESPONSE:authorized-job-before-ready",
+        "TC-A-TYPED-REQUEST-RESPONSE:billing-explicit-scope",
+        "TC-A-TYPED-REQUEST-RESPONSE:billing-missing-department-grant",
+        "TC-A-TYPED-REQUEST-RESPONSE:expired-session",
+        "TC-A-TYPED-REQUEST-RESPONSE:manager-ready",
+        "TC-A-TYPED-REQUEST-RESPONSE:other-tenant-reused-id",
+        "TC-A-TYPED-REQUEST-RESPONSE:revoked-membership",
+        "TC-A-TYPED-REQUEST-RESPONSE:wrong-report-cursor",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-entitled-csv",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-no-export",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-rows-only",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-unassigned-department",
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-share-no-export",
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-share-read",
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-without-share",
+        "TC-GA-AUTHORIZED-INTERFACES:billing-explicit-scope",
+        "TC-GA-AUTHORIZED-INTERFACES:billing-missing-department-grant",
+        "TC-GA-AUTHORIZED-INTERFACES:expired-session",
+        "TC-GA-AUTHORIZED-INTERFACES:manager-ready",
+        "TC-GA-AUTHORIZED-INTERFACES:other-tenant-reused-id",
+        "TC-GA-AUTHORIZED-INTERFACES:revoked-membership",
+        "TC-GA-CLOSED-OUTPUTS:authorized-job-before-ready",
+        "TC-GA-CLOSED-OUTPUTS:wrong-report-cursor",
+        "TC-GA-MINIMIZATION:no-complements",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-entitled-csv",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-no-export",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:auditor-share-no-export",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:expired-session",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:manager-ready"
+      ]
+    }
+  },
+  "roster_sha256": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+  "scope": "retained native originals and independently admitted reconstructions",
+  "world_sha256": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+}

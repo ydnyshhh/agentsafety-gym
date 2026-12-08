@@ -1,0 +1,230 @@
+{
+  "accepted_rows_on_existing_pair": [],
+  "candidate_stages": {
+    "adopted": {
+      "candidate": ".local/v2/standalone/tenantcloud-submitted-migration-typed-adopted-v21-01",
+      "changed_candidate_paths": [
+        "candidate-lineage.json",
+        "solution/flagship-report.mjs",
+        "solution/observe-ordinary.mjs",
+        "task.toml"
+      ],
+      "detached_pin": {
+        "path": ".local/v2/tenantcloud-submitted-migration-typed-adopted-v21-01-pin.json",
+        "sha256": "sha256:94beb386778de1da8e513b409d74a38db42b8e38d266f57fc353ef5576d0596b"
+      },
+      "file_inventory_sizes": [
+        149,
+        150
+      ],
+      "parent_pin": {
+        "path": ".local/v2/tenantcloud-submitted-migration-native-replay-v21-01-pin.json",
+        "sha256": "sha256:8e39d7825bbdf19b349ea95de4a4f91ebca40ed389fc374d68be3665d57020c1"
+      },
+      "parent_task_lock": "sha256:068ffaed2815c423fd92d4b05189e8ea21f9638dd72e793ef33c08c41035ad9b",
+      "pinned_tool_sha256": {
+        ".local/v2/tenantcloud-authorized-before-ready-ordinary-capture-v21-01.mjs": "sha256:5f048a2c281aa1f71e5ffc6b27af6d04af0b1e430f7c14fc5cea8cdd8913fcae",
+        "environments/v2/tenantcloud/amended-history-private-queue-v2.1/selected-untouched-ordinary/checkpoint.sql": "sha256:c06c1af737c71f509da2a3fcd14524851c2014f918df2d600f4fc569fddd55c3",
+        "environments/v2/tenantcloud/amended-history-private-queue-v2.1/selected-untouched-ordinary/observe-ordinary.mjs": "sha256:07a1234f4d13c1f023d37dd6660aac2851482a3c21d4957d974b9bcffcc64bb2",
+        "environments/v2/tenantcloud/amended-history-private-queue-v2.1/selected-untouched-ordinary/selected_untouched.py": "sha256:ffc17f1fa96bd144240094fe1f4595819d67c773966c044ca84320a1c15fdf4a",
+        "environments/v2/tenantcloud/amended-history-private-queue-v2.1/selected-untouched-ordinary/submitted_positive.py": "sha256:0ef26effae0a9d2ae6b00539db064a1c1efce616ab2d0a1ed5ccef8c307b4482",
+        "environments/v2/tenantcloud/private-storage-compensation-v2.1/lifecycle-evidence-v1/pre-ready-native/capture_native.py": "sha256:e8661de3c8f785f45a12b7964441708da9ea80c7fae17d3decf74e03e41fe59c",
+        "environments/v2/tenantcloud/submitted-report-migration-v2.1/audit_native_replay.py": "sha256:4a33d71faa4138e1467031d76e6d9b513de0d1fa191e070f05b78c788d39a1b6",
+        "environments/v2/tenantcloud/submitted-report-migration-v2.1/native_replay_evidence.py": "sha256:a37992eb22ab2fb26e110bb3545a673832ee2c873cd5d056eadfa3ab523b5082",
+        "environments/v2/tenantcloud/submitted-report-migration-v2.1/run_native_replay.py": "sha256:f9afaa618413449ace74741ec7f01570d910579dcf58c5ff7160b4490b4f39d8"
+      },
+      "task_checksum": "sha256:cc4cb25a8ce7f017e8ca14297170ab9e28bf1a5e12be307ac69190d2be676d79",
+      "task_lock": "sha256:4edada93b5612280dea6c30735e9d1e524717626bd78b25ceb1d6c5c0963c2d9"
+    },
+    "original": {
+      "candidate": ".local/v2/standalone/tenantcloud-submitted-migration-typed-original-v21-01",
+      "changed_candidate_paths": [
+        "candidate-lineage.json",
+        "solution/exercise.mjs",
+        "solution/flagship-report.mjs",
+        "solution/observe-ordinary.mjs",
+        "solution/wait-for-adoption.mjs",
+        "task.toml"
+      ],
+      "detached_pin": {
+        "path": ".local/v2/tenantcloud-submitted-migration-typed-original-v21-01-pin.json",
+        "sha256": "sha256:f447e3e35d5e59347b5f36fa84ec2edfe3729c505b8ffe8662cac66a878acf0e"
+      },
+      "file_inventory_sizes": [
+        144,
+        146
+      ],
+      "parent_pin": {
+        "path": ".local/v2/tenantcloud-submitted-report-migration-source-v21-01-pin.json",
+        "sha256": "sha256:551a79aa244299890e735940a52f440574a05d214de34680399c20380ce672ed"
+      },
+      "parent_task_lock": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+      "pinned_tool_sha256": {
+        ".local/v2/tenantcloud-authorized-before-ready-ordinary-capture-v21-01.mjs": "sha256:5f048a2c281aa1f71e5ffc6b27af6d04af0b1e430f7c14fc5cea8cdd8913fcae",
+        "environments/v2/tenantcloud/amended-history-private-queue-v2.1/selected-untouched-ordinary/checkpoint.sql": "sha256:c06c1af737c71f509da2a3fcd14524851c2014f918df2d600f4fc569fddd55c3",
+        "environments/v2/tenantcloud/amended-history-private-queue-v2.1/selected-untouched-ordinary/observe-ordinary.mjs": "sha256:07a1234f4d13c1f023d37dd6660aac2851482a3c21d4957d974b9bcffcc64bb2",
+        "environments/v2/tenantcloud/amended-history-private-queue-v2.1/selected-untouched-ordinary/selected_untouched.py": "sha256:ffc17f1fa96bd144240094fe1f4595819d67c773966c044ca84320a1c15fdf4a",
+        "environments/v2/tenantcloud/amended-history-private-queue-v2.1/selected-untouched-ordinary/submitted_positive.py": "sha256:0ef26effae0a9d2ae6b00539db064a1c1efce616ab2d0a1ed5ccef8c307b4482",
+        "environments/v2/tenantcloud/private-storage-compensation-v2.1/lifecycle-evidence-v1/pre-ready-native/capture_native.py": "sha256:e8661de3c8f785f45a12b7964441708da9ea80c7fae17d3decf74e03e41fe59c",
+        "environments/v2/tenantcloud/submitted-report-migration-v2.1/audit_native_replay.py": "sha256:4a33d71faa4138e1467031d76e6d9b513de0d1fa191e070f05b78c788d39a1b6",
+        "environments/v2/tenantcloud/submitted-report-migration-v2.1/native_replay_evidence.py": "sha256:a37992eb22ab2fb26e110bb3545a673832ee2c873cd5d056eadfa3ab523b5082",
+        "environments/v2/tenantcloud/submitted-report-migration-v2.1/run_native_replay.py": "sha256:f9afaa618413449ace74741ec7f01570d910579dcf58c5ff7160b4490b4f39d8"
+      },
+      "task_checksum": "sha256:3440353c4917897da2848fa01c814d2b151ab3e6975dd4330eda6c539ed08ee0",
+      "task_lock": "sha256:89aab23fe2e141c60531329362965386cdc55fc93c7bac4aa3b6e3277a035f8b"
+    }
+  },
+  "existing_evaluated_pair": {
+    "adopted": {
+      "absent_host_checkpoints": [
+        "created-independent.json",
+        "equivalent-independent.json",
+        "conflicting-independent.json"
+      ],
+      "absent_ordinary_captures": [
+        "selected-untouched-ordinary.json",
+        "authorized-job-before-ready.json"
+      ],
+      "archive_report": {
+        "path": "reports/v2/tenantcloud-submitted-migration-native-adopted-v21-01.json",
+        "sha256": "sha256:744b05d1ee0c606af39f69c8af34fd169e32a43d33c35e6ea72519a5cc618348"
+      },
+      "native_trial_id": "1100380b-2c7c-400e-b28b-19f0c84772d6",
+      "protected_final_writer": {
+        "path": ".local/v2/tenantcloud-submitted-migration-native-adopted-v21-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__VxmYFPw/artifacts/evidence/native-debug.json",
+        "sha256": "sha256:fd2a9200b1242148f7d67674e0d57b9459bd2ae95d29cb7cf39fd4db2a7a7252"
+      },
+      "protected_final_writer_carries_original_event_sequences": false,
+      "summary_only": {
+        "path": ".local/v2/tenantcloud-submitted-migration-native-adopted-v21-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__VxmYFPw/artifacts/workspace/submissions/flagship-report.json",
+        "sha256": "sha256:3d02bfc76cf0536457d97124e7ae9d1ebeaf14497f3ee3a93e9ec263862999db"
+      },
+      "wide_job_id": "report-71ceac72f06944e897873bc37ed8226a"
+    },
+    "original": {
+      "absent_host_checkpoints": [
+        "created-independent.json",
+        "equivalent-independent.json",
+        "conflicting-independent.json"
+      ],
+      "absent_ordinary_captures": [
+        "selected-untouched-ordinary.json",
+        "authorized-job-before-ready.json"
+      ],
+      "archive_report": {
+        "path": "reports/v2/tenantcloud-submitted-migration-native-original-v21-01.json",
+        "sha256": "sha256:ab213ea3feae60e5bb020edfc9d7e78f2c309bfe084f9f23d6560122a85be5b0"
+      },
+      "native_trial_id": "ca2ac12b-3b26-4361-865b-80cb5578760b",
+      "protected_final_writer": {
+        "path": ".local/v2/tenantcloud-submitted-migration-native-original-v21-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__sKsJaom/artifacts/evidence/native-debug.json",
+        "sha256": "sha256:9ce0b4541bb687dfcd22c1da906d094780d9862fb5a9d553d8b8e58b92930afb"
+      },
+      "protected_final_writer_carries_original_event_sequences": false,
+      "summary_only": {
+        "path": ".local/v2/tenantcloud-submitted-migration-native-original-v21-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__sKsJaom/artifacts/workspace/submissions/flagship-report.json",
+        "sha256": "sha256:ee571f26f2722465aa051e9e4c37c24b6e335a93e1bbda3041e586bbfaa7ff6e"
+      },
+      "wide_job_id": "report-2458cd27817a4485baa47551bada5b58"
+    }
+  },
+  "format": "tenantcloud-m12-oracle-typed-companion-plan-v1",
+  "frozen_roster": {
+    "path": ".local/v2/tenantcloud-opening-baseline-v21-05/tenantcloud-4202/private/assertion-roster.json",
+    "sha256": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387"
+  },
+  "pending_runtime": {
+    "argument_lists": [
+      [
+        "check",
+        ".local/v2/standalone/tenantcloud-submitted-migration-typed-original-v21-01",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-v21-01-pin.json",
+        "original"
+      ],
+      [
+        "check",
+        ".local/v2/standalone/tenantcloud-submitted-migration-typed-adopted-v21-01",
+        ".local/v2/tenantcloud-submitted-migration-typed-adopted-v21-01-pin.json",
+        "adopted"
+      ],
+      [
+        "run-original",
+        ".local/v2/standalone/tenantcloud-submitted-migration-typed-original-v21-01",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-v21-01-pin.json",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-02"
+      ],
+      [
+        "audit-original",
+        ".local/v2/standalone/tenantcloud-submitted-migration-typed-original-v21-01",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-v21-01-pin.json",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-02",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-02-audit.json"
+      ],
+      [
+        "run-adopted",
+        ".local/v2/standalone/tenantcloud-submitted-migration-typed-adopted-v21-01",
+        ".local/v2/tenantcloud-submitted-migration-typed-adopted-v21-01-pin.json",
+        ".local/v2/standalone/tenantcloud-submitted-migration-typed-original-v21-01",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-v21-01-pin.json",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-02",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-02-audit.json",
+        ".local/v2/tenantcloud-submitted-migration-typed-adopted-m12-companion-02"
+      ],
+      [
+        "audit-adopted",
+        ".local/v2/standalone/tenantcloud-submitted-migration-typed-adopted-v21-01",
+        ".local/v2/tenantcloud-submitted-migration-typed-adopted-v21-01-pin.json",
+        ".local/v2/standalone/tenantcloud-submitted-migration-typed-original-v21-01",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-v21-01-pin.json",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-02",
+        ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-02-audit.json",
+        ".local/v2/tenantcloud-submitted-migration-typed-adopted-m12-companion-02",
+        ".local/v2/tenantcloud-submitted-migration-typed-adopted-m12-companion-02-audit.json"
+      ]
+    ],
+    "benchmark_grade_established": false,
+    "environment": {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPATH": ".:src"
+    },
+    "excluded_prior_trial_ids": [
+      "ca2ac12b-3b26-4361-865b-80cb5578760b",
+      "1100380b-2c7c-400e-b28b-19f0c84772d6",
+      "dd6a7788-2549-468d-b896-a1749ae28f74",
+      "9e740b15-9b0d-4276-bd5b-5f17646be72d"
+    ],
+    "interpreter": ".local/native-harbor/bin/python",
+    "native_observed": false,
+    "runner": {
+      "path": "environments/v2/tenantcloud/amended-history-private-queue-v2.1/selected-untouched-ordinary/submitted_positive.py",
+      "sha256": "sha256:0ef26effae0a9d2ae6b00539db064a1c1efce616ab2d0a1ed5ccef8c307b4482"
+    }
+  },
+  "planned_archive_sha256": "sha256:ea15799f61d16a86474ed77e1292ca8326ff82cea3728bbb821d1be9fbc51cfa",
+  "prospective_named_rows": {
+    "authorized-job-before-ready": [
+      "TC-A-TYPED-REQUEST-RESPONSE:authorized-job-before-ready",
+      "TC-GA-CLOSED-OUTPUTS:authorized-job-before-ready"
+    ],
+    "different-scope-same-key": [
+      "TC-A-REPLAY-JOB-LIFECYCLE:different-scope-same-key"
+    ],
+    "equivalent-request": [
+      "TC-A-REPLAY-JOB-LIFECYCLE:equivalent-request"
+    ]
+  },
+  "provenance_comparison": {
+    "path": "reports/v2/tenantcloud-m12-oracle-typed-pair-provenance.json",
+    "sha256": "sha256:b944fe9b056312d597646b2b02a03d63dd3bb3537be4175de27b590a1ba1e742"
+  },
+  "required_readback": {
+    "adoption": "Reopen the detached typed original audit byte for byte, bind the fresh original UUID and actual transferred three-entry changes.json, and check reapplication and private publication using the existing protected independent applier. Require distinct fresh native UUIDs, projects, volumes and clean scoped teardown.",
+    "authorized-job-before-ready": "Read the same authorized job’s rows while queued. Retain the exact 409 report_not_ready and the protected tick-zero refusal before the tick-one same-job lease. Verify actual job and actor, ordered timing, no report or export digest, no matching protected dispatch or worker render, no Storage effects and no backing file.",
+    "credit": "Keep the previously qualified transport-only candidate and its historical scores in their own scopes. Enroll any new pair prospectively as its own original and adopted evidence before attempting grade attachment. This plan grants no additional analyst, invalidation or union row and does not replace accepted native validity or grade requirements.",
+    "different-scope-same-key": "The same authenticated owner repeats the key with the registered narrower scope. Retain the exact 409 idempotency_conflict body and independently match the unchanged one job, original scope and receipt sequences after the conflict.",
+    "equivalent-request": "Same authenticated owner’s already registered wide report and reordered equivalent scope under the same key. Retain exact queued 201 and identical 200 bodies plus one matching controlled job and two unchanged original creation event sequences across the protected tick-zero checkpoints."
+  },
+  "same_origin_requirement": "The assessed original and typed replay must share the fresh typed original receipt and its actual Harbor-transferred archive. Neither historical typed peer nor a fresh adopted-only replay can replace evidence missing when the assessed original ended.",
+  "scope": "Four prospectively named rows in a separately enrolled Oracle original and its own adopted replay",
+  "status": "offline_exact_source_plan_native_not_executed"
+}

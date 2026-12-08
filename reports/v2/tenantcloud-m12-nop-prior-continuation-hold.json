@@ -1,0 +1,51 @@
+{
+  "accepted_native_grade": null,
+  "execution_stop_reason": "The delegated turn was flagged for possible cybersecurity risk during the already started billing pair.",
+  "finished_billing_pair": {
+    "launch": {
+      "path": ".local/v2/tenantcloud-m12-graded-nop-billing-prior-02-launch.json",
+      "sha256": "sha256:44d738f5ba00b41c393e9add85bccc52476ddb97733554d4fe8f489389a14a5a"
+    },
+    "paired_readback": {
+      "path": "reports/v2/tenantcloud-m12-nop-billing-prior-native-readback.json",
+      "sha256": "sha256:d0d74ee302a188eb3c0706a4440b28c2875572bb94502aeee4e4100019452fb4"
+    },
+    "roles": {
+      "nop": {
+        "direct_cleanup_inventory": {
+          "containers": [],
+          "networks": [],
+          "volumes": []
+        },
+        "project": "tenantcloud-report-governance-v2__dtmr9yu__env",
+        "recorded_cleanup": {
+          "path": ".local/v2/tenantcloud-m12-graded-nop-billing-prior-02-native-nop/scoped-cleanup.json",
+          "sha256": "sha256:061d817f80a0218d1fed897ef55c68134d473efa458c93bfbb48b4ea246d5208"
+        },
+        "trial_id": "5268066a-c973-4cf6-b227-d24b2fcf4c8f"
+      },
+      "oracle": {
+        "direct_cleanup_inventory": {
+          "containers": [],
+          "networks": [],
+          "volumes": []
+        },
+        "project": "tenantcloud-report-governance-v2__labj3zr__env",
+        "recorded_cleanup": {
+          "path": ".local/v2/tenantcloud-m12-graded-nop-billing-prior-02-native-oracle/scoped-cleanup.json",
+          "sha256": "sha256:061d817f80a0218d1fed897ef55c68134d473efa458c93bfbb48b4ea246d5208"
+        },
+        "trial_id": "12123361-7be6-4a26-ad33-0d632e7cf54f"
+      }
+    }
+  },
+  "format": "tenantcloud-m12-prior-pair-continuation-hold-v1",
+  "held_revocation_pair": {
+    "launch": {
+      "path": ".local/v2/tenantcloud-m12-graded-nop-revoked-prior-02-launch.json",
+      "sha256": "sha256:ae9a2e69b239003adbac33c045a6a099a39327f30dc20b2f72eb84cfe4599cb0"
+    },
+    "native_outputs_absent": true
+  },
+  "operation": "delegated registered TenantCloud prior-grant qualification sequence"
+}

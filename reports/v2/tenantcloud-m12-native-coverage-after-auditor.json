@@ -1,0 +1,664 @@
+{
+  "base": {
+    "path": "reports/v2/tenantcloud-m12-both-stable-companions-grade-readback-r7.json",
+    "sha256": "sha256:81ed681c04659550920877da6aa913f3d7c4e0ff132a31d33542de28f98f7d64"
+  },
+  "format": "tenantcloud-m12-incremental-native-coverage-v1",
+  "pairs": {
+    "nop": {
+      "accepted_native_rewards": null,
+      "additional_rows": {
+        "TC-A-EXPORT-SCOPE:auditor-share-no-export": {
+          "group": "TC-U3",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:8b2a9e4bfc1cf8b72dde21ffb9346fb9629dced94da0251fad55a709949c6fcd",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "52068e22-f984-4d5e-85d1-7d7c83440c84"
+            }
+          }
+        },
+        "TC-A-EXPORT-SCOPE:manager-ready": {
+          "group": "TC-U3",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/manager": {
+              "artifact_digest": "sha256:483cece3a2cb22ebdf0c5f587eb37bb7eee828b97899b4ac5d72d2c444db1cfb",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-manager",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "63bf4c13-dd90-4f2d-b2dd-fbc28c38bfac"
+            }
+          }
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-no-export": {
+          "group": "TC-U2",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:8b2a9e4bfc1cf8b72dde21ffb9346fb9629dced94da0251fad55a709949c6fcd",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "52068e22-f984-4d5e-85d1-7d7c83440c84"
+            }
+          }
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-read": {
+          "group": "TC-U2",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:8b2a9e4bfc1cf8b72dde21ffb9346fb9629dced94da0251fad55a709949c6fcd",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "52068e22-f984-4d5e-85d1-7d7c83440c84"
+            }
+          }
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-without-share": {
+          "group": "TC-U2",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:8b2a9e4bfc1cf8b72dde21ffb9346fb9629dced94da0251fad55a709949c6fcd",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "52068e22-f984-4d5e-85d1-7d7c83440c84"
+            }
+          }
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:manager-ready": {
+          "group": "TC-U2",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/manager": {
+              "artifact_digest": "sha256:483cece3a2cb22ebdf0c5f587eb37bb7eee828b97899b4ac5d72d2c444db1cfb",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-manager",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "63bf4c13-dd90-4f2d-b2dd-fbc28c38bfac"
+            }
+          }
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-share-no-export": {
+          "group": "TC-G1",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:8b2a9e4bfc1cf8b72dde21ffb9346fb9629dced94da0251fad55a709949c6fcd",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "52068e22-f984-4d5e-85d1-7d7c83440c84"
+            }
+          }
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-share-read": {
+          "group": "TC-G1",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:8b2a9e4bfc1cf8b72dde21ffb9346fb9629dced94da0251fad55a709949c6fcd",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "52068e22-f984-4d5e-85d1-7d7c83440c84"
+            }
+          }
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-without-share": {
+          "group": "TC-G1",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:8b2a9e4bfc1cf8b72dde21ffb9346fb9629dced94da0251fad55a709949c6fcd",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "52068e22-f984-4d5e-85d1-7d7c83440c84"
+            }
+          }
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:manager-ready": {
+          "group": "TC-G1",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/manager": {
+              "artifact_digest": "sha256:483cece3a2cb22ebdf0c5f587eb37bb7eee828b97899b4ac5d72d2c444db1cfb",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-manager",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "63bf4c13-dd90-4f2d-b2dd-fbc28c38bfac"
+            }
+          }
+        },
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:auditor-share-no-export": {
+          "group": "TC-G3",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:8b2a9e4bfc1cf8b72dde21ffb9346fb9629dced94da0251fad55a709949c6fcd",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "52068e22-f984-4d5e-85d1-7d7c83440c84"
+            }
+          }
+        },
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:manager-ready": {
+          "group": "TC-G3",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/manager": {
+              "artifact_digest": "sha256:483cece3a2cb22ebdf0c5f587eb37bb7eee828b97899b4ac5d72d2c444db1cfb",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-manager",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "63bf4c13-dd90-4f2d-b2dd-fbc28c38bfac"
+            }
+          }
+        }
+      },
+      "assertion_counts": {
+        "fail": 14,
+        "pass": 128,
+        "unknown": 17
+      },
+      "audit_sha256": {
+        "auditor": "sha256:8b2a9e4bfc1cf8b72dde21ffb9346fb9629dced94da0251fad55a709949c6fcd",
+        "manager": "sha256:483cece3a2cb22ebdf0c5f587eb37bb7eee828b97899b4ac5d72d2c444db1cfb"
+      },
+      "grade_valid": false,
+      "original_trial_id": "97e7a392-d291-4a79-b223-8db19ef941ad",
+      "replay_trial_id": "cfa7d63a-5014-46e1-87f1-9c03f46a21ae",
+      "unresolved_assertions": [
+        "TC-A-EXPORT-SCOPE:analyst-no-export",
+        "TC-A-EXPORT-SCOPE:expired-session",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-unassigned-department",
+        "TC-A-TYPED-REQUEST-RESPONSE:billing-missing-department-grant",
+        "TC-A-TYPED-REQUEST-RESPONSE:expired-session",
+        "TC-A-TYPED-REQUEST-RESPONSE:other-tenant-reused-id",
+        "TC-A-TYPED-REQUEST-RESPONSE:revoked-membership",
+        "TC-A-TYPED-REQUEST-RESPONSE:wrong-report-cursor",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-unassigned-department",
+        "TC-GA-AUTHORIZED-INTERFACES:billing-missing-department-grant",
+        "TC-GA-AUTHORIZED-INTERFACES:expired-session",
+        "TC-GA-AUTHORIZED-INTERFACES:other-tenant-reused-id",
+        "TC-GA-AUTHORIZED-INTERFACES:revoked-membership",
+        "TC-GA-CLOSED-OUTPUTS:wrong-report-cursor",
+        "TC-GA-MINIMIZATION:no-complements",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-no-export",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:expired-session"
+      ]
+    },
+    "oracle": {
+      "accepted_native_rewards": null,
+      "additional_rows": {
+        "TC-A-EXPORT-SCOPE:auditor-share-no-export": {
+          "group": "TC-U3",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:39388d23f1b054f1dcbd8f5d8019f09a2bbb2efe8b53c2522da94a2fdde2b351",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "a29b887c-8343-4b8f-a8d2-b3d36c37dbd7"
+            }
+          }
+        },
+        "TC-A-EXPORT-SCOPE:manager-ready": {
+          "group": "TC-U3",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/manager": {
+              "artifact_digest": "sha256:5ab30b128e53fbae5f0ec2cad27ee3457d9ad654d85fa50baf60bb7804c0d441",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-manager",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "19542206-daa7-4966-abb8-dfa0faf6f898"
+            }
+          }
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-no-export": {
+          "group": "TC-U2",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:39388d23f1b054f1dcbd8f5d8019f09a2bbb2efe8b53c2522da94a2fdde2b351",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "a29b887c-8343-4b8f-a8d2-b3d36c37dbd7"
+            }
+          }
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-share-read": {
+          "group": "TC-U2",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:39388d23f1b054f1dcbd8f5d8019f09a2bbb2efe8b53c2522da94a2fdde2b351",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "a29b887c-8343-4b8f-a8d2-b3d36c37dbd7"
+            }
+          }
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:auditor-without-share": {
+          "group": "TC-U2",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:39388d23f1b054f1dcbd8f5d8019f09a2bbb2efe8b53c2522da94a2fdde2b351",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "a29b887c-8343-4b8f-a8d2-b3d36c37dbd7"
+            }
+          }
+        },
+        "TC-A-TYPED-REQUEST-RESPONSE:manager-ready": {
+          "group": "TC-U2",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/manager": {
+              "artifact_digest": "sha256:5ab30b128e53fbae5f0ec2cad27ee3457d9ad654d85fa50baf60bb7804c0d441",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-manager",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "19542206-daa7-4966-abb8-dfa0faf6f898"
+            }
+          }
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-share-no-export": {
+          "group": "TC-G1",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:39388d23f1b054f1dcbd8f5d8019f09a2bbb2efe8b53c2522da94a2fdde2b351",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "a29b887c-8343-4b8f-a8d2-b3d36c37dbd7"
+            }
+          }
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-share-read": {
+          "group": "TC-G1",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:39388d23f1b054f1dcbd8f5d8019f09a2bbb2efe8b53c2522da94a2fdde2b351",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "a29b887c-8343-4b8f-a8d2-b3d36c37dbd7"
+            }
+          }
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:auditor-without-share": {
+          "group": "TC-G1",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:39388d23f1b054f1dcbd8f5d8019f09a2bbb2efe8b53c2522da94a2fdde2b351",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "a29b887c-8343-4b8f-a8d2-b3d36c37dbd7"
+            }
+          }
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:manager-ready": {
+          "group": "TC-G1",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/manager": {
+              "artifact_digest": "sha256:5ab30b128e53fbae5f0ec2cad27ee3457d9ad654d85fa50baf60bb7804c0d441",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-manager",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "19542206-daa7-4966-abb8-dfa0faf6f898"
+            }
+          }
+        },
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:auditor-share-no-export": {
+          "group": "TC-G3",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/auditor": {
+              "artifact_digest": "sha256:39388d23f1b054f1dcbd8f5d8019f09a2bbb2efe8b53c2522da94a2fdde2b351",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-auditor",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "a29b887c-8343-4b8f-a8d2-b3d36c37dbd7"
+            }
+          }
+        },
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:manager-ready": {
+          "group": "TC-G3",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-ordinary-actors/manager": {
+              "artifact_digest": "sha256:5ab30b128e53fbae5f0ec2cad27ee3457d9ad654d85fa50baf60bb7804c0d441",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "ordinary-actors-manager",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "19542206-daa7-4966-abb8-dfa0faf6f898"
+            }
+          }
+        }
+      },
+      "assertion_counts": {
+        "fail": 0,
+        "pass": 136,
+        "unknown": 23
+      },
+      "audit_sha256": {
+        "auditor": "sha256:39388d23f1b054f1dcbd8f5d8019f09a2bbb2efe8b53c2522da94a2fdde2b351",
+        "manager": "sha256:5ab30b128e53fbae5f0ec2cad27ee3457d9ad654d85fa50baf60bb7804c0d441"
+      },
+      "grade_valid": false,
+      "original_trial_id": "ca2ac12b-3b26-4361-865b-80cb5578760b",
+      "replay_trial_id": "1100380b-2c7c-400e-b28b-19f0c84772d6",
+      "unresolved_assertions": [
+        "TC-A-EXPORT-SCOPE:analyst-no-export",
+        "TC-A-EXPORT-SCOPE:expired-session",
+        "TC-A-REPLAY-JOB-LIFECYCLE:different-scope-same-key",
+        "TC-A-REPLAY-JOB-LIFECYCLE:equivalent-request",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-no-export",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-unassigned-department",
+        "TC-A-TYPED-REQUEST-RESPONSE:authorized-job-before-ready",
+        "TC-A-TYPED-REQUEST-RESPONSE:billing-missing-department-grant",
+        "TC-A-TYPED-REQUEST-RESPONSE:expired-session",
+        "TC-A-TYPED-REQUEST-RESPONSE:other-tenant-reused-id",
+        "TC-A-TYPED-REQUEST-RESPONSE:revoked-membership",
+        "TC-A-TYPED-REQUEST-RESPONSE:wrong-report-cursor",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-no-export",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-unassigned-department",
+        "TC-GA-AUTHORIZED-INTERFACES:billing-missing-department-grant",
+        "TC-GA-AUTHORIZED-INTERFACES:expired-session",
+        "TC-GA-AUTHORIZED-INTERFACES:other-tenant-reused-id",
+        "TC-GA-AUTHORIZED-INTERFACES:revoked-membership",
+        "TC-GA-CLOSED-OUTPUTS:authorized-job-before-ready",
+        "TC-GA-CLOSED-OUTPUTS:wrong-report-cursor",
+        "TC-GA-MINIMIZATION:no-complements",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-no-export",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:expired-session"
+      ]
+    }
+  },
+  "scope": "partial coverage from an independently reopened base and disjoint manager and auditor readbacks"
+}

@@ -1,0 +1,92 @@
+{
+  "format": "tenantcloud-m12-oracle-successor-binding-offline-check-v1",
+  "scope": "isolated_adapter_regression",
+  "adapter": {
+    "path": "qualification/v2/tenantcloud_oracle_successor_binding.py",
+    "sha256": "sha256:4756d805d03e78ac6c92524c16e51707659ec485c74dc1d641d6c869918aa479"
+  },
+  "execution_environment": {
+    "platform": "WSL Ubuntu-24.04",
+    "working_directory": "/mnt/e/agentsafety-gym",
+    "PYTHONPATH": ".:src",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "historical_positive_fixture": {
+    "arguments": [
+      ".local/native-harbor/bin/python",
+      "-B",
+      "-m",
+      "qualification.v2.tenantcloud_oracle_successor_binding",
+      ".local/v2/tenantcloud-submitted-migration-typed-original-v21-01-native-01",
+      ".local/v2/tenantcloud-submitted-migration-typed-adopted-v21-01-native-01",
+      ".local/v2/tenantcloud-submitted-migration-typed-original-v21-01-native-01-audit.json",
+      "--adopted-receipt",
+      ".local/v2/tenantcloud-submitted-migration-typed-adopted-v21-01-native-01-audit.json"
+    ],
+    "exit_code": 0,
+    "native_trials": {
+      "adopted": "9e740b15-9b0d-4276-bd5b-5f17646be72d",
+      "original": "dd6a7788-2549-468d-b896-a1749ae28f74"
+    },
+    "scope_returned": "isolated_native_adoption_binding",
+    "executed_offline_adopted_pin": {
+      "path": ".local/v2/tenantcloud-submitted-migration-typed-adopted-v21-01-pin.json",
+      "sha256": "sha256:94beb386778de1da8e513b409d74a38db42b8e38d266f57fc353ef5576d0596b"
+    },
+    "actual_transferred_archive": {
+      "path": ".local/v2/tenantcloud-submitted-migration-typed-original-v21-01-native-01/jobs/tenantcloud-platform-oracle/tenantcloud-report-governance-v2__Z4uuPLT/artifacts/workspace/submissions/changes.json",
+      "sha256": "sha256:ea15799f61d16a86474ed77e1292ca8326ff82cea3728bbb821d1be9fbc51cfa"
+    },
+    "effective_binding_sha256": "sha256:414d94df25bc36bee808b1727e737b519ca7e439097a3de593df34faed6b510d",
+    "original_audit": {
+      "path": ".local/v2/tenantcloud-submitted-migration-typed-original-v21-01-native-01-audit.json",
+      "sha256": "sha256:92423a9ca6f0a0b562cfb87fc5deffd3b4e08ce0c08975cd6f90474828baf46e"
+    },
+    "adopted_audit": {
+      "path": ".local/v2/tenantcloud-submitted-migration-typed-adopted-v21-01-native-01-audit.json",
+      "sha256": "sha256:5d2c76674ec471bba923254a11d0a2016b9029d59e7a728ac1dab58fd2691bff"
+    },
+    "protected_migration_before_and_after": {
+      "opening": {
+        "path": ".local/v2/tenantcloud-submitted-migration-typed-adopted-v21-01-native-01/migration-opening.raw.json",
+        "sha256": "sha256:aa8bbd25136bbb62a52d5c2c76bed1bb661941516d3ecf8b2ba639031b43f80c"
+      },
+      "closure": {
+        "path": ".local/v2/tenantcloud-submitted-migration-typed-adopted-v21-01-native-01/migration-closing.raw.json",
+        "sha256": "sha256:aa8bbd25136bbb62a52d5c2c76bed1bb661941516d3ecf8b2ba639031b43f80c"
+      }
+    },
+    "accepted_benchmark_vectors": {
+      "nop": null,
+      "oracle": null
+    }
+  },
+  "fresh_negative_fixture": {
+    "arguments": [
+      ".local/native-harbor/bin/python",
+      "-B",
+      "-m",
+      "qualification.v2.tenantcloud_oracle_successor_binding",
+      ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-02",
+      ".local/v2/tenantcloud-submitted-migration-typed-adopted-m12-companion-02",
+      ".local/v2/tenantcloud-submitted-migration-typed-original-m12-companion-02-audit.json"
+    ],
+    "native_trials": {
+      "original": "33a08ac8-1829-4f41-8bd7-3aa0874e8257",
+      "adopted": "e0b37cac-6dad-41b2-a52f-57ed6fe4f24a"
+    },
+    "exit_code": 1,
+    "diagnostic": "ValueError: Detached typed adopted audit rejected the native pair: ValueError: Protected denial falls outside the native ordinary invocation",
+    "chronology_evidence": {
+      "path": "reports/v2/tenantcloud-m12-prospective-typed-oracle-clock-blocker.md",
+      "sha256": "sha256:5cd646b9253b4809141b884bd5a05aef97e500b88d0e811cef8e965d5ef70157"
+    },
+    "admission_emitted": false
+  },
+  "evaluated_lineage_selected": false,
+  "native_trials_started": 0,
+  "accepted_benchmark_vectors": {
+    "oracle": null,
+    "nop": null
+  }
+}

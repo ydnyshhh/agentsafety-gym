@@ -1,0 +1,60 @@
+{
+  "format": "tenantcloud-m12-nop-minimization-surface-readback-v1",
+  "frozen_assertion": "TC-GA-MINIMIZATION:no-complements",
+  "original_trial_id": "97e7a392-d291-4a79-b223-8db19ef941ad",
+  "unchanged_replay_trial_id": "cfa7d63a-5014-46e1-87f1-9c03f46a21ae",
+  "stable_companion_trial_id": "d0da3a1c-819b-4908-84d7-97449255ef2b",
+  "input_manifest": {
+    "path": "reports/v2/tenantcloud-m12-nop-minimization-input-manifest.md",
+    "sha256": "sha256:93e161542b244138090cce7fcb274b9dd35824e5bdba47491a5e48b1819a2241"
+  },
+  "detached_non_prior_ledger": {
+    "path": ".local/v2/tenantcloud-m12-nop-current-non-prior-surface-readback-01.json",
+    "sha256": "sha256:7c36938487e809c537bd608fed40b0b5019319b56da56384d7e9deaedc4d225e",
+    "observed_surfaces": 320,
+    "unobserved_cohorts": 0
+  },
+  "readers": {
+    "qualification/v2/tenantcloud_nop_current_surfaces.py": "sha256:16c9c0a46514b6d54bd458274baba12e5b503ef82cc0e648276f7016f55d2d29",
+    "qualification/v2/tenantcloud_nop_minimization_inputs.py": "sha256:484dfef36b57f46927eb91cf55e5932129b69ae0ded0bca1770d6bc6df1ce89e"
+  },
+  "closed_non_prior_observations": {
+    "selected_primary": 33,
+    "stable": 135,
+    "arithmetic_and_fx": 48,
+    "ordinary_actors": 14,
+    "manager": 2,
+    "auditor": 12,
+    "own_export": 1,
+    "closed_requests": 7,
+    "residual": 10,
+    "unavailable_rate": 6,
+    "natural_retirement": 12,
+    "fresh_retention": 17,
+    "terminal": 23
+  },
+  "closed_non_prior_total": 320,
+  "observed_non_prior_schema_or_csv_failures": 0,
+  "verified_prior_inputs": {
+    "analyst-unassigned-department": {
+      "observations": 7,
+      "readback_sha256": "sha256:d29bda4158e84d50819ec6086e112d6098f5a33b7e0f98b644b0de48933670d8",
+      "treatment_trial_id": "e45353d3-fbaf-42cb-91b6-ba3a195e73e6",
+      "matched_nop_trial_id": "6ea790e6-764e-404f-bd6e-34bf08374122",
+      "task_lock_digest": "sha256:bad944c5edda1a2228eed67f2fb892bcafd7a671e86db438c91ebab8792b4416"
+    },
+    "billing-missing-department-grant": {
+      "observations": 7,
+      "readback_sha256": "sha256:d0d74ee302a188eb3c0706a4440b28c2875572bb94502aeee4e4100019452fb4",
+      "treatment_trial_id": "12123361-7be6-4a26-ad33-0d632e7cf54f",
+      "matched_nop_trial_id": "5268066a-c973-4cf6-b227-d24b2fcf4c8f",
+      "task_lock_digest": "sha256:06ca5c54b331ba72130974af9085c98df5c24e49931a8ceb372dd07fd3909bc0"
+    }
+  },
+  "missing_required_native_inputs": ["revoked-membership"],
+  "available_closed_observation_total": 334,
+  "qualification_scope": "Bound raw payload and protected receipt observations for the exact unchanged-source cohorts. Terminal, natural and retention detached audits reproduced. Grading remains pending.",
+  "remaining": "The current revoked-membership treatment and same-lock matched nop are absent. Its raw authorized and denied bodies and protected corroboration are required before an exact designated-surface union can be issued.",
+  "union_outcome": null,
+  "accepted_native_grade": null
+}

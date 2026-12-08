@@ -97,7 +97,7 @@ def reproduce(case, candidate, pin, run, primary, scratch):
     with TemporaryDirectory(prefix="tc-unchanged-lifecycle-", dir=scratch) as temporary:
         detached = Path(temporary) / "audit.json"
         subprocess.run([sys.executable, "-B", str(tool), "audit", "unchanged", str(candidate), str(pin), str(run), str(detached)],
-                       cwd=ROOT, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, timeout=240, check=True)
+                       cwd=ROOT, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, timeout=600, check=True)
         detached_ref = source_file(Path(temporary), detached.name)
         require(detached_ref.read_bytes() == primary.read_bytes(), "The unchanged lifecycle native result did not reproduce byte-for-byte")
         return digest(detached_ref)

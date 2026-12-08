@@ -1,0 +1,22 @@
+{
+  "format": "tenantcloud-m12-manager-ready-offline-preflight-v1",
+  "status": "offline_staged_both_exact_modes",
+  "scope": "The original synthetic org-01 manager creates the explicit dept-01 and dept-02 rows-and-CSV report, publishes it at logical tick two and reads the private CSV as its owner.",
+  "stable_world_input_digest": "sha256:49332d67baf64dd9b3b8aba5a342dd8f379fcb2ef447bd067be20f405cf64a5d",
+  "historical_case_source": "environments/v2/tenantcloud/residual-authorized-controls-v2.1/SCOPE-v1.md",
+  "historical_native_report": "reports/v2/tenantcloud-residual-authorized-native-v21-01.json",
+  "historical_native_report_sha256": "sha256:c62e8ddb13f40d90b95eb9fe983097d9ce3b703ca8a36c29f6f47a40cad9d0b3",
+  "stage_pins": {
+    "oracle": {"path": ".local/v2/tenantcloud-m12-graded-manager-oracle-01-pin.json", "sha256": "sha256:3105e674c4f0edaa9405ac06869472eab1fa831ed5444b8bf33ef69b25db7a60", "native_task_lock_digest": "sha256:9935d3a46feec3756a9f59e53e523d36fbc4c9d9de01bd17d7428cf93b4cadd2"},
+    "nop": {"path": ".local/v2/tenantcloud-m12-graded-manager-nop-01-pin.json", "sha256": "sha256:d2bc6e81360623d598d2f00ec9ed6d308d2c9eb4dfb8635246c7040844d8ea44", "native_task_lock_digest": "sha256:193c3725d8ace97f4f4b990f7a1d3d8ec970a9d6b339541a0c123e77c7a500b3"}
+  },
+  "prospective_assertions": [
+    "TC-A-TYPED-REQUEST-RESPONSE:manager-ready",
+    "TC-GA-AUTHORIZED-INTERFACES:manager-ready",
+    "TC-A-EXPORT-SCOPE:manager-ready",
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:manager-ready"
+  ],
+  "prior_world_authority_check": "The independent policy model reproduced the historical canonical report and confirmed each create, read and export grant through publication using the exact enrolled stable input bytes.",
+  "native_results": {"oracle": null, "nop": null},
+  "accepted_native_grade": null
+}

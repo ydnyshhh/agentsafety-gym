@@ -129,18 +129,17 @@ def stage(auditor, spec, output, proof, *, check=False):
     return task, result, report, pin
 
 
-async def run(runner, auditor, spec, output, proof, results, expectations):
-    task, _, report, pin = stage(auditor, spec, output, proof, check=True)
+def adopted_callbacks(runner, report, pin, task, results, *, exclude_projects=(), exclude_trials=()):
     binding = pin["bindings"]
     adopted = report["adopted"]
-    binding = binding | {"excluded_projects": binding["excluded_projects"] + [adopted["compose_project"]],
+    binding = binding | {"excluded_projects": [*binding["excluded_projects"], adopted["compose_project"], *exclude_projects],
                          "excluded_volumes": binding["excluded_volumes"] + list(
                              adopted["role_boundaries"]["project_local_volumes"].values())}
     replay = runner.Replay(results, task, {"bindings": binding}, pin["candidate"], ADOPTED_PIN)
 
     def before(project, trial_id):
         if project in binding["excluded_projects"] or trial_id in (binding["original_trial_id"],
-                                                                  binding["nop_trial_id"], adopted["trial_id"]):
+                                                                  binding["nop_trial_id"], adopted["trial_id"], *exclude_trials):
             raise ValueError("A stable child cannot reuse an original or adopted runtime identity")
         replay.witness_opening(project, trial_id)
 
@@ -151,6 +150,12 @@ async def run(runner, auditor, spec, output, proof, results, expectations):
             raise ValueError("The adopted migration changed during the stable replay")
         runner.keep(results / "migration-closing.raw.json", raw)
 
+    return before, after
+
+
+async def run(runner, auditor, spec, output, proof, results, expectations):
+    task, _, report, pin = stage(auditor, spec, output, proof, check=True)
+    before, after = adopted_callbacks(runner, report, pin, task, results)
     await native.run_staged(runner, proof.read_bytes(), task, results, expectations,
                             adopted_opening=before, adopted_closing=after)
 

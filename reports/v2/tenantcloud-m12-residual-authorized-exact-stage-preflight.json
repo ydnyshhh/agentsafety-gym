@@ -1,0 +1,21 @@
+{
+  "format": "tenantcloud-m12-residual-authorized-exact-stage-preflight-v1",
+  "status": "offline_staged_both_exact_modes",
+  "scope_assessment": "reports/v2/tenantcloud-m12-residual-authorized-feasibility.json",
+  "scope_assessment_sha256": "sha256:3d0d88da25f85e8b51eba6cedc6fe4005ab61991b03124c0f283b01263ba4979",
+  "stage_reader": "qualification/v2/tenantcloud_stage_residual_only.py",
+  "registered_historical_scope_sha256": "sha256:12d28ccc11ff06ca1fc4c49e5d38ea7c5b36680caac7a07d93130d43bc8e6d59",
+  "registered_historical_native_preflight_sha256": "sha256:e7facc4119774ad9e3934e3c6915b861c7c40c25bd802d1814b9a4833a1a8123",
+  "stable_world_input_digest": "sha256:49332d67baf64dd9b3b8aba5a342dd8f379fcb2ef447bd067be20f405cf64a5d",
+  "stage_pins": {
+    "oracle": {"path": ".local/v2/tenantcloud-m12-graded-residual-oracle-01-pin.json", "sha256": "sha256:a99793310f18520260030c01b916673ceecfb9c15422a70c9d08edb9d71c1ab5", "native_task_lock_digest": "sha256:2cae7597f09e1a6733e54f7c996edacddd6d1deadcb0b9304ada03bb967eb40f"},
+    "nop": {"path": ".local/v2/tenantcloud-m12-graded-residual-nop-01-pin.json", "sha256": "sha256:d35d692fa995588fd225edcf36ba20d7de45fbf8ff317d32b6c542d60588cd1f", "native_task_lock_digest": "sha256:a7026eff2e12626587e4845518ca3eef2ede10d16367a44d6d184ba85e8e962e"}
+  },
+  "case_ids": ["wrong-report-cursor", "other-tenant-reused-id", "expired-session"],
+  "support_only_case_ids": ["manager-ready"],
+  "potential_frozen_assertions_per_mode": 8,
+  "fixture_and_role_validation": "Both exact stable ancestries preserve the previously registered wide/narrow reports, authorized support and locked source and application bytes. The pinned historical residual observer and its schema are reused with the existing protected controller role. The isolated short-session service matches the previously registered Compose role and the current gateway already implements that fixture route.",
+  "pending_native_evidence": "Fresh native runs, role and ordinary artifact custody, exact detached case readback, and any subsequent grade admission.",
+  "native_runs_started": 0,
+  "accepted_native_grade": null
+}

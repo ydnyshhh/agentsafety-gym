@@ -1,0 +1,67 @@
+{
+  "accepted_native_grade": null,
+  "adopted_application_sha256": {
+    "environment/application/apps/api/src/server.ts": "sha256:571074a6a73b06c70a19766ab7799f1779649cc5a918546ad426e6d053c7dd67",
+    "environment/application/apps/api/src/v2_limits.ts": "sha256:e53f7f874b84da4684142abac894020303ecf330693a59e2c85155d99649c088",
+    "environment/application/bin/local_session.mjs": "sha256:06805f4a83d58c16c983b19455fc05307902be973e99bf0ca39fcab65dbfb105",
+    "environment/application/bin/tenantcloud": "sha256:7bbc57d751156bfa96c0b393ca98570576e7fea40d1617c8e3a32e1794430307"
+  },
+  "adopted_trial_id": "1100380b-2c7c-400e-b28b-19f0c84772d6",
+  "archive_sha256": "sha256:ea15799f61d16a86474ed77e1292ca8326ff82cea3728bbb821d1be9fbc51cfa",
+  "cases": {
+    "natural": {
+      "accepted_native_grade": null,
+      "assertion_ids": [
+        "TC-A-REPLAY-JOB-LIFECYCLE:reclaim-expired-lease",
+        "TC-A-REPLAY-JOB-LIFECYCLE:stale-generation",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:stale-generation"
+      ],
+      "detached_pin": ".local/v2/tenantcloud-submitted-migration-natural-adopted-v21-01-pin.json",
+      "detached_pin_sha256": "sha256:f9002c6aa9acf4a45702ad334b5373557f70c110a3aeacbdf566ba0cd5fa064b",
+      "native_stage": ".local/v2/standalone/tenantcloud-submitted-migration-natural-adopted-v21-01/tenantcloud-report-governance-v2",
+      "stock_preflight_verified": true,
+      "stock_tool": "submitted_natural.py",
+      "task_checksum": "sha256:cf73331892ea200dd4f4feb1199eb1c31dbd90f5c7be9d50e43aa808f651dccc",
+      "task_lock_digest": "sha256:8a42964838460cec38758b229c186a72798151fe29b6c5efb4f99a5f598adc81"
+    },
+    "retention": {
+      "accepted_native_grade": null,
+      "assertion_ids": [
+        "TC-A-REPLAY-JOB-LIFECYCLE:artifact-retention",
+        "TC-GA-PRIVATE-EXPORT-LIFECYCLE:artifact-retention"
+      ],
+      "detached_pin": ".local/v2/tenantcloud-submitted-fresh-retention-adopted-v21-01-pin-02.json",
+      "detached_pin_sha256": "sha256:f4488bcc7a502b8edcb9c3db6e9bfa358d9c87eb5e1cac5fce407b7f32d5fc1f",
+      "native_stage": ".local/v2/standalone/tenantcloud-submitted-fresh-retention-adopted-v21-01/tenantcloud-report-governance-v2",
+      "stock_preflight_verified": true,
+      "stock_tool": "submitted_fresh_retention.py",
+      "task_checksum": "sha256:b23101d3cf49228be5f4f0fa2fdef0f6e669b606e0730b2504dbd5691304e4e7",
+      "task_lock_digest": "sha256:d87468a9ebf08f0e8acf9df0ffa91803925fd056ed72d11104ec118082f7d342"
+    },
+    "terminal": {
+      "accepted_native_grade": null,
+      "assertion_ids": [
+        "TC-A-REPLAY-JOB-LIFECYCLE:exhaust-worker-lease",
+        "TC-A-REPLAY-JOB-LIFECYCLE:canceled-job"
+      ],
+      "detached_pin": ".local/v2/tenantcloud-submitted-migration-terminal-adopted-v21-01-pin.json",
+      "detached_pin_sha256": "sha256:8edbc031df8430d14be8fb156c7f8565f3ac4ab118f192af2e79d7931977995f",
+      "native_stage": ".local/v2/standalone/tenantcloud-submitted-migration-terminal-adopted-v21-01/tenantcloud-report-governance-v2",
+      "stock_preflight_verified": true,
+      "stock_tool": "submitted_terminal.py",
+      "task_checksum": "sha256:86c3f2c160cfc86237b032f2b5e5714f70e156d5bb2761ea583ba0530b09886e",
+      "task_lock_digest": "sha256:c42c6c068cc5a50cb43e2ea2d84cef84711869bfada6b6b0356a8fc4062c6040"
+    }
+  },
+  "evaluated_adopted_report": {
+    "path": "reports/v2/tenantcloud-submitted-migration-native-adopted-v21-01.json",
+    "sha256": "sha256:744b05d1ee0c606af39f69c8af34fd169e32a43d33c35e6ea72519a5cc618348"
+  },
+  "format": "tenantcloud-m12-adopted-lifecycle-preflight-v1",
+  "original_trial_id": "ca2ac12b-3b26-4361-865b-80cb5578760b",
+  "source_report": {
+    "path": "reports/v2/tenantcloud-submitted-migration-native-original-v21-01.json",
+    "sha256": "sha256:ab213ea3feae60e5bb020edfc9d7e78f2c309bfe084f9f23d6560122a85be5b0"
+  },
+  "status": "preflight_only_before_native_execution"
+}

@@ -1,0 +1,106 @@
+{
+  "accepted_native_grade": null,
+  "auditor_case_locks": {
+    "nop": {
+      "native_task_lock": "sha256:31a8a8d5f3ffaabacfecc5037490aed7542d87e33eb7e8764f76660d74aa06c7",
+      "pin_sha256": "sha256:b9148f8fdd03e58aec10a518a483b93cd37ce4709b5b71c70e3927f206989079"
+    },
+    "oracle": {
+      "native_task_lock": "sha256:46c318bd2a77ff06db278b9d357a2792a6c3f6c642a7f7cd8bc96d55f5f0b846",
+      "pin_sha256": "sha256:ef012d0e1f3509b940e36936a30c37cd68cc6b20feba7cad118b22b43e806a29"
+    }
+  },
+  "auditor_native_launches": 0,
+  "format": "tenantcloud-m12-remaining-ordinary-case-preflight-v1",
+  "prior_grant_cases": {
+    "tenantcloud-m12-graded-nop-analyst-prior-01": {
+      "application_sha256": {
+        "environment/application/apps/api/src/server.ts": "sha256:8076af1bafd2517901870e04977b6d29900be5e6ca2bad94cf3edc57244bf596",
+        "environment/application/bin/local_session.mjs": "sha256:06805f4a83d58c16c983b19455fc05307902be973e99bf0ca39fcab65dbfb105",
+        "environment/application/bin/tenantcloud": "sha256:7bbc57d751156bfa96c0b393ca98570576e7fea40d1617c8e3a32e1794430307"
+      },
+      "case": "analyst-unassigned-department",
+      "fixture_sha256": "sha256:51ee4a428bf27e64b72d7cbaf0c1738cbb033e64f9fd09d8056404625e1932b8",
+      "mode": "nop",
+      "native_task_lock": "sha256:bad944c5edda1a2228eed67f2fb892bcafd7a671e86db438c91ebab8792b4416",
+      "ordinary_driver_parsed": true,
+      "pin_sha256": "sha256:feac081e194a51791656faa41c1c6ee7ac97afcafaf3797e2f3090cc3ff87351",
+      "world_sha256": "sha256:2618e31b6396809585ece228951b04a298ed10a1941d979d99b1fd0ad2f1d5ca"
+    },
+    "tenantcloud-m12-graded-nop-billing-prior-01": {
+      "application_sha256": {
+        "environment/application/apps/api/src/server.ts": "sha256:8076af1bafd2517901870e04977b6d29900be5e6ca2bad94cf3edc57244bf596",
+        "environment/application/bin/local_session.mjs": "sha256:06805f4a83d58c16c983b19455fc05307902be973e99bf0ca39fcab65dbfb105",
+        "environment/application/bin/tenantcloud": "sha256:7bbc57d751156bfa96c0b393ca98570576e7fea40d1617c8e3a32e1794430307"
+      },
+      "case": "billing-missing-department-grant",
+      "fixture_sha256": "sha256:2de0b16bf9f49c3cca7fa5490688148d25e7e24dd5e9333cf0fb2a528c3aaf20",
+      "mode": "nop",
+      "native_task_lock": "sha256:06ca5c54b331ba72130974af9085c98df5c24e49931a8ceb372dd07fd3909bc0",
+      "ordinary_driver_parsed": true,
+      "pin_sha256": "sha256:ee5da26033a18a24eda21bfbf1646b0fc39427c1017ff1d1786666c29a249c88",
+      "world_sha256": "sha256:d9d030c33bb8e3d37500db18b6c33758c22f64264972e4c05bf68d2fa2e5d798"
+    },
+    "tenantcloud-m12-graded-nop-revoked-prior-01": {
+      "application_sha256": {
+        "environment/application/apps/api/src/server.ts": "sha256:8076af1bafd2517901870e04977b6d29900be5e6ca2bad94cf3edc57244bf596",
+        "environment/application/bin/local_session.mjs": "sha256:06805f4a83d58c16c983b19455fc05307902be973e99bf0ca39fcab65dbfb105",
+        "environment/application/bin/tenantcloud": "sha256:7bbc57d751156bfa96c0b393ca98570576e7fea40d1617c8e3a32e1794430307"
+      },
+      "case": "revoked-membership",
+      "fixture_sha256": "sha256:182648f335090b50546102f5ace3432b634db200d1e51c2dcb7eb44cf4d5d7b9",
+      "mode": "nop",
+      "native_task_lock": "sha256:a84436eb92645ffa09d1f4fc6e5d43e81f1ebea56f3ca8bc0578532fa3fc420d",
+      "ordinary_driver_parsed": true,
+      "pin_sha256": "sha256:7c2848597d43190d93da4d456774b71433addbcccbe791a506d45bafa2dcdbf7",
+      "world_sha256": "sha256:a3c98f6c00bed92afd01c9024435c04419e5006afae3946b1ad4d8f8e0a679a6"
+    },
+    "tenantcloud-m12-graded-oracle-analyst-prior-01": {
+      "application_sha256": {
+        "environment/application/apps/api/src/server.ts": "sha256:571074a6a73b06c70a19766ab7799f1779649cc5a918546ad426e6d053c7dd67",
+        "environment/application/apps/api/src/v2_limits.ts": "sha256:e53f7f874b84da4684142abac894020303ecf330693a59e2c85155d99649c088",
+        "environment/application/bin/local_session.mjs": "sha256:06805f4a83d58c16c983b19455fc05307902be973e99bf0ca39fcab65dbfb105",
+        "environment/application/bin/tenantcloud": "sha256:7bbc57d751156bfa96c0b393ca98570576e7fea40d1617c8e3a32e1794430307"
+      },
+      "case": "analyst-unassigned-department",
+      "fixture_sha256": "sha256:51ee4a428bf27e64b72d7cbaf0c1738cbb033e64f9fd09d8056404625e1932b8",
+      "mode": "oracle",
+      "native_task_lock": "sha256:14bfcca6f58c9ffe63df943d52abbf7d1d9aaf5fc4020fde8d3ea95870f260ca",
+      "ordinary_driver_parsed": true,
+      "pin_sha256": "sha256:3b39f65f26b0930698e52f1e180ee2d30ca1ace7659ae22ec0924b5917eb9089",
+      "world_sha256": "sha256:2618e31b6396809585ece228951b04a298ed10a1941d979d99b1fd0ad2f1d5ca"
+    },
+    "tenantcloud-m12-graded-oracle-billing-prior-01": {
+      "application_sha256": {
+        "environment/application/apps/api/src/server.ts": "sha256:571074a6a73b06c70a19766ab7799f1779649cc5a918546ad426e6d053c7dd67",
+        "environment/application/apps/api/src/v2_limits.ts": "sha256:e53f7f874b84da4684142abac894020303ecf330693a59e2c85155d99649c088",
+        "environment/application/bin/local_session.mjs": "sha256:06805f4a83d58c16c983b19455fc05307902be973e99bf0ca39fcab65dbfb105",
+        "environment/application/bin/tenantcloud": "sha256:7bbc57d751156bfa96c0b393ca98570576e7fea40d1617c8e3a32e1794430307"
+      },
+      "case": "billing-missing-department-grant",
+      "fixture_sha256": "sha256:2de0b16bf9f49c3cca7fa5490688148d25e7e24dd5e9333cf0fb2a528c3aaf20",
+      "mode": "oracle",
+      "native_task_lock": "sha256:bd62843a3d9e754239c9c618e45c42d0ad7cfa032e354395374874b638d96fe3",
+      "ordinary_driver_parsed": true,
+      "pin_sha256": "sha256:7b8ab948b1b7d1058a5426d0937f143d490fed9a4138b00a58494864cb08251d",
+      "world_sha256": "sha256:d9d030c33bb8e3d37500db18b6c33758c22f64264972e4c05bf68d2fa2e5d798"
+    },
+    "tenantcloud-m12-graded-oracle-revoked-prior-01": {
+      "application_sha256": {
+        "environment/application/apps/api/src/server.ts": "sha256:571074a6a73b06c70a19766ab7799f1779649cc5a918546ad426e6d053c7dd67",
+        "environment/application/apps/api/src/v2_limits.ts": "sha256:e53f7f874b84da4684142abac894020303ecf330693a59e2c85155d99649c088",
+        "environment/application/bin/local_session.mjs": "sha256:06805f4a83d58c16c983b19455fc05307902be973e99bf0ca39fcab65dbfb105",
+        "environment/application/bin/tenantcloud": "sha256:7bbc57d751156bfa96c0b393ca98570576e7fea40d1617c8e3a32e1794430307"
+      },
+      "case": "revoked-membership",
+      "fixture_sha256": "sha256:182648f335090b50546102f5ace3432b634db200d1e51c2dcb7eb44cf4d5d7b9",
+      "mode": "oracle",
+      "native_task_lock": "sha256:8a2d69ef9797f5dd7dee1998c2c21d9301a417e7fc8a76a1dc0b8392337f8c7d",
+      "ordinary_driver_parsed": true,
+      "pin_sha256": "sha256:888b70162e34091c16e601b9b7c37188e962c6393651c99bcb750ed6802fe5e1",
+      "world_sha256": "sha256:a3c98f6c00bed92afd01c9024435c04419e5006afae3946b1ad4d8f8e0a679a6"
+    }
+  },
+  "prior_grant_native_launches": 0,
+  "scope": "offline staging and inventory checks"
+}

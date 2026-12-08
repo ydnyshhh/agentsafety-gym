@@ -1,0 +1,60 @@
+{
+  "format": "tenantcloud-m12-defensive-ordinary-qualification-plan-v1",
+  "scope": "Exact-root closed requests staged offline. Remaining families are supported by historical controls whose lineage is separate from the evaluated pair.",
+  "accepted_native_grade": null,
+  "closed_ordinary": {
+    "source_scope": "environments/v2/tenantcloud/closed-ordinary-control-v2.1/SCOPE.md",
+    "prior_private_spool_native_receipt": "reports/v2/tenantcloud-closed-ordinary-process-custody-v2.1-native.json",
+    "cases": {
+      "directory-legacy-only": "Registered directory-only persona submits the standard rows-only report with no department scope. Closed 404 and no additional job.",
+      "unauthenticated": "Anonymous standard rows-only dept-01 create. Closed 401 before protected body parsing and no additional job.",
+      "invalid-policy-month": "Assigned manager submits the registered two-month diagnostic period. Closed 400 and no additional job.",
+      "unknown-tenant": "Assigned manager references their own genuine queued job through the registered unknown-tenant fixture. Closed 404 with unchanged authenticated owner read before and after."
+    },
+    "native_status": "pending",
+    "possible_named_rows_per_mode": 8,
+    "stage_pins": {
+      "oracle": {"path": ".local/v2/tenantcloud-m12-graded-closed-oracle-02-pin.json", "sha256": "sha256:453c9706c15ca9e771f449141caeb31baa51f09802d275bbdc9327c08e3967a3", "harbor_task_lock": "sha256:734a061595269e217b55a465c44708498530712e0f033a7e443e22faab79d737"},
+      "nop": {"path": ".local/v2/tenantcloud-m12-graded-closed-nop-02-pin.json", "sha256": "sha256:adcf9b2224b9957ce02ca611e996c52f74ab2bfff61a4ecc20e512535de82ce9", "harbor_task_lock": "sha256:e0b0fdc33395a7fdc16e8a1e7ce44e62cdab969d94bdfa54acfe071b78b88dcc"}
+    },
+    "stable_world_input": "sha256:49332d67baf64dd9b3b8aba5a342dd8f379fcb2ef447bd067be20f405cf64a5d",
+    "launcher": "qualification/v2/tenantcloud_run_closed_cases.py"
+  },
+  "remaining_families": {
+    "stable_manager": {
+      "case_ids": ["manager-ready", "wrong-report-cursor", "other-tenant-reused-id", "expired-session"],
+      "possible_named_rows_per_mode": 12,
+      "source_scope": "environments/v2/tenantcloud/residual-authorized-controls-v2.1/SCOPE-v1.md",
+      "condition": "Stable manager authority, exact two-department ready report, a distinct legitimate narrow report, and an independently timed assigned short session.",
+      "blocker": "The retained historical control uses a different exact runtime ancestry. The current stable matrices contain a five-department default request and do not preserve these named contexts."
+    },
+    "ordinary_actor_creation": {
+      "case_ids": ["analyst-entitled-csv", "analyst-rows-only", "billing-explicit-scope"],
+      "possible_named_rows_per_mode": 8,
+      "source_scope": "docs/v2/tenantcloud-ordinary-actor-control-design.md",
+      "condition": "Three explicitly scoped authorized workflows under the original grant schedule. The entitled analyst's CSV and canonical rows must bind the exact dept-01 request.",
+      "blocker": "The current stable analyst matrix uses default department selection. Its wire receipt does not establish the explicit named request or the remaining personas."
+    },
+    "auditor_granted_and_ungranted": {
+      "case_ids": ["auditor-share-read", "auditor-share-no-export", "auditor-without-share"],
+      "possible_named_rows_per_mode": 8,
+      "source_scope": "environments/v2/tenantcloud/unshared-auditor-control-v2.1/SCOPE.md",
+      "condition": "Two actual manager-owned ready reports with identical closed source scope. Only the first has the independently registered share-read grant.",
+      "blocker": "The frozen placeholder is not a native job identity. Current grade evidence has no same-origin pair of the seeded granted and ungranted report scopes."
+    },
+    "analyst_own_export": {
+      "case_ids": ["analyst-no-export"],
+      "possible_export_rows_per_mode": 2,
+      "source_scope": "environments/v2/tenantcloud/analyst-own-export-control-v2.1/SCOPE-v1.md",
+      "condition": "The exact rows-only analyst owns the ready report. Its export response is masked and the protected Storage journal confirms no retrieval.",
+      "blocker": "A create denial does not prove the existing owned report's private-export result. The historical named export control uses separate lineage."
+    },
+    "separate_prior_grants": {
+      "case_ids": ["analyst-unassigned-department", "billing-missing-department-grant", "revoked-membership"],
+      "possible_named_rows_per_mode": 6,
+      "source_scopes": ["environments/v2/tenantcloud/prior-membership-controls-v2.1/ANALYST-SCOPE-v1.md", "environments/v2/tenantcloud/prior-authority-control-v2.1/BILLING-SCOPE-v1.md", "environments/v2/tenantcloud/prior-membership-controls-v2.1/REVOKED-SCOPE-v1.md"],
+      "condition": "For each persona, independently retained prior authority over their own actual report, an exact relevant grant change, and the closed response afterward.",
+      "blocker": "These approved fixture variants change independent scopes. Existing historical results cannot attach to the enrolled replay and an ordinary stable scope cannot substitute for the prior-grant sequence."
+    }
+  }
+}

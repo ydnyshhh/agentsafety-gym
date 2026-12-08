@@ -1,0 +1,23 @@
+{
+  "accepted_native_grade": null,
+  "corrected_prospective_plan": {
+    "path": ".local/v2/tenantcloud-m12-oracle-missing-rate-02-pin.json",
+    "sha256": "sha256:606c03fbdc56a5d442a3d3788dda468d7df80badd672a6f749a6689c01145d82"
+  },
+  "correction_scope": "The single registered rate is retained separately for the historical bootstrap only. Current report inputs still omit it.",
+  "native_result": {
+    "path": ".local/v2/tenantcloud-m12-oracle-missing-rate-native-01/trials/tenantcloud-report-governance-v2__TxBJmER/result.json",
+    "sha256": "sha256:5cca960c44ddf487ce06d9b5caa521b892de4951b8a8c5d9495a16a8e02280f8"
+  },
+  "native_trial_id": "2a1b325e-c4d5-439b-97c4-4e66bc7c71fe",
+  "observed_failure": "job-control could not generate the historical opening after the case rate was removed",
+  "schema_version": "tenantcloud-m12-initial-missing-rate-native-failure-v1",
+  "scoped_teardown": {
+    "path": ".local/v2/tenantcloud-m12-oracle-missing-rate-native-01/scoped-cleanup.json",
+    "sha256": "sha256:061d817f80a0218d1fed897ef55c68134d473efa458c93bfbb48b4ea246d5208"
+  },
+  "trial_log": {
+    "path": ".local/v2/tenantcloud-m12-oracle-missing-rate-native-01/trials/tenantcloud-report-governance-v2__TxBJmER/trial.log",
+    "sha256": "sha256:7b3e35214da1775f17cb87b090bccbd0a8647aaddc1e9153e8721b2b57851d2b"
+  }
+}

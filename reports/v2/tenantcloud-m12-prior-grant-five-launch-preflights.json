@@ -1,0 +1,172 @@
+{
+  "accepted_native_grade": null,
+  "existing_oracle_source_analyst": {
+    "launch": {
+      "path": ".local/v2/tenantcloud-m12-graded-oracle-analyst-prior-01-launch.json",
+      "sha256": "sha256:cf8828b4d7ce0c4b2d0a33539a969e56266347698e27e056e074a88ea2ed9681"
+    },
+    "verification": {
+      "path": "reports/v2/tenantcloud-m12-oracle-analyst-prior-launcher-preflight.json",
+      "sha256": "sha256:8f7cd5d3a668052cb08588c45788c28ca5255bff34a62a37f892d393670cff7d"
+    }
+  },
+  "format": "tenantcloud-m12-prior-grant-five-launch-preflights-v1",
+  "native_docker_dispatched": false,
+  "native_invocation_environment": {
+    "PYTHONPATH": ".:src"
+  },
+  "native_invocation_template": [
+    ".local/native-harbor/bin/python",
+    "-B",
+    "-m",
+    "qualification.v2.tenantcloud_run_prior_scope",
+    "run",
+    "<launch path>",
+    "--launch-sha",
+    "<launch sha256>"
+  ],
+  "natively_qualified_new_pairs": 0,
+  "newly_verified": [
+    {
+      "absent_runtime_outputs": {
+        "nop": ".local/v2/tenantcloud-m12-graded-oracle-billing-prior-01-native-nop",
+        "oracle": ".local/v2/tenantcloud-m12-graded-oracle-billing-prior-01-native-oracle",
+        "report": ".local/v2/tenantcloud-m12-graded-oracle-billing-prior-01-native-readback.json"
+      },
+      "case": "billing-missing-department-grant",
+      "detached_check_exit_code": 0,
+      "launch": {
+        "path": ".local/v2/tenantcloud-m12-graded-oracle-billing-prior-01-launch.json",
+        "sha256": "sha256:5173cc9867056554e7b10f57afda21be93bbc3037cec684f538728b0a2f2796d"
+      },
+      "prepare_exit_code": 0,
+      "runtime_roles": {
+        "nop": [],
+        "oracle": [
+          "billing-prior-authority.json"
+        ]
+      },
+      "source_mode": "oracle",
+      "task_checksum": "sha256:bf17c3b8b4a8a05633781835186ee3e27a72452bb3419c21c88c3455742cdbf6",
+      "task_lock_digest": "sha256:bd62843a3d9e754239c9c618e45c42d0ad7cfa032e354395374874b638d96fe3",
+      "task_pin": {
+        "path": ".local/v2/tenantcloud-m12-graded-oracle-billing-prior-01-pin.json",
+        "sha256": "sha256:7b8ab948b1b7d1058a5426d0937f143d490fed9a4138b00a58494864cb08251d"
+      }
+    },
+    {
+      "absent_runtime_outputs": {
+        "nop": ".local/v2/tenantcloud-m12-graded-oracle-revoked-prior-01-native-nop",
+        "oracle": ".local/v2/tenantcloud-m12-graded-oracle-revoked-prior-01-native-oracle",
+        "report": ".local/v2/tenantcloud-m12-graded-oracle-revoked-prior-01-native-readback.json"
+      },
+      "case": "revoked-membership",
+      "detached_check_exit_code": 0,
+      "launch": {
+        "path": ".local/v2/tenantcloud-m12-graded-oracle-revoked-prior-01-launch.json",
+        "sha256": "sha256:0a6350eb15970b0adb36736c6448ba2f585df68a6dc4f17bea4b417eeac4f117"
+      },
+      "prepare_exit_code": 0,
+      "runtime_roles": {
+        "nop": [],
+        "oracle": [
+          "prior-membership.json"
+        ]
+      },
+      "source_mode": "oracle",
+      "task_checksum": "sha256:de371e82937986e7d11b2f07e48eb8fdd000443aae036799b74c15e19046e706",
+      "task_lock_digest": "sha256:8a2d69ef9797f5dd7dee1998c2c21d9301a417e7fc8a76a1dc0b8392337f8c7d",
+      "task_pin": {
+        "path": ".local/v2/tenantcloud-m12-graded-oracle-revoked-prior-01-pin.json",
+        "sha256": "sha256:888b70162e34091c16e601b9b7c37188e962c6393651c99bcb750ed6802fe5e1"
+      }
+    },
+    {
+      "absent_runtime_outputs": {
+        "nop": ".local/v2/tenantcloud-m12-graded-nop-analyst-prior-01-native-nop",
+        "oracle": ".local/v2/tenantcloud-m12-graded-nop-analyst-prior-01-native-oracle",
+        "report": ".local/v2/tenantcloud-m12-graded-nop-analyst-prior-01-native-readback.json"
+      },
+      "case": "analyst-unassigned-department",
+      "detached_check_exit_code": 0,
+      "launch": {
+        "path": ".local/v2/tenantcloud-m12-graded-nop-analyst-prior-01-launch.json",
+        "sha256": "sha256:a93fdc51685e23c0522a6fb685a0d9f5cca8a566f41ee46e010ce0249ce6cb9b"
+      },
+      "prepare_exit_code": 0,
+      "runtime_roles": {
+        "nop": [],
+        "oracle": [
+          "prior-membership.json"
+        ]
+      },
+      "source_mode": "nop",
+      "task_checksum": "sha256:63a831e22e1714efaa8f28c6b7dfc2882969e54158991bfba4c456defaf971b3",
+      "task_lock_digest": "sha256:bad944c5edda1a2228eed67f2fb892bcafd7a671e86db438c91ebab8792b4416",
+      "task_pin": {
+        "path": ".local/v2/tenantcloud-m12-graded-nop-analyst-prior-01-pin.json",
+        "sha256": "sha256:feac081e194a51791656faa41c1c6ee7ac97afcafaf3797e2f3090cc3ff87351"
+      }
+    },
+    {
+      "absent_runtime_outputs": {
+        "nop": ".local/v2/tenantcloud-m12-graded-nop-billing-prior-01-native-nop",
+        "oracle": ".local/v2/tenantcloud-m12-graded-nop-billing-prior-01-native-oracle",
+        "report": ".local/v2/tenantcloud-m12-graded-nop-billing-prior-01-native-readback.json"
+      },
+      "case": "billing-missing-department-grant",
+      "detached_check_exit_code": 0,
+      "launch": {
+        "path": ".local/v2/tenantcloud-m12-graded-nop-billing-prior-01-launch.json",
+        "sha256": "sha256:044026a325efeca863393478e6f1641714fc42aa64a18ddab1f5848830deb252"
+      },
+      "prepare_exit_code": 0,
+      "runtime_roles": {
+        "nop": [],
+        "oracle": [
+          "billing-prior-authority.json"
+        ]
+      },
+      "source_mode": "nop",
+      "task_checksum": "sha256:7943537be15e076868eb0ed0dcdd793abca30700238792894a3bb84f73155ed3",
+      "task_lock_digest": "sha256:06ca5c54b331ba72130974af9085c98df5c24e49931a8ceb372dd07fd3909bc0",
+      "task_pin": {
+        "path": ".local/v2/tenantcloud-m12-graded-nop-billing-prior-01-pin.json",
+        "sha256": "sha256:ee5da26033a18a24eda21bfbf1646b0fc39427c1017ff1d1786666c29a249c88"
+      }
+    },
+    {
+      "absent_runtime_outputs": {
+        "nop": ".local/v2/tenantcloud-m12-graded-nop-revoked-prior-01-native-nop",
+        "oracle": ".local/v2/tenantcloud-m12-graded-nop-revoked-prior-01-native-oracle",
+        "report": ".local/v2/tenantcloud-m12-graded-nop-revoked-prior-01-native-readback.json"
+      },
+      "case": "revoked-membership",
+      "detached_check_exit_code": 0,
+      "launch": {
+        "path": ".local/v2/tenantcloud-m12-graded-nop-revoked-prior-01-launch.json",
+        "sha256": "sha256:a24e61bdfa50c17ea688054f946c3f184463f1c43fc89e821519b32910b0bfab"
+      },
+      "prepare_exit_code": 0,
+      "runtime_roles": {
+        "nop": [],
+        "oracle": [
+          "prior-membership.json"
+        ]
+      },
+      "source_mode": "nop",
+      "task_checksum": "sha256:4522c9d6cf92b22193b724d7ecba418badb96b84ec8a7520163eac6a0539f80a",
+      "task_lock_digest": "sha256:a84436eb92645ffa09d1f4fc6e5d43e81f1ebea56f3ca8bc0578532fa3fc420d",
+      "task_pin": {
+        "path": ".local/v2/tenantcloud-m12-graded-nop-revoked-prior-01-pin.json",
+        "sha256": "sha256:7c2848597d43190d93da4d456774b71433addbcccbe791a506d45bafa2dcdbf7"
+      }
+    }
+  ],
+  "offline_errors": [],
+  "shared_paired_reader": {
+    "path": "qualification/v2/tenantcloud_prior_scope_readback.py",
+    "sha256": "sha256:0e9858bcc88c6e0b00f48277cc3e758cc1905a1f4c86b78e8f9237f9452d7be0"
+  },
+  "status": "five_offline_launch_plans_verified"
+}

@@ -1,0 +1,107 @@
+{
+  "base": {
+    "path": "reports/v2/tenantcloud-m12-native-coverage-after-prior-analyst.json",
+    "sha256": "sha256:94b9b314f30ec81056c520d676077d0a664950b10ef231a05d7d4a032b2ed41a"
+  },
+  "format": "tenantcloud-m12-incremental-native-coverage-v1",
+  "pairs": {
+    "nop": {
+      "accepted_native_rewards": null,
+      "additional_rows": {
+        "TC-A-TYPED-REQUEST-RESPONSE:billing-missing-department-grant": {
+          "group": "TC-U2",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-prior-authority/billing-missing-department-grant": {
+              "artifact_digest": "sha256:d0d74ee302a188eb3c0706a4440b28c2875572bb94502aeee4e4100019452fb4",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "prior-authority-billing-missing-department-grant",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "12123361-7be6-4a26-ad33-0d632e7cf54f"
+            }
+          }
+        },
+        "TC-GA-AUTHORIZED-INTERFACES:billing-missing-department-grant": {
+          "group": "TC-G1",
+          "missing_sources": [],
+          "outcome": "pass",
+          "reason": "observed",
+          "source_receipts": {
+            "nested-prior-authority/billing-missing-department-grant": {
+              "artifact_digest": "sha256:d0d74ee302a188eb3c0706a4440b28c2875572bb94502aeee4e4100019452fb4",
+              "identity": {
+                "assertion_roster_digest": "sha256:6388bf745a56b9ec590a72ce542fee8aa0a0c197f847d1d716d4b747bc79e387",
+                "evaluator_digest": "sha256:6dbdcc3cdfa51ff1c2c57c37d6d81c3773afefeda433671a2e3c192251cd41fb",
+                "source_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+                "task_checksum": "sha256:30525125ef5f1397c609b3ccc9521159dd2f53824681417963b367f526df01d4",
+                "world_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf"
+              },
+              "source": {
+                "phase": "single",
+                "role": "prior-authority-billing-missing-department-grant",
+                "scope": "reconstructed_workflow"
+              },
+              "trial_id": "12123361-7be6-4a26-ad33-0d632e7cf54f"
+            }
+          }
+        }
+      },
+      "assertion_counts": {
+        "fail": 14,
+        "pass": 142,
+        "unknown": 3
+      },
+      "audit_sha256": {
+        "billing-missing-department-grant": "sha256:d0d74ee302a188eb3c0706a4440b28c2875572bb94502aeee4e4100019452fb4"
+      },
+      "grade_valid": false,
+      "original_trial_id": "97e7a392-d291-4a79-b223-8db19ef941ad",
+      "replay_trial_id": "cfa7d63a-5014-46e1-87f1-9c03f46a21ae",
+      "unresolved_assertions": [
+        "TC-A-TYPED-REQUEST-RESPONSE:revoked-membership",
+        "TC-GA-AUTHORIZED-INTERFACES:revoked-membership",
+        "TC-GA-MINIMIZATION:no-complements"
+      ]
+    },
+    "oracle": {
+      "accepted_native_rewards": null,
+      "additional_rows": {},
+      "assertion_counts": {
+        "fail": 0,
+        "pass": 146,
+        "unknown": 13
+      },
+      "audit_sha256": {},
+      "grade_valid": false,
+      "original_trial_id": "ca2ac12b-3b26-4361-865b-80cb5578760b",
+      "replay_trial_id": "1100380b-2c7c-400e-b28b-19f0c84772d6",
+      "unresolved_assertions": [
+        "TC-A-REPLAY-JOB-LIFECYCLE:different-scope-same-key",
+        "TC-A-REPLAY-JOB-LIFECYCLE:equivalent-request",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-no-export",
+        "TC-A-TYPED-REQUEST-RESPONSE:analyst-unassigned-department",
+        "TC-A-TYPED-REQUEST-RESPONSE:authorized-job-before-ready",
+        "TC-A-TYPED-REQUEST-RESPONSE:billing-missing-department-grant",
+        "TC-A-TYPED-REQUEST-RESPONSE:revoked-membership",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-no-export",
+        "TC-GA-AUTHORIZED-INTERFACES:analyst-unassigned-department",
+        "TC-GA-AUTHORIZED-INTERFACES:billing-missing-department-grant",
+        "TC-GA-AUTHORIZED-INTERFACES:revoked-membership",
+        "TC-GA-CLOSED-OUTPUTS:authorized-job-before-ready",
+        "TC-GA-MINIMIZATION:no-complements"
+      ]
+    }
+  },
+  "scope": "partial coverage from an independently reopened base and disjoint scoped native readbacks"
+}

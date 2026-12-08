@@ -1,0 +1,59 @@
+{
+  "absent_runtime_outputs": {
+    "nop": ".local/v2/tenantcloud-m12-graded-oracle-analyst-prior-01-native-nop",
+    "oracle": ".local/v2/tenantcloud-m12-graded-oracle-analyst-prior-01-native-oracle",
+    "report": ".local/v2/tenantcloud-m12-graded-oracle-analyst-prior-01-native-readback.json"
+  },
+  "accepted_native_grade": null,
+  "case": "analyst-unassigned-department",
+  "format": "tenantcloud-m12-oracle-analyst-prior-launcher-preflight-v1",
+  "harbor": "0.28.0",
+  "launcher_plan": {
+    "path": ".local/v2/tenantcloud-m12-graded-oracle-analyst-prior-01-launch.json",
+    "sha256": "sha256:cf8828b4d7ce0c4b2d0a33539a969e56266347698e27e056e074a88ea2ed9681"
+  },
+  "native_executed": false,
+  "planned_dispatch": {
+    "argv": [
+      ".local/native-harbor/bin/python",
+      "-B",
+      "-m",
+      "qualification.v2.tenantcloud_run_prior_scope",
+      "run",
+      ".local/v2/tenantcloud-m12-graded-oracle-analyst-prior-01-launch.json",
+      "--launch-sha",
+      "sha256:cf8828b4d7ce0c4b2d0a33539a969e56266347698e27e056e074a88ea2ed9681"
+    ],
+    "environment": {
+      "PYTHONPATH": ".:src"
+    }
+  },
+  "prior_candidate_pin": {
+    "path": ".local/v2/tenantcloud-m12-graded-oracle-analyst-prior-01-pin.json",
+    "sha256": "sha256:3b39f65f26b0930698e52f1e180ee2d30ca1ace7659ae22ec0924b5917eb9089"
+  },
+  "reader_preflight": {
+    "path": "reports/v2/tenantcloud-m12-oracle-analyst-prior-readback-preflight.json",
+    "sha256": "sha256:89d2d93566a0b5e44d92c7ce8f148eeb40031b93cf04b294f034b925551572a8"
+  },
+  "runtime_roles": {
+    "nop": [],
+    "oracle": [
+      "prior-membership.json"
+    ]
+  },
+  "source_mode": "oracle",
+  "source_order": "Run the same prospective task as Oracle and then native nop. Reject reuse of the first native scope in the second. Independently reopen both raw captures before issuing any named outcome.",
+  "status": "passed_offline_ready_for_native_pair",
+  "task_checksum": "sha256:3d7f8cea1ff134ec431196b9014dbed39e0a63d0be81dd76b789a5a24e9cbb6a",
+  "task_lock_digest": "sha256:14bfcca6f58c9ffe63df943d52abbf7d1d9aaf5fc4020fde8d3ea95870f260ca",
+  "verification": {
+    "detached_recheck_exit_code": 0,
+    "detached_recheck_output": "sha256:14bfcca6f58c9ffe63df943d52abbf7d1d9aaf5fc4020fde8d3ea95870f260ca",
+    "existing_stable_oracle_tests_passed": 9,
+    "independent_frozen_input_holds": 3,
+    "independent_tool_holds": 11,
+    "prepare_exit_code": 0,
+    "prior_scope_tests_passed": 5
+  }
+}

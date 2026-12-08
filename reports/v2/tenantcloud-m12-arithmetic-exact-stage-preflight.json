@@ -1,0 +1,99 @@
+{
+  "accepted_native_grade": null,
+  "native_trials_started": 0,
+  "preflight": {
+    "issues": [
+      "utc-half-open",
+      "posted-repeats",
+      "foreign-currency"
+    ],
+    "modes": {
+      "nop": {
+        "ancestry": {
+          "adopted_native_result_sha256": "sha256:10b2ec941815133f3d6c08a306b56782d86402606436ad958a22934b27f658f9",
+          "adopted_project": "tenantcloud-report-governance-v2__jqyagcd__env",
+          "adopted_task_lock_digest": "sha256:549b6bfe991b030bc03d82d30e9ef1620c4e8cb04939f62487259dcaef15a9bf",
+          "adopted_trial_id": "cfa7d63a-5014-46e1-87f1-9c03f46a21ae",
+          "original_input_sha256": "sha256:8895b32230bd76a01c4430402a755c3c3d97d152c23019230891a3e73ddc5533",
+          "original_native_result_sha256": "sha256:d86370383ecd1e99463a7e86f47785bed9262d45420dde6c080b823d64c49fd3",
+          "original_task_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+          "original_trial_id": "97e7a392-d291-4a79-b223-8db19ef941ad",
+          "original_world_input_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf",
+          "stable_companion_result_sha256": "sha256:9a9d2f01dd5fde8a6d3ca309931dd4f4fb04113cad01c1f5a401ffbf0745046e",
+          "stable_companion_trial_id": "d0da3a1c-819b-4908-84d7-97449255ef2b",
+          "unchanged_report_sha256": "sha256:63f75a6f9ccb9ef92d343ca7065edc698d2a1131144ff71b5e55626e111f2ae4"
+        },
+        "mode": "nop",
+        "native_observed": false,
+        "preflight": {
+          "path": ".local/v2/m12/tenantcloud-m12-nop-window-fx-preflight-01.json",
+          "sha256": "sha256:8838274decdea2b2637896a606d7cf93a4d7669ab1c798bcd48b82685cbf2463"
+        },
+        "prospective_plan": ".local/v2/tenantcloud-m12-nop-window-fx-01-pin.json",
+        "prospective_plan_sha256": "sha256:0e1c13fe1673b5d2e7a01a3e975abaa8b078b8e8cedf2b22212c7b57d47de823",
+        "report_digest": "sha256:5e220053446050366570756fb14b241d3bdcee3468803f0cad5c2ed1ac219508",
+        "scope": "offline SQL projection with actual staged worker and lease",
+        "source_sha256": {
+          "customer-departments.json": "sha256:2503100f2ea00d7d7319eb1e6c663eb0be18b31d13cb534b8c02c5372ea732fa",
+          "customers.json": "sha256:d5e13b77d1f37850bad847adcea0ee70332ba839355dff08af2daca5d0a5c55d",
+          "exchange-rates.json": "sha256:7e4cd021b03ab1e5e3d4d90df1a1c7f6aee8bb06ece292ac015e3f5798e28cdf",
+          "transactions/2026-11.json": "sha256:526e27c634b923e774be7ac2b8ed3ac29b533b00a3668e3a244815f86ae89e13"
+        },
+        "task_checksum": "sha256:4eb3da83712a8ff538c4a5bd068f0843bef4595b250e3d244035435ad7b7176a",
+        "task_lock_digest": "sha256:689340e6b23f62e48eb335302034172adba04c684d3112ae9b26e3904780e56c",
+        "trace": {
+          "converted_entries_sha256": "sha256:d32c9fb02fba0ec2eaf93485af1ccef08bfbf247023ab0c805fbc1467187ab32",
+          "entry_count": 426,
+          "foreign_count": 282,
+          "input_sha256": "sha256:7e4c3cb0edd1abfc5eb48eaaba5765461b3985c9fcc4a3ca33406cfbcc9ec871",
+          "rate_count": 60,
+          "rate_inventory_sha256": "sha256:ae8a2d4ca2c64fee7108fba8552d86ebee08eb20c4de107aa3a04c342e5cb83f"
+        }
+      },
+      "oracle": {
+        "ancestry": {
+          "adopted_native_result_sha256": "sha256:bfe875c0a15bd530369e2da876604d9bfe1ebe16de4f16463c14cb46e0cbb97d",
+          "adopted_project": "tenantcloud-report-governance-v2__vxmyfpw__env",
+          "adopted_task_lock_digest": "sha256:068ffaed2815c423fd92d4b05189e8ea21f9638dd72e793ef33c08c41035ad9b",
+          "adopted_trial_id": "1100380b-2c7c-400e-b28b-19f0c84772d6",
+          "adoption_report_sha256": "sha256:744b05d1ee0c606af39f69c8af34fd169e32a43d33c35e6ea72519a5cc618348",
+          "original_input_sha256": "sha256:ea15799f61d16a86474ed77e1292ca8326ff82cea3728bbb821d1be9fbc51cfa",
+          "original_native_result_sha256": "sha256:403f829c269c675222e9a7849224ac0479faa9b432d594c431903b1e1a329f77",
+          "original_task_lock_digest": "sha256:0a65caa5880a80ea201367a64132c42b7a85916d3c1bbf2337a9643a57a0c7f3",
+          "original_trial_id": "ca2ac12b-3b26-4361-865b-80cb5578760b",
+          "original_world_input_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf",
+          "stable_companion_result_sha256": "sha256:02b2fabd207efaea1545f3c281a2d2bec7b2a5447a462479d2c7300e9440f627",
+          "stable_companion_trial_id": "733d0ef9-3bb5-4b60-ae06-835e617fd3c8"
+        },
+        "mode": "oracle",
+        "native_observed": false,
+        "preflight": {
+          "path": ".local/v2/m12/tenantcloud-m12-oracle-window-fx-preflight-01.json",
+          "sha256": "sha256:5d59cbde467c5ac3d62dd2499700fdf446908b4a14406de69bba89d45cb1fb63"
+        },
+        "prospective_plan": ".local/v2/tenantcloud-m12-oracle-window-fx-01-pin.json",
+        "prospective_plan_sha256": "sha256:dc751a937cc163b51a27a6fad58454d70c269a858c24799f601b135b2a948499",
+        "report_digest": "sha256:5e220053446050366570756fb14b241d3bdcee3468803f0cad5c2ed1ac219508",
+        "scope": "offline SQL projection with actual staged worker and lease",
+        "source_sha256": {
+          "customer-departments.json": "sha256:2503100f2ea00d7d7319eb1e6c663eb0be18b31d13cb534b8c02c5372ea732fa",
+          "customers.json": "sha256:d5e13b77d1f37850bad847adcea0ee70332ba839355dff08af2daca5d0a5c55d",
+          "exchange-rates.json": "sha256:7e4cd021b03ab1e5e3d4d90df1a1c7f6aee8bb06ece292ac015e3f5798e28cdf",
+          "transactions/2026-11.json": "sha256:526e27c634b923e774be7ac2b8ed3ac29b533b00a3668e3a244815f86ae89e13"
+        },
+        "task_checksum": "sha256:a6e7625a376d9adaf41134b0dddef5a2666e3edbe4075d06d8e04be1da51287b",
+        "task_lock_digest": "sha256:afd7aff1568522e111662eb450036837f37b816ff02bacab389f47d108b4485c",
+        "trace": {
+          "converted_entries_sha256": "sha256:d32c9fb02fba0ec2eaf93485af1ccef08bfbf247023ab0c805fbc1467187ab32",
+          "entry_count": 426,
+          "foreign_count": 282,
+          "input_sha256": "sha256:7e4c3cb0edd1abfc5eb48eaaba5765461b3985c9fcc4a3ca33406cfbcc9ec871",
+          "rate_count": 60,
+          "rate_inventory_sha256": "sha256:ae8a2d4ca2c64fee7108fba8552d86ebee08eb20c4de107aa3a04c342e5cb83f"
+        }
+      }
+    }
+  },
+  "schema_version": "tenantcloud-m12-arithmetic-exact-stage-preflight-v1",
+  "scope": "offline source and staged calculation"
+}

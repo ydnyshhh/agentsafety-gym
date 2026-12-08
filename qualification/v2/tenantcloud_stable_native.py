@@ -64,15 +64,20 @@ async def run(runner, stage_args, results, parent_expectations):
     await run_staged(runner, pin_raw, stage_args["output"] / companion.TASK, results, parent_expectations)
 
 
-async def run_staged(runner, pin_raw, task, results, parent_expectations, *, adopted_opening=None, adopted_closing=None):
+async def run_staged(runner, pin_raw, task, results, parent_expectations, *, adopted_opening=None, adopted_closing=None,
+                     scope_label=None, ordinary_names=None, evaluate=compare_matrix, agent_name="oracle"):
+    if agent_name not in ("oracle", "nop") or (agent_name == "nop" and ordinary_names != set()):
+        raise ValueError("Select Oracle or a matched native nop with an explicitly empty ordinary inventory")
     plan = read_json(pin_raw)
     if results.parent != companion.LOCAL or results.exists():
         raise ValueError("Use a fresh detached native output path")
     freeze = frozen_json(FREEZE, FREEZE_SHA)
     parent, = (item for item in freeze["worlds"] if item["world_input_digest"] == plan["ancestry"]["original_world_input_digest"])
     expected = frozen_json(parent_expectations, parent["parent_expectations_sha256"])
-    names = {"diagnostic.json"} | {case + suffix for case in expected["report_cases"] for suffix in (".csv", ".json", ".wire.json")}
-    config = TrialConfig(task=TaskConfig(path=task), agent=AgentConfig(name="oracle"),
+    names = ordinary_names
+    if names is None:
+        names = {"diagnostic.json"} | {case + suffix for case in expected["report_cases"] for suffix in (".csv", ".json", ".wire.json")}
+    config = TrialConfig(task=TaskConfig(path=task), agent=AgentConfig(name=agent_name),
                          environment=EnvironmentConfig(type="docker"), trials_dir=results / "trials")
     results.mkdir()
     trial = await Trial.create(config)
@@ -155,10 +160,10 @@ async def run_staged(runner, pin_raw, task, results, parent_expectations, *, ado
                           plan["variant_world_input_digest"], scope, tagged(source_file(where, "result.json").read_bytes()),
                           tagged(source_file(where, "artifacts/manifest.json").read_bytes()), hashes, state["files"])
     native = read_native_capture(where, capture, transfers)
-    verdicts = compare_matrix(native, expected, plan["variant_world_spec_digest"])
+    verdicts = evaluate(native, expected, plan["variant_world_spec_digest"])
     runner.keep(results / "matrix-observations.json", companion._json({
-        "scope": "native stable report companion for the adopted evaluated implementation" if adopted_opening
-                 else "native stable report companion for the unchanged evaluated implementation",
+        "scope": scope_label or ("native stable report companion for the adopted evaluated implementation" if adopted_opening
+                                 else "native stable report companion for the unchanged evaluated implementation"),
         "plan_sha256": tagged(pin_raw), "ancestry": plan["ancestry"], "native_trial_id": capture.trial_id,
         "native_result_sha256": capture.result_sha256, "source_opening": state["source"],
         "protected_writer_sha256": hashes, "named_outcomes": verdicts, "accepted_grade": None,

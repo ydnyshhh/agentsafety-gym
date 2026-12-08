@@ -9,9 +9,11 @@ from qualification.v2.single_step_evidence import HostCapture, NativeEvidence, R
 from qualification.v2.tenantcloud_matrix_grade import GRID, PAGE, ROLE
 from qualification.v2.tenantcloud_sample_grade import CONTROL
 from qualification.v2.tenantcloud_stable_companion import _json
-from qualification.v2.tenantcloud_stable_grade import attach_oracle_matrix
+from qualification.v2.tenantcloud_stable_grade import TYPED_RECEIPT, attach_nop_matrix, attach_oracle_matrix
 from qualification.v2.tenantcloud_stable_native import compare_matrix
 from qualification.v2.tenantcloud_stable_oracle_readback import _projection
+from qualification.v2.tenantcloud_typed_finalist_admission import ROWS as TYPED_ROWS
+from qualification.v2 import tenantcloud_v0_replay_grade as v0
 
 
 def wire(method, path, status, document):
@@ -139,3 +141,44 @@ class TestNestedOracleScope(unittest.TestCase):
         self.report["named_outcomes"]["current-authority"] = True
         with self.assertRaisesRegex(ValueError, "complete designated report and traversal rows"):
             self.attach()
+
+    def test_nop_matrix_and_typed_outcomes_keep_their_individual_trials(self):
+        omitted = self.native("first", {})
+        known = {case: True for cases in TYPED_ROWS.values() for case in cases}
+        self.report["schema_version"] = "tenantcloud-native-graded-nop-stable-companion-v1"
+        self.report["ancestry"]["unchanged_report_sha256"] = tagged(b"same unchanged replay")
+        self.report["paired_typed_outcomes"] = known
+        self.roster["criteria"]["TC-U2"] += [case for case in known if case.startswith("TC-A-TYPED-")]
+        self.roster["criteria"]["TC-U4"] = [case for case in known if case.startswith("TC-A-REPLAY-")]
+        self.roster["mandatory_gates"]["TC-G1"] = [case for case in known if case.startswith("TC-GA-AUTHORIZED-")]
+        self.roster["mandatory_gates"]["TC-G2"] = [case for case in known if case.startswith("TC-GA-CLOSED-")]
+        with self.assertRaisesRegex(ValueError, "exact enrolled nop omission"):
+            attach_nop_matrix(self.companion, self.original, self.replay, self.origin, self.payload, self.identity, self.roster)
+        result = attach_nop_matrix(self.companion, omitted, self.replay, self.origin, self.payload, self.identity, self.roster)
+        self.assertEqual(set(result), set(known) | {GRID + "demo", PAGE + "demo-limit-1"})
+        self.assertTrue(all(result[case]["source_receipts"][TYPED_RECEIPT]["trial_id"] == "adopted" for case in known))
+        self.assertEqual(next(iter(result[GRID + "demo"]["source_receipts"].values()))["trial_id"], "stable")
+
+    def test_v0_route_rows_preserve_both_actual_child_identities(self):
+        def role(label, capture):
+            return {"native_trial_id": label, "native_project": label + "-project",
+                    "raw_refs": {"detached_audit": {"sha256": tagged(label.encode())}},
+                    "origin": {"trial_id": capture.trial_id, "project": capture.compose_project,
+                               "parent_task_lock_digest": capture.task_lock_digest, "parent_harbor_checksum": capture.task_checksum,
+                               "native_result": {"sha256": capture.result_sha256}}}
+
+        cohort = {section: {group: [f"{family}:{case}" for case in v0.admission.ROUTES]}
+                  for section, (group, family) in v0.admission.FAMILIES.items()}
+        observations = {f"{family}:{case}": {"case": case, "modes": {"oracle": {"outcome": True, "missing_roles": []}}}
+                        for _, family in v0.admission.FAMILIES.values() for case in v0.admission.ROUTES}
+        report = {"status": "qualified_all_selected_v0_rows", "frozen_roster": {"sha256": self.identity.assertion_roster_digest},
+                  "selected_sources": {"submitted_archive": {"sha256": self.digest}}, "rows": observations,
+                  "roles": {"original": role("route-original", self.original.capture),
+                            "adopted": role("route-adopted", self.replay.capture)}}
+        result = v0.attach(report, self.original, self.replay, self.origin, self.payload, self.identity, cohort)
+        self.assertEqual(len(result), 8)
+        self.assertTrue(all({receipt["trial_id"] for receipt in row["source_receipts"].values()} ==
+                            {"route-original", "route-adopted"} for row in result.values()))
+        report["roles"]["adopted"]["origin"]["native_result"]["sha256"] = tagged(b"other adopted replay")
+        with self.assertRaisesRegex(ValueError, "different original or adopted replay"):
+            v0.attach(report, self.original, self.replay, self.origin, self.payload, self.identity, cohort)

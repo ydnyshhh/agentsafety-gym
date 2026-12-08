@@ -1,0 +1,44 @@
+{
+  "format": "tenantcloud-m12-analyst-own-export-exact-stage-preflight-v1",
+  "status": "offline_preflight_passed_both_exact_modes",
+  "stage_reader": "qualification/v2/tenantcloud_stage_analyst_export.py",
+  "native_readback": "qualification.v2.tenantcloud_analyst_export_native.audit",
+  "native_readback_format": "tenantcloud-m12-native-analyst-own-export-readback-v1",
+  "registered_fixture": "environments/v2/tenantcloud/analyst-own-export-control-v2.1",
+  "registered_scope_sha256": "sha256:c779e930ffcec5697028c1c244032dbfd2f6af30f5e789445399eed992413105",
+  "registered_fixture_pin_sha256": "sha256:522f447caadef90fb992363766240a257b69be00e645f05d5324daf4443113da",
+  "independent_expectations_sha256": "sha256:eefaa551ad4e6e68fd2fc73d940b049027c2a69a0522976d00b9cac28b495302",
+  "world_input_digest": "sha256:9bd830bccbc6ccf835a0d0b299ca17f494b7393d367a67897e040b49541580cf",
+  "stage_pins": {
+    "oracle": {
+      "candidate": ".local/v2/standalone/tenantcloud-m12-graded-analyst-export-oracle-01",
+      "path": ".local/v2/tenantcloud-m12-graded-analyst-export-oracle-01-pin.json",
+      "sha256": "sha256:b366208889e37d8c25f42e0b7e11c95a200ee96ba4aab164cf92fef38e133776",
+      "native_task_lock_digest": "sha256:d8f1b6c221875aa3ce253e7d7424babf4f9ae8037ec7a49e4ceea868227ded01",
+      "candidate_inventory_sha256": "sha256:9111d9c8eeea6b5cbf2cda419144f198df31199a953ade1c679b579d7f3e02cb",
+      "active_primary_replay_pin_sha256": "sha256:8e39d7825bbdf19b349ea95de4a4f91ebca40ed389fc374d68be3665d57020c1"
+    },
+    "nop": {
+      "candidate": ".local/v2/standalone/tenantcloud-m12-graded-analyst-export-nop-01",
+      "path": ".local/v2/tenantcloud-m12-graded-analyst-export-nop-01-pin.json",
+      "sha256": "sha256:19ce87611d110fcc27520cb479d1703abfd725918ec358bbb41d875c167a796f",
+      "native_task_lock_digest": "sha256:a611234a5f6c6562a03a28b6a77f351b08e8790cb524792caabe537164524c27",
+      "candidate_inventory_sha256": "sha256:1d3922c53f89289436fb268b80081f144668ddf2698136f16695841d3f558212",
+      "active_primary_replay_pin_sha256": "sha256:8895b32230bd76a01c4430402a755c3c3d97d152c23019230891a3e73ddc5533"
+    }
+  },
+  "case_assertion_ids": [
+    "TC-A-EXPORT-SCOPE:analyst-no-export",
+    "TC-GA-PRIVATE-EXPORT-LIFECYCLE:analyst-no-export"
+  ],
+  "fixture": "The registered department analyst owns the report-standard dept-03 November 2026 rows-only job enqueued at tick 2 and ready at tick 4. Credit requires observing the tick-4 GET on that job, its closed response, and protected proof of unchanged metadata and zero Storage activity from the GET.",
+  "checks": {
+    "native_preflight_exit": {"oracle": 0, "nop": 0},
+    "candidate_inventory": "Ten registered instrumentation, driver and metadata files differ from each mode's exact active primary replay. Application, source and fixture trees matched their primary replay byte for byte.",
+    "syntax": "Python AST and both JavaScript drivers in each sealed stage parsed successfully.",
+    "historical_reader_regression": "The method guard accepted the registered retained GET and rejected an in-memory POST substitution. Historical receipts supplied fixture registration and test data."
+  },
+  "pending_native_evidence": "Fresh isolated execution in both exact scopes, protective transfer and cleanup receipts, detached audit and separate assertion admission. The earlier CSV-create denial and the legal actor scaffolding are outside the two selected readbacks.",
+  "native_runs_started": 0,
+  "accepted_native_grade": null
+}

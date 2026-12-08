@@ -1,0 +1,18 @@
+{
+  "format": "tenantcloud-m12-manager-ready-native-custody-failure-v1",
+  "mode": "nop",
+  "native_trial_id": "c8622702-bb9d-4e21-b668-2f314d108ae8",
+  "native_result_sha256": "sha256:02f3451ed8138d53c2afee0ecc59113bdcdb8716fabc399b7965fa372c08d26d",
+  "native_task_lock_digest": "sha256:193c3725d8ace97f4f4b990f7a1d3d8ec970a9d6b339541a0c123e77c7a500b3",
+  "stage_pin_sha256": "sha256:d2bc6e81360623d598d2f00ec9ed6d308d2c9eb4dfb8635246c7040844d8ea44",
+  "native_trial_log_sha256": "sha256:5180ead64b975becefcc4aab57c689dd63947184ecce4446594a0a74b29e1209",
+  "native_host_receipt_sha256": "sha256:588488cb53c80dbf78fd3f6017add9f7c17bcf5fd2f5bd216fa4046443a5f7fa",
+  "host_legacy_digest_and_transferred_legacy_seal_sha256": "sha256:6a1b6e1b89a2a21225a955157d0b9aa74993cabcc7f0ef5c5f26e528b21fe189",
+  "failure": "The legacy migration collection hook exited 1 with Host acknowledgement differs from the historical catalog seal.",
+  "inferred_root_cause": "The prior host writes an acknowledgement through an exclusive open that publishes its name before the digest is written. The collector can see incomplete content. The final host digest equals the transferred seal bytes, consistent with that publication race.",
+  "scoped_teardown": {"containers": [], "networks": [], "volumes": []},
+  "withheld_initial_diagnostic_readback_sha256": "sha256:647e4c5fbc22ff795b4b5b14ef406b0043a97d529d662f53cd52b723f9143e6a",
+  "accepted_native_grade": null,
+  "credited_assertions": [],
+  "disposition": "Withheld due to the actual unsuccessful protected collection hook even though the stock native result reported transport completion."
+}
